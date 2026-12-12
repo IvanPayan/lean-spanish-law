@@ -1,0 +1,37 @@
+id	tipo	sigla	norma	precepto	destino	art_destino	nota
+21e14cf3e56a	refToInactive	LECrim	BOE-A-1882-6036	a746	BOE-A-1882-6036	786 bis	LECrim Artículo 746 cites LECrim Artículo 786 bis (status: repealed)
+cb1116f57349	refToInactive	LECrim	BOE-A-1882-6036	a796	BOE-A-1985-12666	110	LECrim Artículo 796 cites LOPJ Artículo ciento diez (status: repealed)
+4eacb6929de0	refToInactive	LECrim	BOE-A-1882-6036	a797bis	BOE-A-1985-12666	110	LECrim Artículo 797 bis cites LOPJ Artículo ciento diez (status: repealed)
+c6f3af87d630	refToInactive	LECrim	BOE-A-1882-6036	a800	BOE-A-1985-12666	110	LECrim Artículos 800 cites LOPJ Artículo ciento diez (status: repealed)
+3ac9268510eb	refToInactive	LECrim	BOE-A-1882-6036	a962	BOE-A-1985-12666	110	LECrim Artículo 962 cites LOPJ Artículo ciento diez (status: repealed)
+5d0bc01799b9	refToInactive	LECrim	BOE-A-1882-6036	a965	BOE-A-1985-12666	110	LECrim Artículo 965 cites LOPJ Artículo ciento diez (status: repealed)
+658eb4d6270a	danglingRef	CC	BOE-A-1889-4763	a80	BOE-A-2000-323	954	CC Art 80 cites LEC 'a954', which does not exist
+d679fb43c924	refToInactive	LOTC	BOE-A-1979-23709	a46	BOE-A-1979-23709	45	LOTC Artículo cuarenta y seis cites LOTC Artículo cuarenta y cinco (status: repealed)
+83bdf6d51b73	danglingRef	LOTC	BOE-A-1979-23709	a73	BOE-A-1979-23709	59	LOTC Artículo setenta y tres cites apartado '3' of LOTC Artículo cincuenta y nueve, which does not exist
+76b623ffc94a	refToInactive	LOPJ	BOE-A-1985-12666	a349	BOE-A-1985-12666	118	LOPJ Artículo trescientos cuarenta y nueve cites LOPJ Artículo ciento dieciocho (status: repealed)
+0ab63aa9d0ff	refToInactive	LOPJ	BOE-A-1985-12666	a424	BOE-A-1985-12666	142	LOPJ Artículo cuatrocientos veinticuatro cites LOPJ Artículo ciento cuarenta y dos (status: repealed)
+59a4aee0e5a5	refToInactive	LOPJ	BOE-A-1985-12666	a424	BOE-A-1985-12666	143	LOPJ Artículo cuatrocientos veinticuatro cites LOPJ Artículo ciento cuarenta y tres (status: repealed)
+45bf6cb10e40	refToInactive	LOPJ	BOE-A-1985-12666	a468	BOE-A-1992-26318	35	LOPJ Artículo cuatrocientos sesenta y ocho cites LRJPAC1992 Artículo 35 (status: repealed)
+d68d06ec2903	duplicateDesignation	LOPJ	BOE-A-1985-12666	a468bis			LOPJ Artículo cuatrocientos sesenta y ocho bis contains 2 subdivisions with designation '1'
+d5454906cc80	refToInactive	LOPJ	BOE-A-1985-12666	a535	BOE-A-1992-26318	35	LOPJ Artículo quinientos treinta y cinco cites LRJPAC1992 Artículo 35 (status: repealed)
+c0ec13e8c408	extraWord	LOPJ	BOE-A-1985-12666	a620bis			Repeated word 'Artículo' in LOPJ heading: 'Artículo Artículo seiscientos veinte bis'
+5e9d59e7d3eb	refToInactive	LOPJ	BOE-A-1985-12666	da1	BOE-A-1985-12666	110	LOPJ Disposición adicional primera cites LOPJ Artículo ciento diez (status: repealed)
+aea9b925f4ca	refToInactive	RIVA	BOE-A-1992-28925	a63	BOE-A-2007-15984	36	RIVA Artículo 63 cites RGAT Artículo 36 (status: suppressed)
+d3ee039b73c1	refToInactive	RIVA	BOE-A-1992-28925	a64	BOE-A-2007-15984	36	RIVA Artículo 64 cites RGAT Artículo 36 (status: suppressed)
+9e0a0c305a90	refToInactive	CP	BOE-A-1995-25444	a94	BOE-A-1995-25444	88	CP Artículo 94 cites CP Artículo 88 (status: suppressed)
+1c22b40cbd4e	refToInactive	CP	BOE-A-1995-25444	da3	BOE-A-1995-25444	621	CP Disposición adicional tercera cites CP Artículo 621 (status: repealed)
+4b20bc0904da	refToInactive	LJCA	BOE-A-1998-16718	a10	BOE-A-1998-16718	99	LJCA Artículo 10 cites LJCA Artículo 99 (status: suppressed)
+59d2bd48f6e5	refToInactive	LJCA	BOE-A-1998-16718	a10	BOE-A-1998-16718	101	LJCA Artículo 10 cites LJCA Artículo 101 (status: suppressed)
+955b6b99f712	refToInactive	LJCA	BOE-A-1998-16718	a15	BOE-A-1998-16718	96	LJCA Artículo 15 cites LJCA Artículo 96 (status: suppressed)
+0ea605977ad1	refToInactive	LJCA	BOE-A-1998-16718	a87	BOE-A-1998-16718	10	LJCA Artículo 87 cites LJCA Artículo 10 subdivision '8' (status: annulledTC)
+b2ae3dbac2ba	refToInactive	LJCA	BOE-A-1998-16718	a87	BOE-A-1998-16718	11	LJCA Artículo 87 cites LJCA Artículo 11 subdivision '1/i' (status: annulledTC)
+846a96bdf817	refToInactive	LJCA	BOE-A-1998-16718	a87ter	BOE-A-1998-16718	10	LJCA Artículo 87 ter cites LJCA Artículo 10 subdivision '8' (status: annulledTC)
+da7013584fe5	refToInactive	LJCA	BOE-A-1998-16718	a87ter	BOE-A-1998-16718	11	LJCA Artículo 87 ter cites LJCA Artículo 11 subdivision '1/i' (status: annulledTC)
+f84313b4b1e1	refToInactive	LJCA	BOE-A-1998-16718	a110	BOE-A-1998-16718	99	LJCA Artículo 110 cites LJCA Artículo 99 (status: suppressed)
+fe4f7e362f37	refToInactive	LEC	BOE-A-2000-323	a46	BOE-A-1985-12666	98	LEC Artículo 46 cites LOPJ Artículo noventa y ocho (status: suppressed)
+fe64d5d6e93e	refToInactive	LEC	BOE-A-2000-323	a49bis	BOE-A-1985-12666	87 ter	LEC Artículo 49 bis cites LOPJ Artículo ochenta y siete ter (status: suppressed)
+d2cc8c944949	refToInactive	LEC	BOE-A-2000-323	a488	BOE-A-2000-323	467	LEC Artículo 488 cites LEC Artículo 467 (status: suppressed)
+ae6d0071d2ab	duplicateDesignation	IRPF	BOE-A-2006-20764	a32			IRPF Artículo 32 contains 2 subdivisions with designation '2/1º/a'
+be87f38d05dc	duplicateDesignation	IRPF	BOE-A-2006-20764	a32			IRPF Artículo 32 contains 2 subdivisions with designation '2/1º/b'
+a3e2f2656db4	refToInactive	RGAT	BOE-A-2007-15984	a104	BOE-A-2007-15984	36	RGAT Artículo 104 cites RGAT Artículo 36 (status: suppressed)
+bd11b842f8fa	punctuation	RGAT	BOE-A-2007-15984	an			Unbalanced parentheses in RGAT ANEXO (paragraph 18)

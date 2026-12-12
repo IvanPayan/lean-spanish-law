@@ -1,7 +1,7 @@
 {
- "total": 20305,
+ "total": 20198,
  "por_familia": {
-  "interna": 3640,
+  "interna": 3533,
   "externa_articulo": 1197,
   "enlace": 15138,
   "texto": 281,
@@ -22,25 +22,26 @@
   "futuro|nace_rota": 10,
   "futuro|se_arreglara": 9,
   "futuro|se_rompera": 15,
-  "interna|apartadoNoExiste": 521,
-  "interna|articuloNoExiste": 2241,
+  "interna|apartadoNoExiste": 408,
+  "interna|articuloNoExiste": 2239,
   "interna|caducado": 18,
-  "interna|sinContenido": 860,
+  "interna|numeroAntiguo": 1,
+  "interna|sinContenido": 867,
   "numeracion|numero_duplicado": 15,
   "texto|fechaCitaErronea": 183,
   "texto|fechaImposible": 5,
   "texto|palabraRepetida": 93
  },
- "con_formula_deliberada": 69,
- "en_transitoria": 1722,
+ "con_formula_deliberada": 70,
+ "en_transitoria": 1727,
  "antiguedad": {
   "interna": {
-   "con_fecha": 352,
-   "de": 3640,
-   "mediana": 11.9,
-   "mas_de_10": 204,
-   "mas_de_20": 77,
-   "maximo": 40.9
+   "con_fecha": 355,
+   "de": 3533,
+   "mediana": 12.0,
+   "mas_de_10": 206,
+   "mas_de_20": 78,
+   "maximo": 42.3
   },
   "externa_articulo": {
    "con_fecha": 823,
@@ -67,14 +68,14 @@
    "maximo": 78.2
   },
   "todas": {
-   "con_fecha": 3479,
-   "de": 7546,
+   "con_fecha": 3482,
+   "de": 7439,
    "mediana": 5.9,
-   "mas_de_10": 1381,
-   "mas_de_20": 463,
+   "mas_de_10": 1383,
+   "mas_de_20": 464,
    "maximo": 78.2
   }
  },
- "en_explorador": 7115,
- "repetidas_fusionadas_en_explorador": 465
+ "en_explorador": 7010,
+ "repetidas_fusionadas_en_explorador": 463
 }

@@ -1,13 +1,13 @@
 {
- "total": 1955,
+ "total": 1963,
  "por_origen": {
   "externa/cita_anterior_al_destino": 63,
   "externa/reforma_posterior": 931,
   "externa/sin_rastro": 198,
   "externa/ya_mal_al_redactar": 331,
   "interna/cita_anterior_al_destino": 3,
-  "interna/reforma_posterior": 235,
-  "interna/sin_rastro": 110,
+  "interna/reforma_posterior": 241,
+  "interna/sin_rastro": 112,
   "interna/ya_mal_al_redactar": 84
  },
  "reformas": [

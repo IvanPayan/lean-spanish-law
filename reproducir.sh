@@ -19,6 +19,7 @@ python3 -I tools/a_lean.py .
 python3 -I tools/a_lean_ext.py .
 python3 -I tools/a_lean_enlaces.py .
 python3 -I tools/a_lean_texto.py .
+python3 -I tools/revision_implicitas.py
 (cd lean && lake build)
 tools/auditoria.sh
 python3 -I tools/mutaciones.py .
@@ -27,5 +28,6 @@ python3 -I tools/duplicados.py .
 python3 -I tools/resultados.py .
 python3 -I tools/fallos_unificados.py .
 python3 -I tools/contraste.py .
+python3 -I tools/contraste_ajenos.py .
 python3 -I tools/sumas.py .
 python3 -I tools/readme.py .

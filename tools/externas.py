@@ -57,7 +57,7 @@ def destino(nid):
                     caducado=bool(cad and cad <= corpus.HOY), aun_no_vigente=False,
                     futuro=len(vers) < len(todas_v),   # el HTML muestra la última versión publicada, que aún no rige
                     vacio=a.get('tipo') == 'precepto' and ((not todo.strip()) or bool(re.match(r'^\s*\(?\s*(Sin contenido|Derogad[oa]|Suprimid[oa]|Anulad[oa])', todo, re.I))),
-                    apartados={x for p in paras for x in re.findall(r'^\s*(\d+)\.(?:\s|[A-Za-z]|\d+\.)', p)} - corpus.vacios(paras))
+                    apartados=corpus.apartados_de(paras, (corpus.claves_titulo(tit) or [''])[0]) - corpus.vacios(paras))
             unidades, _, _, caducados, renumerados = corpus.cargar(xml)
             claves = collections.defaultdict(list)
             for u in unidades:

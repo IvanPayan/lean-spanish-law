@@ -15,9 +15,9 @@ import re, sys, os, json, gzip, html, csv, collections
 CORTE = os.environ.get('CORTE', '20261211')
 FECHA = os.environ.get('FECHA', CORTE)
 
-SUF = r'(?:bis|ter|quater|quarter|quinquies|sexies|septies|octies|nonies|decies)'
+SUF = r'(?:(?:undecies|duodecies|terdecies|quaterdecies|quindecies|quinquiesdecies|sexiesdecies|sexdecies|septiesdecies|septdecies|octiesdecies|octodecies|noniesdecies|novodecies|vicies)|bis|ter|quater|quarter|quinquies|sexies|septies|octies|nonies|decies)\b'
 SUFS = rf'(?:\s{SUF})+'
-SUFS = rf'(?:\s(?:bis|ter|qu[aá]r?ter|quinquies|sexies|septies|octies|nonies|decies))+'
+SUFS = rf'(?:\s(?:undecies|duodecies|terdecies|qu[aá]terdecies|quindecies|quinquiesdecies|sexiesdecies|sexdecies|septiesdecies|septdecies|octiesdecies|octodecies|noniesdecies|novodecies|vicies|bis|ter|qu[aá]r?ter|quinquies|sexies|septies|octies|nonies|decies)\b)+'
 ITEM = rf'\d+(?:-\d+)?(?:{SUFS}(?:\s[a-z]\b(?!\)))?)?(?:\.\d+)*(?:\.?\s?[ªº])?(?:\.?\s?[a-zñ]\))?'
 SEP = r'(?:\s*,\s*|\s+(?:y|e|o|u|a|al|hasta(?:\s+el)?)\s+)'
 CIT = re.compile(rf'\b(?P<kw>[Aa]rt[íi]culos?|[Aa]rts?\.)\s+(?P<lst>{ITEM}(?:{SEP}{ITEM})*)')
@@ -26,7 +26,7 @@ PROPIA = r'(?:esta|este|la presente|el presente|presente)\b'
 INTERNA = re.compile(rf'^\s*,?\s*(?:de|del)\s+{PROPIA}', re.I)
 EXTERNA = re.compile(rf'^\s*,?\s*(?:de|del)\s+(?:(?!{PROPIA})|(?:esta|este)\s+(?:[úu]ltim[oa]|mism[oa])\b|este\s*[,.;:)]|esta\s*[,.;:)])', re.I)
 # otra norma mencionada más adelante en la misma frase, antes que cualquier "de esta ..."
-OTRA_NORMA = re.compile(r'^[^.;:]{0,90}?\b(?:de|del)\s+(?:la\s+|el\s+|los\s+|las\s+)?(?:Directiva|Reglamento\b|Ley\b|Real\s+Decreto|Código|Constitución|[Tt]exto\s+refundido|Estatuto|Convenio|Tratado|Decreto|Orden\b|citad[oa]|dich[oa]|mism[oa]\b|aquel|referid[oa])')
+OTRA_NORMA = re.compile(r'^[^.;:]{0,90}?\b(?:de|del)\s+(?:la\s+|el\s+|los\s+|las\s+)?(?:Directiva|Reglamento\b|Ley\b|Real\s+Decreto|Código|Constitución|[Tt]exto\s+refundido|Estatuto|Convenio|Tratado|Decreto|Orden\b|citad[oa]|dich[oa]|mism[oa]\b|aquel(?:la)?\b|referid[oa])')
 PRE_AMBIG = re.compile(r'(?:\ben\s+sus?|\bde\s+su|\by\s+su|\bcuy[oa]s?|\bsus)\s*$', re.I)
 MODIFICA = re.compile(r'quedan?\s+redactad|[Ss]e\s+modifica|[Ss]e\s+añade|[Ss]e\s+introduce|[Ss]e\s+suprime|[Ss]e\s+da\s+nueva\s+redacci|[Mm]odificaci[óo]n\s+de\s+(?:la|el|los|las)\b|[Ss]e\s+incorpora|[Ss]e\s+adiciona|[Ss]e\s+deroga')
 
@@ -74,7 +74,7 @@ def ordinal(s):
 def norm_art(s):
     return sin_acentos(re.sub(r'\s+', ' ', s.strip().lower()))
 
-SUFA = r'(?:bis|ter|qu[aá]r?ter|quinquies|sexies|septies|octies|nonies|decies)'
+SUFA = r'(?:undecies|duodecies|terdecies|qu[aá]terdecies|quindecies|quinquiesdecies|sexiesdecies|sexdecies|septiesdecies|septdecies|octiesdecies|octodecies|noniesdecies|novodecies|vicies|bis|ter|qu[aá]r?ter|quinquies|sexies|septies|octies|nonies|decies)\b'
 def claves_titulo(tit):
     t = sin_acentos((tit or '').strip()).rstrip('.').strip()
     t = re.sub(r'\.?\s?[ºª]', '', t)
@@ -118,6 +118,15 @@ APT_VACIO = re.compile(r'^\s*(\d+)\.\s*\(?\s*(?:Sin contenido|Derogad[oa]|Suprim
 def vacios(paras):
     return {m.group(1) for p in paras for m in [APT_VACIO.match(p)] if m}
 
+def apartados_de(paras, clave=''):
+    """Números de apartado de un artículo: «1. …», y también la numeración decimal «7.1 …», «7.1.1 …» del artículo 7
+    (códigos internacionales publicados por resolución), en la que el apartado es el segundo número."""
+    aps = {a for p in paras for a in re.findall(r'^\s*(\d+)\.(?:\s|[A-Za-z]|\d+\.)', p)}
+    n = re.match(r'(\d+)', clave or '')
+    if n:
+        aps |= {a for p in paras for a in re.findall(rf'^\s*{n.group(1)}\.(\d+)\b(?!,\d)', p)}
+    return aps
+
 def cargar(xml):
     bloques = []
     for m in re.finditer(r'<bloque ([^>]*)>(.*?)</bloque>', xml, re.S):
@@ -154,7 +163,7 @@ def cargar(xml):
             unidades[-1][k] = {
                 'bid': bid, 'tit': tit, 'id_mod': id_mod, 'fvig': fvig, 'nver': len(vers),
                 # un apartado «2. (Suprimido)» no tiene contenido: cuenta como inexistente (con su marca aparte)
-                'apartados': {a for p in paras for a in re.findall(r'^\s*(\d+)\.(?:\s|[A-Za-z]|\d+\.)', p)} - vacios(paras),
+                'apartados': (apartados_de(paras, k)) - vacios(paras),
                 'apartados_vacios': vacios(paras),
                 'sin_contenido': (not todo.strip()) or bool(re.match(r'^\s*\(?\s*(Sin contenido|Derogad[oa]|Suprimid[oa]|Anulad[oa])', todo, re.I))}
         if re.match(r'Disposici[óo]n derogatoria', tit or '') or MODIFICA.search(todo[:600]):
@@ -207,9 +216,13 @@ def ambito(p, ini, fin):
     if re.match(r'149\b', p[ini:fin].split()[-1] if p[ini:fin].split() else ''): return 'externa_o_ambigua'
     return 'interna_implicita'
 
-def analizar(nid, xml, rango=''):
+# Leyes promulgadas o refundidas por decreto («Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de
+# Enjuiciamiento Criminal», «Decreto … por el que se aprueba el texto refundido de la Ley …»): su articulado es la ley
+LEY_POR_DECRETO = re.compile(r'\bpor\s+(?:el|la)\s+que\s+se\s+aprueba\s+(?:la\s+nueva\s+redacci[óo]n\s+oficial\s+de\s+)?'
+                             r'(?:la\s+|el\s+[Tt]exto\s+(?:[Rr]efundido\s+|[Aa]rticulado\s+)?de\s+(?:la\s+)?)?Ley\b(?!\s+de\s+Presupuestos)')
+def analizar(nid, xml, rango='', titulo=''):
     reg_ajeno = not re.match(r'(Real Decreto|Decreto|Reglamento)$', rango)   # «de este Reglamento» en el Reglamento del Senado es propio
-    es_ley = bool(re.search(r'\bLey\b|Decreto-ley|Decreto Legislativo|Decreto Foral Legislativo', rango))
+    es_ley = bool(re.search(r'\bLey\b|Decreto-ley|Decreto Legislativo|Decreto Foral Legislativo', rango)) or bool(LEY_POR_DECRETO.search(titulo))
     def ajena(post):   # "de esta ley" en un reglamento, "de este real decreto" en una ley: habla de otra norma
         post = re.sub(r'^\s*\(\*+\)', '', post)
         if not es_ley and re.match(r'\W*(?:de|del)\s+(?:esta|la presente)\s+ley\b', post, re.I): return True
@@ -300,7 +313,7 @@ if __name__ == '__main__':
         xml = gzip.open(p, 'rt', encoding='utf-8', errors='replace').read()
         if '<code>200</code>' not in xml[:300]:
             faltan.append(nid); continue
-        res, meta = analizar(nid, xml, cat.get(nid, {}).get('rango', {}).get('texto', ''))
+        res, meta = analizar(nid, xml, cat.get(nid, {}).get('rango', {}).get('texto', ''), cat.get(nid, {}).get('titulo', ''))
         normas += 1
         tot['articulos'] += meta['articulos']; tot['preceptos_excluidos'] += meta['preceptos_excluidos']
         for r in res:

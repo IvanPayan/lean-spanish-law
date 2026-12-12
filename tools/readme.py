@@ -1,7 +1,7 @@
 """Escribe README.md a partir de tools/README.plantilla.md y results/resumen.json.
 
 Ninguna cifra del README se escribe a mano: si cambia el análisis, se regenera.
-Uso: python3 -I tools/readme.py RAIZ   (al final: después de resultados, futuro, fallos_unificados, contraste y mutaciones)
+Uso: python3 -I tools/readme.py RAIZ   (al final: después de resultados, futuro, fallos_unificados, contraste, contraste_ajenos, revision_implicitas y mutaciones)
 """
 import os, sys, json, string
 
@@ -72,6 +72,11 @@ _iguales = [x for x in _ft if x['roto_desde'] == _v['roto_desde'] and x['norma']
 _TIPO = dict(palabraRepetida='palabras repetidas', fechaImposible='una fecha imposible', fechaCitaErronea='una fecha de cita errónea')
 v['ant_viejo'] = (f"Lo más antiguo: {_TIPO.get(_v['tipo'], _v['tipo'])} en [{_v['norma']}](https://www.boe.es/buscar/act.php?id={_v['norma']}), "
                   f"en el texto desde el {int(_v['roto_desde'][6:])}/{int(_v['roto_desde'][4:6])}/{_v['roto_desde'][:4]} ({len(_iguales)} casos, {coma(float(_v['anios_roto']))} años).")
+ri, ca = J('revision_implicitas.json'), J('contraste_ajenos.json')
+rv_ = ri['por_veredicto']
+v.update(ri_total=n(ri['candidatas']), ri_auto=n(ri['candidatas'] - ri['revisadas_a_mano']), ri_rev=n(ri['revisadas_a_mano']), ri_grupos=n(ri['grupos']),
+         ri_R=n(rv_['R']), ri_D=n(rv_['D']), ri_O=n(rv_['O']), ri_E=n(rv_['E']), ri_F=n(rv_['F']), ri_dud=n(rv_['?']),
+         ca_rem=ca['remisiones'], ca_enc=ca['remisiones_encontradas'], ca_parte=ca['remisiones_en_parte'], ca_otros=ca['otros'], ca_otros_enc=ca['otros_encontrados'])
 txt = string.Template(open(os.path.join(raiz, 'tools', 'README.plantilla.md'), encoding='utf-8').read()).substitute(v)
 open(os.path.join(raiz, 'README.md'), 'w', encoding='utf-8').write(txt)
 print('README.md:', len(txt), 'caracteres')

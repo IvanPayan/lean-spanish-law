@@ -14,23 +14,25 @@ from concurrent.futures import ProcessPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import corpus
 
-SUFIJOS = ['bis', 'ter', 'quater', 'quarter', 'quinquies', 'sexies', 'septies', 'octies', 'nonies', 'decies']
+SUFIJOS = ['bis', 'ter', 'quater', 'quarter', 'quinquies', 'sexies', 'septies', 'octies', 'nonies', 'decies',
+           'undecies', 'duodecies', 'terdecies', 'quaterdecies', 'quindecies', 'quinquiesdecies', 'sexiesdecies', 'sexdecies',
+           'septiesdecies', 'septdecies', 'octiesdecies', 'octodecies', 'noniesdecies', 'novodecies', 'vicies']
 LETRAS = 'abcdefghijklmnñopqrstuvwxyz'
-RE_CLAVE = re.compile(r'^(\d+)(?:-(\d+))?((?: (?:%s))*)(?: ([a-zñ])(\))?)?$' % '|'.join(SUFIJOS))
+RE_CLAVE = re.compile(r'^(\d+)(?:-(\d+))?((?: (?:%s))*)(?: ([a-zñ])(\))?)?$' % '|'.join(sorted(SUFIJOS, key=len, reverse=True)))
 
 def codigo(clave):
     """Clave de artículo -> número natural, inyectiva y monótona en (número, subnúmero, sufijos, letra).
-    código = (((número·1000 + subnúmero)·2000 + sufijos)·64 + letra·2 + paréntesis)
-    sufijos en base 12 (bis=1, ter=2, ...), hasta tres; letra a=1 ... z=27."""
+    código = (((número·1000 + subnúmero)·32768 + sufijos)·64 + letra·2 + paréntesis)
+    sufijos en base 32 (bis=1, ter=2, ... vicies=24), hasta tres; letra a=1 ... z=27."""
     m = RE_CLAVE.match(clave)
     if not m or (m.group(1).startswith('0') and len(m.group(1)) > 1): return None   # «01» ≠ «1» para el detector
     num, sub = int(m.group(1)), int(m.group(2) or 0)
     sufs = m.group(3).split()
     if sub >= 1000 or len(sufs) > 3: return None
     s = 0
-    for x in sufs: s = s * 12 + SUFIJOS.index(x) + 1
+    for x in sufs: s = s * 32 + SUFIJOS.index(x) + 1
     let = (LETRAS.index(m.group(4)) + 1) * 2 + (1 if m.group(5) else 0) if m.group(4) else 0
-    return ((num * 1000 + sub) * 2000 + s) * 64 + let
+    return ((num * 1000 + sub) * 32768 + s) * 64 + let
 
 ESTADO = {'ok': 'ok', 'ARTICULO_NO_EXISTE': 'articuloNoExiste', 'APARTADO_NO_EXISTE': 'apartadoNoExiste',
           'ARTICULO_SIN_CONTENIDO': 'sinContenido', 'ARTICULO_CADUCADO': 'caducado',
@@ -48,7 +50,7 @@ def exportar(args):
     raiz, nid, rango, titulo, fact = args
     xml = gzip.open(os.path.join(raiz, 'data/xml', nid + '.xml.gz'), 'rt', encoding='utf-8', errors='replace').read()
     if '<code>200</code>' not in xml[:300]: return None
-    res, meta = corpus.analizar(nid, xml, rango)
+    res, meta = corpus.analizar(nid, xml, rango, titulo)
     todas, caducados, renumerados = meta['estructura']
     if not todas: return dict(nid=nid, vacia=True)
     claves = set(todas) | set(caducados) | set(renumerados)

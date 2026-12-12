@@ -53,6 +53,9 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
 - **Exhaustividad medida contra una revisión ajena:** de los $con_err errores que
   [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola) confirmó a mano en 18 normas, este
   proyecto encuentra $con_det ([`results/contraste.md`](results/contraste.md)).
+  De las $ca_rem remisiones rotas que publica [Ley Probada](https://github.com/mejiasd3v/spanish-law-lean)
+  (en 11 de sus 32 leyes), encontramos $ca_enc como fallo y $ca_parte como remisión a una ley derogada después; las otras
+  dos citan una letra anulada, y no comprobamos letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
 - **Todos los fallos en un solo fichero** ($ft_total), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),
@@ -144,7 +147,15 @@ El BOE no etiqueta las remisiones dentro de una misma norma, así que se detecta
 | **Total** | **$int_total** | **$int_fallos** |
 
 Las implícitas pueden ser citas a otra norma mencionada antes en la frase, así que sus fallos son
-candidatos, no hallazgos. En las explícitas a un artículo o apartado inexistente, la revisión a mano dio
+candidatos, no hallazgos. **Se han revisado todos** ([`results/revision_implicitas.md`](results/revision_implicitas.md)):
+de los $ri_total candidatos, $ri_auto se descartan por el propio texto (otra norma nombrada en la frase, una
+sigla, texto que modifica otra norma, un número mayor que cualquier artículo de la norma), con muestras
+leídas a mano en cada clase. Los $ri_rev restantes, en $ri_grupos grupos, se leyeron uno a uno: **$ri_R son
+fallos reales**, $ri_D remisiones de disposiciones transitorias ya agotadas o deliberadas, $ri_O citas a otra
+norma, $ri_E errores del detector, $ri_F citas reformateadas pero reconocibles y $ri_dud dudosas. El
+veredicto de cada fila está en [`results/revision_implicitas.csv.gz`](results/revision_implicitas.csv.gz).
+
+En las explícitas a un artículo o apartado inexistente, la revisión a mano dio
 $int_est_reales reales de $int_est_casos casos únicos en las estatales ($int_est_prec) y $int_aut_reales
 de $int_aut_cand en las autonómicas ($int_aut_prec).
 
@@ -307,6 +318,8 @@ está en [`results/informe.md`](results/informe.md).
 | [`results/explorador.html`](results/explorador.html) | página para buscar y filtrar los fallos, publicada en <https://ivanpayan.github.io/lean-spanish-law/> |
 | [`results/futuro.md`](results/futuro.md), [`results/futuro.csv`](results/futuro.csv) | remisiones que romperán o arreglarán reformas ya publicadas, con la fecha |
 | [`results/contraste.md`](results/contraste.md) | exhaustividad frente a la revisión a mano de lean-ley-espanola |
+| [`results/contraste_ajenos.md`](results/contraste_ajenos.md) | los hallazgos de Ley Probada frente a los nuestros |
+| [`results/revision_implicitas.md`](results/revision_implicitas.md) | revisión de todas las remisiones internas implícitas candidatas, con veredicto por fila |
 | [`results/mutaciones.json`](results/mutaciones.json) | pruebas de mutación: teoremas y datos alterados que Lean debe rechazar |
 | [`SHA256SUMS`](SHA256SUMS), [`data/SHA256_corpus.txt`](data/SHA256_corpus.txt), [`results/build.json`](results/build.json) | huellas de cada fichero publicado y de cada texto descargado del BOE, y datos de la compilación |
 | [`results/fallos.md`](results/fallos.md) | remisiones internas explícitas que no resuelven, con la reforma que las rompió, y numeración duplicada |
@@ -333,7 +346,7 @@ está en [`results/informe.md`](results/informe.md).
    esperada sale del análisis en Python; el kernel comprueba que coincide con lo que calcula el
    comprobador de `lean/EsLaw/Nucleo.lean` (y, en los fallos de texto, de `lean/EsLaw/Texto.lean`).
 4. **Resultados.** `tools/reformas.py`, `tools/duplicados.py`, `tools/futuro.py`, `tools/resultados.py`,
-   `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/sumas.py` y `tools/readme.py`.
+   `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas.
 5. **Controles.** `tools/auditoria.sh` comprueba que no hay `sorry`, `native_decide` ni axiomas propios.
    `tools/mutaciones.py` altera teoremas y datos de Lean (calla un fallo, inventa otro, cambia su
    estado, vacía un artículo citado, cambia la fecha de una cita o escribe una fecha imposible) y comprueba que Lean rechaza los $mut_n cambios
@@ -355,6 +368,11 @@ Compilar todo lleva $compilacion en $nucleos núcleos, con un máximo de $memori
 - **La fuente es la consolidación del BOE**, que es informativa. Un fallo puede estar solo en la
   consolidación y no en el diario oficial; en las normas autonómicas, la fuente oficial es el diario de
   cada comunidad.
+- **El orden de las versiones en el XML.** En 613 bloques de 244 normas, la última versión del XML
+  consolidado no es la de fecha más reciente, y la web del BOE tampoco sigue una regla única al elegir
+  cuál muestra. Se toma la última del XML con fecha de vigencia no posterior al corte. Afecta a 25
+  fallos publicados, revisados a mano: 7 desaparecerían con la versión más reciente
+  ([`results/orden_versiones.md`](results/orden_versiones.md)). Lo encontró el contraste con Open World Audits.
 - **Las fechas son por precepto.** La reforma que rompió una remisión se atribuye por la fecha de la
   versión del artículo que cita, no de la frase.
 - **Revisión.** El código y las revisiones los ha hecho un asistente de IA (Claude) con supervisión

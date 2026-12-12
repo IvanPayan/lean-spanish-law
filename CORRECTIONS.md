@@ -2,6 +2,26 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 12/12/2026 (revisión de las implícitas y contraste con Ley Probada)
+
+- **Tres errores del detector de remisiones internas**, encontrados al revisar a mano las implícitas y al
+  contrastar con Ley Probada: (1) «de aquellos delitos» se leía como «de aquel…» y la cita pasaba por
+  externa (CP 94 → art. 88); (2) en normas aprobadas por real decreto o decreto («por el que se aprueba la
+  Ley…», textos refundidos), «de esta Ley» se tomaba por cita a otra norma: la LECrim, la Ley Hipotecaria
+  y 15 más, 99 citas; (3) los sufijos latinos más allá de *decies* («58 duodecies») no se leían. Además,
+  los apartados numerados «7.1», «7.2» dentro del art. 7 se ignoraban, lo que daba 151 falsos «apartado
+  inexistente» en el Código Mundial Antidopaje. Las remisiones internas que no resuelven pasan de 4.001 a
+  3.857 (explícitas, de 466 a 474; implícitas, de 3.535 a 3.383), y aparece un fallo nuevo: LECrim 746 →
+  786 bis, renumerado por la LO 1/2025.
+- **Codificación de los artículos en Lean.** Para admitir 24 sufijos, el hueco reservado a los sufijos pasa
+  de 2.000 a 32.768; con el anterior, tres sufijos seguidos podían dar el mismo código que otro artículo.
+- **Las implícitas ya no son solo candidatas sin revisar.** Las 3.383 se han clasificado
+  (`results/revision_implicitas.md`): 2.516 se descartan por el texto y las 867 restantes se leyeron a
+  mano; 512 son fallos reales.
+- **Orden de las versiones.** En 613 bloques del XML la última versión no es la más reciente. De los 25
+  fallos publicados que dependen de esos bloques, 7 desaparecerían con la versión más reciente
+  (`results/orden_versiones.md`). Se documenta como límite; no se cambia la regla.
+
 ## 12/12/2026
 
 - **La revisión de lean-ley-espanola no fue una lectura a mano.** El README decía que ese proyecto
