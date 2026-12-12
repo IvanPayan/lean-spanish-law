@@ -35,19 +35,19 @@
  "con_formula_deliberada": 68,
  "en_transitoria": 1727,
  "recuento": {
-  "no_es_fallo": 15106,
-  "fallo": 4090,
-  "transitoria_derogatoria": 645,
+  "no_es_fallo": 15109,
+  "fallo": 4091,
+  "transitoria_derogatoria": 641,
   "presupuestos_agotado": 245,
   "candidata_dudosa": 16,
   "futuro": 34
  },
  "fallos_por_naturaleza": {
-  "sustantivo": 3644,
+  "sustantivo": 3645,
   "adjetivo": 446
  },
  "fallos_por_criterio_naturaleza": {
-  "por_defecto": 3644,
+  "por_defecto": 3645,
   "norma": 168,
   "estructura": 96,
   "precepto": 182
@@ -58,7 +58,7 @@
   "externa_articulo|adjetivo": 123,
   "externa_articulo|sustantivo": 813,
   "interna|adjetivo": 67,
-  "interna|sustantivo": 761,
+  "interna|sustantivo": 762,
   "numeracion|adjetivo": 1,
   "numeracion|sustantivo": 14,
   "texto|adjetivo": 23,

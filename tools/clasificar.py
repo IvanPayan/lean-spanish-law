@@ -107,7 +107,10 @@ def veredictos_implicitas(raiz):
     return {(r['norma'], r['desde'], r['texto'], r['art'] + (f".{r['apt']}" if r['apt'] else '')): r['veredicto']
             for r in csv.DictReader(gzip.open(p, 'rt', encoding='utf-8'))}
 
-def recuento(x, ver):
+def recuento(x, ver, rev={}):
+    r = rev.get(x['id'])
+    if r == 'F': return 'no_es_fallo'
+    if r == 'R' and x['familia'] != 'futuro': return 'fallo'
     if x['tipo'].startswith('derogadaDespues'): return 'no_es_fallo'
     if x['familia'] == 'futuro': return 'futuro'
     v = ver.get((x['norma'], x['desde'], x['cita'], x['ancla'])) if x['tipo'].endswith('|implicita') else None
@@ -118,14 +121,21 @@ def recuento(x, ver):
     if v == '?' or (x['tipo'].endswith('|implicita') and v is None): return 'candidata_dudosa'
     return 'fallo'
 
+def revision(raiz):
+    """data/revision_fallos.tsv: veredicto a mano por fila. R fallo real, X excepción comprensible (se queda en su
+    casilla: transitoria, presupuestos…), F no es fallo (falso positivo del detector o de la consolidación)."""
+    p = os.path.join(raiz, 'data', 'revision_fallos.tsv')
+    return {r['id']: r['veredicto'] for r in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t')} if os.path.exists(p) else {}
+
 def clasificar(raiz, filas):
     ver = veredictos_implicitas(raiz)
+    rev = revision(raiz)
     por_norma = {}
     for x in filas: por_norma.setdefault(x['norma'], []).append(x)
     for nid, xs in por_norma.items():
         est = estructura(raiz, nid) if any(not x['tipo'].startswith('derogadaDespues') for x in xs) else {}
         for x in xs:
-            x['recuento'] = recuento(x, ver)
+            x['recuento'] = recuento(x, ver, rev)
             x['naturaleza'], x['criterio_naturaleza'] = naturaleza(x['titulo_norma'], x['desde'], est)
     return filas
 
@@ -142,7 +152,9 @@ if __name__ == '__main__':
     T = [x for x in filas if x['recuento'] == 'transitoria_derogatoria']
     td = collections.Counter('derogatoria' if disposicion(x['desde']) == 'derogatoria' else 'transitoria' if disposicion(x['desde']) else 'implícita marcada D' for x in T)
     tf = collections.Counter(x['familia'] for x in T)
-    posibles = [x for x in T if x['familia'] == 'interna' and x['origen_del_fallo'] == 'ya_mal_al_redactar']
+    rvf = {r['id']: r for r in csv.DictReader(open(os.path.join(raiz, 'data', 'revision_fallos.tsv'), encoding='utf-8'), delimiter='\t')}
+    posibles = [x for x in filas if x['familia'] == 'interna' and x['origen_del_fallo'] == 'ya_mal_al_redactar' and disposicion(x['desde'])
+                and (x['id'] in rvf or x['recuento'] == 'transitoria_derogatoria')]
     por_id = {x['id']: x for x in filas}
     rv = list(csv.DictReader(open(os.path.join(raiz, 'data', 'revision_naturaleza.tsv'), encoding='utf-8'), delimiter='\t'))
     rv = [r for r in rv if r['id'] in por_id]
@@ -168,9 +180,15 @@ if __name__ == '__main__':
           'referencia: van a su propia casilla. Los fallos de texto (una fecha imposible, una palabra repetida) sí se cuentan.', '',
           f'- Filas en esta casilla: **{n(len(T))}** (' + ', '.join(f'{k} {n(v)}' for k, v in td.most_common()) + ').',
           '- Por familia: ' + ', '.join(f'{FAM.get(k, k)[0].lower() + FAM.get(k, k)[1:]} {n(v)}' for k, v in tf.most_common()) + '.',
-          f'- De ellas, **{n(len(posibles))}** son remisiones internas que ya apuntaban a un precepto inexistente cuando se',
-          '  escribieron: la transitoria cita un artículo de su propia norma que nunca existió. No son una remisión a lo',
-          '  sustituido, así que pueden ser erratas reales; se dejan en esta casilla pero merecen revisión.', '',
+          f'- **{n(len(posibles))}** remisiones internas desde transitorias figuraban como «ya mal al redactar», que es la',
+          '  señal de una posible errata. Revisadas a mano una a una ([`data/revision_fallos.tsv`](../data/revision_fallos.tsv)):', '']
+    for x in posibles:
+        r = rvf.get(x['id'], {})
+        M.append(f"  - [{x['sigla'] or x['norma']}](https://www.boe.es/buscar/act.php?id={x['norma']}), {x['desde'].split('.')[0]}, cita "
+                 f"«{x['cita']}»: **{dict(R='errata real', X='excepción comprensible', F='no es fallo').get(r.get('veredicto'), 'sin revisar')}**. {r.get('nota', '')}.")
+    M += ['', '  La etiqueta «ya mal al redactar» fallaba en casi todos: cuando la transitoria recibe una versión nueva por un',
+          '  cambio en otro apartado, se toma esa fecha como la de la cita, y el artículo citado ya estaba derogado. La remisión',
+          '  era correcta cuando se escribió.', '',
           '## Sustantivo o adjetivo', '',
           'Adjetivo es el derecho procesal y procedimental: cómo se ejercen y se hacen valer los derechos (procesos',
           'judiciales, procedimiento administrativo, recursos, plazos, notificaciones, aplicación de los tributos). Se',

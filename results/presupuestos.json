@@ -7,7 +7,7 @@
   "no_prescrito": 2
  },
  "fallos_por_clase": {
-  "permanente": 4599,
+  "permanente": 4596,
   "presupuestos_sin_plazo": 126,
   "presupuestos_agotado": 245,
   "presupuestos_en_vigor": 1,
@@ -25,6 +25,6 @@
  },
  "fallos_en_presupuestos": 397,
  "agotados": 245,
- "aplicables_hoy": 4751,
+ "aplicables_hoy": 4748,
  "indefinidos_sin_revisar": 0
 }

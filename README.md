@@ -59,9 +59,9 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
 - **Todo en un solo fichero** (20.136 filas, incluidos los enlaces a normas derogadas después de la cita, que no son
   fallo), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
-- **Recuento: 4.090 fallos en derecho aplicable hoy**, 3.644 en normas o preceptos sustantivos y 446 en
+- **Recuento: 4.091 fallos en derecho aplicable hoy**, 3.645 en normas o preceptos sustantivos y 446 en
   adjetivos (procesales o procedimentales; clasificación por palabras, acertada en 36 de 40 casos de una muestra de
-  validación). Aparte quedan 645 remisiones desde disposiciones transitorias o derogatorias, que citan a
+  validación). Aparte quedan 641 remisiones desde disposiciones transitorias o derogatorias, que citan a
   propósito lo que sustituyen o derogan, y 245 fallos en preceptos de presupuestos ya agotados
   ([`results/recuento.md`](results/recuento.md), [`results/presupuestos.md`](results/presupuestos.md)).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),
@@ -485,7 +485,7 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
   el diario oficial original antes de llamarlas erratas. En definiciones, Lean solo cuenta.
 - **Leyes de presupuestos.** No se derogan: se agotan al acabar su ejercicio (art. 134.2 CE), salvo prórroga
   (art. 134.4 CE), los preceptos que se declaran de vigencia indefinida y las reformas que hacen en otras leyes.
-  El BOE las sigue publicando como vigentes. Hay 46 en el corpus, con 397 fallos (7,9 % del
+  El BOE las sigue publicando como vigentes. Hay 46 en el corpus, con 397 fallos (8,0 % del
   total). Un precepto se toma por agotado solo si se refiere expresamente a su ejercicio y este terminó hace más de
   cuatro años; los que no dicen a qué ejercicio se refieren se cuentan, porque muchos son permanentes. El criterio
   es nuestro, no del BOE, y es conservador: lo agotado puede aplicarse aún a pleitos abiertos. Hay además 44

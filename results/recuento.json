@@ -1,26 +1,26 @@
 {
  "recuento": {
-  "no_es_fallo": 15106,
-  "fallo": 4090,
-  "transitoria_derogatoria": 645,
+  "no_es_fallo": 15109,
+  "fallo": 4091,
+  "transitoria_derogatoria": 641,
   "presupuestos_agotado": 245,
   "candidata_dudosa": 16,
   "futuro": 34
  },
- "fallos": 4090,
+ "fallos": 4091,
  "naturaleza": {
-  "sustantivo": 3644,
+  "sustantivo": 3645,
   "adjetivo": 446
  },
  "criterio": {
-  "por_defecto": 3644,
+  "por_defecto": 3645,
   "norma": 168,
   "estructura": 96,
   "precepto": 182
  },
- "transitorias": 645,
+ "transitorias": 641,
  "transitorias_por_tipo": {
-  "transitoria": 645
+  "transitoria": 641
  },
  "transitorias_posibles_erratas": 13,
  "revision": {
