@@ -7,17 +7,19 @@ el siguiente, se prorroga el anterior (art. 134.4 CE). El BOE las sigue publican
 los fallos en preceptos ya agotados, sin borrar ninguno.
 
 - Leyes de presupuestos en el corpus: **46** (agotado 42, no_prescrito 2, prorrogado 1, en_vigor 1).
-- Fallos en ellas: **1.183**, en 751 preceptos.
-- Fallos en derecho aplicable hoy: **19.371** de 20.136 (se excluyen solo los de preceptos agotados).
+- Fallos en ellas: **397**, en 237 preceptos.
+- Se cuentan solo las filas que serían fallo hoy (4.996): no los enlaces a normas derogadas después de
+  escribirse la cita, ni las candidatas descartadas a mano, ni lo que romperán reformas aún no en vigor. El recuento
+  completo está en [recuento.md](recuento.md).
 
 | vigencia temporal del precepto | preceptos | fallos |
 |---|---:|---:|
-| agotado (se refiere a un ejercicio de hace más de cuatro años) | 498 | 765 |
-| de un ejercicio de los últimos cuatro años | 10 | 17 |
-| de la última ley estatal, prorrogada | 9 | 19 |
+| agotado (se refiere a un ejercicio de hace más de cuatro años) | 142 | 245 |
+| de un ejercicio de los últimos cuatro años | 6 | 9 |
+| de la última ley estatal, prorrogada | 5 | 9 |
 | del ejercicio en curso | 1 | 1 |
-| de vigencia indefinida (revisado a mano) | 13 | 20 |
-| no dice a qué ejercicio se refiere | 220 | 361 |
+| de vigencia indefinida (revisado a mano) | 5 | 7 |
+| no dice a qué ejercicio se refiere | 78 | 126 |
 
 ## Criterio
 

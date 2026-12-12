@@ -117,6 +117,7 @@ if __name__ == '__main__':
     import gzip
     L = leyes(raiz)
     filas = list(csv.DictReader(gzip.open(os.path.join(raiz, 'results', 'fallos_todos.csv.gz'), 'rt', encoding='utf-8')))
+    filas = [f for f in filas if f['recuento'] not in ('no_es_fallo', 'futuro')]   # solo lo que sería fallo hoy
     por = collections.Counter(f['vigencia_temporal'] for f in filas if f.get('vigencia_temporal'))
     prec = collections.Counter()
     vistos = set()
@@ -138,7 +139,9 @@ if __name__ == '__main__':
          'los fallos en preceptos ya agotados, sin borrar ninguno.', '',
          f'- Leyes de presupuestos en el corpus: **{len(L)}** (' + ', '.join(f'{k} {v}' for k, v in est.most_common()) + ').',
          f'- Fallos en ellas: **{sum(v for k, v in por.items() if k != "permanente"):,}**'.replace(',', '.') + f', en {len(vistos)} preceptos.',
-         f'- Fallos en derecho aplicable hoy: **{total - agot:,}** de {total:,}'.replace(',', '.') + ' (se excluyen solo los de preceptos agotados).', '',
+         f'- Se cuentan solo las filas que serían fallo hoy ({total:,}'.replace(',', '.') + '): no los enlaces a normas derogadas después de',
+         '  escribirse la cita, ni las candidatas descartadas a mano, ni lo que romperán reformas aún no en vigor. El recuento',
+         '  completo está en [recuento.md](recuento.md).', '',
          '| vigencia temporal del precepto | preceptos | fallos |', '|---|---:|---:|']
     for k in ('presupuestos_agotado', 'presupuestos_no_prescrito', 'presupuestos_prorrogado', 'presupuestos_en_vigor',
               'presupuestos_indefinido', 'presupuestos_reforma', 'presupuestos_indefinido_sin_revisar', 'presupuestos_sin_plazo'):

@@ -36,6 +36,7 @@ python3 -I tools/reformas.py .
 python3 -I tools/duplicados.py .
 python3 -I tools/resultados.py .
 python3 -I tools/fallos_unificados.py .
+python3 -I tools/clasificar.py .
 python3 -I tools/presupuestos.py .
 python3 -I tools/contraste.py .
 python3 -I tools/contraste_ajenos.py .

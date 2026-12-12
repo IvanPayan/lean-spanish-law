@@ -12,6 +12,8 @@ la numeración duplicada y lo que cambiará con reformas ya publicadas, con una 
                 primera versión desde la que el fragmento sigue en el texto. `anios_roto`: años hasta la fecha de corte.
 - formula_deliberada: la frase que sugiere que la remisión a lo derogado es intencionada («en su redacción
                 anterior», «régimen transitorio»...), o vacío. No quita el fallo: lo matiza.
+- recuento, naturaleza, criterio_naturaleza: casilla del recuento (fallo, transitoria_derogatoria, presupuestos_agotado...)
+                y si la norma o el precepto es sustantivo o adjetivo (tools/clasificar.py).
 - vigencia_temporal: permanente, o la clase del precepto si está en una ley de presupuestos (tools/presupuestos.py);
                 los «presupuestos_agotado» no cuentan como derecho aplicable hoy. destino_presupuestos: estado de la
                 ley de presupuestos a la que remite la cita, si lo es.
@@ -22,7 +24,7 @@ Uso: python3 -I tools/fallos_unificados.py RAIZ   (después de resultados.py y f
 """
 import os, sys, re, csv, gzip, json, sqlite3, collections, hashlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import siglas, presupuestos
+import siglas, presupuestos, clasificar
 
 raiz = sys.argv[1]
 R = lambda *p: os.path.join(raiz, *p)
@@ -82,7 +84,7 @@ filas = []
 def fila(**k):
     base = dict(id='', familia='', tipo='', como_se_sabe='', norma='', sigla='', titulo_norma='', ambito='', desde='', cita='',
                 destino='', ancla='', sigla_destino='', titulo_destino='', origen_del_fallo='', reforma='', vigencia_reforma='',
-                roto_desde='', anios_roto='', formula_deliberada='', en_transitoria='', vigencia_temporal='', destino_presupuestos='', fecha='', url='', url_destino='', contexto='')
+                roto_desde='', anios_roto='', formula_deliberada='', en_transitoria='', vigencia_temporal='', destino_presupuestos='', recuento='', naturaleza='', criterio_naturaleza='', fecha='', url='', url_destino='', contexto='')
     base.update(k)
     base['titulo_norma'] = base['titulo_norma'] or cat.get(base['norma'], {}).get('titulo', '')
     base['sigla'] = siglas.sigla(base['norma'], cat.get(base['norma']))
@@ -153,6 +155,7 @@ for x in filas:
     if x['id'] in vistos: continue      # la misma remisión repetida en el mismo precepto
     vistos.add(x['id']); unicos.append(x)
 filas = unicos                          # CSV, JSON Lines y SQLite con las mismas filas
+clasificar.clasificar(raiz, unicos)     # recuento y naturaleza sustantiva o adjetiva
 with gzip.open(R('results', 'fallos_todos.csv.gz'), 'wt', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, campos); w.writeheader(); w.writerows(filas)
 with gzip.open(R('results', 'fallos_todos.jsonl.gz'), 'wt', encoding='utf-8') as f:
@@ -162,13 +165,13 @@ if os.path.exists(db): os.remove(db)
 con = sqlite3.connect(db)
 con.execute(f"create table fallos ({', '.join(c + ' text' for c in campos)}, primary key (id))")
 con.executemany(f"insert into fallos values ({', '.join('?' * len(campos))})", [tuple(x[c] for c in campos) for x in unicos])
-for c in ('familia', 'tipo', 'norma', 'destino', 'reforma'): con.execute(f'create index i_{c} on fallos({c})')
+for c in ('familia', 'tipo', 'norma', 'destino', 'reforma', 'recuento', 'naturaleza'): con.execute(f'create index i_{c} on fallos({c})')
 con.commit(); con.execute('vacuum'); con.close()
 
 # ---------- explorador ----------
 CORTOS = ('id', 'familia', 'tipo', 'norma', 'sigla', 'ambito', 'desde', 'cita', 'destino', 'sigla_destino', 'ancla', 'origen_del_fallo', 'reforma',
           'roto_desde', 'anios_roto',
-          'formula_deliberada', 'en_transitoria', 'vigencia_temporal', 'destino_presupuestos', 'fecha', 'contexto')
+          'formula_deliberada', 'en_transitoria', 'vigencia_temporal', 'destino_presupuestos', 'recuento', 'naturaleza', 'fecha', 'contexto')
 # una cita que nombra varios artículos («los artículos 142 y 143») es una sola fila en el explorador, con los
 # artículos citados que fallan en `citados`; en el CSV y el SQLite sigue habiendo una fila por artículo citado
 CORTOS = CORTOS + ('citados',)
@@ -202,7 +205,10 @@ resumen = dict(total=len(unicos), por_familia=dict(collections.Counter(x['famili
                por_familia_y_tipo={f'{a}|{b}': v for (a, b), v in sorted(c.items())},
                con_formula_deliberada=sum(1 for x in unicos if x['formula_deliberada']),
                en_transitoria=sum(1 for x in unicos if x['en_transitoria']),
-               aplicables_hoy=sum(1 for x in unicos if presupuestos.APLICABLE(x['vigencia_temporal'])),
+               recuento=dict(collections.Counter(x['recuento'] for x in unicos)),
+               fallos_por_naturaleza=dict(collections.Counter(x['naturaleza'] for x in unicos if x['recuento'] == 'fallo')),
+               fallos_por_criterio_naturaleza=dict(collections.Counter(x['criterio_naturaleza'] for x in unicos if x['recuento'] == 'fallo')),
+               fallos_por_familia_y_naturaleza={f'{a}|{b}': v for (a, b), v in sorted(collections.Counter((x['familia'], x['naturaleza']) for x in unicos if x['recuento'] == 'fallo').items())},
                por_vigencia_temporal=dict(collections.Counter(x['vigencia_temporal'] for x in unicos)),
                destino_presupuestos_agotado=sum(1 for x in unicos if x['destino_presupuestos'] == 'agotado' and x['vigencia_temporal'] == 'permanente'),
                antiguedad=antiguedad(), en_explorador=len(datos), repetidas_fusionadas_en_explorador=sum(1 for x in unicos if x['tipo'] != 'derogadaDespues') - len(datos))

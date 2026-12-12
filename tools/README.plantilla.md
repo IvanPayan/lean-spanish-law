@@ -56,11 +56,14 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   De las $ca_rem remisiones rotas que publica [Ley Probada](https://github.com/mejiasd3v/spanish-law-lean)
   (en 11 de sus 32 leyes), encontramos $ca_enc como fallo y $ca_parte como remisión a una ley derogada después; las otras
   dos citan una letra anulada, y no comprobamos letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
-- **Todos los fallos en un solo fichero** ($ft_total), en CSV, JSON Lines y SQLite, con un
+- **Todo en un solo fichero** ($ft_total filas, incluidos los enlaces a normas derogadas después de la cita, que no son
+  fallo), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
-- **$ft_aplicables en derecho aplicable hoy.** Los otros $ft_agotados están en preceptos de leyes de presupuestos
-  ya agotados: el BOE los publica como vigentes, pero se referían a un ejercicio terminado hace más de cuatro años.
-  No se borran; se marcan y el explorador los oculta por defecto ([`results/presupuestos.md`](results/presupuestos.md)).
+- **Recuento: $rc_fallo fallos en derecho aplicable hoy**, $rc_sus en normas o preceptos sustantivos y $rc_adj en
+  adjetivos (procesales o procedimentales; clasificación por palabras, acertada en $rc_val casos de una muestra de
+  validación). Aparte quedan $rc_trans remisiones desde disposiciones transitorias o derogatorias, que citan a
+  propósito lo que sustituyen o derogan, y $rc_agot fallos en preceptos de presupuestos ya agotados
+  ([`results/recuento.md`](results/recuento.md), [`results/presupuestos.md`](results/presupuestos.md)).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),
   [`results/fallos_externos.md`](results/fallos_externos.md), [`results/fallos_externos_vacios.md`](results/fallos_externos_vacios.md),
   [`results/enlaces_rotos.md`](results/enlaces_rotos.md) y [`results/enlaces_derogadas.md`](results/enlaces_derogadas.md).
@@ -410,6 +413,7 @@ está en [`results/informe.md`](results/informe.md).
 | [`results/clasificacion_cp.md`](results/clasificacion_cp.md), [`.csv`](results/clasificacion_cp.csv) | categoría y prescripción de cada pena de la parte especial del Código Penal |
 | [`results/plazos.md`](results/plazos.md), [`results/irpf.md`](results/irpf.md), [`results/legitimas.md`](results/legitimas.md) | plazos, reducción del art. 20 del IRPF y legítimas |
 | [`results/definiciones.md`](results/definiciones.md), [`.csv`](results/definiciones.csv) | términos definidos en varias normas y sus definiciones |
+| [`results/recuento.md`](results/recuento.md), [`data/revision_naturaleza.tsv`](data/revision_naturaleza.tsv) | recuento de los fallos por casillas excluyentes, naturaleza sustantiva o adjetiva y su revisión a mano |
 | [`results/presupuestos.md`](results/presupuestos.md), [`data/revision_presupuestos.tsv`](data/revision_presupuestos.tsv) | fallos en leyes de presupuestos según la vigencia temporal del precepto, y revisión a mano de los de vigencia indefinida |
 | [`results/mutaciones.json`](results/mutaciones.json) | pruebas de mutación: teoremas y datos alterados que Lean debe rechazar |
 | [`SHA256SUMS`](SHA256SUMS), [`data/SHA256_corpus.txt`](data/SHA256_corpus.txt), [`results/build.json`](results/build.json) | huellas de cada fichero publicado y de cada texto descargado del BOE, y datos de la compilación |
@@ -437,7 +441,7 @@ está en [`results/informe.md`](results/informe.md).
    esperada sale del análisis en Python; el kernel comprueba que coincide con lo que calcula el
    comprobador de `lean/EsLaw/Nucleo.lean` (y, en los fallos de texto, de `lean/EsLaw/Texto.lean`).
 4. **Resultados.** `tools/reformas.py`, `tools/duplicados.py`, `tools/futuro.py`, `tools/resultados.py`,
-   `tools/fallos_unificados.py` (con `tools/presupuestos.py`, que clasifica los preceptos de las leyes de presupuestos), `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas; `tools/penas_cp.py` y `tools/jerarquia.py` escriben los módulos de penas y de jerarquía; `tools/escalas.py`, `tools/clasificacion_cp.py`, `tools/plazos.py`, `tools/irpf.py`, `tools/legitimas.py` y `tools/definiciones.py`, los de reglas ejecutables (con `tools/vigente.py`, que comprueba sus citas contra el BOE).
+   `tools/fallos_unificados.py` (con `tools/presupuestos.py`, que clasifica los preceptos de las leyes de presupuestos, y `tools/clasificar.py`, que asigna la casilla del recuento y la naturaleza sustantiva o adjetiva), `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas; `tools/penas_cp.py` y `tools/jerarquia.py` escriben los módulos de penas y de jerarquía; `tools/escalas.py`, `tools/clasificacion_cp.py`, `tools/plazos.py`, `tools/irpf.py`, `tools/legitimas.py` y `tools/definiciones.py`, los de reglas ejecutables (con `tools/vigente.py`, que comprueba sus citas contra el BOE).
 5. **Controles.** `tools/auditoria.sh` comprueba que no hay `sorry`, `native_decide` ni axiomas propios.
    `tools/mutaciones.py` altera teoremas y datos de Lean (calla un fallo, inventa otro, cambia su
    estado, vacía un artículo citado, cambia la fecha de una cita o escribe una fecha imposible) y comprueba que Lean rechaza los $mut_n cambios
@@ -471,6 +475,12 @@ Compilar todo lleva $compilacion en $nucleos núcleos, con un máximo de $memori
   cuatro años; los que no dicen a qué ejercicio se refieren se cuentan, porque muchos son permanentes. El criterio
   es nuestro, no del BOE, y es conservador: lo agotado puede aplicarse aún a pleitos abiertos. Hay además $pr_dest
   remisiones desde leyes permanentes a una de presupuestos agotada; esas sí cuentan.
+- **Transitorias y derogatorias.** Las remisiones que no resuelven desde estas disposiciones no se cuentan como
+  error de referencia, porque en ellas es normal citar lo sustituido o derogado. Algunas sí serán erratas: $rc_trans_err
+  son remisiones internas a un artículo que nunca existió en la propia norma ([`results/recuento.md`](results/recuento.md)).
+- **Sustantivo o adjetivo.** Se decide por palabras en el título de la norma, en los títulos y capítulos que
+  contienen el precepto y en su rótulo; lo que no encaja se toma por sustantivo. Acierta en $rc_val casos de una
+  muestra de validación revisada a mano. La organización judicial se cuenta como adjetiva.
 - **Letras.** Se comprueban artículos y apartados, no letras («art. 11.1.i»).
 - **El detector decide qué es una cita.** Lean comprueba los datos que se le dan; si el detector no ve
   una cita, o ve una que no lo es, Lean no lo sabe. Por eso hay precisión medida a mano, contraste de
@@ -508,12 +518,14 @@ exhaustividad, que es lo que distingue un hallazgo de un candidato.
 (por ejemplo, para hechos anteriores). Solo cuentan como fallo los enlaces a una norma que ya estaba
 derogada cuando entró en vigor la redacción que la cita.
 
-**¿Un fallo en una disposición transitoria es un error?** A menudo no: las transitorias citan a propósito
-preceptos ya derogados. Por eso se marcan (`en_transitoria`, `formula_deliberada`) en vez de descartarse.
+**¿Un fallo en una disposición transitoria es un error?** Normalmente no: las transitorias citan a propósito
+preceptos ya sustituidos, y las derogatorias, lo que derogan. Por eso no cuentan en la cifra de fallos: van a su
+propia casilla (`recuento = transitoria_derogatoria`) y el explorador las oculta por defecto. No se borran, porque
+algunas sí son erratas.
 
 **¿Por qué se separan los fallos de las leyes de presupuestos?** Porque esas leyes no se derogan, se agotan.
 Una remisión rota en un precepto que regía los créditos de 2010 no afecta a ningún derecho que se pueda ejercer
-hoy, aunque el BOE la publique como vigente. Se marcan (`vigencia_temporal`) y se dan las dos cifras.
+hoy, aunque el BOE la publique como vigente. Se marcan (`vigencia_temporal`) y quedan fuera de la cifra de fallos.
 
 **¿Qué hago si encuentro un falso positivo?** Abre un *issue* con el identificador de la norma y el
 precepto ([`CONTRIBUTING.md`](CONTRIBUTING.md)). Las correcciones de cifras publicadas quedan en

@@ -2,6 +2,18 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 13/12/2026 (recuento, transitorias y naturaleza)
+
+- **«19.371 fallos en derecho aplicable hoy» estaba mal.** Esa cifra, publicada horas antes, se calculó sobre las
+  20.136 filas del fichero, y 12.725 de ellas son enlaces a normas derogadas *después* de escribirse la cita, que
+  nunca contaron como fallo. También incluía las candidatas implícitas que la revisión a mano había descartado. Ahora
+  hay una columna `recuento` con casillas excluyentes, y la cifra de fallos en derecho aplicable hoy es la de la
+  casilla `fallo` ([`results/recuento.md`](results/recuento.md)). Por lo mismo, en
+  [`results/presupuestos.md`](results/presupuestos.md) los fallos en preceptos agotados pasan de 765 a 245.
+- **Transitorias y derogatorias.** Las remisiones que no resuelven desde estas disposiciones se marcaban pero se
+  contaban. Ahora van a su propia casilla y no cuentan como error de referencia.
+- **Naturaleza.** Nueva columna `naturaleza` (sustantivo o adjetivo), con su criterio y una revisión a mano.
+
 ## 13/12/2026 (leyes de presupuestos)
 
 - **Fallos en preceptos agotados.** La cifra de fallos contaba igual una remisión rota en el Código civil que una

@@ -7,24 +7,24 @@
   "no_prescrito": 2
  },
  "fallos_por_clase": {
-  "permanente": 18953,
-  "presupuestos_agotado": 765,
-  "presupuestos_sin_plazo": 361,
-  "presupuestos_no_prescrito": 17,
-  "presupuestos_prorrogado": 19,
+  "permanente": 4599,
+  "presupuestos_sin_plazo": 126,
+  "presupuestos_agotado": 245,
   "presupuestos_en_vigor": 1,
-  "presupuestos_indefinido": 20
+  "presupuestos_indefinido": 7,
+  "presupuestos_no_prescrito": 9,
+  "presupuestos_prorrogado": 9
  },
  "preceptos_por_clase": {
-  "presupuestos_agotado": 498,
-  "presupuestos_sin_plazo": 220,
-  "presupuestos_no_prescrito": 10,
-  "presupuestos_prorrogado": 9,
+  "presupuestos_sin_plazo": 78,
+  "presupuestos_agotado": 142,
   "presupuestos_en_vigor": 1,
-  "presupuestos_indefinido": 13
+  "presupuestos_indefinido": 5,
+  "presupuestos_no_prescrito": 6,
+  "presupuestos_prorrogado": 5
  },
- "fallos_en_presupuestos": 1183,
- "agotados": 765,
- "aplicables_hoy": 19371,
+ "fallos_en_presupuestos": 397,
+ "agotados": 245,
+ "aplicables_hoy": 4751,
  "indefinidos_sin_revisar": 0
 }
