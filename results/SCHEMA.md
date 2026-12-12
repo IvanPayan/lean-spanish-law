@@ -9,7 +9,7 @@ mismas columnas en los tres formatos:
 - [`fallos_todos.sqlite`](fallos_todos.sqlite): tabla `fallos`, sin repeticiones (clave `id`), con
   índices por `familia`, `tipo`, `norma`, `destino` y `reforma`;
 - [`explorador.html`](explorador.html): página sin dependencias para buscar y filtrar (todo salvo
-  `derogadaDespues`). Hay que descargarla y abrirla en el navegador: GitHub no ejecuta su JavaScript.
+  `derogadaDespues`), publicada en <https://ivanpayan.github.io/lean-spanish-law/>.
 
 Ejemplo:
 

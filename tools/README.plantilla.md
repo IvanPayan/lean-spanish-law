@@ -47,8 +47,8 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
 - **Exhaustividad medida contra una revisión a mano independiente:** de los $con_err errores que
   [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola) encontró leyendo 18 normas, este
   proyecto encuentra $con_det ([`results/contraste.md`](results/contraste.md)).
-- **Todos los fallos en un solo fichero** ($ft_total), en CSV, JSON Lines y SQLite, con un explorador
-  para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
+- **Todos los fallos en un solo fichero** ($ft_total), en CSV, JSON Lines y SQLite, con un
+  [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),
   [`results/fallos_externos.md`](results/fallos_externos.md), [`results/fallos_externos_vacios.md`](results/fallos_externos_vacios.md),
   [`results/enlaces_rotos.md`](results/enlaces_rotos.md) y [`results/enlaces_derogadas.md`](results/enlaces_derogadas.md).
@@ -247,7 +247,7 @@ está en [`results/informe.md`](results/informe.md).
 | Fichero | Contiene |
 |---|---|
 | [`results/fallos_todos.sqlite`](results/fallos_todos.sqlite), [`.csv.gz`](results/fallos_todos.csv.gz), [`.jsonl.gz`](results/fallos_todos.jsonl.gz) | todos los fallos, con una taxonomía común (familia, tipo, cómo se sabe, reforma, fórmula deliberada); columnas en [`results/SCHEMA.md`](results/SCHEMA.md) |
-| [`results/explorador.html`](results/explorador.html) | página para buscar y filtrar los fallos sin instalar nada (descárgala y ábrela en el navegador) |
+| [`results/explorador.html`](results/explorador.html) | página para buscar y filtrar los fallos, publicada en <https://ivanpayan.github.io/lean-spanish-law/> |
 | [`results/futuro.md`](results/futuro.md), [`results/futuro.csv`](results/futuro.csv) | remisiones que romperán o arreglarán reformas ya publicadas, con la fecha |
 | [`results/contraste.md`](results/contraste.md) | exhaustividad frente a la revisión a mano de lean-ley-espanola |
 | [`results/mutaciones.json`](results/mutaciones.json) | pruebas de mutación: teoremas y datos alterados que Lean debe rechazar |

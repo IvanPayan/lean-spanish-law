@@ -19,4 +19,3 @@ Lo que falta, de más a menos valor.
 - **Comunicación.** Hacer llegar los fallos verificados a quien puede corregirlos (BOE, parlamentos,
   diarios autonómicos), empezando por los que aún no están en vigor ([`results/futuro.md`](results/futuro.md)).
   El proyecto suizo lo hizo con la Cancillería federal, que respondió que los corregiría.
-- **Explorador publicado.** Servir `results/explorador.html` con GitHub Pages para que no haya que descargarlo.
