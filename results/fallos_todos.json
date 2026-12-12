@@ -34,6 +34,17 @@
  },
  "con_formula_deliberada": 68,
  "en_transitoria": 1727,
+ "aplicables_hoy": 19371,
+ "por_vigencia_temporal": {
+  "permanente": 18953,
+  "presupuestos_agotado": 765,
+  "presupuestos_sin_plazo": 361,
+  "presupuestos_no_prescrito": 17,
+  "presupuestos_prorrogado": 19,
+  "presupuestos_en_vigor": 1,
+  "presupuestos_indefinido": 20
+ },
+ "destino_presupuestos_agotado": 44,
  "antiguedad": {
   "interna": {
    "con_fecha": 361,

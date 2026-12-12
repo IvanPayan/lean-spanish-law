@@ -72,6 +72,9 @@ _iguales = [x for x in _ft if x['roto_desde'] == _v['roto_desde'] and x['norma']
 _TIPO = dict(palabraRepetida='palabras repetidas', fechaImposible='una fecha imposible', fechaCitaErronea='una fecha de cita errónea')
 v['ant_viejo'] = (f"Lo más antiguo: {_TIPO.get(_v['tipo'], _v['tipo'])} en [{_v['norma']}](https://www.boe.es/buscar/act.php?id={_v['norma']}), "
                   f"en el texto desde el {int(_v['roto_desde'][6:])}/{int(_v['roto_desde'][4:6])}/{_v['roto_desde'][:4]} ({len(_iguales)} casos, {coma(float(_v['anios_roto']))} años).")
+pr = J('presupuestos.json')
+v.update(ft_aplicables=n(pr['aplicables_hoy']), ft_agotados=n(pr['agotados']), pr_leyes=n(pr['leyes']), pr_fallos=n(pr['fallos_en_presupuestos']),
+         pr_dest=n(ft['destino_presupuestos_agotado']), pr_pct=coma(100 * pr['fallos_en_presupuestos'] / ft['total']))
 ri, ca = J('revision_implicitas.json'), J('contraste_ajenos.json')
 rv_ = ri['por_veredicto']
 v.update(ri_total=n(ri['candidatas']), ri_auto=n(ri['candidatas'] - ri['revisadas_a_mano']), ri_rev=n(ri['revisadas_a_mano']), ri_grupos=n(ri['grupos']),

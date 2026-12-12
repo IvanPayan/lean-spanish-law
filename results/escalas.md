@@ -9,6 +9,7 @@ Generado por `tools/escalas.py`; demostrado en `lean/EsLaw/Escalas.lean`. Fecha 
 - No cuadran con ninguna de las ocho lecturas: **9**.
 - No progresivas (algún tipo menor que el del tramo anterior): **7**.
 - Tablas con cabecera de cuota que no se pudieron leer como escala: 53 (no se comprueban).
+- En leyes de presupuestos: **28** escalas, 10 de ellas en preceptos ya agotados (véase [presupuestos.md](presupuestos.md)). De las que no cuadran, en preceptos agotados: **1**.
 
 Que una escala no cuadre no significa que la norma esté mal aplicada: la Administración puede aplicar el tipo y
 no la columna de cuota, o el BOE puede haber consolidado mal una tabla. Cada caso hay que mirarlo en el
@@ -80,7 +81,7 @@ confirmarlo en el PDF.
 
 ### 27. Ley 2/2004, de 27 de diciembre, de Presupuestos Generales del Estado para el año 2005.
 
-[BOE-A-2004-21688](https://www.boe.es/buscar/act.php?id=BOE-A-2004-21688#a58), Artículo 58, tabla 1; redacción dada por BOE-A-2004-21688. Lectura que menos fallos da: progresiva.
+[BOE-A-2004-21688](https://www.boe.es/buscar/act.php?id=BOE-A-2004-21688#a58), Artículo 58, tabla 1; redacción dada por BOE-A-2004-21688. Lectura que menos fallos da: progresiva. Ley de presupuestos: agotado.
 
 | tramo | base hasta | cuota | resto hasta | tipo | |
 |---:|---:|---:|---:|---:|---|

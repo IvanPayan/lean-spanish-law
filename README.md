@@ -58,6 +58,9 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   dos citan una letra anulada, y no comprobamos letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
 - **Todos los fallos en un solo fichero** (20.136), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
+- **19.371 en derecho aplicable hoy.** Los otros 765 están en preceptos de leyes de presupuestos
+  ya agotados: el BOE los publica como vigentes, pero se referían a un ejercicio terminado hace más de cuatro años.
+  No se borran; se marcan y el explorador los oculta por defecto ([`results/presupuestos.md`](results/presupuestos.md)).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),
   [`results/fallos_externos.md`](results/fallos_externos.md), [`results/fallos_externos_vacios.md`](results/fallos_externos_vacios.md),
   [`results/enlaces_rotos.md`](results/enlaces_rotos.md) y [`results/enlaces_derogadas.md`](results/enlaces_derogadas.md).
@@ -422,6 +425,7 @@ está en [`results/informe.md`](results/informe.md).
 | [`results/clasificacion_cp.md`](results/clasificacion_cp.md), [`.csv`](results/clasificacion_cp.csv) | categoría y prescripción de cada pena de la parte especial del Código Penal |
 | [`results/plazos.md`](results/plazos.md), [`results/irpf.md`](results/irpf.md), [`results/legitimas.md`](results/legitimas.md) | plazos, reducción del art. 20 del IRPF y legítimas |
 | [`results/definiciones.md`](results/definiciones.md), [`.csv`](results/definiciones.csv) | términos definidos en varias normas y sus definiciones |
+| [`results/presupuestos.md`](results/presupuestos.md), [`data/revision_presupuestos.tsv`](data/revision_presupuestos.tsv) | fallos en leyes de presupuestos según la vigencia temporal del precepto, y revisión a mano de los de vigencia indefinida |
 | [`results/mutaciones.json`](results/mutaciones.json) | pruebas de mutación: teoremas y datos alterados que Lean debe rechazar |
 | [`SHA256SUMS`](SHA256SUMS), [`data/SHA256_corpus.txt`](data/SHA256_corpus.txt), [`results/build.json`](results/build.json) | huellas de cada fichero publicado y de cada texto descargado del BOE, y datos de la compilación |
 | [`results/fallos.md`](results/fallos.md) | remisiones internas explícitas que no resuelven, con la reforma que las rompió, y numeración duplicada |
@@ -448,7 +452,7 @@ está en [`results/informe.md`](results/informe.md).
    esperada sale del análisis en Python; el kernel comprueba que coincide con lo que calcula el
    comprobador de `lean/EsLaw/Nucleo.lean` (y, en los fallos de texto, de `lean/EsLaw/Texto.lean`).
 4. **Resultados.** `tools/reformas.py`, `tools/duplicados.py`, `tools/futuro.py`, `tools/resultados.py`,
-   `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas; `tools/penas_cp.py` y `tools/jerarquia.py` escriben los módulos de penas y de jerarquía; `tools/escalas.py`, `tools/clasificacion_cp.py`, `tools/plazos.py`, `tools/irpf.py`, `tools/legitimas.py` y `tools/definiciones.py`, los de reglas ejecutables (con `tools/vigente.py`, que comprueba sus citas contra el BOE).
+   `tools/fallos_unificados.py` (con `tools/presupuestos.py`, que clasifica los preceptos de las leyes de presupuestos), `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas; `tools/penas_cp.py` y `tools/jerarquia.py` escriben los módulos de penas y de jerarquía; `tools/escalas.py`, `tools/clasificacion_cp.py`, `tools/plazos.py`, `tools/irpf.py`, `tools/legitimas.py` y `tools/definiciones.py`, los de reglas ejecutables (con `tools/vigente.py`, que comprueba sus citas contra el BOE).
 5. **Controles.** `tools/auditoria.sh` comprueba que no hay `sorry`, `native_decide` ni axiomas propios.
    `tools/mutaciones.py` altera teoremas y datos de Lean (calla un fallo, inventa otro, cambia su
    estado, vacía un artículo citado, cambia la fecha de una cita o escribe una fecha imposible) y comprueba que Lean rechaza los 21 cambios
@@ -475,6 +479,13 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
   una cita literalmente el BOE y cada informe dice qué queda fuera (horas y presentación electrónica en los
   plazos, cálculo del caudal en las legítimas, el resto del IRPF). Las escalas que no cuadran hay que mirarlas en
   el diario oficial original antes de llamarlas erratas. En definiciones, Lean solo cuenta.
+- **Leyes de presupuestos.** No se derogan: se agotan al acabar su ejercicio (art. 134.2 CE), salvo prórroga
+  (art. 134.4 CE), los preceptos que se declaran de vigencia indefinida y las reformas que hacen en otras leyes.
+  El BOE las sigue publicando como vigentes. Hay 46 en el corpus, con 1.183 fallos (5,9 % del
+  total). Un precepto se toma por agotado solo si se refiere expresamente a su ejercicio y este terminó hace más de
+  cuatro años; los que no dicen a qué ejercicio se refieren se cuentan, porque muchos son permanentes. El criterio
+  es nuestro, no del BOE, y es conservador: lo agotado puede aplicarse aún a pleitos abiertos. Hay además 44
+  remisiones desde leyes permanentes a una de presupuestos agotada; esas sí cuentan.
 - **Letras.** Se comprueban artículos y apartados, no letras («art. 11.1.i»).
 - **El detector decide qué es una cita.** Lean comprueba los datos que se le dan; si el detector no ve
   una cita, o ve una que no lo es, Lean no lo sabe. Por eso hay precisión medida a mano, contraste de
@@ -514,6 +525,10 @@ derogada cuando entró en vigor la redacción que la cita.
 
 **¿Un fallo en una disposición transitoria es un error?** A menudo no: las transitorias citan a propósito
 preceptos ya derogados. Por eso se marcan (`en_transitoria`, `formula_deliberada`) en vez de descartarse.
+
+**¿Por qué se separan los fallos de las leyes de presupuestos?** Porque esas leyes no se derogan, se agotan.
+Una remisión rota en un precepto que regía los créditos de 2010 no afecta a ningún derecho que se pueda ejercer
+hoy, aunque el BOE la publique como vigente. Se marcan (`vigencia_temporal`) y se dan las dos cifras.
 
 **¿Qué hago si encuentro un falso positivo?** Abre un *issue* con el identificador de la norma y el
 precepto ([`CONTRIBUTING.md`](CONTRIBUTING.md)). Las correcciones de cifras publicadas quedan en

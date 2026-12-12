@@ -193,11 +193,13 @@ def NOMBRE_L(k):
     return ('tipo único' if q else 'progresiva') + (', resto como límite' if h else '') + (', tipo por unidad' if u else '')
 eu = lambda c: f'{c/100:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
 pc = lambda t: f'{t/10000:.4f}'.rstrip('0').rstrip(',.').replace('.', ',')
+import presupuestos
+for e in escalas: e['vigencia_temporal'] = presupuestos.clasificar(raiz, e['norma'], e['titulo_bloque'])
 with open(R('results', 'escalas.csv'), 'w', newline='', encoding='utf-8') as f:
-    w = csv.writer(f); w.writerow(['n', 'norma', 'bloque', 'precepto', 'redaccion', 'tramos', 'cuadra', 'progresiva', 'fallos'])
+    w = csv.writer(f); w.writerow(['n', 'norma', 'bloque', 'precepto', 'redaccion', 'tramos', 'cuadra', 'progresiva', 'fallos', 'vigencia_temporal'])
     for i, e in enumerate(escalas):
         w.writerow([i, e['norma'], e['bloque'], e['titulo_bloque'], e['redaccion'], len(e['tramos']), not e['fallos'], e['progresiva'],
-                    '; '.join(f'tramo {j+1}: {k}' for j, k in e['fallos'])])
+                    '; '.join(f'tramo {j+1}: {k}' for j, k in e['fallos']), e['vigencia_temporal']])
 mal = [(i, e) for i, e in enumerate(escalas) if e['fallos']]
 M = ['# Escalas de gravamen del corpus', '',
      f'Generado por `tools/escalas.py`; demostrado en `lean/EsLaw/Escalas.lean`. Fecha de corte: {corpus.CORTE}.', '',
@@ -209,7 +211,11 @@ M = ['# Escalas de gravamen del corpus', '',
      f'**{sum(LECTURAS[e["lectura"]][2] and not e["fallos"] for e in escalas)}**.',
      f'- No cuadran con ninguna de las ocho lecturas: **{sum(all(fallos(e["tramos"], l) for l in LECTURAS) for e in escalas)}**.',
      f'- No progresivas (algún tipo menor que el del tramo anterior): **{sum(not e["progresiva"] for e in escalas)}**.',
-     f'- Tablas con cabecera de cuota que no se pudieron leer como escala: {descartes} (no se comprueban).', '',
+     f'- Tablas con cabecera de cuota que no se pudieron leer como escala: {descartes} (no se comprueban).',
+     f'- En leyes de presupuestos: **{sum(e["vigencia_temporal"] != "permanente" for e in escalas)}** escalas, '
+     f'{sum(e["vigencia_temporal"] == "presupuestos_agotado" for e in escalas)} de ellas en preceptos ya agotados '
+     f'(véase [presupuestos.md](presupuestos.md)). De las que no cuadran, en preceptos agotados: '
+     f'**{sum(e["vigencia_temporal"] == "presupuestos_agotado" for i, e in mal)}**.', '',
      'Que una escala no cuadre no significa que la norma esté mal aplicada: la Administración puede aplicar el tipo y',
      'no la columna de cuota, o el BOE puede haber consolidado mal una tabla. Cada caso hay que mirarlo en el',
      'diario oficial original.', '',
@@ -221,7 +227,8 @@ M = ['# Escalas de gravamen del corpus', '',
 for i, e in mal:
     M += [f'### {i}. {e["titulo"][:160] or e["norma"]}', '',
           f'[{e["norma"]}](https://www.boe.es/buscar/act.php?id={e["norma"]}#{e["bloque"]}), {e["titulo_bloque"]}, tabla {e["tabla"]+1}; '
-          f'redacción dada por {e["redaccion"]}. Lectura que menos fallos da: {NOMBRE_L(e["lectura"])}.', '', '| tramo | base hasta | cuota | resto hasta | tipo | |', '|---:|---:|---:|---:|---:|---|']
+          f'redacción dada por {e["redaccion"]}. Lectura que menos fallos da: {NOMBRE_L(e["lectura"])}.'
+          + (f' Ley de presupuestos: {e["vigencia_temporal"].replace("presupuestos_", "").replace("_", " ")}.' if e["vigencia_temporal"] != 'permanente' else ''), '', '| tramo | base hasta | cuota | resto hasta | tipo | |', '|---:|---:|---:|---:|---:|---|']
     fx = dict(e['fallos'])
     for j, (b, c, r, t) in enumerate(e['tramos']):
         M.append(f'| {j+1} | {eu(b)} | {eu(c)} | {"en adelante" if r < 0 else eu(r)} | {pc(t)} | '

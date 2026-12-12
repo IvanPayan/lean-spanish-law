@@ -94,6 +94,7 @@
     <label>Ámbito<select id="ambito"><option value="">todos</option><option>estatal</option><option>autonomico</option></select></label>
     <label>Origen<select id="origen"><option value="">todos</option></select></label>
     <label class="chk"><input type="checkbox" id="nodelib"> ocultar los que parecen deliberados</label>
+    <label class="chk"><input type="checkbox" id="noagot" checked> ocultar los de leyes de presupuestos ya agotadas</label>
     <label class="chk"><input type="checkbox" id="noimpl" checked> ocultar las candidatas implícitas (en la muestra, 0 de 10 eran fallos reales)</label>
   </form>
   <div id="cuenta" role="status" aria-live="polite"></div>
@@ -126,10 +127,11 @@ const FAM = {interna:'internas', externa_articulo:'externas', enlace:'enlaces', 
 const orden = new Intl.Collator('es', {numeric:true, sensitivity:'base'});
 let grupos = [], mostrados = 0;
 function filtrar() {
-  const q = $('q').value.trim().toLowerCase(), fa = $('familia').value, ti = $('tipo').value, am = $('ambito').value, ori = $('origen').value, nd = $('nodelib').checked; const ni = $('noimpl').checked;
+  const q = $('q').value.trim().toLowerCase(), fa = $('familia').value, ti = $('tipo').value, am = $('ambito').value, ori = $('origen').value, nd = $('nodelib').checked; const ni = $('noimpl').checked; const na = $('noagot').checked;
   const vis = D.filas.filter(r => (!fa || r[C.familia] === fa) && (!ti || (NOMBRE[tipoBase(r[C.tipo])] || tipoBase(r[C.tipo])) === ti) && (!am || r[C.ambito] === am)
     && (!ori || r[C.origen_del_fallo] === ori) && (!nd || (!r[C.formula_deliberada] && !r[C.en_transitoria]))
     && (!ni || !r[C.tipo].endsWith('|implicita'))
+    && (!na || r[C.vigencia_temporal] !== 'presupuestos_agotado')
     && (!q || [C.norma, C.sigla, C.sigla_destino, C.desde, C.cita, C.destino, C.contexto, C.reforma, C.citados].some(i => (r[i] || '').toLowerCase().includes(q))
         || (T[r[C.norma]] || '').toLowerCase().includes(q)));
   const g = new Map();
@@ -146,7 +148,9 @@ function fila(r, primero) {
   const ori = (r[C.origen_del_fallo] ? esc(r[C.origen_del_fallo].replace(/_/g, ' ')) + (r[C.reforma] ? `<br><a href="https://www.boe.es/buscar/doc.php?id=${esc(r[C.reforma])}">${esc(r[C.reforma])}</a>` : '') : '')
     + (r[C.roto_desde] ? `<br><span class="chip" title="desde el ${fd(r[C.roto_desde])}">rota desde ${r[C.roto_desde].slice(0, 4)} · hace ${String(r[C.anios_roto]).replace('.', ',')} años</span>` : '');
   const marcas = (r[C.formula_deliberada] ? `<br><span class="chip" title="${esc(r[C.formula_deliberada])}">¿deliberada?</span>` : '')
-    + (r[C.en_transitoria] ? '<br><span class="chip">transitoria</span>' : '') + (r[C.fecha] && r[C.familia] === 'futuro' ? `<br><span class="chip">${esc(r[C.fecha])}</span>` : '');
+    + (r[C.en_transitoria] ? '<br><span class="chip">transitoria</span>' : '')
+    + (r[C.vigencia_temporal] && r[C.vigencia_temporal] !== 'permanente' ? `<br><span class="chip" title="Precepto de una ley de presupuestos">${esc(r[C.vigencia_temporal].replace('presupuestos_', 'presupuestos: ').replace(/_/g, ' '))}</span>` : '')
+    + (r[C.destino_presupuestos] === 'agotado' ? '<br><span class="chip" title="Remite a una ley de presupuestos ya agotada">destino agotado</span>' : '') + (r[C.fecha] && r[C.familia] === 'futuro' ? `<br><span class="chip">${esc(r[C.fecha])}</span>` : '');
   const cita = esc(r[C.cita]).slice(0, 90) + (r[C.citados] && r[C.citados].includes(',') ? `<br><span class="chip" title="artículos citados que fallan">fallan: ${esc(r[C.citados])}</span>` : '');
   return `<tr${primero ? ' class="nuevo"' : ''}><td class="prec">${primero ? esc(r[C.desde]).slice(0, 70) : ''}</td><td>${cita}</td>
     <td><b>${esc(NOMBRE[tb] || tb)}</b><br><span class="chip">${esc(r[C.familia])}</span>${resto ? ` <span class="chip">${esc(resto.replace(/_/g, ' '))}</span>` : ''}${marcas}</td>
@@ -175,7 +179,7 @@ function pintar() {
   $('mas').hidden = mostrados >= grupos.length;
 }
 $('lista').addEventListener('toggle', e => { if (e.target.open) abrir(e.target); }, true);
-['q', 'familia', 'tipo', 'ambito', 'origen', 'nodelib', 'noimpl'].forEach(id => $(id).addEventListener('input', filtrar));
+['q', 'familia', 'tipo', 'ambito', 'origen', 'nodelib', 'noimpl', 'noagot'].forEach(id => $(id).addEventListener('input', filtrar));
 $('mas').addEventListener('click', pintar);
 const h = new URLSearchParams(location.search).get('q'); if (h) $('q').value = h;
 filtrar();

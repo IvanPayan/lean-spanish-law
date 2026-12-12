@@ -2,6 +2,14 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 13/12/2026 (leyes de presupuestos)
+
+- **Fallos en preceptos agotados.** La cifra de fallos contaba igual una remisión rota en el Código civil que una
+  en un precepto de una ley de presupuestos de hace décadas («durante el año 2010…»). Esas leyes no se derogan,
+  se agotan, y el BOE las sigue publicando como vigentes. No se quita ningún fallo: se añade la columna
+  `vigencia_temporal` y se da una segunda cifra, la de fallos en derecho aplicable hoy. El criterio está en
+  [`results/presupuestos.md`](results/presupuestos.md).
+
 ## 12/12/2026 (revisión adversarial, penas del Código Penal y jerarquía)
 
 - **Filas repetidas en `fallos_todos`.** El CSV tenía 21.762 filas para 20.198 identificadores: 1.486 copias

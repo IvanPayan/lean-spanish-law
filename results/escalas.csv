@@ -1,137 +1,137 @@
-n,norma,bloque,precepto,redaccion,tramos,cuadra,progresiva,fallos
-0,BOA-d-2004-90019,a6-3,Artículo 61,BOE-A-2021-19727,5,False,False,tramo 1: base; tramo 2: base; tramo 3: base; tramo 4: base
-1,BOA-d-2004-90019,a6-3,Artículo 61,BOE-A-2021-19727,5,False,False,tramo 1: base; tramo 2: base; tramo 3: base; tramo 4: base
-2,BOA-d-2005-90006,a1,Artículo 110-1,BOE-A-2024-903,9,True,True,
-3,BOC-j-2009-90008,a18bis,Artículo 18 bis,BOE-A-2026-7560,7,True,True,
-4,BOC-j-2009-90008,da-3,Disposición adicional cuarta,BOE-A-2024-10011,7,True,True,
-5,BOCM-m-2010-90068,a1,Artículo 1,BOE-A-2024-5610,5,True,True,
-6,BOCM-m-2010-90068,a23,Artículo 23,BOE-A-2010-90068,16,True,True,
-7,BOCT-c-2008-90028,a1,Artículo 1,BOE-A-2024-1373,6,True,True,
-8,BOCT-c-2008-90028,a4,Artículo 4,BOE-A-2018-856,8,True,True,
-9,BOE-A-1993-2877,a3-2,Artículo 30,BOE-A-2015-1017,8,True,True,
-10,BOE-A-1993-2877,da,Disposición adicional primera,BOE-A-2026-3910,9,True,True,
-11,BOE-A-1995-27964,a23,Artículo 23,BOE-A-1995-27964,16,True,True,
-12,BOE-A-1996-29118,a27,Artículo 27,BOE-A-1996-29118,10,True,True,
-13,BOE-A-1996-29118,a27,Artículo 27,BOE-A-1996-29118,10,True,True,
-14,BOE-A-1996-29118,a27,Artículo 27,BOE-A-1996-29118,10,False,True,tramo 9: base
-15,BOE-A-1996-29118,a28,Artículo 28,BOE-A-1996-29118,8,False,True,tramo 2: base
-16,BOE-A-1996-29118,a29,Artículo 29,BOE-A-1996-29118,16,True,True,
-17,BOE-A-1997-28052,a56,Artículo 56,BOE-A-1997-28052,8,True,True,
-18,BOE-A-1997-28052,a57,Artículo 57,BOE-A-1997-28052,8,True,True,
-19,BOE-A-1997-28052,a59,Artículo 59,BOE-A-1997-28052,8,True,True,
-20,BOE-A-1997-28052,a60,Artículo 60,BOE-A-1997-28052,8,True,True,
-21,BOE-A-1998-8202,a2,Artículo 2,BOE-A-2026-19331,11,True,True,
-22,BOE-A-1998-8202,a2,Artículo 2,BOE-A-2026-19331,11,True,True,
-23,BOE-A-1998-8202,a9,Artículo 9,BOE-A-2021-1859,8,True,True,
-24,BOE-A-1998-8202,daduodecima,Disposición adicional duodécima,BOE-A-2015-1236,6,True,True,
-25,BOE-A-1999-24785,a59,Artículo 59,BOE-A-1999-24785,6,True,True,
-26,BOE-A-1999-24785,a60,Artículo 60,BOE-A-1999-24785,6,True,True,
-27,BOE-A-2004-21688,a58,Artículo 58,BOE-A-2004-21688,5,False,True,tramo 3: base; tramo 4: base
-28,BOE-A-2004-21688,a59,Artículo 59,BOE-A-2004-21688,5,True,True,
-29,BOE-A-2005-21525,a58,Artículo 58,BOE-A-2005-21525,5,True,True,
-30,BOE-A-2005-21525,a59,Artículo 59,BOE-A-2005-21525,5,True,True,
-31,BOE-A-2005-2732,a3,Artículo 3,BOE-A-2006-3668,16,False,True,tramo 1: cuota
-32,BOE-A-2006-20764,a63,Artículo 63,BOE-A-2020-17339,6,True,True,
-33,BOE-A-2006-20764,a65,Artículo 65,BOE-A-2014-12327,5,True,True,
-34,BOE-A-2006-20764,a66,Artículo 66,BOE-A-2024-26694,5,True,True,
-35,BOE-A-2006-20764,a66,Artículo 66,BOE-A-2024-26694,5,True,True,
-36,BOE-A-2006-20764,a76,Artículo 76,BOE-A-2024-26694,5,True,True,
-37,BOE-A-2006-20764,a93,Artículo 93,BOE-A-2024-26694,5,True,True,
-38,BOE-A-2006-20764,datrigesimaprimera,Disposición adicional trigésima primera,BOE-A-2015-7765,5,True,True,
-39,BOE-A-2006-20764,datrigesimaprimera,Disposición adicional trigésima primera,BOE-A-2015-7765,5,True,True,
-40,BOE-A-2006-20764,datrigesimaprimera,Disposición adicional trigésima primera,BOE-A-2015-7765,3,True,True,
-41,BOE-A-2006-20764,datrigesimaprimera,Disposición adicional trigésima primera,BOE-A-2015-7765,3,True,True,
-42,BOE-A-2006-20764,datrigesimaprimera,Disposición adicional trigésima primera,BOE-A-2015-7765,3,True,True,
-43,BOE-A-2006-20764,datrigesimaquinta,Disposición adicional trigésima quinta,BOE-A-2013-13616,7,True,True,
-44,BOE-A-2006-20764,datrigesimaquinta,Disposición adicional trigésima quinta,BOE-A-2013-13616,3,True,True,
-45,BOE-A-2006-3668,a3,Artículo 3,BOE-A-2006-3668,16,True,True,
-46,BOE-A-2007-22295,a67,Artículo 67,BOE-A-2007-22295,4,True,True,
-47,BOE-A-2007-22295,a67,Artículo 67,BOE-A-2007-22295,4,True,True,
-48,BOE-A-2008-20744,a67,Artículo 67,BOE-A-2008-20744,4,True,True,
-49,BOE-A-2008-20744,a67,Artículo 67,BOE-A-2008-20744,4,True,True,
-50,BOE-A-2008-3309,ai-2,ANEXO II,BOE-A-2008-3309,6,True,False,
-51,BOE-A-2008-3309,ai-2,ANEXO II,BOE-A-2008-3309,5,True,False,
-52,BOE-A-2008-3309,ai-2,ANEXO II,BOE-A-2008-3309,5,True,False,
-53,BOE-A-2009-20375,dfsegunda,Disposición final segunda,BOE-A-2009-20375,4,True,True,
-54,BOE-A-2009-20375,dfsegunda,Disposición final segunda,BOE-A-2009-20375,4,True,True,
-55,BOE-A-2009-20765,a68,Artículo 68,BOE-A-2009-20765,4,True,True,
-56,BOE-A-2009-20765,a68,Artículo 68,BOE-A-2009-20765,4,True,True,
-57,BOE-A-2010-10829,a57,Artículo 57,BOE-A-2020-5569,3,True,True,
-58,BOE-A-2010-10829,a57,Artículo 57,BOE-A-2020-5569,5,True,True,
-59,BOE-A-2010-10829,datercera,Disposición adicional tercera,BOE-A-2014-2999,4,True,True,
-60,BOE-A-2010-13131,aunico,Artículo único,BOE-A-2022-953,9,True,True,
-61,BOE-A-2011-10542,a2,Artículo 2,BOE-A-2019-2039,5,True,True,
-62,BOE-A-2011-10542,a5,Artículo 5,BOE-A-2013-8990,16,True,True,
-63,BOE-A-2011-10542,a13,Artículo 13,BOE-A-2025-16147,8,True,True,
-64,BOE-A-2011-10542,da,Disposición adicional quinta,BOE-A-2022-90296,5,True,True,
-65,BOE-A-2011-10542,da,Disposición adicional quinta,BOE-A-2022-90296,5,True,True,
-66,BOE-A-2011-10542,da,Disposición adicional quinta,BOE-A-2022-90296,5,True,True,
-67,BOE-A-2011-10542,da,Disposición adicional quinta,BOE-A-2022-90296,4,True,True,
-68,BOE-A-2011-18161,a4,Artículo 4,BOE-A-2023-6382,5,True,True,
-69,BOE-A-2011-18161,a9,Artículo 9,BOE-A-2025-2145,6,True,True,
-70,BOE-A-2011-18161,a9,Artículo 9,BOE-A-2025-2145,16,True,True,
-71,BOE-A-2011-18161,a13bis,Artículo 13 bis,BOE-A-2019-3997,8,True,True,
-72,BOE-A-2011-18161,dt,Disposición transitoria tercera,BOE-A-2024-2777,8,True,True,
-73,BOE-A-2011-20638,segunda-3,Disposición final segunda,BOE-A-2011-20638,7,True,True,
-74,BOE-A-2011-20638,segunda-3,Disposición final segunda,BOE-A-2011-20638,3,True,True,
-75,BOE-A-2011-2106,da-5,Disposición adicional quinta,BOE-A-2011-2106,4,True,True,
-76,BOE-A-2011-2546,a1,Artículo 1,BOE-A-2011-2546,4,True,True,
-77,BOE-A-2012-1256,a3,Artículo 3,BOE-A-2012-1256,4,True,True,
-78,BOE-A-2012-8745,a61,Artículo 61,BOE-A-2012-8745,7,True,True,
-79,BOE-A-2012-8745,a61,Artículo 61,BOE-A-2012-8745,3,True,True,
-80,BOE-A-2012-9282,a4-7,Artículo 45,BOE-A-2012-9282,4,True,True,
-81,BOE-A-2013-13616,a64,Artículo 64,BOE-A-2013-13616,7,True,True,
-82,BOE-A-2013-13616,a64,Artículo 64,BOE-A-2013-13616,3,True,True,
-83,BOE-A-2013-452,a1,Artículo 1,BOE-A-2013-452,4,True,True,
-84,BOE-A-2014-1368,a13bis,Artículo 13 bis,BOE-A-2015-1628,5,True,True,
-85,BOE-A-2014-1510,ai,ANEXO I,BOE-A-2014-1510,4,True,True,
-86,BOE-A-2014-1510,ai-2,ANEXO II,BOE-A-2014-1510,5,False,False,tramo 1: base; tramo 2: base; tramo 3: base; tramo 4: base
-87,BOE-A-2014-1510,ai-2,ANEXO II,BOE-A-2014-1510,5,False,False,tramo 1: base; tramo 2: base; tramo 3: base; tramo 4: base
-88,BOE-A-2014-6925,a1,Artículo 1,BOE-A-2024-1569,9,True,True,
-89,BOE-A-2014-6925,a9,Artículo 9,BOE-A-2016-824,8,True,True,
-90,BOE-A-2014-6925,a3-5,Artículo 33,BOE-A-2016-824,16,True,True,
-91,BOE-A-2014-6925,a3-5,Artículo 33,BOE-A-2016-824,5,True,True,
-92,BOE-A-2014-6925,a5-3,Artículo 51,BOE-A-2014-6925,16,True,True,
-93,BOE-A-2015-1236,a4-7,Artículo 45,BOE-A-2015-1236,6,True,True,
-94,BOE-A-2015-1236,a4-7,Artículo 45,BOE-A-2015-1236,6,True,True,
-95,BOE-A-2015-7765,a1,Artículo 1,BOE-A-2015-7765,5,True,True,
-96,BOE-A-2015-7765,a1,Artículo 1,BOE-A-2015-7765,5,True,True,
-97,BOE-A-2015-7765,a1,Artículo 1,BOE-A-2015-7765,3,True,True,
-98,BOE-A-2015-7765,a1,Artículo 1,BOE-A-2015-7765,3,True,True,
-99,BOE-A-2015-7765,a1,Artículo 1,BOE-A-2015-7765,3,True,True,
-100,BOE-A-2015-9206,a12,Artículo 12,BOE-A-2023-10344,4,True,True,
-101,BOE-A-2015-945,a21,Artículo 21,BOE-A-2024-1776,16,True,True,
-102,BOE-A-2015-945,a21,Artículo 21,BOE-A-2024-1776,4,True,True,
-103,BOE-A-2016-392,a1,Artículo 1,BOE-A-2016-392,7,True,True,
-104,BOE-A-2017-13750,a3-3,Artículo 31,BOE-A-2024-1778,8,True,True,
-105,BOE-A-2017-4394,a1,Artículo 1,BOE-A-2017-4394,7,True,True,
-106,BOE-A-2017-7354,a8,Artículo 8,BOE-A-2019-90483,8,True,True,
-107,BOE-A-2018-8159,a1,Artículo 1,BOE-A-2026-17839,9,True,True,
-108,BOE-A-2018-8159,a1-7,Artículo 15,BOE-A-2018-8159,8,False,True,tramo 4: base; tramo 5: base
-109,BOE-A-2019-7224,a2-12,Artículo 21 terdecies,BOE-A-2023-9098,4,True,True,
-110,BOE-A-2020-17339,a5-10,Artículo 58,BOE-A-2020-17339,6,True,True,
-111,BOE-A-2020-17339,a5-11,Artículo 59,BOE-A-2020-17339,4,True,True,
-112,BOE-A-2020-17339,a5-11,Artículo 59,BOE-A-2020-17339,4,True,True,
-113,BOE-A-2020-17339,a5-11,Artículo 59,BOE-A-2020-17339,4,True,True,
-114,BOE-A-2020-17339,a6-3,Artículo 61,BOE-A-2020-17339,4,True,True,
-115,BOE-A-2021-17915,a2-5,Artículo 23,BOE-A-2022-90287,5,True,True,
-116,BOE-A-2021-17915,a2-7,Artículo 25,BOE-A-2021-17915,8,True,True,
-117,BOE-A-2021-17915,a3-9,Artículo 37,BOE-A-2021-17915,11,True,True,
-118,BOE-A-2021-17915,a5-4,Artículo 52,BOE-A-2026-945,4,True,True,
-119,BOE-A-2021-1859,a3-5,Artículo 33,BOE-A-2022-1018,4,True,True,
-120,BOE-A-2022-21739,df-3,Disposición final tercera,BOE-A-2022-21739,4,True,True,
-121,BOE-A-2022-22128,a6-5,Artículo 63,BOE-A-2022-22128,5,True,True,
-122,BOE-A-2022-22128,a6-5,Artículo 63,BOE-A-2022-22128,5,True,True,
-123,BOE-A-2022-22128,a6-5,Artículo 63,BOE-A-2022-22128,5,True,True,
-124,BOE-A-2022-22684,a3,Artículo 3,BOE-A-2023-26452,4,True,True,
-125,BOE-A-2024-26694,df-7,Disposición final séptima,BOE-A-2024-26694,5,True,True,
-126,BOE-A-2024-26694,df-7,Disposición final séptima,BOE-A-2024-26694,5,True,True,
-127,BOE-A-2024-26694,df-7,Disposición final séptima,BOE-A-2024-26694,5,True,True,
-128,BOE-A-2024-26694,df-9,Disposición final novena,BOE-A-2026-24701,5,True,True,
-129,BOE-A-2024-6951,a6,Artículo 611-1,BOE-A-2025-10270,8,True,True,
-130,BOE-A-2024-6951,a6-15,Artículo 621-2,BOE-A-2024-6951,8,True,True,
-131,BOE-A-2024-6951,a6-76,Artículo 633-1,BOE-A-2024-6951,5,True,True,
-132,BOE-A-2024-6951,a6-77,Artículo 633-2,BOE-A-2024-6951,3,True,True,
-133,BOE-A-2024-6951,dt,Disposición transitoria primera,BOE-A-2024-27531,9,True,True,
-134,BON-n-2002-90009,a3-6,Artículo 34,BOE-A-2023-3349,5,True,True,
-135,DOGV-r-2022-90328,a2,Artículo 2,BOE-A-2022-90328,11,True,True,
+n,norma,bloque,precepto,redaccion,tramos,cuadra,progresiva,fallos,vigencia_temporal
+0,BOA-d-2004-90019,a6-3,Artículo 61,BOE-A-2021-19727,5,False,False,tramo 1: base; tramo 2: base; tramo 3: base; tramo 4: base,permanente
+1,BOA-d-2004-90019,a6-3,Artículo 61,BOE-A-2021-19727,5,False,False,tramo 1: base; tramo 2: base; tramo 3: base; tramo 4: base,permanente
+2,BOA-d-2005-90006,a1,Artículo 110-1,BOE-A-2024-903,9,True,True,,permanente
+3,BOC-j-2009-90008,a18bis,Artículo 18 bis,BOE-A-2026-7560,7,True,True,,permanente
+4,BOC-j-2009-90008,da-3,Disposición adicional cuarta,BOE-A-2024-10011,7,True,True,,permanente
+5,BOCM-m-2010-90068,a1,Artículo 1,BOE-A-2024-5610,5,True,True,,permanente
+6,BOCM-m-2010-90068,a23,Artículo 23,BOE-A-2010-90068,16,True,True,,permanente
+7,BOCT-c-2008-90028,a1,Artículo 1,BOE-A-2024-1373,6,True,True,,permanente
+8,BOCT-c-2008-90028,a4,Artículo 4,BOE-A-2018-856,8,True,True,,permanente
+9,BOE-A-1993-2877,a3-2,Artículo 30,BOE-A-2015-1017,8,True,True,,permanente
+10,BOE-A-1993-2877,da,Disposición adicional primera,BOE-A-2026-3910,9,True,True,,permanente
+11,BOE-A-1995-27964,a23,Artículo 23,BOE-A-1995-27964,16,True,True,,permanente
+12,BOE-A-1996-29118,a27,Artículo 27,BOE-A-1996-29118,10,True,True,,permanente
+13,BOE-A-1996-29118,a27,Artículo 27,BOE-A-1996-29118,10,True,True,,permanente
+14,BOE-A-1996-29118,a27,Artículo 27,BOE-A-1996-29118,10,False,True,tramo 9: base,permanente
+15,BOE-A-1996-29118,a28,Artículo 28,BOE-A-1996-29118,8,False,True,tramo 2: base,permanente
+16,BOE-A-1996-29118,a29,Artículo 29,BOE-A-1996-29118,16,True,True,,permanente
+17,BOE-A-1997-28052,a56,Artículo 56,BOE-A-1997-28052,8,True,True,,presupuestos_agotado
+18,BOE-A-1997-28052,a57,Artículo 57,BOE-A-1997-28052,8,True,True,,presupuestos_agotado
+19,BOE-A-1997-28052,a59,Artículo 59,BOE-A-1997-28052,8,True,True,,presupuestos_agotado
+20,BOE-A-1997-28052,a60,Artículo 60,BOE-A-1997-28052,8,True,True,,presupuestos_agotado
+21,BOE-A-1998-8202,a2,Artículo 2,BOE-A-2026-19331,11,True,True,,permanente
+22,BOE-A-1998-8202,a2,Artículo 2,BOE-A-2026-19331,11,True,True,,permanente
+23,BOE-A-1998-8202,a9,Artículo 9,BOE-A-2021-1859,8,True,True,,permanente
+24,BOE-A-1998-8202,daduodecima,Disposición adicional duodécima,BOE-A-2015-1236,6,True,True,,permanente
+25,BOE-A-1999-24785,a59,Artículo 59,BOE-A-1999-24785,6,True,True,,presupuestos_agotado
+26,BOE-A-1999-24785,a60,Artículo 60,BOE-A-1999-24785,6,True,True,,presupuestos_agotado
+27,BOE-A-2004-21688,a58,Artículo 58,BOE-A-2004-21688,5,False,True,tramo 3: base; tramo 4: base,presupuestos_agotado
+28,BOE-A-2004-21688,a59,Artículo 59,BOE-A-2004-21688,5,True,True,,presupuestos_agotado
+29,BOE-A-2005-21525,a58,Artículo 58,BOE-A-2005-21525,5,True,True,,presupuestos_agotado
+30,BOE-A-2005-21525,a59,Artículo 59,BOE-A-2005-21525,5,True,True,,presupuestos_agotado
+31,BOE-A-2005-2732,a3,Artículo 3,BOE-A-2006-3668,16,False,True,tramo 1: cuota,permanente
+32,BOE-A-2006-20764,a63,Artículo 63,BOE-A-2020-17339,6,True,True,,permanente
+33,BOE-A-2006-20764,a65,Artículo 65,BOE-A-2014-12327,5,True,True,,permanente
+34,BOE-A-2006-20764,a66,Artículo 66,BOE-A-2024-26694,5,True,True,,permanente
+35,BOE-A-2006-20764,a66,Artículo 66,BOE-A-2024-26694,5,True,True,,permanente
+36,BOE-A-2006-20764,a76,Artículo 76,BOE-A-2024-26694,5,True,True,,permanente
+37,BOE-A-2006-20764,a93,Artículo 93,BOE-A-2024-26694,5,True,True,,permanente
+38,BOE-A-2006-20764,datrigesimaprimera,Disposición adicional trigésima primera,BOE-A-2015-7765,5,True,True,,permanente
+39,BOE-A-2006-20764,datrigesimaprimera,Disposición adicional trigésima primera,BOE-A-2015-7765,5,True,True,,permanente
+40,BOE-A-2006-20764,datrigesimaprimera,Disposición adicional trigésima primera,BOE-A-2015-7765,3,True,True,,permanente
+41,BOE-A-2006-20764,datrigesimaprimera,Disposición adicional trigésima primera,BOE-A-2015-7765,3,True,True,,permanente
+42,BOE-A-2006-20764,datrigesimaprimera,Disposición adicional trigésima primera,BOE-A-2015-7765,3,True,True,,permanente
+43,BOE-A-2006-20764,datrigesimaquinta,Disposición adicional trigésima quinta,BOE-A-2013-13616,7,True,True,,permanente
+44,BOE-A-2006-20764,datrigesimaquinta,Disposición adicional trigésima quinta,BOE-A-2013-13616,3,True,True,,permanente
+45,BOE-A-2006-3668,a3,Artículo 3,BOE-A-2006-3668,16,True,True,,permanente
+46,BOE-A-2007-22295,a67,Artículo 67,BOE-A-2007-22295,4,True,True,,presupuestos_reforma
+47,BOE-A-2007-22295,a67,Artículo 67,BOE-A-2007-22295,4,True,True,,presupuestos_reforma
+48,BOE-A-2008-20744,a67,Artículo 67,BOE-A-2008-20744,4,True,True,,presupuestos_reforma
+49,BOE-A-2008-20744,a67,Artículo 67,BOE-A-2008-20744,4,True,True,,presupuestos_reforma
+50,BOE-A-2008-3309,ai-2,ANEXO II,BOE-A-2008-3309,6,True,False,,permanente
+51,BOE-A-2008-3309,ai-2,ANEXO II,BOE-A-2008-3309,5,True,False,,permanente
+52,BOE-A-2008-3309,ai-2,ANEXO II,BOE-A-2008-3309,5,True,False,,permanente
+53,BOE-A-2009-20375,dfsegunda,Disposición final segunda,BOE-A-2009-20375,4,True,True,,permanente
+54,BOE-A-2009-20375,dfsegunda,Disposición final segunda,BOE-A-2009-20375,4,True,True,,permanente
+55,BOE-A-2009-20765,a68,Artículo 68,BOE-A-2009-20765,4,True,True,,presupuestos_reforma
+56,BOE-A-2009-20765,a68,Artículo 68,BOE-A-2009-20765,4,True,True,,presupuestos_reforma
+57,BOE-A-2010-10829,a57,Artículo 57,BOE-A-2020-5569,3,True,True,,permanente
+58,BOE-A-2010-10829,a57,Artículo 57,BOE-A-2020-5569,5,True,True,,permanente
+59,BOE-A-2010-10829,datercera,Disposición adicional tercera,BOE-A-2014-2999,4,True,True,,permanente
+60,BOE-A-2010-13131,aunico,Artículo único,BOE-A-2022-953,9,True,True,,permanente
+61,BOE-A-2011-10542,a2,Artículo 2,BOE-A-2019-2039,5,True,True,,permanente
+62,BOE-A-2011-10542,a5,Artículo 5,BOE-A-2013-8990,16,True,True,,permanente
+63,BOE-A-2011-10542,a13,Artículo 13,BOE-A-2025-16147,8,True,True,,permanente
+64,BOE-A-2011-10542,da,Disposición adicional quinta,BOE-A-2022-90296,5,True,True,,permanente
+65,BOE-A-2011-10542,da,Disposición adicional quinta,BOE-A-2022-90296,5,True,True,,permanente
+66,BOE-A-2011-10542,da,Disposición adicional quinta,BOE-A-2022-90296,5,True,True,,permanente
+67,BOE-A-2011-10542,da,Disposición adicional quinta,BOE-A-2022-90296,4,True,True,,permanente
+68,BOE-A-2011-18161,a4,Artículo 4,BOE-A-2023-6382,5,True,True,,permanente
+69,BOE-A-2011-18161,a9,Artículo 9,BOE-A-2025-2145,6,True,True,,permanente
+70,BOE-A-2011-18161,a9,Artículo 9,BOE-A-2025-2145,16,True,True,,permanente
+71,BOE-A-2011-18161,a13bis,Artículo 13 bis,BOE-A-2019-3997,8,True,True,,permanente
+72,BOE-A-2011-18161,dt,Disposición transitoria tercera,BOE-A-2024-2777,8,True,True,,permanente
+73,BOE-A-2011-20638,segunda-3,Disposición final segunda,BOE-A-2011-20638,7,True,True,,permanente
+74,BOE-A-2011-20638,segunda-3,Disposición final segunda,BOE-A-2011-20638,3,True,True,,permanente
+75,BOE-A-2011-2106,da-5,Disposición adicional quinta,BOE-A-2011-2106,4,True,True,,permanente
+76,BOE-A-2011-2546,a1,Artículo 1,BOE-A-2011-2546,4,True,True,,permanente
+77,BOE-A-2012-1256,a3,Artículo 3,BOE-A-2012-1256,4,True,True,,permanente
+78,BOE-A-2012-8745,a61,Artículo 61,BOE-A-2012-8745,7,True,True,,presupuestos_reforma
+79,BOE-A-2012-8745,a61,Artículo 61,BOE-A-2012-8745,3,True,True,,presupuestos_reforma
+80,BOE-A-2012-9282,a4-7,Artículo 45,BOE-A-2012-9282,4,True,True,,permanente
+81,BOE-A-2013-13616,a64,Artículo 64,BOE-A-2013-13616,7,True,True,,presupuestos_reforma
+82,BOE-A-2013-13616,a64,Artículo 64,BOE-A-2013-13616,3,True,True,,presupuestos_reforma
+83,BOE-A-2013-452,a1,Artículo 1,BOE-A-2013-452,4,True,True,,permanente
+84,BOE-A-2014-1368,a13bis,Artículo 13 bis,BOE-A-2015-1628,5,True,True,,permanente
+85,BOE-A-2014-1510,ai,ANEXO I,BOE-A-2014-1510,4,True,True,,permanente
+86,BOE-A-2014-1510,ai-2,ANEXO II,BOE-A-2014-1510,5,False,False,tramo 1: base; tramo 2: base; tramo 3: base; tramo 4: base,permanente
+87,BOE-A-2014-1510,ai-2,ANEXO II,BOE-A-2014-1510,5,False,False,tramo 1: base; tramo 2: base; tramo 3: base; tramo 4: base,permanente
+88,BOE-A-2014-6925,a1,Artículo 1,BOE-A-2024-1569,9,True,True,,permanente
+89,BOE-A-2014-6925,a9,Artículo 9,BOE-A-2016-824,8,True,True,,permanente
+90,BOE-A-2014-6925,a3-5,Artículo 33,BOE-A-2016-824,16,True,True,,permanente
+91,BOE-A-2014-6925,a3-5,Artículo 33,BOE-A-2016-824,5,True,True,,permanente
+92,BOE-A-2014-6925,a5-3,Artículo 51,BOE-A-2014-6925,16,True,True,,permanente
+93,BOE-A-2015-1236,a4-7,Artículo 45,BOE-A-2015-1236,6,True,True,,permanente
+94,BOE-A-2015-1236,a4-7,Artículo 45,BOE-A-2015-1236,6,True,True,,permanente
+95,BOE-A-2015-7765,a1,Artículo 1,BOE-A-2015-7765,5,True,True,,permanente
+96,BOE-A-2015-7765,a1,Artículo 1,BOE-A-2015-7765,5,True,True,,permanente
+97,BOE-A-2015-7765,a1,Artículo 1,BOE-A-2015-7765,3,True,True,,permanente
+98,BOE-A-2015-7765,a1,Artículo 1,BOE-A-2015-7765,3,True,True,,permanente
+99,BOE-A-2015-7765,a1,Artículo 1,BOE-A-2015-7765,3,True,True,,permanente
+100,BOE-A-2015-9206,a12,Artículo 12,BOE-A-2023-10344,4,True,True,,permanente
+101,BOE-A-2015-945,a21,Artículo 21,BOE-A-2024-1776,16,True,True,,permanente
+102,BOE-A-2015-945,a21,Artículo 21,BOE-A-2024-1776,4,True,True,,permanente
+103,BOE-A-2016-392,a1,Artículo 1,BOE-A-2016-392,7,True,True,,permanente
+104,BOE-A-2017-13750,a3-3,Artículo 31,BOE-A-2024-1778,8,True,True,,permanente
+105,BOE-A-2017-4394,a1,Artículo 1,BOE-A-2017-4394,7,True,True,,permanente
+106,BOE-A-2017-7354,a8,Artículo 8,BOE-A-2019-90483,8,True,True,,permanente
+107,BOE-A-2018-8159,a1,Artículo 1,BOE-A-2026-17839,9,True,True,,permanente
+108,BOE-A-2018-8159,a1-7,Artículo 15,BOE-A-2018-8159,8,False,True,tramo 4: base; tramo 5: base,permanente
+109,BOE-A-2019-7224,a2-12,Artículo 21 terdecies,BOE-A-2023-9098,4,True,True,,permanente
+110,BOE-A-2020-17339,a5-10,Artículo 58,BOE-A-2020-17339,6,True,True,,presupuestos_reforma
+111,BOE-A-2020-17339,a5-11,Artículo 59,BOE-A-2020-17339,4,True,True,,presupuestos_reforma
+112,BOE-A-2020-17339,a5-11,Artículo 59,BOE-A-2020-17339,4,True,True,,presupuestos_reforma
+113,BOE-A-2020-17339,a5-11,Artículo 59,BOE-A-2020-17339,4,True,True,,presupuestos_reforma
+114,BOE-A-2020-17339,a6-3,Artículo 61,BOE-A-2020-17339,4,True,True,,presupuestos_reforma
+115,BOE-A-2021-17915,a2-5,Artículo 23,BOE-A-2022-90287,5,True,True,,permanente
+116,BOE-A-2021-17915,a2-7,Artículo 25,BOE-A-2021-17915,8,True,True,,permanente
+117,BOE-A-2021-17915,a3-9,Artículo 37,BOE-A-2021-17915,11,True,True,,permanente
+118,BOE-A-2021-17915,a5-4,Artículo 52,BOE-A-2026-945,4,True,True,,permanente
+119,BOE-A-2021-1859,a3-5,Artículo 33,BOE-A-2022-1018,4,True,True,,permanente
+120,BOE-A-2022-21739,df-3,Disposición final tercera,BOE-A-2022-21739,4,True,True,,permanente
+121,BOE-A-2022-22128,a6-5,Artículo 63,BOE-A-2022-22128,5,True,True,,presupuestos_reforma
+122,BOE-A-2022-22128,a6-5,Artículo 63,BOE-A-2022-22128,5,True,True,,presupuestos_reforma
+123,BOE-A-2022-22128,a6-5,Artículo 63,BOE-A-2022-22128,5,True,True,,presupuestos_reforma
+124,BOE-A-2022-22684,a3,Artículo 3,BOE-A-2023-26452,4,True,True,,permanente
+125,BOE-A-2024-26694,df-7,Disposición final séptima,BOE-A-2024-26694,5,True,True,,permanente
+126,BOE-A-2024-26694,df-7,Disposición final séptima,BOE-A-2024-26694,5,True,True,,permanente
+127,BOE-A-2024-26694,df-7,Disposición final séptima,BOE-A-2024-26694,5,True,True,,permanente
+128,BOE-A-2024-26694,df-9,Disposición final novena,BOE-A-2026-24701,5,True,True,,permanente
+129,BOE-A-2024-6951,a6,Artículo 611-1,BOE-A-2025-10270,8,True,True,,permanente
+130,BOE-A-2024-6951,a6-15,Artículo 621-2,BOE-A-2024-6951,8,True,True,,permanente
+131,BOE-A-2024-6951,a6-76,Artículo 633-1,BOE-A-2024-6951,5,True,True,,permanente
+132,BOE-A-2024-6951,a6-77,Artículo 633-2,BOE-A-2024-6951,3,True,True,,permanente
+133,BOE-A-2024-6951,dt,Disposición transitoria primera,BOE-A-2024-27531,9,True,True,,permanente
+134,BON-n-2002-90009,a3-6,Artículo 34,BOE-A-2023-3349,5,True,True,,permanente
+135,DOGV-r-2022-90328,a2,Artículo 2,BOE-A-2022-90328,11,True,True,,permanente
