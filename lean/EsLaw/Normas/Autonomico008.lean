@@ -7598,8 +7598,8 @@ def «BOE-A-2010-13883» : Norma where
     ⟨327155712000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨329252864000, [1, 2, 3, 4], false, true⟩,
     ⟨329252864064, [1, 2, 3, 4], false, true⟩,
-    ⟨331350016000, [], true, true⟩,
-    ⟨333447168000, [], true, true⟩,
+    ⟨331350016000, [], false, true⟩,
+    ⟨333447168000, [], false, true⟩,
     ⟨335544320000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨337641472000, [], true, true⟩,
     ⟨339738624000, [], true, true⟩,
@@ -8034,15 +8034,13 @@ def «BOE-A-2010-13883» : Norma where
 
 /-- Decreto Legislativo 1/2010, de 3 de agosto, por el que se aprueba el texto refundido de la Ley de urbanismo.
 
-359 remisiones internas, 4 no resuelven:
+359 remisiones internas, 3 no resuelven:
 * cita 91: Artículo 59 → «artículo 34.3» (implícita): `apartadoNoExiste`
 * cita 179: Artículo 107 → «artículo 89.8» (implícita): `apartadoNoExiste`
-* cita 97: Artículo 60 → «artículo 158» (implícita): `sinContenido`
 * cita 183: Artículo 109 → «artículo 161» (implícita): `sinContenido` -/
 theorem «BOE-A-2010-13883».remisiones : bienFormada «BOE-A-2010-13883» = true ∧ fallos «BOE-A-2010-13883» = [
       ⟨91, .apartadoNoExiste⟩,
       ⟨179, .apartadoNoExiste⟩,
-      ⟨97, .sinContenido⟩,
       ⟨183, .sinContenido⟩] := by
   decide +kernel
 

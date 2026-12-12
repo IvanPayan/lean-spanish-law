@@ -5993,8 +5993,8 @@ def «BOE-A-2025-7093» : Norma where
     ⟨2097152000, [1, 2, 3, 4], false, true⟩,
     ⟨4194304000, [], false, true⟩,
     ⟨6291456000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨8388608000, [], true, true⟩,
-    ⟨10485760000, [], true, true⟩,
+    ⟨8388608000, [], false, true⟩,
+    ⟨10485760000, [], false, true⟩,
     ⟨12582912000, [], false, true⟩]
   citas := [
     ⟨0, 12582912000, none, true⟩]

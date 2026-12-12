@@ -33,19 +33,19 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
 - **10.045 normas** vigentes y consolidadas: 6.865 estatales y 3.180 autonómicas, a 11/12/2026.
 - **25.306 teoremas** comprobados por el kernel de Lean, en cuatro capas:
   - **124.406 enlaces del BOE** a otra norma (la remisión etiquetada en el dato oficial):
-    **2.692 no resuelven**. De ellos, 1.206 están en redacciones que entraron en vigor
-    *después* de que la norma enlazada quedara derogada, y 1.078 apuntan a un bloque vacío o caducado.
-  - **58.215 remisiones a un artículo concreto de otra norma**: 1.256 no resuelven.
+    **1.974 no resuelven**. De ellos, 546 están en redacciones que entraron en vigor
+    *después* de que la norma enlazada quedara derogada, y 1.020 apuntan a un bloque vacío o caducado.
+  - **58.215 remisiones a un artículo concreto de otra norma**: 1.252 no resuelven.
   - **123.401 remisiones internas** («el artículo 12», «el apartado 3 del artículo 5 de esta Ley»):
-    3.814 no resuelven, 474 de ellas en remisiones explícitas.
+    3.807 no resuelven, 471 de ellas en remisiones explícitas.
   - **32.688 citas con fecha** a 2.115 normas estatales y **155.164 fechas** escritas:
     **191 citas con la fecha equivocada** («Real Decreto 939/2005, de 29 de junio», que es de 29 de
     julio) y **5 fechas imposibles** («31 de septiembre», «31 de noviembre»). Fuera de Lean, 95
     palabras repetidas («del del»).
-- **Desde cuándo:** de los 3.479 fallos con fecha conocida, la mitad lleva así más de **6,1 años**,
-  1.389 más de diez y 466 más de veinte.
-- **1.172 remisiones rotas por una reforma posterior**, con la reforma identificada, y
-  411 que ya estaban mal cuando se escribieron.
+- **Desde cuándo:** de los 2.818 fallos con fecha conocida, la mitad lleva así más de **8,9 años**,
+  1.325 más de diez y 459 más de veinte.
+- **1.275 remisiones rotas por una reforma posterior**, con la reforma identificada, y
+  242 que ya estaban mal cuando se escribieron.
 - **Reformas ya publicadas que aún no están en vigor**, comprobadas en enlaces y remisiones
   explícitas: nacerán rotas 1 y se romperán 3; hay además 10 y 12
   candidatas implícitas, entre ellas el art. 222-13.3 del Código civil de Cataluña. Se pueden corregir
@@ -56,13 +56,13 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   De las 31 remisiones rotas que publica [Ley Probada](https://github.com/mejiasd3v/spanish-law-lean)
   (en 11 de sus 32 leyes), encontramos 27 como fallo y 2 como remisión a una ley derogada después; las otras
   dos citan una letra anulada, y no comprobamos letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
-- **Todo en un solo fichero** (20.136 filas, incluidos los enlaces a normas derogadas después de la cita, que no son
+- **Todo en un solo fichero** (20.070 filas, incluidos los enlaces a normas derogadas después de la cita, que no son
   fallo), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
-- **Recuento: 4.091 fallos en derecho aplicable hoy**, 3.645 en normas o preceptos sustantivos y 446 en
-  adjetivos (procesales o procedimentales; clasificación por palabras, acertada en 36 de 40 casos de una muestra de
-  validación). Aparte quedan 641 remisiones desde disposiciones transitorias o derogatorias, que citan a
-  propósito lo que sustituyen o derogan, y 245 fallos en preceptos de presupuestos ya agotados
+- **Recuento: 3.476 fallos en derecho aplicable hoy**, 3.139 en normas o preceptos sustantivos y 337 en
+  adjetivos (procesales o procedimentales; clasificación por palabras, acertada en 29 de 31 casos de una muestra de
+  validación). Aparte quedan 601 remisiones desde disposiciones transitorias o derogatorias, que citan a
+  propósito lo que sustituyen o derogan, y 243 fallos en preceptos de presupuestos ya agotados
   ([`results/recuento.md`](results/recuento.md), [`results/presupuestos.md`](results/presupuestos.md)).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),
   [`results/fallos_externos.md`](results/fallos_externos.md), [`results/fallos_externos_vacios.md`](results/fallos_externos_vacios.md),
@@ -117,13 +117,13 @@ remiten a la norma modificada tal como estaba entonces.
 |---|---:|
 | Comprobados | **124.406** |
 | A un ancla que no existe en la versión vigente del destino | **0** |
-| A un bloque vacío, derogado o suprimido | **1.028** |
+| A un bloque vacío, derogado o suprimido | **970** |
 | A un bloque caducado | **50** |
-| A una norma derogada, en una redacción posterior a la derogación | **1.206** (en 569 normas) |
+| A una norma derogada, en una redacción posterior a la derogación | **546** (en 274 normas) |
 | A una norma anulada | **14** |
 | A una norma con la vigencia agotada | **394** |
-| **No resuelven en total** | **2.692** |
-| A una norma derogada después de la redacción que la cita (aparte: no es fallo) | 13.607 |
+| **No resuelven en total** | **1.974** |
+| A una norma derogada después de la redacción que la cita (aparte: no es fallo) | 14.267 |
 | A la publicación original en el diario (`doc.php`, siempre existe; no se comprueba) | 27.253 |
 
 Que ningún ancla apunte a un bloque inexistente es un resultado: el BOE mantiene las anclas cuando
@@ -137,11 +137,11 @@ artículo y ese apartado en la norma de destino (`EsLaw.Externas`, mismo comprob
 | Estado | Remisiones |
 |---|---:|
 | Comprobadas | **58.215** (a 2.280 normas) |
-| A un artículo vacío | 1.001 |
+| A un artículo vacío | 997 |
 | A un apartado que no existe | 152 |
 | A un artículo que no existe | 80 |
 | A un artículo caducado | 23 |
-| **No resuelven** | **1.256** |
+| **No resuelven** | **1.252** |
 
 Precisión en una muestra aleatoria de 40 candidatos revisados a mano: **38/40**.
 
@@ -152,15 +152,15 @@ El BOE no etiqueta las remisiones dentro de una misma norma, así que se detecta
 
 | | Remisiones | No resuelven |
 |---|---:|---:|
-| Explícitas («…de esta Ley», «…del presente Reglamento») | 37.064 | 474 |
-| Implícitas («el artículo 12», sin decir de qué norma) | 86.337 | 3.340 |
-| **Total** | **123.401** | **3.814** |
+| Explícitas («…de esta Ley», «…del presente Reglamento») | 37.064 | 471 |
+| Implícitas («el artículo 12», sin decir de qué norma) | 86.337 | 3.336 |
+| **Total** | **123.401** | **3.807** |
 
 Las implícitas pueden ser citas a otra norma mencionada antes en la frase, así que sus fallos son
 candidatos, no hallazgos. **Se han revisado todos** ([`results/revision_implicitas.md`](results/revision_implicitas.md)):
-de los 3.340 candidatos, 2.516 se descartan por el propio texto (otra norma nombrada en la frase, una
+de los 3.336 candidatos, 2.516 se descartan por el propio texto (otra norma nombrada en la frase, una
 sigla, texto que modifica otra norma, un número mayor que cualquier artículo de la norma), con muestras
-leídas a mano en cada clase. Los 824 restantes, en 701 grupos, se leyeron uno a uno: **512 son
+leídas a mano en cada clase. Los 820 restantes, en 701 grupos, se leyeron uno a uno: **508 son
 fallos reales**, 136 remisiones de disposiciones transitorias ya agotadas o deliberadas, 122 citas a otra
 norma, 32 errores del detector, 4 citas reformateadas pero reconocibles y 18 dudosas. El
 veredicto de cada fila está en [`results/revision_implicitas.csv.gz`](results/revision_implicitas.csv.gz).
@@ -201,14 +201,14 @@ en [`results/texto.csv.gz`](results/texto.csv.gz) y en el explorador.
 
 ### Qué reforma rompió cada remisión
 
-Para los 1.959 fallos con un precepto de destino localizable, `tools/reformas.py` compara la fecha
+Para los 1.898 fallos con un precepto de destino localizable, `tools/reformas.py` compara la fecha
 de la redacción que cita con las versiones del precepto citado:
 
 | Origen | Remisiones |
 |---|---:|
-| La rompió una reforma posterior (identificada) | **1.172** |
-| Ya estaba mal al redactarse | 411 |
-| Se escribió antes de que existiera la norma de destino | 66 |
+| La rompió una reforma posterior (identificada) | **1.275** |
+| Ya estaba mal al redactarse | 242 |
+| Se escribió antes de que existiera la norma de destino | 71 |
 | El precepto citado no deja rastro en el XML | 310 |
 
 Las reformas que más remisiones rompieron:
@@ -216,15 +216,15 @@ Las reformas que más remisiones rompieron:
 | Reforma | Remisiones rotas | Normas afectadas |
 |---|---:|---:|
 | [Real Decreto-ley 3/2026, de 3 de febrero, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2548) | 99 | 27 |
-| [Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera.](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-7052) | 50 | 26 |
-| [Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social.](https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11724) | 37 | 27 |
+| [Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera.](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-7052) | 57 | 27 |
+| [Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social.](https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11724) | 39 | 27 |
 | [Real Decreto 88/2026, de 11 de febrero, por el que se aprueba el Reglamento general de suministro, comercialización y agregación de energía eléctrica.](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-3212) | 30 | 18 |
+| [Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-22128) | 26 | 17 |
 | [BOE-A-2002-25037](https://www.boe.es/buscar/doc.php?id=BOE-A-2002-25037) | 25 | 20 |
 | [Real Decreto-ley 29/2021, de 21 de diciembre, por el que se adoptan medidas urgentes en el ámbito energético para el fomento de la movilidad eléctrica, el autoconsumo y el despliegue de energías renovables.](https://www.boe.es/buscar/doc.php?id=BOE-A-2021-21096) | 25 | 2 |
-| [Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-22128) | 24 | 17 |
+| [Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-76) | 23 | 16 |
 | [BOE-A-2016-3407](https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3407) | 21 | 8 |
-| [Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-76) | 20 | 15 |
-| [Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-11613) | 18 | 14 |
+| [Ley 62/2003, de 30 de diciembre, de medidas fiscales, administrativas y del orden social.](https://www.boe.es/buscar/doc.php?id=BOE-A-2003-23936) | 18 | 9 |
 
 Esto es código, no demostración: la atribución es por fechas y a nivel de precepto.
 
@@ -238,11 +238,11 @@ fragmento sigue en el texto sin interrupción. Años contados hasta la fecha de 
 
 | Familia | Con fecha | Mediana | Más de 10 años | Más de 20 años | Máximo |
 |---|---:|---:|---:|---:|---:|
-| Remisiones internas | 361 de 3.480 | 12,1 | 212 | 80 | 42,3 |
-| Remisiones a un artículo de otra norma | 814 de 1.188 | 8,4 | 389 | 157 | 45,3 |
-| Enlaces del BOE | 2.024 de 2.413 | 4,9 | 637 | 180 | 45,3 |
+| Remisiones internas | 359 de 3.473 | 12,8 | 217 | 89 | 42,3 |
+| Remisiones a un artículo de otra norma | 804 de 1.185 | 10,1 | 402 | 166 | 45,3 |
+| Enlaces del BOE | 1.375 de 1.764 | 6,1 | 555 | 155 | 45,3 |
 | Fallos de texto | 280 de 281 | 11,1 | 151 | 49 | 78,2 |
-| **Todas** | 3.479 de 7.377 | 6,1 | 1.389 | 466 | 78,2 |
+| **Todas** | 2.818 de 6.718 | 8,9 | 1.325 | 459 | 78,2 |
 
 No hay fecha cuando el destino cambió sin dejar rastro, cuando el enlace apunta a un bloque que no existe
 o a una norma anulada o con la vigencia agotada, ni en las remisiones internas implícitas, para las que
@@ -485,16 +485,16 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
   el diario oficial original antes de llamarlas erratas. En definiciones, Lean solo cuenta.
 - **Leyes de presupuestos.** No se derogan: se agotan al acabar su ejercicio (art. 134.2 CE), salvo prórroga
   (art. 134.4 CE), los preceptos que se declaran de vigencia indefinida y las reformas que hacen en otras leyes.
-  El BOE las sigue publicando como vigentes. Hay 46 en el corpus, con 397 fallos (8,0 % del
+  El BOE las sigue publicando como vigentes. Hay 46 en el corpus, con 393 fallos (9,1 % del
   total). Un precepto se toma por agotado solo si se refiere expresamente a su ejercicio y este terminó hace más de
   cuatro años; los que no dicen a qué ejercicio se refieren se cuentan, porque muchos son permanentes. El criterio
   es nuestro, no del BOE, y es conservador: lo agotado puede aplicarse aún a pleitos abiertos. Hay además 44
   remisiones desde leyes permanentes a una de presupuestos agotada; esas sí cuentan.
 - **Transitorias y derogatorias.** Las remisiones que no resuelven desde estas disposiciones no se cuentan como
-  error de referencia, porque en ellas es normal citar lo sustituido o derogado. Algunas sí serán erratas: 13
+  error de referencia, porque en ellas es normal citar lo sustituido o derogado. Algunas sí serán erratas: 3
   son remisiones internas a un artículo que nunca existió en la propia norma ([`results/recuento.md`](results/recuento.md)).
 - **Sustantivo o adjetivo.** Se decide por palabras en el título de la norma, en los títulos y capítulos que
-  contienen el precepto y en su rótulo; lo que no encaja se toma por sustantivo. Acierta en 36 de 40 casos de una
+  contienen el precepto y en su rótulo; lo que no encaja se toma por sustantivo. Acierta en 29 de 31 casos de una
   muestra de validación revisada a mano. La organización judicial se cuenta como adjetiva.
 - **Letras.** Se comprueban artículos y apartados, no letras («art. 11.1.i»).
 - **El detector decide qué es una cita.** Lean comprueba los datos que se le dan; si el detector no ve

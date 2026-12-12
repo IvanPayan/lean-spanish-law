@@ -228,7 +228,7 @@ def «BOE-A-2011-15731».bloques : Norma where
     ⟨3351640, [], false, true⟩,
     ⟨3461384, [], false, true⟩,
     ⟨3498928, [], false, true⟩,
-    ⟨60581808, [], true, true⟩,
+    ⟨60581808, [], false, true⟩,
     ⟨60636532, [], false, true⟩,
     ⟨60636534, [], false, true⟩,
     ⟨60636536, [], false, true⟩,
@@ -2075,12 +2075,11 @@ theorem «BOE-A-2011-17015».enlaces : bienFormada «BOE-A-2011-17015».bloques 
   decide +kernel
 
 def «BOE-A-2011-17019».destino : Destino := ⟨(.derogada 20220409), [
-    ⟨91821, 20231018⟩]⟩
+    ⟨91821, 20180926⟩]⟩
 
-/-- Orden PRE/2900/2011, de 25 de octubre, por la que se regulan los procedimientos para evaluar la competencia lingüística en los idiomas extranjeros considerados de interés para la Guardia Civil.: derogada 20220409; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 91821: BOE-A-2018-12936 (Artículo 5. Pruebas previas a la evaluación., redacción de 20231018) -/
+/-- Orden PRE/2900/2011, de 25 de octubre, por la que se regulan los procedimientos para evaluar la competencia lingüística en los idiomas extranjeros considerados de interés para la Guardia Civil.: derogada 20220409; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2011-17019».enlaces : fallosDestino «BOE-A-2011-17019».destino = [
-      (91821, .derogadaAntesDeLaRedaccion)] := by
+      (91821, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2011-17170».bloques : Norma where
@@ -3411,10 +3410,10 @@ def «BOE-A-2011-17887».destino : Destino := ⟨(.derogada 20180309), [
     ⟨4409, 20131231⟩,
     ⟨6385, 20130531⟩,
     ⟨8107, 20121228⟩,
-    ⟨9001, 20210701⟩,
+    ⟨9001, 20150101⟩,
     ⟨10501, 20150101⟩,
     ⟨13571, 20130717⟩,
-    ⟨14473, 20190303⟩,
+    ⟨14473, 20170801⟩,
     ⟨17973, 20140911⟩,
     ⟨26663, 20151021⟩,
     ⟨26800, 20140101⟩,
@@ -3435,13 +3434,13 @@ def «BOE-A-2011-17887».destino : Destino := ⟨(.derogada 20180309), [
     ⟨43662, 20170203⟩,
     ⟨48480, 20160801⟩,
     ⟨48481, 20160801⟩,
-    ⟨54792, 20241101⟩,
-    ⟨54869, 20260326⟩,
+    ⟨54792, 20130317⟩,
+    ⟨54869, 20140131⟩,
     ⟨57631, 20120101⟩,
     ⟨57633, 20120101⟩,
-    ⟨59248, 20241228⟩,
-    ⟨59250, 20241228⟩,
-    ⟨59261, 20241228⟩,
+    ⟨59248, 20160811⟩,
+    ⟨59250, 20160811⟩,
+    ⟨59261, 20160811⟩,
     ⟨60370, 20120810⟩,
     ⟨60660, 20121031⟩,
     ⟨60663, 20121031⟩,
@@ -3458,9 +3457,9 @@ def «BOE-A-2011-17887».destino : Destino := ⟨(.derogada 20180309), [
     ⟨65105, 20141011⟩,
     ⟨65278, 20141210⟩,
     ⟨65301, 20131211⟩,
-    ⟨65339, 20181207⟩,
+    ⟨65339, 20131212⟩,
     ⟨65929, 20140101⟩,
-    ⟨65949, 20210522⟩,
+    ⟨65949, 20131228⟩,
     ⟨66054, 20140117⟩,
     ⟨66058, 20150614⟩,
     ⟨66107, 20140101⟩,
@@ -3499,12 +3498,12 @@ def «BOE-A-2011-17887».destino : Destino := ⟨(.derogada 20180309), [
     ⟨71684, 20170210⟩,
     ⟨71687, 20140216⟩,
     ⟨71688, 20140216⟩,
-    ⟨71706, 20210210⟩,
+    ⟨71706, 20150520⟩,
     ⟨71729, 20140216⟩,
-    ⟨71775, 20210819⟩,
-    ⟨72196, 20210916⟩,
+    ⟨71775, 20140223⟩,
+    ⟨72196, 20140330⟩,
     ⟨72212, 20140330⟩,
-    ⟨72278, 20250403⟩,
+    ⟨72278, 20140403⟩,
     ⟨72321, 20140321⟩,
     ⟨72332, 20140321⟩,
     ⟨72361, 20140605⟩,
@@ -3546,7 +3545,7 @@ def «BOE-A-2011-17887».destino : Destino := ⟨(.derogada 20180309), [
     ⟨81104, 20150416⟩,
     ⟨81348, 20150629⟩,
     ⟨81391, 20150520⟩,
-    ⟨81900, 20220120⟩,
+    ⟨81900, 20150620⟩,
     ⟨82418, 20150709⟩,
     ⟨82419, 20150709⟩,
     ⟨82421, 20150709⟩,
@@ -3554,7 +3553,7 @@ def «BOE-A-2011-17887».destino : Destino := ⟨(.derogada 20180309), [
     ⟨83561, 20151001⟩,
     ⟨83794, 20151105⟩,
     ⟨83801, 20150812⟩,
-    ⟨84163, 20260613⟩,
+    ⟨84163, 20161220⟩,
     ⟨84212, 20161216⟩,
     ⟨84876, 20160418⟩,
     ⟨84880, 20160418⟩,
@@ -3563,7 +3562,7 @@ def «BOE-A-2011-17887».destino : Destino := ⟨(.derogada 20180309), [
     ⟨85066, 20160418⟩,
     ⟨85178, 20160615⟩,
     ⟨86785, 20170205⟩,
-    ⟨86787, 20190411⟩,
+    ⟨86787, 20170205⟩,
     ⟨86791, 20170205⟩,
     ⟨86793, 20170205⟩,
     ⟨86794, 20170205⟩,
@@ -3582,37 +3581,21 @@ def «BOE-A-2011-17887».destino : Destino := ⟨(.derogada 20180309), [
     ⟨93629, 20180307⟩,
     ⟨94949, 20180708⟩,
     ⟨95867, 20171222⟩,
-    ⟨104277, 20211013⟩,
-    ⟨104285, 20211013⟩,
-    ⟨104295, 20211013⟩,
-    ⟨104301, 20211013⟩,
+    ⟨104277, 20200318⟩,
+    ⟨104285, 20200318⟩,
+    ⟨104295, 20200318⟩,
+    ⟨104301, 20200318⟩,
     ⟨143174, 20260613⟩,
     ⟨148602, 20130616⟩,
     ⟨148682, 20140327⟩]⟩
 
-/-- Real Decreto Legislativo 3/2011, de 14 de noviembre, por el que se aprueba el texto refundido de la Ley de Contratos del Sector Público.: derogada 20180309; 183 enlaces, 23 en redacciones posteriores a la derogación:
-* enlace 9001: BOE-A-1992-28740 (Artículo 75. Devengo del impuesto., redacción de 20210701)
-* enlace 14473: BOE-A-1996-8930 (Artículo 25. Compensación equitativa por copia privada., redacción de 20190303)
-* enlace 54792: BOE-A-2011-13242 (Disposición adicional decimosexta. Aportaciones económicas por despidos que afecten a trabajadores de cincuenta o más años en empresas con beneficios., redacción de 20241101)
-* enlace 54869: BOE-A-2011-13896 (Disposición adicional cuarta. Recursos contractuales de Cataluña. Creación del órgano Administrativo de Recursos Contractuales de Cataluña., redacción de 20260326)
-* enlace 59248: BOE-A-2011-8629 (Artículo 3. Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid., redacción de 20241228)
-* enlace 59250: BOE-A-2011-8629 (Artículo 3. Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid., redacción de 20241228)
-* enlace 59261: BOE-A-2011-8629 (Artículo 3. Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid., redacción de 20241228)
-* enlace 65339: BOE-A-2013-12913 (Artículo 56. Sanciones correspondientes a las infracciones en materia de evaluación de impacto ambiental., redacción de 20181207)
-* enlace 65949: BOE-A-2013-13645 (Artículo 20. Contabilidad e información., redacción de 20210522)
-* enlace 71706: BOE-A-2014-1586 (Artículo 35 bis. Naturaleza y competencias., redacción de 20210210)
-* enlace 71775: BOE-A-2014-1937 (Artículo 2. Delegación del Ministro., redacción de 20210819)
-* enlace 72196: BOE-A-2014-3372 (Artículo 42. Régimen de contratación., redacción de 20210916)
-* enlace 72278: BOE-A-2014-3520 (Artículo 5. Funciones., redacción de 20250403)
+/-- Real Decreto Legislativo 3/2011, de 14 de noviembre, por el que se aprueba el texto refundido de la Ley de Contratos del Sector Público.: derogada 20180309; 183 enlaces, 7 en redacciones posteriores a la derogación:
 * enlace 75712: BOE-A-2015-11162 (Disposición adicional sexta. Remisión normativa., redacción de 20260613)
-* enlace 81900: BOE-A-2015-6789 (Artículo 52. FROB., redacción de 20220120)
-* enlace 84163: BOE-A-2016-11997 (Artículo 1. Naturaleza y régimen jurídico., redacción de 20260613)
-* enlace 86787: BOE-A-2017-1150 (Artículo 6. Supuestos en los que puede aprobarse un régimen de revisión periódica y predeterminada de valores monetarios en función de precios individuales o índices específicos de precios., redacción de 20190411)
 * enlace 94949: BOE-A-2018-8950 (Artículo 12. Turisme Comunitat Valenciana., redacción de 20180708)
-* enlace 104277: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20211013)
-* enlace 104285: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20211013)
-* enlace 104295: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20211013)
-* enlace 104301: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20211013)
+* enlace 104277: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20200318)
+* enlace 104285: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20200318)
+* enlace 104295: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20200318)
+* enlace 104301: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20200318)
 * enlace 143174: BOE-A-2026-12711 (Disposición adicional séptima. Remisión normativa., redacción de 20260613) -/
 theorem «BOE-A-2011-17887».enlaces : fallosDestino «BOE-A-2011-17887».destino = [
       (3741, .derogadaDespues),
@@ -3620,10 +3603,10 @@ theorem «BOE-A-2011-17887».enlaces : fallosDestino «BOE-A-2011-17887».destin
       (4409, .derogadaDespues),
       (6385, .derogadaDespues),
       (8107, .derogadaDespues),
-      (9001, .derogadaAntesDeLaRedaccion),
+      (9001, .derogadaDespues),
       (10501, .derogadaDespues),
       (13571, .derogadaDespues),
-      (14473, .derogadaAntesDeLaRedaccion),
+      (14473, .derogadaDespues),
       (17973, .derogadaDespues),
       (26663, .derogadaDespues),
       (26800, .derogadaDespues),
@@ -3644,13 +3627,13 @@ theorem «BOE-A-2011-17887».enlaces : fallosDestino «BOE-A-2011-17887».destin
       (43662, .derogadaDespues),
       (48480, .derogadaDespues),
       (48481, .derogadaDespues),
-      (54792, .derogadaAntesDeLaRedaccion),
-      (54869, .derogadaAntesDeLaRedaccion),
+      (54792, .derogadaDespues),
+      (54869, .derogadaDespues),
       (57631, .derogadaDespues),
       (57633, .derogadaDespues),
-      (59248, .derogadaAntesDeLaRedaccion),
-      (59250, .derogadaAntesDeLaRedaccion),
-      (59261, .derogadaAntesDeLaRedaccion),
+      (59248, .derogadaDespues),
+      (59250, .derogadaDespues),
+      (59261, .derogadaDespues),
       (60370, .derogadaDespues),
       (60660, .derogadaDespues),
       (60663, .derogadaDespues),
@@ -3667,9 +3650,9 @@ theorem «BOE-A-2011-17887».enlaces : fallosDestino «BOE-A-2011-17887».destin
       (65105, .derogadaDespues),
       (65278, .derogadaDespues),
       (65301, .derogadaDespues),
-      (65339, .derogadaAntesDeLaRedaccion),
+      (65339, .derogadaDespues),
       (65929, .derogadaDespues),
-      (65949, .derogadaAntesDeLaRedaccion),
+      (65949, .derogadaDespues),
       (66054, .derogadaDespues),
       (66058, .derogadaDespues),
       (66107, .derogadaDespues),
@@ -3708,12 +3691,12 @@ theorem «BOE-A-2011-17887».enlaces : fallosDestino «BOE-A-2011-17887».destin
       (71684, .derogadaDespues),
       (71687, .derogadaDespues),
       (71688, .derogadaDespues),
-      (71706, .derogadaAntesDeLaRedaccion),
+      (71706, .derogadaDespues),
       (71729, .derogadaDespues),
-      (71775, .derogadaAntesDeLaRedaccion),
-      (72196, .derogadaAntesDeLaRedaccion),
+      (71775, .derogadaDespues),
+      (72196, .derogadaDespues),
       (72212, .derogadaDespues),
-      (72278, .derogadaAntesDeLaRedaccion),
+      (72278, .derogadaDespues),
       (72321, .derogadaDespues),
       (72332, .derogadaDespues),
       (72361, .derogadaDespues),
@@ -3755,7 +3738,7 @@ theorem «BOE-A-2011-17887».enlaces : fallosDestino «BOE-A-2011-17887».destin
       (81104, .derogadaDespues),
       (81348, .derogadaDespues),
       (81391, .derogadaDespues),
-      (81900, .derogadaAntesDeLaRedaccion),
+      (81900, .derogadaDespues),
       (82418, .derogadaDespues),
       (82419, .derogadaDespues),
       (82421, .derogadaDespues),
@@ -3763,7 +3746,7 @@ theorem «BOE-A-2011-17887».enlaces : fallosDestino «BOE-A-2011-17887».destin
       (83561, .derogadaDespues),
       (83794, .derogadaDespues),
       (83801, .derogadaDespues),
-      (84163, .derogadaAntesDeLaRedaccion),
+      (84163, .derogadaDespues),
       (84212, .derogadaDespues),
       (84876, .derogadaDespues),
       (84880, .derogadaDespues),
@@ -3772,7 +3755,7 @@ theorem «BOE-A-2011-17887».enlaces : fallosDestino «BOE-A-2011-17887».destin
       (85066, .derogadaDespues),
       (85178, .derogadaDespues),
       (86785, .derogadaDespues),
-      (86787, .derogadaAntesDeLaRedaccion),
+      (86787, .derogadaDespues),
       (86791, .derogadaDespues),
       (86793, .derogadaDespues),
       (86794, .derogadaDespues),
@@ -4985,17 +4968,15 @@ theorem «BOE-A-2011-20638».enlaces : bienFormada «BOE-A-2011-20638».bloques 
 def «BOE-A-2011-20644».destino : Destino := ⟨(.derogada 20161112), [
     ⟨59682, 20120124⟩,
     ⟨59687, 20151202⟩,
-    ⟨66346, 20200123⟩,
-    ⟨81754, 20221027⟩]⟩
+    ⟨66346, 20130212⟩,
+    ⟨81754, 20150617⟩]⟩
 
-/-- Real Decreto 1887/2011, de 30 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20161112; 4 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 66346: BOE-A-2013-1421 (1. Objeto y ámbito, redacción de 20200123)
-* enlace 81754: BOE-A-2015-6645 (Artículo 9. Órganos gestores., redacción de 20221027) -/
+/-- Real Decreto 1887/2011, de 30 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20161112; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2011-20644».enlaces : fallosDestino «BOE-A-2011-20644».destino = [
       (59682, .derogadaDespues),
       (59687, .derogadaDespues),
-      (66346, .derogadaAntesDeLaRedaccion),
-      (81754, .derogadaAntesDeLaRedaccion)] := by
+      (66346, .derogadaDespues),
+      (81754, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2011-20652».destino : Destino := ⟨(.derogada 20231221), [
@@ -6085,7 +6066,7 @@ def «BOE-A-2011-2707».bloques : Norma where
     ⟨2449579432, [], false, true⟩,
     ⟨92841397712, [], false, true⟩,
     ⟨3539412202388, [], false, true⟩,
-    ⟨133347010429300, [], true, true⟩,
+    ⟨133347010429300, [], false, true⟩,
     ⟨133363008495572, [], false, true⟩,
     ⟨133369074241012, [], false, true⟩,
     ⟨134491166255220, [], false, true⟩,
@@ -7134,12 +7115,12 @@ theorem «BOE-A-2011-4117».enlaces : bienFormada «BOE-A-2011-4117».bloques = 
   decide +kernel
 
 def «BOE-A-2011-4119».destino : Destino := ⟨(.derogada 20140101), [
-    ⟨73106, 20151205⟩,
-    ⟨73107, 20151205⟩]⟩
+    ⟨73106, 20140611⟩,
+    ⟨73107, 20140611⟩]⟩
 
 /-- Real Decreto 302/2011, de 4 de marzo, por el que se regula la venta de productos a liquidar por diferencia de precios por determinadas instalaciones de régimen especial y la adquisición por los comercializadores de último recurso del sector eléctrico.: derogada 20140101; 2 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 73106: BOE-A-2014-6123 (Disposición transitoria octava. Particularidades relativas a determinadas liquidaciones del régimen retributivo específico., redacción de 20151205)
-* enlace 73107: BOE-A-2014-6123 (Disposición transitoria octava. Particularidades relativas a determinadas liquidaciones del régimen retributivo específico., redacción de 20151205) -/
+* enlace 73106: BOE-A-2014-6123 (Disposición transitoria octava. Particularidades relativas a determinadas liquidaciones del régimen retributivo específico., redacción de 20140611)
+* enlace 73107: BOE-A-2014-6123 (Disposición transitoria octava. Particularidades relativas a determinadas liquidaciones del régimen retributivo específico., redacción de 20140611) -/
 theorem «BOE-A-2011-4119».enlaces : fallosDestino «BOE-A-2011-4119».destino = [
       (73106, .derogadaAntesDeLaRedaccion),
       (73107, .derogadaAntesDeLaRedaccion)] := by
@@ -10737,11 +10718,11 @@ def «BOE-A-2012-11247».destino : Destino := ⟨(.derogada 20121115), [
     ⟨61012, 20121115⟩,
     ⟨61016, 20121115⟩,
     ⟨61609, 20130101⟩,
-    ⟨61611, 20130714⟩]⟩
+    ⟨61611, 20130101⟩]⟩
 
 /-- Real Decreto-ley 24/2012, de 31 de agosto, de reestructuración y resolución de entidades de crédito.: derogada 20121115; 10 enlaces, 2 en redacciones posteriores a la derogación:
 * enlace 61609: BOE-A-2012-15651 (Artículo 53. Recursos ajenos del Fondo de Reestructuración Ordenada Bancaria., redacción de 20130101)
-* enlace 61611: BOE-A-2012-15651 (Artículo 54. Importe de los Avales del Estado., redacción de 20130714) -/
+* enlace 61611: BOE-A-2012-15651 (Artículo 54. Importe de los Avales del Estado., redacción de 20130101) -/
 theorem «BOE-A-2012-11247».enlaces : fallosDestino «BOE-A-2012-11247».destino = [
       (57970, .derogadaDespues),
       (60714, .derogadaDespues),
@@ -11485,15 +11466,14 @@ theorem «BOE-A-2012-12136».enlaces : bienFormada «BOE-A-2012-12136».bloques 
   decide +kernel
 
 def «BOE-A-2012-12292».destino : Destino := ⟨(.derogada 20190303), [
-    ⟨80789, 20210121⟩,
+    ⟨80789, 20150426⟩,
     ⟨80794, 20150426⟩,
     ⟨80795, 20150426⟩,
     ⟨87543, 20170212⟩]⟩
 
-/-- Real Decreto 1363/2012, de 28 de septiembre, por el que se regula el reconocimiento de las organizaciones de productores de leche y de las organizaciones interprofesionales en el sector lácteo y se establecen sus condiciones de contratación.: derogada 20190303; 4 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 80789: BOE-A-2015-4520 (Artículo 3. Sistema unificado de información del sector lácteo., redacción de 20210121) -/
+/-- Real Decreto 1363/2012, de 28 de septiembre, por el que se regula el reconocimiento de las organizaciones de productores de leche y de las organizaciones interprofesionales en el sector lácteo y se establecen sus condiciones de contratación.: derogada 20190303; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2012-12292».enlaces : fallosDestino «BOE-A-2012-12292».destino = [
-      (80789, .derogadaAntesDeLaRedaccion),
+      (80789, .derogadaDespues),
       (80794, .derogadaDespues),
       (80795, .derogadaDespues),
       (87543, .derogadaDespues)] := by
@@ -13783,13 +13763,12 @@ theorem «BOE-A-2012-2722».enlaces : bienFormada «BOE-A-2012-2722».bloques = 
   decide +kernel
 
 def «BOE-A-2012-3160».destino : Destino := ⟨(.derogada 20170411), [
-    ⟨66345, 20200123⟩,
+    ⟨66345, 20130212⟩,
     ⟨66351, 20130212⟩]⟩
 
-/-- Real Decreto 452/2012, de 5 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Fomento y se modifica el Real Decreto 1887/2011, de 30 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20170411; 2 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 66345: BOE-A-2013-1421 (1. Objeto y ámbito, redacción de 20200123) -/
+/-- Real Decreto 452/2012, de 5 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Fomento y se modifica el Real Decreto 1887/2011, de 30 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20170411; 2 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2012-3160».enlaces : fallosDestino «BOE-A-2012-3160».destino = [
-      (66345, .derogadaAntesDeLaRedaccion),
+      (66345, .derogadaDespues),
       (66351, .derogadaDespues)] := by
   decide +kernel
 
@@ -17443,20 +17422,19 @@ def «BOE-A-2012-9365».destino : Destino := ⟨(.derogada 20150101), [
     ⟨60943, 20121115⟩,
     ⟨61008, 20121115⟩,
     ⟨61011, 20121115⟩,
-    ⟨71397, 20210101⟩]⟩
+    ⟨71397, 20141231⟩]⟩
 
-/-- Real Decreto-ley 21/2012, de 13 de julio, de medidas de liquidez de las Administraciones públicas y en el ámbito financiero: derogada 20150101; 5 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 71397: BOE-A-2014-13613 (Artículo 6. Creación del Fondo de Financiación a Comunidades Autónomas., redacción de 20210101) -/
+/-- Real Decreto-ley 21/2012, de 13 de julio, de medidas de liquidez de las Administraciones públicas y en el ámbito financiero: derogada 20150101; 5 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2012-9365».enlaces : fallosDestino «BOE-A-2012-9365».destino = [
       (60911, .derogadaDespues),
       (60943, .derogadaDespues),
       (61008, .derogadaDespues),
       (61011, .derogadaDespues),
-      (71397, .derogadaAntesDeLaRedaccion)] := by
+      (71397, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2012-9370».destino : Destino := ⟨(.derogada 20190701), [
-    ⟨53249, 20250712⟩,
+    ⟨53249, 20150101⟩,
     ⟨53260, 20170101⟩,
     ⟨53261, 20170101⟩,
     ⟨84131, 20161123⟩,
@@ -17464,10 +17442,9 @@ def «BOE-A-2012-9370».destino : Destino := ⟨(.derogada 20190701), [
     ⟨87386, 20170901⟩,
     ⟨87387, 20170901⟩]⟩
 
-/-- Ley Foral 11/2012, de 21 de junio, de la Transparencia y del Gobierno Abierto.: derogada 20190701; 7 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 53249: BOE-A-2010-8618 (Artículo 10. Precio máximo de venta y renta., redacción de 20250712) -/
+/-- Ley Foral 11/2012, de 21 de junio, de la Transparencia y del Gobierno Abierto.: derogada 20190701; 7 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2012-9370».enlaces : fallosDestino «BOE-A-2012-9370».destino = [
-      (53249, .derogadaAntesDeLaRedaccion),
+      (53249, .derogadaDespues),
       (53260, .derogadaDespues),
       (53261, .derogadaDespues),
       (84131, .derogadaDespues),
@@ -17590,7 +17567,7 @@ def «BOE-A-2012-9665».bloques : Norma where
     ⟨1594274, [], false, true⟩,
     ⟨1680900, [], false, true⟩,
     ⟨1680902, [], false, true⟩,
-    ⟨1680904, [], true, true⟩,
+    ⟨1680904, [], false, true⟩,
     ⟨3459908, [], false, true⟩,
     ⟨3459910, [], false, true⟩,
     ⟨3459912, [], false, true⟩,
@@ -17962,8 +17939,8 @@ def «BOE-A-2013-10074».bloques : Norma where
     ⟨35268, [], false, true⟩,
     ⟨35270, [], false, true⟩,
     ⟨35272, [], false, true⟩,
-    ⟨35274, [], true, true⟩,
-    ⟨35276, [], true, true⟩,
+    ⟨35274, [], false, true⟩,
+    ⟨35276, [], false, true⟩,
     ⟨35278, [], true, true⟩,
     ⟨35280, [], true, true⟩,
     ⟨35282, [], true, true⟩,

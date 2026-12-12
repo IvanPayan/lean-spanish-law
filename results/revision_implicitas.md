@@ -2,7 +2,7 @@
 
 Generado por `tools/revision_implicitas.py`. Una remisión implícita es «el artículo 12» sin decir de qué norma; el detector la supone interna. Cuando Lean la da por fallida puede ser un fallo real o una cita de otra norma que el detector no vio.
 
-Candidatas: **3340** (filas de `lean/citas_lean.csv.gz` con ámbito `interna_implicita` y estado distinto de `ok`).
+Candidatas: **3336** (filas de `lean/citas_lean.csv.gz` con ámbito `interna_implicita` y estado distinto de `ok`).
 
 ## Paso 1: descarte automático por el texto
 
@@ -10,7 +10,7 @@ Candidatas: **3340** (filas de `lean/citas_lean.csv.gz` con ámbito `interna_imp
 |---|---:|---|
 | `numero_mayor_que_maximo` | 1314 | la norma no tiene ningún artículo con ese número |
 | `otra_norma_despues` | 926 | la frase nombra otra norma justo después |
-| `revisar` | 824 | **sin prueba en el texto: revisado a mano (paso 2)** |
+| `revisar` | 820 | **sin prueba en el texto: revisado a mano (paso 2)** |
 | `otra_norma_antes` | 124 | la frase nombra otra norma justo antes |
 | `sigla_despues` | 84 | una sigla de otra norma sigue a la cita |
 | `constitucion_competencias` | 44 | arts. 148-150: título competencial de la Constitución |
@@ -21,11 +21,11 @@ Muestras leídas a mano de cada clase de descarte (tamaño · aciertos): `numero
 
 ## Paso 2: lectura de las que quedan
 
-Las 824 filas de la clase `revisar` forman 701 grupos (norma, artículo, apartado, estado). Se leyó el contexto de todos y se anotó el veredicto en `results/revision_implicitas_manual.tsv` (columna `origen`: la regla provisional confirmada al leer, o corregida).
+Las 820 filas de la clase `revisar` forman 701 grupos (norma, artículo, apartado, estado). Se leyó el contexto de todos y se anotó el veredicto en `results/revision_implicitas_manual.tsv` (columna `origen`: la regla provisional confirmada al leer, o corregida).
 
 | Veredicto | Filas | sinContenido | apartadoNoExiste | articuloNoExiste | caducado |
 |---|---:|---:|---:|---:|---:|
-| R: fallo real | 512 | 361 | 146 | 0 | 5 |
+| R: fallo real | 508 | 357 | 146 | 0 | 5 |
 | D: transitoria agotada o remisión deliberada | 136 | 122 | 11 | 0 | 3 |
 | O: cita de otra norma | 122 | 12 | 78 | 31 | 1 |
 | E: error del detector | 32 | 1 | 26 | 5 | 0 |

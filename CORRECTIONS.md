@@ -2,6 +2,19 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 13/12/2026 (dos causas sistemáticas de falsos positivos)
+
+Las encontró la revisión a mano de las transitorias.
+
+- **Fecha de la cita.** Se tomaba la de la última versión del precepto que cita, aunque esa versión se debiera a un
+  cambio en otro apartado. Ahora es la de la versión más antigua desde la que la frase citada sigue en el texto
+  (`corpus.fecha_frase`). Efecto: de 1.080 enlaces a normas «ya derogadas al escribirse la cita», 593 se
+  escribieron antes de la derogación y pasan a «derogada después», que no cuenta como fallo; quedan 487. Cambia
+  también el origen de los fallos («ya mal al redactar» frente a «reforma posterior»).
+- **Artículos que solo modifican otra norma.** Su texto va en un bloque de cita y el detector los tomaba por
+  vacíos. Ahora tienen contenido. Efecto: unos 60 fallos «sin contenido» menos.
+- **Efecto conjunto:** los fallos en derecho aplicable hoy pasan de 4.091 a 3.476.
+
 ## 13/12/2026 (recuento, transitorias y naturaleza)
 
 - **«19.371 fallos en derecho aplicable hoy» estaba mal.** Esa cifra, publicada horas antes, se calculó sobre las

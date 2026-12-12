@@ -7,7 +7,7 @@ que no van seguidas de otra norma, y las resuelve contra los artículos y aparta
 Es una heurística, no una prueba: los candidatos hay que revisarlos.
 Uso: python3 -I tools/corpus.py RAIZ [ID ...]
 """
-import re, sys, os, json, gzip, html, csv, collections
+import functools, re, sys, os, json, gzip, html, csv, collections
 
 # Fecha de corte del corpus: la única que hay que cambiar para analizar otro día. FECHA elige la versión de
 # cada precepto: la vigente a esa fecha (por defecto, el corte) o, con FECHA=99999999, la última publicada,
@@ -127,6 +127,41 @@ def apartados_de(paras, clave=''):
         aps |= {a for p in paras for a in re.findall(rf'^\s*{n.group(1)}\.(\d+)\b(?!,\d)', p)}
     return aps
 
+@functools.lru_cache(maxsize=16)
+def _versiones(raiz, nid):
+    p = os.path.join(raiz, 'data', 'xml', nid + '.xml.gz')
+    if not os.path.exists(p): return {}, {}
+    xml = gzip.open(p, 'rt', encoding='utf-8', errors='replace').read()
+    porid, portit = {}, {}
+    for m in re.finditer(r'<bloque ([^>]*)>(.*?)</bloque>', xml, re.S):
+        a = dict(re.findall(r'(\w+)="([^"]*)"', m.group(1)))
+        vs = [(ver_attrs(v)[1], re.sub(r'\s+', ' ', texto(v)).lower()) for v in hasta(m.group(2).split('<version')[1:])]
+        porid[a.get('id', '')] = vs
+        portit.setdefault(re.sub(r'[.\s]+$', '', re.sub(r'\s+', ' ', html.unescape(a.get('titulo', '')).replace('\u00a0', ' '))).lower(), vs)
+    return porid, portit
+
+def fecha_frase(raiz, nid, frase, bid='', titulo=''):
+    """Desde cuándo está `frase` en el precepto: la fecha de la versión más antigua de la racha final de versiones
+    que la contienen. La última versión de un precepto puede deberse a un cambio en otro apartado; la cita es anterior.
+    None si no se encuentra el bloque o la frase."""
+    porid, portit = _versiones(raiz, nid)
+    vs = porid.get(bid) if bid else None
+    if vs is None and titulo:
+        t = re.sub(r'[.\s]+$', '', re.sub(r'\s+', ' ', titulo.replace('\u00a0', ' '))).lower()
+        vs = portit.get(t) or next((v for k, v in portit.items() if t.startswith(k + '.') or k.startswith(t + '.')), None)
+    f = re.sub(r'\s+', ' ', frase or '').strip().lower()
+    if not vs or not f: return None
+    primera = None
+    for fv, txt in reversed(vs):
+        if f in txt: primera = fv
+        else: break
+    return primera
+
+def con_cita(ver):
+    """¿Tiene la versión texto dentro de <blockquote> (el texto nuevo de la norma que modifica)?"""
+    return any(texto(p).strip() for b in re.findall(r'<blockquote.*?</blockquote>', ver, re.S)
+               for p in re.findall(r'<p class="[^"]*"[^>]*>(.*?)</p>', b, re.S))
+
 def cargar(xml):
     bloques = []
     for m in re.finditer(r'<bloque ([^>]*)>(.*?)</bloque>', xml, re.S):
@@ -165,7 +200,8 @@ def cargar(xml):
                 # un apartado «2. (Suprimido)» no tiene contenido: cuenta como inexistente (con su marca aparte)
                 'apartados': (apartados_de(paras, k)) - vacios(paras),
                 'apartados_vacios': vacios(paras),
-                'sin_contenido': (not todo.strip()) or bool(re.match(r'^\s*\(?\s*(Sin contenido|Derogad[oa]|Suprimid[oa]|Anulad[oa])', todo, re.I))}
+                # un artículo que solo modifica otra norma tiene su texto en <blockquote>: no está vacío
+                'sin_contenido': (not todo.strip() and not con_cita(ult)) or bool(re.match(r'^\s*\(?\s*(Sin contenido|Derogad[oa]|Suprimid[oa]|Anulad[oa])', todo, re.I))}
         if re.match(r'Disposici[óo]n derogatoria', tit or '') or MODIFICA.search(todo[:600]):
             excluidos += 1
             continue

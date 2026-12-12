@@ -1196,7 +1196,7 @@ def «BOE-A-2021-12613».bloques : Norma where
     ⟨1680906, [], true, true⟩,
     ⟨1680908, [], true, true⟩,
     ⟨1680910, [], false, true⟩,
-    ⟨1680912, [], true, true⟩,
+    ⟨1680912, [], false, true⟩,
     ⟨1680914, [], true, true⟩,
     ⟨1695340, [], true, true⟩,
     ⟨1695342, [], false, true⟩,
@@ -1605,15 +1605,14 @@ theorem «BOE-A-2021-12827».enlaces : bienFormada «BOE-A-2021-12827».bloques 
   decide +kernel
 
 def «BOE-A-2021-13260».destino : Destino := ⟨(.derogada 20240229), [
-    ⟨113748, 20241029⟩,
+    ⟨113748, 20220101⟩,
     ⟨113794, 20220406⟩,
     ⟨113823, 20220101⟩,
     ⟨113837, 20220101⟩]⟩
 
-/-- Real Decreto 682/2021, de 3 de agosto, por el que se desarrolla la estructura orgánica básica del Ministerio de Hacienda y Función Pública y se modifica el Real Decreto 139/2020, de 28 de enero, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20240229; 4 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 113748: BOE-A-2021-21944 (Séptimo. Delegación de competencias en materia de gestión económica y presupuestaria., redacción de 20241029) -/
+/-- Real Decreto 682/2021, de 3 de agosto, por el que se desarrolla la estructura orgánica básica del Ministerio de Hacienda y Función Pública y se modifica el Real Decreto 139/2020, de 28 de enero, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20240229; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2021-13260».enlaces : fallosDestino «BOE-A-2021-13260».destino = [
-      (113748, .derogadaAntesDeLaRedaccion),
+      (113748, .derogadaDespues),
       (113794, .derogadaDespues),
       (113823, .derogadaDespues),
       (113837, .derogadaDespues)] := by
@@ -2860,27 +2859,21 @@ theorem «BOE-A-2021-15861».enlaces : bienFormada «BOE-A-2021-15861».bloques 
   decide +kernel
 
 def «BOE-A-2021-16230».destino : Destino := ⟨(.derogada 20220616), [
-    ⟨35137, 20261008⟩,
-    ⟨35138, 20261008⟩,
-    ⟨35139, 20261008⟩,
-    ⟨35140, 20261008⟩,
-    ⟨35141, 20261008⟩,
-    ⟨35142, 20261008⟩]⟩
+    ⟨35137, 20211006⟩,
+    ⟨35138, 20211006⟩,
+    ⟨35139, 20211006⟩,
+    ⟨35140, 20211006⟩,
+    ⟨35141, 20211006⟩,
+    ⟨35142, 20211006⟩]⟩
 
-/-- Real Decreto-ley 19/2021, de 5 de octubre, de medidas urgentes para impulsar la actividad de rehabilitación edificatoria en el contexto del Plan de Recuperación, Transformación y Resiliencia.: derogada 20220616; 6 enlaces, 6 en redacciones posteriores a la derogación:
-* enlace 35137: BOE-A-2006-20764 (Disposición adicional quincuagésima. Deducción por obras de mejora de la eficiencia energética de viviendas., redacción de 20261008)
-* enlace 35138: BOE-A-2006-20764 (Disposición adicional quincuagésima. Deducción por obras de mejora de la eficiencia energética de viviendas., redacción de 20261008)
-* enlace 35139: BOE-A-2006-20764 (Disposición adicional quincuagésima. Deducción por obras de mejora de la eficiencia energética de viviendas., redacción de 20261008)
-* enlace 35140: BOE-A-2006-20764 (Disposición adicional quincuagésima. Deducción por obras de mejora de la eficiencia energética de viviendas., redacción de 20261008)
-* enlace 35141: BOE-A-2006-20764 (Disposición adicional quincuagésima. Deducción por obras de mejora de la eficiencia energética de viviendas., redacción de 20261008)
-* enlace 35142: BOE-A-2006-20764 (Disposición adicional quincuagésima. Deducción por obras de mejora de la eficiencia energética de viviendas., redacción de 20261008) -/
+/-- Real Decreto-ley 19/2021, de 5 de octubre, de medidas urgentes para impulsar la actividad de rehabilitación edificatoria en el contexto del Plan de Recuperación, Transformación y Resiliencia.: derogada 20220616; 6 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2021-16230».enlaces : fallosDestino «BOE-A-2021-16230».destino = [
-      (35137, .derogadaAntesDeLaRedaccion),
-      (35138, .derogadaAntesDeLaRedaccion),
-      (35139, .derogadaAntesDeLaRedaccion),
-      (35140, .derogadaAntesDeLaRedaccion),
-      (35141, .derogadaAntesDeLaRedaccion),
-      (35142, .derogadaAntesDeLaRedaccion)] := by
+      (35137, .derogadaDespues),
+      (35138, .derogadaDespues),
+      (35139, .derogadaDespues),
+      (35140, .derogadaDespues),
+      (35141, .derogadaDespues),
+      (35142, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2021-16231».bloques : Norma where
@@ -6163,7 +6156,7 @@ def «BOE-A-2021-4908».bloques : Norma where
     ⟨922, [], false, true⟩,
     ⟨924, [], false, true⟩,
     ⟨926, [], false, true⟩,
-    ⟨928, [], true, true⟩,
+    ⟨928, [], false, true⟩,
     ⟨930, [], false, true⟩,
     ⟨932, [], false, true⟩,
     ⟨934, [], false, true⟩,
@@ -12972,7 +12965,7 @@ def «BOE-A-2022-22128».bloques : Norma where
     ⟨64422866, [], false, true⟩,
     ⟨64422924, [], false, true⟩,
     ⟨64422926, [], false, true⟩,
-    ⟨64422928, [], true, true⟩,
+    ⟨64422928, [], false, true⟩,
     ⟨64422930, [], false, true⟩,
     ⟨64422932, [], false, true⟩,
     ⟨64422934, [], false, true⟩,
@@ -18247,7 +18240,7 @@ def «BOE-A-2022-8187».bloques : Norma where
     ⟨1337240, [], false, true⟩,
     ⟨1337242, [], false, true⟩,
     ⟨1340116, [], false, true⟩,
-    ⟨1340118, [], true, true⟩,
+    ⟨1340118, [], false, true⟩,
     ⟨1340120, [], false, true⟩,
     ⟨1340122, [], false, true⟩,
     ⟨1340124, [], false, true⟩,

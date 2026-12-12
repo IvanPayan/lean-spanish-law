@@ -10818,9 +10818,9 @@ theorem «BOE-A-2022-16756».remisiones : bienFormada «BOE-A-2022-16756» = tru
 /-- Ley 12/2022, de 18 de octubre, de reforma de la Ley 1/2003, de 3 de marzo, de la Administración Local de La Rioja, para la admisión extraordinaria de la participación y la votación telemáticas. (Ley; texto consolidado actualizado el 20/12/2025) -/
 def «BOE-A-2022-18105» : Norma where
   articulos := [
-    ⟨2097152000, [], true, true⟩,
+    ⟨2097152000, [], false, true⟩,
     ⟨4194304000, [], false, true⟩,
-    ⟨6291456000, [], true, true⟩]
+    ⟨6291456000, [], false, true⟩]
   citas := []
 
 /-- Ley 12/2022, de 18 de octubre, de reforma de la Ley 1/2003, de 3 de marzo, de la Administración Local de La Rioja, para la admisión extraordinaria de la participación y la votación telemáticas.

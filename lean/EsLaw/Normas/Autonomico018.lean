@@ -3708,7 +3708,7 @@ def «BOJA-b-2020-90041» : Norma where
     ⟨8388608000, [1, 2], false, true⟩,
     ⟨10485760000, [1, 2, 3], false, true⟩,
     ⟨12582912000, [3], false, true⟩,
-    ⟨14680064000, [], true, true⟩,
+    ⟨14680064000, [], false, true⟩,
     ⟨16777216000, [], false, true⟩]
   citas := [
     ⟨0, 2097152000, none, false⟩,
@@ -3728,9 +3728,7 @@ def «BOJA-b-2020-90041» : Norma where
 
 /-- Decreto-ley 1/2020, de 10 de febrero, para el impulso del proceso de justificación, comprobación, adecuación de la información contable y reintegro de los libramientos con justificación posterior.
 
-14 remisiones internas, 11 no resuelven:
-* cita 12: Disposición transitoria primera → «artículo 7» (explícita): `sinContenido`
-* cita 13: Disposición transitoria segunda → «artículo 7» (explícita): `sinContenido`
+14 remisiones internas, 9 no resuelven:
 * cita 6: Artículo 3 → «artículo 121» (implícita): `articuloNoExiste`
 * cita 3: Artículo 3 → «artículo 124.2» (implícita): `articuloNoExiste`
 * cita 11: Artículo 6 → «artículo 124 bis» (implícita): `articuloNoExiste`
@@ -3741,8 +3739,6 @@ def «BOJA-b-2020-90041» : Norma where
 * cita 4: Artículo 3 → «artículo 129» (implícita): `articuloNoExiste`
 * cita 7: Artículo 3 → «artículo 129» (implícita): `articuloNoExiste` -/
 theorem «BOJA-b-2020-90041».remisiones : bienFormada «BOJA-b-2020-90041» = true ∧ fallos «BOJA-b-2020-90041» = [
-      ⟨12, .sinContenido⟩,
-      ⟨13, .sinContenido⟩,
       ⟨6, .articuloNoExiste⟩,
       ⟨3, .articuloNoExiste⟩,
       ⟨11, .articuloNoExiste⟩,
@@ -8687,7 +8683,7 @@ def «DOE-e-2006-90037» : Norma where
     ⟨4194304000, [1, 2, 3], false, true⟩,
     ⟨4194304064, [], false, true⟩,
     ⟨6291456000, [1, 2], false, true⟩,
-    ⟨8388608000, [], true, true⟩,
+    ⟨8388608000, [], false, true⟩,
     ⟨10485760000, [1, 2, 3, 4], false, true⟩,
     ⟨12582912000, [1, 2, 3, 4], false, true⟩,
     ⟨14680064000, [1, 2], false, true⟩,

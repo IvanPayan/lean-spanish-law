@@ -3481,7 +3481,7 @@ def «BOE-A-2021-4908» : Norma where
     ⟨6291456000, [1, 2], false, true⟩,
     ⟨8388608000, [], false, true⟩,
     ⟨10485760000, [], false, true⟩,
-    ⟨12582912000, [], true, true⟩,
+    ⟨12582912000, [], false, true⟩,
     ⟨14680064000, [1, 2, 3], false, true⟩,
     ⟨16777216000, [], false, true⟩,
     ⟨18874368000, [], false, true⟩,
@@ -3520,15 +3520,9 @@ def «BOE-A-2021-4908» : Norma where
 
 /-- Ley 2/2021, de 29 de marzo, de medidas urgentes de prevención, contención y coordinación para hacer frente a la crisis sanitaria ocasionada por el COVID-19.
 
-9 remisiones internas, 4 no resuelven:
-* cita 5: Disposición final séptima → «artículo 6» (implícita): `sinContenido`
-* cita 6: Disposición final séptima → «apartados 1 y 2 del artículo 6» (implícita): `sinContenido`
-* cita 7: Disposición final séptima → «apartados 1 y 2 del artículo 6» (implícita): `sinContenido`
+9 remisiones internas, 1 no resuelven:
 * cita 0: Artículo 31 → «artículos 17.2 y 18.1» (implícita): `apartadoNoExiste` -/
 theorem «BOE-A-2021-4908».remisiones : bienFormada «BOE-A-2021-4908» = true ∧ fallos «BOE-A-2021-4908» = [
-      ⟨5, .sinContenido⟩,
-      ⟨6, .sinContenido⟩,
-      ⟨7, .sinContenido⟩,
       ⟨0, .apartadoNoExiste⟩] := by
   decide +kernel
 

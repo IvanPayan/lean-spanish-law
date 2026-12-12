@@ -376,7 +376,7 @@ theorem «BOE-A-2014-9623».enlaces : fallosDestino «BOE-A-2014-9623».destino 
   decide +kernel
 
 def «BOE-A-2014-9625».destino : Destino := ⟨(.derogada 20210717), [
-    ⟨29615, 20230101⟩,
+    ⟨29615, 20220101⟩,
     ⟨29628, 20150101⟩,
     ⟨58867, 20150101⟩,
     ⟨94264, 20180313⟩,
@@ -388,7 +388,7 @@ def «BOE-A-2014-9625».destino : Destino := ⟨(.derogada 20210717), [
     ⟨151591, 20210717⟩]⟩
 
 /-- Ley 5/2014, de 25 de julio, de Ordenación del Territorio, Urbanismo y Paisaje, de la Comunitat Valenciana.: derogada 20210717; 10 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 29615: BOE-A-2004-19752 (Artículo 37 bis. Rehabilitaciones en materia de accesibilidad o reducción de la demanda energética., redacción de 20230101)
+* enlace 29615: BOE-A-2004-19752 (Artículo 37 bis. Rehabilitaciones en materia de accesibilidad o reducción de la demanda energética., redacción de 20220101)
 * enlace 113665: BOE-A-2021-21669 (Artículo 2. Ámbito territorial de aplicación., redacción de 20211119) -/
 theorem «BOE-A-2014-9625».enlaces : fallosDestino «BOE-A-2014-9625».destino = [
       (29615, .derogadaAntesDeLaRedaccion),
@@ -6916,13 +6916,12 @@ theorem «BOE-A-2015-10636».enlaces : bienFormada «BOE-A-2015-10636».bloques 
   decide +kernel
 
 def «BOE-A-2015-10637».destino : Destino := ⟨(.derogada 20231129), [
-    ⟨82558, 20231207⟩,
+    ⟨82558, 20180101⟩,
     ⟨101602, 20210102⟩]⟩
 
-/-- Real Decreto 878/2015, de 2 de octubre, sobre compensación, liquidación y registro de valores negociables representados mediante anotaciones en cuenta, sobre el régimen jurídico de los depositarios centrales de valores y de las entidades de contrapartida central y sobre requisitos de transparencia de los emisores de valores admitidos a negociación en un mercado secundario oficial.: derogada 20231129; 2 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 82558: BOE-A-2015-7771 (Artículo 61. Excepciones a la obligación de retener y de ingresar a cuenta., redacción de 20231207) -/
+/-- Real Decreto 878/2015, de 2 de octubre, sobre compensación, liquidación y registro de valores negociables representados mediante anotaciones en cuenta, sobre el régimen jurídico de los depositarios centrales de valores y de las entidades de contrapartida central y sobre requisitos de transparencia de los emisores de valores admitidos a negociación en un mercado secundario oficial.: derogada 20231129; 2 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2015-10637».enlaces : fallosDestino «BOE-A-2015-10637».destino = [
-      (82558, .derogadaAntesDeLaRedaccion),
+      (82558, .derogadaDespues),
       (101602, .derogadaDespues)] := by
   decide +kernel
 
@@ -8057,10 +8056,10 @@ def «BOE-A-2015-11435».destino : Destino := ⟨(.derogada 20230407), [
     ⟨20913, 20000218⟩,
     ⟨20914, 20000218⟩,
     ⟨20915, 20000218⟩,
-    ⟨20966, 20250403⟩,
+    ⟨20966, 20010108⟩,
     ⟨21703, 20030101⟩,
     ⟨21706, 20030101⟩,
-    ⟨21707, 20240117⟩,
+    ⟨21707, 20010805⟩,
     ⟨21712, 20030101⟩,
     ⟨21713, 20030101⟩,
     ⟨21714, 20010805⟩,
@@ -8101,7 +8100,7 @@ def «BOE-A-2015-11435».destino : Destino := ⟨(.derogada 20230407), [
     ⟨26487, 20040205⟩,
     ⟨26510, 20040205⟩,
     ⟨27466, 20030208⟩,
-    ⟨30397, 20230721⟩,
+    ⟨30397, 20080101⟩,
     ⟨36490, 20060416⟩,
     ⟨36492, 20060416⟩,
     ⟨36494, 20060416⟩,
@@ -8111,7 +8110,7 @@ def «BOE-A-2015-11435».destino : Destino := ⟨(.derogada 20230407), [
     ⟨39153, 20170918⟩,
     ⟨39154, 20170918⟩,
     ⟨39168, 20151004⟩,
-    ⟨39171, 20261028⟩,
+    ⟨39171, 20071220⟩,
     ⟨39174, 20071220⟩,
     ⟨39177, 20151127⟩,
     ⟨39182, 20071220⟩,
@@ -8142,8 +8141,8 @@ def «BOE-A-2015-11435».destino : Destino := ⟨(.derogada 20230407), [
     ⟨57524, 20110124⟩,
     ⟨61034, 20220120⟩,
     ⟨64261, 20120721⟩,
-    ⟨65962, 20260322⟩,
-    ⟨65963, 20260322⟩,
+    ⟨65962, 20211028⟩,
+    ⟨65963, 20211028⟩,
     ⟨73340, 20210429⟩,
     ⟨73341, 20210429⟩,
     ⟨73344, 20210429⟩,
@@ -8192,8 +8191,8 @@ def «BOE-A-2015-11435».destino : Destino := ⟨(.derogada 20230407), [
     ⟨93968, 20180627⟩,
     ⟨93969, 20180627⟩,
     ⟨93976, 20180627⟩,
-    ⟨93980, 20250514⟩,
-    ⟨93981, 20250514⟩,
+    ⟨93980, 20180627⟩,
+    ⟨93981, 20180627⟩,
     ⟨97267, 20191229⟩,
     ⟨97268, 20191229⟩,
     ⟨97269, 20191229⟩,
@@ -8223,9 +8222,9 @@ def «BOE-A-2015-11435».destino : Destino := ⟨(.derogada 20230407), [
     ⟨97297, 20191229⟩,
     ⟨97298, 20191229⟩,
     ⟨97302, 20191229⟩,
-    ⟨97303, 20230801⟩,
-    ⟨97304, 20230801⟩,
-    ⟨97309, 20230801⟩,
+    ⟨97303, 20191229⟩,
+    ⟨97304, 20191229⟩,
+    ⟨97309, 20191229⟩,
     ⟨97310, 20191229⟩,
     ⟨97314, 20191229⟩,
     ⟨97315, 20191229⟩,
@@ -8282,36 +8281,25 @@ def «BOE-A-2015-11435».destino : Destino := ⟨(.derogada 20230407), [
     ⟨130550, 20230313⟩,
     ⟨131847, 20230407⟩,
     ⟨131848, 20230407⟩,
-    ⟨137958, 20251121⟩,
-    ⟨137959, 20251121⟩,
-    ⟨137970, 20260520⟩,
-    ⟨137971, 20260520⟩,
+    ⟨137958, 20240411⟩,
+    ⟨137959, 20240411⟩,
+    ⟨137970, 20240411⟩,
+    ⟨137971, 20240411⟩,
     ⟨138715, 20231230⟩,
     ⟨143233, 20260810⟩,
     ⟨151296, 20150521⟩]⟩
 
-/-- Real Decreto Legislativo 4/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Mercado de Valores.: derogada 20230407; 280 enlaces, 23 en redacciones posteriores a la derogación:
-* enlace 20966: BOE-A-2000-323 (Artículo 517. Acción ejecutiva. Títulos ejecutivos., redacción de 20250403)
-* enlace 21707: BOE-A-2001-15221 (Artículo 4. Ámbito territorial y cobertura garantizada., redacción de 20240117)
-* enlace 30397: BOE-A-2004-3453 (Artículo 85 ter. Operaciones vinculadas., redacción de 20230721)
-* enlace 39171: BOE-A-2007-18305 (Artículo 25. Sujetos obligados a notificar en el caso de grupos., redacción de 20261028)
+/-- Real Decreto Legislativo 4/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Mercado de Valores.: derogada 20230407; 280 enlaces, 12 en redacciones posteriores a la derogación:
 * enlace 43536: BOE-A-2008-19438 (Norma 10.ª Coeficientes de diversificación., redacción de 20250406)
 * enlace 43537: BOE-A-2008-19438 (Norma 10.ª Coeficientes de diversificación., redacción de 20250406)
-* enlace 65962: BOE-A-2013-13645 (Artículo 46. Obligaciones y derechos de las empresas comercializadoras en relación al suministro., redacción de 20260322)
-* enlace 65963: BOE-A-2013-13645 (Artículo 46. Obligaciones y derechos de las empresas comercializadoras en relación al suministro., redacción de 20260322)
-* enlace 93980: BOE-A-2018-4247 (Norma cuarta. Advertencias en relación con la existencia de una diferencia significativa respecto a la estimación del valor actual de determinados instrumentos financieros., redacción de 20250514)
-* enlace 93981: BOE-A-2018-4247 (Norma cuarta. Advertencias en relación con la existencia de una diferencia significativa respecto a la estimación del valor actual de determinados instrumentos financieros., redacción de 20250514)
-* enlace 97303: BOE-A-2019-18622 (Artículo 30. Las Direcciones Generales., redacción de 20230801)
-* enlace 97304: BOE-A-2019-18622 (Artículo 30. Las Direcciones Generales., redacción de 20230801)
-* enlace 97309: BOE-A-2019-18622 (Artículo 31. Departamentos de las Direcciones Generales., redacción de 20230801)
 * enlace 125435: BOE-A-2023-11641 (Artículo 9. Gastos subvencionables., redacción de 20230518)
 * enlace 125436: BOE-A-2023-11641 (Artículo 9. Gastos subvencionables., redacción de 20230518)
 * enlace 129331: BOE-A-2023-26452 (Artículo 7. Instrumentos., redacción de 20231229)
 * enlace 129332: BOE-A-2023-26452 (Artículo 7. Instrumentos., redacción de 20231229)
-* enlace 137958: BOE-A-2024-7035 (Artículo 8. Gastos subvencionables., redacción de 20251121)
-* enlace 137959: BOE-A-2024-7035 (Artículo 8. Gastos subvencionables., redacción de 20251121)
-* enlace 137970: BOE-A-2024-7035 (Artículo 10. Subcontratación de las actividades para las que se solicita la subvención., redacción de 20260520)
-* enlace 137971: BOE-A-2024-7035 (Artículo 10. Subcontratación de las actividades para las que se solicita la subvención., redacción de 20260520)
+* enlace 137958: BOE-A-2024-7035 (Artículo 8. Gastos subvencionables., redacción de 20240411)
+* enlace 137959: BOE-A-2024-7035 (Artículo 8. Gastos subvencionables., redacción de 20240411)
+* enlace 137970: BOE-A-2024-7035 (Artículo 10. Subcontratación de las actividades para las que se solicita la subvención., redacción de 20240411)
+* enlace 137971: BOE-A-2024-7035 (Artículo 10. Subcontratación de las actividades para las que se solicita la subvención., redacción de 20240411)
 * enlace 138715: BOE-A-2024-994 (Artículo 31. Contratación de las actividades subvencionadas por las personas beneficiarias., redacción de 20231230)
 * enlace 143233: BOE-A-2026-13298 (Artículo 165. Objeto., redacción de 20260810) -/
 theorem «BOE-A-2015-11435».enlaces : fallosDestino «BOE-A-2015-11435».destino = [
@@ -8363,10 +8351,10 @@ theorem «BOE-A-2015-11435».enlaces : fallosDestino «BOE-A-2015-11435».destin
       (20913, .derogadaDespues),
       (20914, .derogadaDespues),
       (20915, .derogadaDespues),
-      (20966, .derogadaAntesDeLaRedaccion),
+      (20966, .derogadaDespues),
       (21703, .derogadaDespues),
       (21706, .derogadaDespues),
-      (21707, .derogadaAntesDeLaRedaccion),
+      (21707, .derogadaDespues),
       (21712, .derogadaDespues),
       (21713, .derogadaDespues),
       (21714, .derogadaDespues),
@@ -8407,7 +8395,7 @@ theorem «BOE-A-2015-11435».enlaces : fallosDestino «BOE-A-2015-11435».destin
       (26487, .derogadaDespues),
       (26510, .derogadaDespues),
       (27466, .derogadaDespues),
-      (30397, .derogadaAntesDeLaRedaccion),
+      (30397, .derogadaDespues),
       (36490, .derogadaDespues),
       (36492, .derogadaDespues),
       (36494, .derogadaDespues),
@@ -8417,7 +8405,7 @@ theorem «BOE-A-2015-11435».enlaces : fallosDestino «BOE-A-2015-11435».destin
       (39153, .derogadaDespues),
       (39154, .derogadaDespues),
       (39168, .derogadaDespues),
-      (39171, .derogadaAntesDeLaRedaccion),
+      (39171, .derogadaDespues),
       (39174, .derogadaDespues),
       (39177, .derogadaDespues),
       (39182, .derogadaDespues),
@@ -8448,8 +8436,8 @@ theorem «BOE-A-2015-11435».enlaces : fallosDestino «BOE-A-2015-11435».destin
       (57524, .derogadaDespues),
       (61034, .derogadaDespues),
       (64261, .derogadaDespues),
-      (65962, .derogadaAntesDeLaRedaccion),
-      (65963, .derogadaAntesDeLaRedaccion),
+      (65962, .derogadaDespues),
+      (65963, .derogadaDespues),
       (73340, .derogadaDespues),
       (73341, .derogadaDespues),
       (73344, .derogadaDespues),
@@ -8498,8 +8486,8 @@ theorem «BOE-A-2015-11435».enlaces : fallosDestino «BOE-A-2015-11435».destin
       (93968, .derogadaDespues),
       (93969, .derogadaDespues),
       (93976, .derogadaDespues),
-      (93980, .derogadaAntesDeLaRedaccion),
-      (93981, .derogadaAntesDeLaRedaccion),
+      (93980, .derogadaDespues),
+      (93981, .derogadaDespues),
       (97267, .derogadaDespues),
       (97268, .derogadaDespues),
       (97269, .derogadaDespues),
@@ -8529,9 +8517,9 @@ theorem «BOE-A-2015-11435».enlaces : fallosDestino «BOE-A-2015-11435».destin
       (97297, .derogadaDespues),
       (97298, .derogadaDespues),
       (97302, .derogadaDespues),
-      (97303, .derogadaAntesDeLaRedaccion),
-      (97304, .derogadaAntesDeLaRedaccion),
-      (97309, .derogadaAntesDeLaRedaccion),
+      (97303, .derogadaDespues),
+      (97304, .derogadaDespues),
+      (97309, .derogadaDespues),
       (97310, .derogadaDespues),
       (97314, .derogadaDespues),
       (97315, .derogadaDespues),
@@ -14617,7 +14605,7 @@ def «BOE-A-2015-37».destino : Destino := ⟨(.derogada 20220407), [
     ⟨91616, 20180131⟩,
     ⟨91617, 20180131⟩,
     ⟨123280, 20220331⟩,
-    ⟨123416, 20230330⟩,
+    ⟨123416, 20220407⟩,
     ⟨123430, 20220409⟩,
     ⟨123433, 20220409⟩,
     ⟨127864, 20230128⟩,
@@ -14627,8 +14615,7 @@ def «BOE-A-2015-37».destino : Destino := ⟨(.derogada 20220407), [
     ⟨132314, 20230330⟩,
     ⟨133643, 20240127⟩]⟩
 
-/-- Real Decreto 1105/2014, de 26 de diciembre, por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato.: derogada 20220407; 35 enlaces, 9 en redacciones posteriores a la derogación:
-* enlace 123416: BOE-A-2022-5521 (Disposición transitoria primera. Aplicabilidad del Real Decreto 1105/2014, de 26 de diciembre, por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato., redacción de 20230330)
+/-- Real Decreto 1105/2014, de 26 de diciembre, por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato.: derogada 20220407; 35 enlaces, 8 en redacciones posteriores a la derogación:
 * enlace 123430: BOE-A-2022-5687 (Artículo 25. Enseñanza básica., redacción de 20220409)
 * enlace 123433: BOE-A-2022-5687 (Artículo 26. Bachillerato., redacción de 20220409)
 * enlace 127864: BOE-A-2023-2160 (Artículo 5. Matrices de especificaciones., redacción de 20230128)
@@ -14664,7 +14651,7 @@ theorem «BOE-A-2015-37».enlaces : fallosDestino «BOE-A-2015-37».destino = [
       (91616, .derogadaDespues),
       (91617, .derogadaDespues),
       (123280, .derogadaDespues),
-      (123416, .derogadaAntesDeLaRedaccion),
+      (123416, .derogadaDespues),
       (123430, .derogadaAntesDeLaRedaccion),
       (123433, .derogadaAntesDeLaRedaccion),
       (127864, .derogadaAntesDeLaRedaccion),
@@ -14681,18 +14668,17 @@ def «BOE-A-2015-3715».destino : Destino := ⟨(.derogada 20200701), [
     ⟨95028, 20180623⟩,
     ⟨99363, 20190222⟩,
     ⟨99377, 20190222⟩,
-    ⟨99383, 20260614⟩,
+    ⟨99383, 20190222⟩,
     ⟨99395, 20190222⟩]⟩
 
-/-- Real Decreto 180/2015, de 13 de marzo, por el que se regula el traslado de residuos en el interior del territorio del Estado.: derogada 20200701; 7 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 99383: BOE-A-2019-5577 (Artículo 51. Movimiento de residuos en las Illes Balears., redacción de 20260614) -/
+/-- Real Decreto 180/2015, de 13 de marzo, por el que se regula el traslado de residuos en el interior del territorio del Estado.: derogada 20200701; 7 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2015-3715».enlaces : fallosDestino «BOE-A-2015-3715».destino = [
       (44362, .derogadaDespues),
       (88110, .derogadaDespues),
       (95028, .derogadaDespues),
       (99363, .derogadaDespues),
       (99377, .derogadaDespues),
-      (99383, .derogadaAntesDeLaRedaccion),
+      (99383, .derogadaDespues),
       (99395, .derogadaDespues)] := by
   decide +kernel
 

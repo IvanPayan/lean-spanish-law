@@ -2092,11 +2092,11 @@ def «BOE-A-1985-8402» : Norma where
     ⟨4194304000, [], false, true⟩,
     ⟨6291456000, [], false, true⟩,
     ⟨8388608000, [], false, true⟩,
-    ⟨10485760000, [], true, true⟩,
+    ⟨10485760000, [], false, true⟩,
     ⟨12582912000, [], false, true⟩,
     ⟨14680064000, [1, 2], false, true⟩,
-    ⟨16777216000, [], true, true⟩,
-    ⟨18874368000, [], true, true⟩]
+    ⟨16777216000, [], false, true⟩,
+    ⟨18874368000, [], false, true⟩]
   citas := []
 
 /-- Real Decreto-ley 2/1985, de 30 de abril, sobre Medidas de Política Económica.
@@ -10372,7 +10372,7 @@ def «BOE-A-1988-29563» : Norma where
     ⟨178257920000, [], false, true⟩,
     ⟨180355072000, [], false, true⟩,
     ⟨182452224000, [], false, true⟩,
-    ⟨184549376000, [], true, true⟩,
+    ⟨184549376000, [], false, true⟩,
     ⟨186646528000, [], false, true⟩,
     ⟨188743680000, [], false, true⟩,
     ⟨190840832000, [], false, true⟩,
@@ -11605,7 +11605,7 @@ def «BOE-A-1989-17835» : Norma where
     ⟨4194304000, [], false, true⟩,
     ⟨6291456000, [], false, true⟩,
     ⟨8388608000, [], false, true⟩,
-    ⟨10485760000, [], true, true⟩]
+    ⟨10485760000, [], false, true⟩]
   citas := []
 
 /-- Real Decreto 925/1989, de 21 de julio, por el que se constituye el Organismo de cuenca Confederación Hidrográfica del Segura.
@@ -11621,7 +11621,7 @@ def «BOE-A-1989-17836» : Norma where
     ⟨4194304000, [], false, true⟩,
     ⟨6291456000, [], false, true⟩,
     ⟨8388608000, [], false, true⟩,
-    ⟨10485760000, [], true, true⟩]
+    ⟨10485760000, [], false, true⟩]
   citas := []
 
 /-- Real Decreto 926/1989, de 21 de julio, por el que se constituye el Organismo de cuenca Confederación Hidrográfica del Guadalquivir.
@@ -11637,7 +11637,7 @@ def «BOE-A-1989-17837» : Norma where
     ⟨4194304000, [], false, true⟩,
     ⟨6291456000, [], false, true⟩,
     ⟨8388608000, [], false, true⟩,
-    ⟨10485760000, [], true, true⟩]
+    ⟨10485760000, [], false, true⟩]
   citas := []
 
 /-- Real Decreto 927/1989, de 21 de julio, por el que se constituye el Organismo de cuenca Confederación Hidrográfica del Tajo.

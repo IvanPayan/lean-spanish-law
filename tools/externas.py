@@ -56,7 +56,7 @@ def destino(nid):
                     tit=tit, fvig=corpus.ver_attrs(vers[-1])[1] if vers else '', tipo=a.get('tipo', ''), claves=corpus.claves_titulo(tit),
                     caducado=bool(cad and cad <= corpus.HOY), aun_no_vigente=False,
                     futuro=len(vers) < len(todas_v),   # el HTML muestra la última versión publicada, que aún no rige
-                    vacio=a.get('tipo') == 'precepto' and ((not todo.strip()) or bool(re.match(r'^\s*\(?\s*(Sin contenido|Derogad[oa]|Suprimid[oa]|Anulad[oa])', todo, re.I))),
+                    vacio=a.get('tipo') == 'precepto' and ((not todo.strip() and not corpus.con_cita(vers[-1] if vers else '')) or bool(re.match(r'^\s*\(?\s*(Sin contenido|Derogad[oa]|Suprimid[oa]|Anulad[oa])', todo, re.I))),
                     apartados=corpus.apartados_de(paras, (corpus.claves_titulo(tit) or [''])[0]) - corpus.vacios(paras))
             unidades, _, _, caducados, renumerados = corpus.cargar(xml)
             claves = collections.defaultdict(list)
@@ -159,7 +159,11 @@ def analizar(nid):
                     elif md['anulada']: r['estado'] = 'DESTINO_ANULADO'
                     elif md['derogada']:
                         r['estado'] = 'DESTINO_DEROGADO'; r['detalle'] = 'derogada ' + md['fecha_derogacion']
-                        if fecha and md['fecha_derogacion'] and fecha > md['fecha_derogacion']: r['estado'] = 'DESTINO_DEROGADO_ANTES_DE_LA_REDACCION'
+                        if fecha and md['fecha_derogacion'] and fecha > md['fecha_derogacion']:
+                            # la última versión del precepto puede deberse a otro cambio: ¿desde cuándo está este enlace en el texto?
+                            f2 = corpus.fecha_frase(RAIZ, nid, ltxt, bid=bid)
+                            if f2 and f2 < fecha: r['desde_version'] = f2
+                            if r['desde_version'] > md['fecha_derogacion']: r['estado'] = 'DESTINO_DEROGADO_ANTES_DE_LA_REDACCION'
                     elif md['agotada']: r['estado'] = 'destino_vigencia_agotada'
                     else: r['estado'] = 'destino_vigente_fuera_del_corpus'
                     res.append(r); continue

@@ -1,40 +1,40 @@
 {
  "recuento": {
-  "no_es_fallo": 15109,
-  "fallo": 4091,
-  "transitoria_derogatoria": 641,
-  "presupuestos_agotado": 245,
+  "no_es_fallo": 15700,
+  "fallo": 3476,
+  "transitoria_derogatoria": 601,
+  "presupuestos_agotado": 243,
   "candidata_dudosa": 16,
   "futuro": 34
  },
- "fallos": 4091,
+ "fallos": 3476,
  "naturaleza": {
-  "sustantivo": 3645,
-  "adjetivo": 446
+  "sustantivo": 3139,
+  "adjetivo": 337
  },
  "criterio": {
-  "por_defecto": 3645,
-  "norma": 168,
-  "estructura": 96,
-  "precepto": 182
+  "por_defecto": 3139,
+  "norma": 143,
+  "estructura": 66,
+  "precepto": 128
  },
- "transitorias": 641,
+ "transitorias": 601,
  "transitorias_por_tipo": {
-  "transitoria": 641
+  "transitoria": 601
  },
- "transitorias_posibles_erratas": 13,
+ "transitorias_posibles_erratas": 3,
  "revision": {
   "adjetivo": {
-   "correctos": 42,
-   "de": 48
+   "correctos": 32,
+   "de": 36
   },
   "sustantivo": {
-   "correctos": 49,
-   "de": 52
+   "correctos": 42,
+   "de": 45
   }
  },
  "validacion": {
-  "correctos": 36,
-  "de": 40
+  "correctos": 29,
+  "de": 31
  }
 }

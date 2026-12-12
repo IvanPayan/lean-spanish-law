@@ -1,8 +1,8 @@
 {
- "candidatas": 3340,
+ "candidatas": 3336,
  "por_clase": {
   "otra_norma_despues": 926,
-  "revisar": 824,
+  "revisar": 820,
   "numero_mayor_que_maximo": 1314,
   "otra_norma_antes": 124,
   "texto_modificador": 21,
@@ -10,11 +10,11 @@
   "sigla_despues": 84,
   "sin_parrafo": 3
  },
- "revisadas_a_mano": 824,
+ "revisadas_a_mano": 820,
  "grupos": 701,
  "sin_revisar": 0,
  "por_veredicto": {
-  "R": 512,
+  "R": 508,
   "D": 136,
   "O": 122,
   "E": 32,

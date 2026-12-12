@@ -1445,12 +1445,11 @@ theorem «BOE-A-2006-21239».enlaces : fallosDestino «BOE-A-2006-21239».destin
   decide +kernel
 
 def «BOE-A-2006-21360».destino : Destino := ⟨(.derogada 20201024), [
-    ⟨73965, 20240223⟩]⟩
+    ⟨73965, 20140629⟩]⟩
 
-/-- Orden ITC/3709/2006, de 22 de noviembre, por la que se regula el control metrológico del Estado sobre los aparatos taxímetros.: derogada 20201024; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 73965: BOE-A-2014-7536 (Artículo 49. Condiciones generales de prestación del servicio., redacción de 20240223) -/
+/-- Orden ITC/3709/2006, de 22 de noviembre, por la que se regula el control metrológico del Estado sobre los aparatos taxímetros.: derogada 20201024; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2006-21360».enlaces : fallosDestino «BOE-A-2006-21360».destino = [
-      (73965, .derogadaAntesDeLaRedaccion)] := by
+      (73965, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2006-21409».bloques : Norma where
@@ -1916,7 +1915,7 @@ def «BOE-A-2006-21990».bloques : Norma where
     ⟨10559881795387407901748, [], false, true⟩,
     ⟨10559881795389627352852, [], false, true⟩,
     ⟨401275508224821405784564, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := [2292]
   citas := [
     ⟨20964, 920, none, true⟩,
@@ -2112,12 +2111,11 @@ theorem «BOE-A-2006-22169».enlaces : bienFormada «BOE-A-2006-22169».bloques 
   decide +kernel
 
 def «BOE-A-2006-22695».destino : Destino := ⟨(.derogada 20130226), [
-    ⟨38525, 20190101⟩]⟩
+    ⟨38525, 20080101⟩]⟩
 
-/-- Orden EHA/3929/2006, de 21 de diciembre, por la que se establece el procedimiento para la devolución parcial del Impuesto sobre Hidrocarburos y de la cuotas correspondientes a la aplicación del tipo autonómico del Impuesto sobre las Ventas Minoristas de Determinados Hidrocarburos por consumo de gasóleo profesional, se aprueba determinado Código de Actividad y del Establecimiento, y se actualiza la referencia a un código de la nomenclatura combinada contenida en la Ley 38/1992, de 28 de diciembre, de Impuestos Especiales.: derogada 20130226; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 38525: BOE-A-2007-15984 (Disposición adicional primera. Efectos de la falta de resolución en plazo de determinados procedimientos tributarios., redacción de 20190101) -/
+/-- Orden EHA/3929/2006, de 21 de diciembre, por la que se establece el procedimiento para la devolución parcial del Impuesto sobre Hidrocarburos y de la cuotas correspondientes a la aplicación del tipo autonómico del Impuesto sobre las Ventas Minoristas de Determinados Hidrocarburos por consumo de gasóleo profesional, se aprueba determinado Código de Actividad y del Establecimiento, y se actualiza la referencia a un código de la nomenclatura combinada contenida en la Ley 38/1992, de 28 de diciembre, de Impuestos Especiales.: derogada 20130226; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2006-22695».enlaces : fallosDestino «BOE-A-2006-22695».destino = [
-      (38525, .derogadaAntesDeLaRedaccion)] := by
+      (38525, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2006-22865».bloques : Norma where
@@ -3721,21 +3719,20 @@ def «BOE-A-2006-5808».destino : Destino := ⟨(.derogada 20150901), [
     ⟨63908, 20120715⟩,
     ⟨63909, 20120715⟩,
     ⟨63910, 20120715⟩,
-    ⟨83482, 20230615⟩,
+    ⟨83482, 20150901⟩,
     ⟨83507, 20150901⟩,
     ⟨83510, 20150901⟩,
     ⟨83514, 20150901⟩,
     ⟨83518, 20150901⟩,
     ⟨83519, 20150901⟩]⟩
 
-/-- Orden ITC/914/2006, de 30 de marzo, por la que se establece el método de cálculo de la retribución de garantía de potencia para las instalaciones de generación en régimen ordinario de los sistemas eléctricos insulares y extrapeninsulares.: derogada 20150901; 10 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 83482: BOE-A-2015-8646 (Disposición adicional octava. Instalaciones de producción que hayan finalizado su vida útil., redacción de 20230615) -/
+/-- Orden ITC/914/2006, de 30 de marzo, por la que se establece el método de cálculo de la retribución de garantía de potencia para las instalaciones de generación en régimen ordinario de los sistemas eléctricos insulares y extrapeninsulares.: derogada 20150901; 10 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2006-5808».enlaces : fallosDestino «BOE-A-2006-5808».destino = [
       (53615, .derogadaDespues),
       (63908, .derogadaDespues),
       (63909, .derogadaDespues),
       (63910, .derogadaDespues),
-      (83482, .derogadaAntesDeLaRedaccion),
+      (83482, .derogadaDespues),
       (83507, .derogadaDespues),
       (83510, .derogadaDespues),
       (83514, .derogadaDespues),
@@ -3903,38 +3900,35 @@ def «BOE-A-2006-6473».destino : Destino := ⟨(.derogada 20150420), [
     ⟨1286, 20070130⟩,
     ⟨22802, 20120124⟩,
     ⟨34446, 20070101⟩,
-    ⟨38095, 20150430⟩,
+    ⟨38095, 20070101⟩,
     ⟨45309, 20080115⟩,
     ⟨49540, 20100728⟩,
     ⟨50712, 20101123⟩,
-    ⟨59405, 20221104⟩,
+    ⟨59405, 20110529⟩,
     ⟨62980, 20120622⟩,
     ⟨66147, 20131231⟩,
     ⟨66952, 20130407⟩,
     ⟨67171, 20130714⟩,
     ⟨67400, 20130606⟩,
-    ⟨67402, 20250123⟩,
+    ⟨67402, 20130606⟩,
     ⟨80392, 20150420⟩]⟩
 
-/-- Ley 5/2006, de 10 de abril, de regulación de los conflictos de intereses de los miembros del Gobierno y de los Altos Cargos de la Administración General del Estado.: derogada 20150420; 15 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 38095: BOE-A-2007-13908 (Artículo 15. Requisitos para obtener la condición de beneficiario., redacción de 20150430)
-* enlace 59405: BOE-A-2011-9280 (Artículo 13. Los operadores., redacción de 20221104)
-* enlace 67402: BOE-A-2013-5940 (Artículo 25. Órganos de dirección., redacción de 20250123) -/
+/-- Ley 5/2006, de 10 de abril, de regulación de los conflictos de intereses de los miembros del Gobierno y de los Altos Cargos de la Administración General del Estado.: derogada 20150420; 15 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2006-6473».enlaces : fallosDestino «BOE-A-2006-6473».destino = [
       (1286, .derogadaDespues),
       (22802, .derogadaDespues),
       (34446, .derogadaDespues),
-      (38095, .derogadaAntesDeLaRedaccion),
+      (38095, .derogadaDespues),
       (45309, .derogadaDespues),
       (49540, .derogadaDespues),
       (50712, .derogadaDespues),
-      (59405, .derogadaAntesDeLaRedaccion),
+      (59405, .derogadaDespues),
       (62980, .derogadaDespues),
       (66147, .derogadaDespues),
       (66952, .derogadaDespues),
       (67171, .derogadaDespues),
       (67400, .derogadaDespues),
-      (67402, .derogadaAntesDeLaRedaccion),
+      (67402, .derogadaDespues),
       (80392, .derogadaDespues)] := by
   decide +kernel
 
@@ -4348,7 +4342,7 @@ theorem «BOE-A-2006-7582».enlaces : fallosDestino «BOE-A-2006-7582».destino 
 def «BOE-A-2006-7677».destino : Destino := ⟨(.derogada 20131212), [
     ⟨33973, 20060720⟩,
     ⟨34639, 20060922⟩,
-    ⟨37830, 20211230⟩,
+    ⟨37830, 20070708⟩,
     ⟨37846, 20070708⟩,
     ⟨39306, 20071027⟩,
     ⟨40157, 20071215⟩,
@@ -4358,21 +4352,20 @@ def «BOE-A-2006-7677».destino : Destino := ⟨(.derogada 20131212), [
     ⟨49689, 20100813⟩,
     ⟨49690, 20100813⟩,
     ⟨52342, 20100327⟩,
-    ⟨86566, 20251216⟩,
-    ⟨86569, 20251216⟩,
-    ⟨86572, 20251216⟩,
-    ⟨151639, 20260811⟩]⟩
+    ⟨86566, 20170901⟩,
+    ⟨86569, 20170901⟩,
+    ⟨86572, 20170901⟩,
+    ⟨151639, 20210717⟩]⟩
 
-/-- Ley 9/2006, de 28 de abril, sobre evaluación de los efectos de determinados planes y programas en el medio ambiente.: derogada 20131212; 16 enlaces, 5 en redacciones posteriores a la derogación:
-* enlace 37830: BOE-A-2007-13182 (Artículo 71. Disposiciones generales., redacción de 20211230)
-* enlace 86566: BOE-A-2017-10295 (Disposición transitoria séptima. Evaluación ambiental de instrumentos de ordenación en trámite., redacción de 20251216)
-* enlace 86569: BOE-A-2017-10295 (Disposición transitoria séptima. Evaluación ambiental de instrumentos de ordenación en trámite., redacción de 20251216)
-* enlace 86572: BOE-A-2017-10295 (Disposición transitoria séptima. Evaluación ambiental de instrumentos de ordenación en trámite., redacción de 20251216)
-* enlace 151639: DOGV-r-2021-90283 (Disposición transitoria quinta. Pérdida de vigencia y cese en la producción de efectos de las memorias ambientales., redacción de 20260811) -/
+/-- Ley 9/2006, de 28 de abril, sobre evaluación de los efectos de determinados planes y programas en el medio ambiente.: derogada 20131212; 16 enlaces, 4 en redacciones posteriores a la derogación:
+* enlace 86566: BOE-A-2017-10295 (Disposición transitoria séptima. Evaluación ambiental de instrumentos de ordenación en trámite., redacción de 20170901)
+* enlace 86569: BOE-A-2017-10295 (Disposición transitoria séptima. Evaluación ambiental de instrumentos de ordenación en trámite., redacción de 20170901)
+* enlace 86572: BOE-A-2017-10295 (Disposición transitoria séptima. Evaluación ambiental de instrumentos de ordenación en trámite., redacción de 20170901)
+* enlace 151639: DOGV-r-2021-90283 (Disposición transitoria quinta. Pérdida de vigencia y cese en la producción de efectos de las memorias ambientales., redacción de 20210717) -/
 theorem «BOE-A-2006-7677».enlaces : fallosDestino «BOE-A-2006-7677».destino = [
       (33973, .derogadaDespues),
       (34639, .derogadaDespues),
-      (37830, .derogadaAntesDeLaRedaccion),
+      (37830, .derogadaDespues),
       (37846, .derogadaDespues),
       (39306, .derogadaDespues),
       (40157, .derogadaDespues),
@@ -7754,14 +7747,14 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨539, 20120426⟩,
     ⟨4767, 20130922⟩,
     ⟨4871, 20130922⟩,
-    ⟨9765, 20250201⟩,
-    ⟨9768, 20250201⟩,
+    ⟨9765, 20111120⟩,
+    ⟨9768, 20111120⟩,
     ⟨13133, 20150227⟩,
     ⟨13135, 20150227⟩,
     ⟨13136, 20150227⟩,
     ⟨13138, 20150227⟩,
     ⟨13142, 20150227⟩,
-    ⟨14131, 20230102⟩,
+    ⟨14131, 20150726⟩,
     ⟨14133, 20150726⟩,
     ⟨14137, 20150726⟩,
     ⟨17955, 20140911⟩,
@@ -7770,10 +7763,10 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨26773, 20150101⟩,
     ⟨28055, 20130928⟩,
     ⟨30195, 20110622⟩,
-    ⟨30217, 20210527⟩,
+    ⟨30217, 20091217⟩,
     ⟨30219, 20091217⟩,
-    ⟨30535, 20210711⟩,
-    ⟨30536, 20210711⟩,
+    ⟨30535, 20101231⟩,
+    ⟨30536, 20101231⟩,
     ⟨30542, 20150626⟩,
     ⟨30543, 20150626⟩,
     ⟨33105, 20120101⟩,
@@ -7803,7 +7796,7 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨43603, 20090101⟩,
     ⟨44389, 20090101⟩,
     ⟨44392, 20090101⟩,
-    ⟨44396, 20210601⟩,
+    ⟨44396, 20150601⟩,
     ⟨44401, 20150524⟩,
     ⟨44571, 20080222⟩,
     ⟨44576, 20080222⟩,
@@ -7811,7 +7804,7 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨44741, 20080228⟩,
     ⟨45656, 20080518⟩,
     ⟨45657, 20080518⟩,
-    ⟨45980, 20221201⟩,
+    ⟨45980, 20110604⟩,
     ⟨46206, 20090721⟩,
     ⟨46224, 20090723⟩,
     ⟨46578, 20091027⟩,
@@ -7900,8 +7893,8 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨50787, 20101125⟩,
     ⟨50893, 20101205⟩,
     ⟨50996, 20101209⟩,
-    ⟨51521, 20260624⟩,
-    ⟨51523, 20260624⟩,
+    ⟨51521, 20110103⟩,
+    ⟨51523, 20110103⟩,
     ⟨51579, 20110104⟩,
     ⟨51597, 20101116⟩,
     ⟨51845, 20140302⟩,
@@ -8094,7 +8087,7 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨68219, 20130804⟩,
     ⟨68342, 20130901⟩,
     ⟨68344, 20130901⟩,
-    ⟨68544, 20210609⟩,
+    ⟨68544, 20130919⟩,
     ⟨68565, 20130919⟩,
     ⟨68567, 20130919⟩,
     ⟨68644, 20141007⟩,
@@ -8127,7 +8120,7 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨70405, 20141205⟩,
     ⟨70581, 20140508⟩,
     ⟨70599, 20140508⟩,
-    ⟨71481, 20220825⟩,
+    ⟨71481, 20141231⟩,
     ⟨71482, 20141231⟩,
     ⟨71489, 20141231⟩,
     ⟨71492, 20141231⟩,
@@ -8140,7 +8133,7 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨72423, 20171104⟩,
     ⟨72431, 20171104⟩,
     ⟨72440, 20140429⟩,
-    ⟨72445, 20251105⟩,
+    ⟨72445, 20140429⟩,
     ⟨72452, 20140429⟩,
     ⟨72457, 20140429⟩,
     ⟨72481, 20241020⟩,
@@ -8204,7 +8197,7 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨79669, 20160521⟩,
     ⟨79677, 20160521⟩,
     ⟨79747, 20141211⟩,
-    ⟨79862, 20231012⟩,
+    ⟨79862, 20150228⟩,
     ⟨79877, 20150228⟩,
     ⟨80157, 20150318⟩,
     ⟨80162, 20150318⟩,
@@ -8262,7 +8255,7 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨101052, 20201018⟩,
     ⟨105958, 20200701⟩,
     ⟨106413, 20200707⟩,
-    ⟨106423, 20210711⟩,
+    ⟨106423, 20200707⟩,
     ⟨106884, 20200718⟩,
     ⟨148673, 20140327⟩,
     ⟨148689, 20140327⟩,
@@ -8272,36 +8265,21 @@ def «BOE-A-2007-12352».destino : Destino := ⟨(.derogada 20210402), [
     ⟨148707, 20140327⟩,
     ⟨151241, 20140131⟩]⟩
 
-/-- Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos.: derogada 20210402; 521 enlaces, 16 en redacciones posteriores a la derogación:
-* enlace 9765: BOE-A-1993-24317 (Artículo 7. Comunicaciones y notificaciones electrónicas., redacción de 20250201)
-* enlace 9768: BOE-A-1993-24317 (Artículo 7. Comunicaciones y notificaciones electrónicas., redacción de 20250201)
-* enlace 14131: BOE-A-1996-4447 (Artículo 17. Comunicación de variaciones de datos., redacción de 20230102)
-* enlace 30217: BOE-A-2004-2224 (Artículo 6. Sitio oficial de Internet., redacción de 20210527)
-* enlace 30535: BOE-A-2004-4163 (Artículo 17. Notificación y eficacia de los actos dictados en los procedimientos de incorporación mediante declaración, comunicación y solicitud., redacción de 20210711)
-* enlace 30536: BOE-A-2004-4163 (Artículo 17. Notificación y eficacia de los actos dictados en los procedimientos de incorporación mediante declaración, comunicación y solicitud., redacción de 20210711)
-* enlace 44396: BOE-A-2008-2389 (Artículo 21. Autenticidad de los documentos., redacción de 20210601)
-* enlace 45980: BOE-A-2009-1111 (Artículo 6. Procedimiento., redacción de 20221201)
-* enlace 51521: BOE-A-2010-19707 (Artículo 13. Procedimiento para la presentación telemática por Internet de las autoliquidaciones correspondientes a los modelos 210, 211 y 213 del Impuesto sobre la Renta de no Residentes., redacción de 20260624)
-* enlace 51523: BOE-A-2010-19707 (Artículo 13. Procedimiento para la presentación telemática por Internet de las autoliquidaciones correspondientes a los modelos 210, 211 y 213 del Impuesto sobre la Renta de no Residentes., redacción de 20260624)
-* enlace 68544: BOE-A-2013-9677 (Segundo. Procedimiento a seguir en la obtención, formulación, aprobación y rendición de las cuentas anuales., redacción de 20210609)
-* enlace 71481: BOE-A-2014-13621 (Artículo 4. Coordinación., redacción de 20220825)
-* enlace 72445: BOE-A-2014-4514 (Artículo 11. Sustitución de buques en el censo., redacción de 20251105)
-* enlace 72481: BOE-A-2014-4514 (Disposición adicional tercera. Referencias normativas., redacción de 20241020)
-* enlace 79862: BOE-A-2015-2050 (Artículo 5. Presentación de solicitudes., redacción de 20231012)
-* enlace 106423: BOE-A-2020-7311 (Artículo 44. Gestión de las ayudas., redacción de 20210711) -/
+/-- Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos.: derogada 20210402; 521 enlaces, 1 en redacciones posteriores a la derogación:
+* enlace 72481: BOE-A-2014-4514 (Disposición adicional tercera. Referencias normativas., redacción de 20241020) -/
 theorem «BOE-A-2007-12352».enlaces : fallosDestino «BOE-A-2007-12352».destino = [
       (187, .derogadaDespues),
       (539, .derogadaDespues),
       (4767, .derogadaDespues),
       (4871, .derogadaDespues),
-      (9765, .derogadaAntesDeLaRedaccion),
-      (9768, .derogadaAntesDeLaRedaccion),
+      (9765, .derogadaDespues),
+      (9768, .derogadaDespues),
       (13133, .derogadaDespues),
       (13135, .derogadaDespues),
       (13136, .derogadaDespues),
       (13138, .derogadaDespues),
       (13142, .derogadaDespues),
-      (14131, .derogadaAntesDeLaRedaccion),
+      (14131, .derogadaDespues),
       (14133, .derogadaDespues),
       (14137, .derogadaDespues),
       (17955, .derogadaDespues),
@@ -8310,10 +8288,10 @@ theorem «BOE-A-2007-12352».enlaces : fallosDestino «BOE-A-2007-12352».destin
       (26773, .derogadaDespues),
       (28055, .derogadaDespues),
       (30195, .derogadaDespues),
-      (30217, .derogadaAntesDeLaRedaccion),
+      (30217, .derogadaDespues),
       (30219, .derogadaDespues),
-      (30535, .derogadaAntesDeLaRedaccion),
-      (30536, .derogadaAntesDeLaRedaccion),
+      (30535, .derogadaDespues),
+      (30536, .derogadaDespues),
       (30542, .derogadaDespues),
       (30543, .derogadaDespues),
       (33105, .derogadaDespues),
@@ -8343,7 +8321,7 @@ theorem «BOE-A-2007-12352».enlaces : fallosDestino «BOE-A-2007-12352».destin
       (43603, .derogadaDespues),
       (44389, .derogadaDespues),
       (44392, .derogadaDespues),
-      (44396, .derogadaAntesDeLaRedaccion),
+      (44396, .derogadaDespues),
       (44401, .derogadaDespues),
       (44571, .derogadaDespues),
       (44576, .derogadaDespues),
@@ -8351,7 +8329,7 @@ theorem «BOE-A-2007-12352».enlaces : fallosDestino «BOE-A-2007-12352».destin
       (44741, .derogadaDespues),
       (45656, .derogadaDespues),
       (45657, .derogadaDespues),
-      (45980, .derogadaAntesDeLaRedaccion),
+      (45980, .derogadaDespues),
       (46206, .derogadaDespues),
       (46224, .derogadaDespues),
       (46578, .derogadaDespues),
@@ -8440,8 +8418,8 @@ theorem «BOE-A-2007-12352».enlaces : fallosDestino «BOE-A-2007-12352».destin
       (50787, .derogadaDespues),
       (50893, .derogadaDespues),
       (50996, .derogadaDespues),
-      (51521, .derogadaAntesDeLaRedaccion),
-      (51523, .derogadaAntesDeLaRedaccion),
+      (51521, .derogadaDespues),
+      (51523, .derogadaDespues),
       (51579, .derogadaDespues),
       (51597, .derogadaDespues),
       (51845, .derogadaDespues),
@@ -8634,7 +8612,7 @@ theorem «BOE-A-2007-12352».enlaces : fallosDestino «BOE-A-2007-12352».destin
       (68219, .derogadaDespues),
       (68342, .derogadaDespues),
       (68344, .derogadaDespues),
-      (68544, .derogadaAntesDeLaRedaccion),
+      (68544, .derogadaDespues),
       (68565, .derogadaDespues),
       (68567, .derogadaDespues),
       (68644, .derogadaDespues),
@@ -8667,7 +8645,7 @@ theorem «BOE-A-2007-12352».enlaces : fallosDestino «BOE-A-2007-12352».destin
       (70405, .derogadaDespues),
       (70581, .derogadaDespues),
       (70599, .derogadaDespues),
-      (71481, .derogadaAntesDeLaRedaccion),
+      (71481, .derogadaDespues),
       (71482, .derogadaDespues),
       (71489, .derogadaDespues),
       (71492, .derogadaDespues),
@@ -8680,7 +8658,7 @@ theorem «BOE-A-2007-12352».enlaces : fallosDestino «BOE-A-2007-12352».destin
       (72423, .derogadaDespues),
       (72431, .derogadaDespues),
       (72440, .derogadaDespues),
-      (72445, .derogadaAntesDeLaRedaccion),
+      (72445, .derogadaDespues),
       (72452, .derogadaDespues),
       (72457, .derogadaDespues),
       (72481, .derogadaAntesDeLaRedaccion),
@@ -8744,7 +8722,7 @@ theorem «BOE-A-2007-12352».enlaces : fallosDestino «BOE-A-2007-12352».destin
       (79669, .derogadaDespues),
       (79677, .derogadaDespues),
       (79747, .derogadaDespues),
-      (79862, .derogadaAntesDeLaRedaccion),
+      (79862, .derogadaDespues),
       (79877, .derogadaDespues),
       (80157, .derogadaDespues),
       (80162, .derogadaDespues),
@@ -8802,7 +8780,7 @@ theorem «BOE-A-2007-12352».enlaces : fallosDestino «BOE-A-2007-12352».destin
       (101052, .derogadaDespues),
       (105958, .derogadaDespues),
       (106413, .derogadaDespues),
-      (106423, .derogadaAntesDeLaRedaccion),
+      (106423, .derogadaDespues),
       (106884, .derogadaDespues),
       (148673, .derogadaDespues),
       (148689, .derogadaDespues),
@@ -11390,7 +11368,7 @@ def «BOE-A-2007-15984».bloques : Norma where
     ⟨930, [], false, true⟩,
     ⟨932, [], false, true⟩,
     ⟨934, [], false, true⟩,
-    ⟨962, [], true, true⟩,
+    ⟨962, [], false, true⟩,
     ⟨1104, [], false, true⟩,
     ⟨1130, [], false, true⟩,
     ⟨1164, [], false, true⟩,
@@ -12568,21 +12546,19 @@ def «BOE-A-2007-184».destino : Destino := ⟨(.derogada 20171224), [
     ⟨52575, 20100407⟩,
     ⟨55793, 20111023⟩,
     ⟨77258, 20151108⟩,
-    ⟨86394, 20221029⟩,
-    ⟨86396, 20221029⟩,
+    ⟨86394, 20161012⟩,
+    ⟨86396, 20161012⟩,
     ⟨87792, 20171224⟩,
     ⟨87796, 20171224⟩,
     ⟨87800, 20171224⟩]⟩
 
-/-- Real Decreto 1629/2006, de 29 de diciembre, por el que se fijan los aspectos básicos del currículo de las enseñanzas de idiomas de régimen especial reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.: derogada 20171224; 8 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 86394: BOE-A-2016-9314 (Artículo 10. Pruebas del Instituto Cervantes., redacción de 20221029)
-* enlace 86396: BOE-A-2016-9314 (Artículo 10. Pruebas del Instituto Cervantes., redacción de 20221029) -/
+/-- Real Decreto 1629/2006, de 29 de diciembre, por el que se fijan los aspectos básicos del currículo de las enseñanzas de idiomas de régimen especial reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.: derogada 20171224; 8 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2007-184».enlaces : fallosDestino «BOE-A-2007-184».destino = [
       (52575, .derogadaDespues),
       (55793, .derogadaDespues),
       (77258, .derogadaDespues),
-      (86394, .derogadaAntesDeLaRedaccion),
-      (86396, .derogadaAntesDeLaRedaccion),
+      (86394, .derogadaDespues),
+      (86396, .derogadaDespues),
       (87792, .derogadaDespues),
       (87796, .derogadaDespues),
       (87800, .derogadaDespues)] := by
@@ -12852,7 +12828,7 @@ theorem «BOE-A-2007-185».enlaces : fallosDestino «BOE-A-2007-185».destino = 
 
 def «BOE-A-2007-18770».destino : Destino := ⟨(.derogada 20211019), [
     ⟨42982, 20080926⟩,
-    ⟨42991, 20261023⟩,
+    ⟨42991, 20080926⟩,
     ⟨45865, 20110315⟩,
     ⟨47019, 20091205⟩,
     ⟨47020, 20091205⟩,
@@ -12885,9 +12861,9 @@ def «BOE-A-2007-18770».destino : Destino := ⟨(.derogada 20211019), [
     ⟨53868, 20111031⟩,
     ⟨53964, 20110622⟩,
     ⟨53996, 20110622⟩,
-    ⟨55121, 20230412⟩,
-    ⟨55123, 20230412⟩,
-    ⟨55124, 20230412⟩,
+    ⟨55121, 20111006⟩,
+    ⟨55123, 20111006⟩,
+    ⟨55124, 20111006⟩,
     ⟨55184, 20111006⟩,
     ⟨56589, 20150502⟩,
     ⟨57607, 20130714⟩,
@@ -12933,9 +12909,9 @@ def «BOE-A-2007-18770».destino : Destino := ⟨(.derogada 20211019), [
     ⟨91838, 20180926⟩,
     ⟨92246, 20181020⟩,
     ⟨92745, 20181023⟩,
-    ⟨93521, 20240101⟩,
-    ⟨93522, 20240101⟩,
-    ⟨93910, 20230302⟩,
+    ⟨93521, 20171231⟩,
+    ⟨93522, 20171231⟩,
+    ⟨93910, 20180406⟩,
     ⟨93913, 20180406⟩,
     ⟨94929, 20180512⟩,
     ⟨95988, 20190628⟩,
@@ -12957,14 +12933,7 @@ def «BOE-A-2007-18770».destino : Destino := ⟨(.derogada 20211019), [
     ⟨124535, 20220526⟩,
     ⟨130667, 20221216⟩]⟩
 
-/-- Real Decreto 1393/2007, de 29 de octubre, por el que se establece la ordenación de las enseñanzas universitarias oficiales.: derogada 20211019; 105 enlaces, 15 en redacciones posteriores a la derogación:
-* enlace 42991: BOE-A-2008-15464 (Artículo 15. Contenido de los asientos registrales relativos a títulos oficiales., redacción de 20261023)
-* enlace 55121: BOE-A-2011-15623 (Disposición adicional séptima. Regulación de la psicología en el ámbito sanitario., redacción de 20230412)
-* enlace 55123: BOE-A-2011-15623 (Disposición adicional séptima. Regulación de la psicología en el ámbito sanitario., redacción de 20230412)
-* enlace 55124: BOE-A-2011-15623 (Disposición adicional séptima. Regulación de la psicología en el ámbito sanitario., redacción de 20230412)
-* enlace 93521: BOE-A-2018-1870 (Artículo 6.1-1 Hecho imponible., redacción de 20240101)
-* enlace 93522: BOE-A-2018-1870 (Artículo 6.1-1 Hecho imponible., redacción de 20240101)
-* enlace 93910: BOE-A-2018-3764 (Artículo 31. Enseñanza de formación para el acceso a la escala de oficiales., redacción de 20230302)
+/-- Real Decreto 1393/2007, de 29 de octubre, por el que se establece la ordenación de las enseñanzas universitarias oficiales.: derogada 20211019; 105 enlaces, 8 en redacciones posteriores a la derogación:
 * enlace 111845: BOE-A-2021-18141 (Artículo 29. Convalidación de estas enseñanzas., redacción de 20211107)
 * enlace 111860: BOE-A-2021-18141 (Disposición final tercera. Autorización para la actualización de los anexos., redacción de 20211107)
 * enlace 111870: BOE-A-2021-18142 (Artículo 19. Convalidación de estas enseñanzas., redacción de 20211107)
@@ -12975,7 +12944,7 @@ def «BOE-A-2007-18770».destino : Destino := ⟨(.derogada 20211019), [
 * enlace 130667: BOE-A-2023-495 (Artículo 3. Ámbito personal., redacción de 20221216) -/
 theorem «BOE-A-2007-18770».enlaces : fallosDestino «BOE-A-2007-18770».destino = [
       (42982, .derogadaDespues),
-      (42991, .derogadaAntesDeLaRedaccion),
+      (42991, .derogadaDespues),
       (45865, .derogadaDespues),
       (47019, .derogadaDespues),
       (47020, .derogadaDespues),
@@ -13008,9 +12977,9 @@ theorem «BOE-A-2007-18770».enlaces : fallosDestino «BOE-A-2007-18770».destin
       (53868, .derogadaDespues),
       (53964, .derogadaDespues),
       (53996, .derogadaDespues),
-      (55121, .derogadaAntesDeLaRedaccion),
-      (55123, .derogadaAntesDeLaRedaccion),
-      (55124, .derogadaAntesDeLaRedaccion),
+      (55121, .derogadaDespues),
+      (55123, .derogadaDespues),
+      (55124, .derogadaDespues),
       (55184, .derogadaDespues),
       (56589, .derogadaDespues),
       (57607, .derogadaDespues),
@@ -13056,9 +13025,9 @@ theorem «BOE-A-2007-18770».enlaces : fallosDestino «BOE-A-2007-18770».destin
       (91838, .derogadaDespues),
       (92246, .derogadaDespues),
       (92745, .derogadaDespues),
-      (93521, .derogadaAntesDeLaRedaccion),
-      (93522, .derogadaAntesDeLaRedaccion),
-      (93910, .derogadaAntesDeLaRedaccion),
+      (93521, .derogadaDespues),
+      (93522, .derogadaDespues),
+      (93910, .derogadaDespues),
       (93913, .derogadaDespues),
       (94929, .derogadaDespues),
       (95988, .derogadaDespues),
@@ -13186,7 +13155,7 @@ theorem «BOE-A-2007-18779».enlaces : bienFormada «BOE-A-2007-18779».bloques 
 
 def «BOE-A-2007-18874».destino : Destino := ⟨(.derogada 20111216), [
     ⟨12435, 20100117⟩,
-    ⟨16355, 20230313⟩,
+    ⟨16355, 20100909⟩,
     ⟨20328, 20100609⟩,
     ⟨22696, 20090628⟩,
     ⟨22788, 20091118⟩,
@@ -13198,18 +13167,18 @@ def «BOE-A-2007-18874».destino : Destino := ⟨(.derogada 20111216), [
     ⟨23843, 20090401⟩,
     ⟨24715, 20110326⟩,
     ⟨24717, 20110326⟩,
-    ⟨26565, 20140108⟩,
-    ⟨26583, 20221019⟩,
+    ⟨26565, 20090113⟩,
+    ⟨26583, 20111202⟩,
     ⟨27840, 20110101⟩,
     ⟨27843, 20110101⟩,
     ⟨28559, 20111118⟩,
     ⟨30032, 20100707⟩,
     ⟨30033, 20100707⟩,
     ⟨31472, 20090101⟩,
-    ⟨33132, 20160218⟩,
-    ⟨33133, 20160218⟩,
-    ⟨33134, 20160218⟩,
-    ⟨33136, 20160218⟩,
+    ⟨33132, 20090407⟩,
+    ⟨33133, 20090407⟩,
+    ⟨33134, 20090407⟩,
+    ⟨33136, 20090407⟩,
     ⟨33145, 20060915⟩,
     ⟨33147, 20060915⟩,
     ⟨33148, 20060915⟩,
@@ -13224,7 +13193,7 @@ def «BOE-A-2007-18874».destino : Destino := ⟨(.derogada 20111216), [
     ⟨43018, 20081004⟩,
     ⟨43081, 20080220⟩,
     ⟨43171, 20081015⟩,
-    ⟨43228, 20130713⟩,
+    ⟨43228, 20081019⟩,
     ⟨44135, 20090101⟩,
     ⟨45993, 20090124⟩,
     ⟨45994, 20090124⟩,
@@ -13236,7 +13205,7 @@ def «BOE-A-2007-18874».destino : Destino := ⟨(.derogada 20111216), [
     ⟨47084, 20091215⟩,
     ⟨47748, 20100525⟩,
     ⟨47751, 20100101⟩,
-    ⟨47761, 20230101⟩,
+    ⟨47761, 20100101⟩,
     ⟨48041, 20090315⟩,
     ⟨48044, 20090315⟩,
     ⟨48428, 20090616⟩,
@@ -13315,10 +13284,10 @@ def «BOE-A-2007-18874».destino : Destino := ⟨(.derogada 20111216), [
     ⟨54760, 20111103⟩,
     ⟨54762, 20111103⟩,
     ⟨54763, 20111103⟩,
-    ⟨54870, 20260326⟩,
-    ⟨54871, 20260326⟩,
-    ⟨54872, 20260326⟩,
-    ⟨54874, 20260326⟩,
+    ⟨54870, 20110730⟩,
+    ⟨54871, 20110730⟩,
+    ⟨54872, 20110730⟩,
+    ⟨54874, 20110730⟩,
     ⟨55135, 20111006⟩,
     ⟨55146, 20111006⟩,
     ⟨55154, 20111006⟩,
@@ -13342,12 +13311,12 @@ def «BOE-A-2007-18874».destino : Destino := ⟨(.derogada 20111216), [
     ⟨57694, 20100101⟩,
     ⟨58106, 20110222⟩,
     ⟨58143, 20110306⟩,
-    ⟨58145, 20210101⟩,
+    ⟨58145, 20110306⟩,
     ⟨58155, 20110306⟩,
     ⟨58172, 20110306⟩,
     ⟨58538, 20110403⟩,
-    ⟨58706, 20210101⟩,
-    ⟨58720, 20221130⟩,
+    ⟨58706, 20110413⟩,
+    ⟨58720, 20110625⟩,
     ⟨58722, 20110625⟩,
     ⟨58770, 20110326⟩,
     ⟨59201, 20110514⟩,
@@ -13357,33 +13326,17 @@ def «BOE-A-2007-18874».destino : Destino := ⟨(.derogada 20111216), [
     ⟨111909, 20211110⟩,
     ⟨139710, 20250918⟩]⟩
 
-/-- Ley 30/2007, de 30 de octubre, de Contratos del Sector Público.: derogada 20111216; 171 enlaces, 23 en redacciones posteriores a la derogación:
-* enlace 16355: BOE-A-1998-16718 (Artículo 10. Competencias de las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia., redacción de 20230313)
-* enlace 26565: BOE-A-2003-20977 (Artículo 16. Convenios y contratos con Entidades Colaboradoras., redacción de 20140108)
-* enlace 26583: BOE-A-2003-20977 (Artículo 31. Gastos subvencionables., redacción de 20221019)
-* enlace 33132: BOE-A-2005-6098 (Tercero., redacción de 20160218)
-* enlace 33133: BOE-A-2005-6098 (Tercero., redacción de 20160218)
-* enlace 33134: BOE-A-2005-6098 (Tercero., redacción de 20160218)
-* enlace 33136: BOE-A-2005-6098 (Tercero., redacción de 20160218)
-* enlace 43228: BOE-A-2008-16785 (Artículo 3. Documentación justificativa., redacción de 20130713)
-* enlace 47761: BOE-A-2009-20765 (Disposición adicional cuadragésima segunda. Reequilibrio económico financiero de las concesiones de obras públicas para la conservación y explotación de las autovías de primera generación., redacción de 20230101)
-* enlace 54870: BOE-A-2011-13896 (Disposición adicional cuarta. Recursos contractuales de Cataluña. Creación del órgano Administrativo de Recursos Contractuales de Cataluña., redacción de 20260326)
-* enlace 54871: BOE-A-2011-13896 (Disposición adicional cuarta. Recursos contractuales de Cataluña. Creación del órgano Administrativo de Recursos Contractuales de Cataluña., redacción de 20260326)
-* enlace 54872: BOE-A-2011-13896 (Disposición adicional cuarta. Recursos contractuales de Cataluña. Creación del órgano Administrativo de Recursos Contractuales de Cataluña., redacción de 20260326)
-* enlace 54874: BOE-A-2011-13896 (Disposición adicional cuarta. Recursos contractuales de Cataluña. Creación del órgano Administrativo de Recursos Contractuales de Cataluña., redacción de 20260326)
+/-- Ley 30/2007, de 30 de octubre, de Contratos del Sector Público.: derogada 20111216; 171 enlaces, 7 en redacciones posteriores a la derogación:
 * enlace 55805: BOE-A-2011-16749 (Artículo 1. Relación de materiales básicos a incluir en las fórmulas de revisión de precios., redacción de 20111226)
 * enlace 55806: BOE-A-2011-16749 (Artículo 2. Aprobación de las fórmulas para la revisión de precios en los contratos de obras y de suministro de fabricación de armamento y equipamiento., redacción de 20111226)
 * enlace 55807: BOE-A-2011-16749 (Artículo 2. Aprobación de las fórmulas para la revisión de precios en los contratos de obras y de suministro de fabricación de armamento y equipamiento., redacción de 20111226)
-* enlace 58145: BOE-A-2011-4117 (Artículo 91. Constitución de un Fondo para la compra de créditos de carbono., redacción de 20210101)
-* enlace 58706: BOE-A-2011-6550 (Artículo 7. Contratación., redacción de 20210101)
-* enlace 58720: BOE-A-2011-6649 (Artículo 12. Requisitos para obtener la condición de beneficiario o entidad colaboradora., redacción de 20221130)
 * enlace 66968: BOE-A-2013-3669 (Artículo 21. Régimen de contratación., redacción de 20130407)
 * enlace 101677: BOE-A-2020-15600 (Artículo 7. Funciones y funcionamiento de la Mesa de Contratación., redacción de 20201205)
 * enlace 111909: BOE-A-2021-18281 (Artículo 2. Funciones de la Comisión Ministerial de Administración Digital del Ministerio de Trabajo y Economía Social., redacción de 20211110)
 * enlace 139710: BOE-A-2025-18344 (Artículo 5. Funcionamiento de la Junta de Contratación y de la Mesa única de Contratación del Ministerio de Agricultura, Pesca y Alimentación., redacción de 20250918) -/
 theorem «BOE-A-2007-18874».enlaces : fallosDestino «BOE-A-2007-18874».destino = [
       (12435, .derogadaDespues),
-      (16355, .derogadaAntesDeLaRedaccion),
+      (16355, .derogadaDespues),
       (20328, .derogadaDespues),
       (22696, .derogadaDespues),
       (22788, .derogadaDespues),
@@ -13395,18 +13348,18 @@ theorem «BOE-A-2007-18874».enlaces : fallosDestino «BOE-A-2007-18874».destin
       (23843, .derogadaDespues),
       (24715, .derogadaDespues),
       (24717, .derogadaDespues),
-      (26565, .derogadaAntesDeLaRedaccion),
-      (26583, .derogadaAntesDeLaRedaccion),
+      (26565, .derogadaDespues),
+      (26583, .derogadaDespues),
       (27840, .derogadaDespues),
       (27843, .derogadaDespues),
       (28559, .derogadaDespues),
       (30032, .derogadaDespues),
       (30033, .derogadaDespues),
       (31472, .derogadaDespues),
-      (33132, .derogadaAntesDeLaRedaccion),
-      (33133, .derogadaAntesDeLaRedaccion),
-      (33134, .derogadaAntesDeLaRedaccion),
-      (33136, .derogadaAntesDeLaRedaccion),
+      (33132, .derogadaDespues),
+      (33133, .derogadaDespues),
+      (33134, .derogadaDespues),
+      (33136, .derogadaDespues),
       (33145, .derogadaDespues),
       (33147, .derogadaDespues),
       (33148, .derogadaDespues),
@@ -13421,7 +13374,7 @@ theorem «BOE-A-2007-18874».enlaces : fallosDestino «BOE-A-2007-18874».destin
       (43018, .derogadaDespues),
       (43081, .derogadaDespues),
       (43171, .derogadaDespues),
-      (43228, .derogadaAntesDeLaRedaccion),
+      (43228, .derogadaDespues),
       (44135, .derogadaDespues),
       (45993, .derogadaDespues),
       (45994, .derogadaDespues),
@@ -13433,7 +13386,7 @@ theorem «BOE-A-2007-18874».enlaces : fallosDestino «BOE-A-2007-18874».destin
       (47084, .derogadaDespues),
       (47748, .derogadaDespues),
       (47751, .derogadaDespues),
-      (47761, .derogadaAntesDeLaRedaccion),
+      (47761, .derogadaDespues),
       (48041, .derogadaDespues),
       (48044, .derogadaDespues),
       (48428, .derogadaDespues),
@@ -13512,10 +13465,10 @@ theorem «BOE-A-2007-18874».enlaces : fallosDestino «BOE-A-2007-18874».destin
       (54760, .derogadaDespues),
       (54762, .derogadaDespues),
       (54763, .derogadaDespues),
-      (54870, .derogadaAntesDeLaRedaccion),
-      (54871, .derogadaAntesDeLaRedaccion),
-      (54872, .derogadaAntesDeLaRedaccion),
-      (54874, .derogadaAntesDeLaRedaccion),
+      (54870, .derogadaDespues),
+      (54871, .derogadaDespues),
+      (54872, .derogadaDespues),
+      (54874, .derogadaDespues),
       (55135, .derogadaDespues),
       (55146, .derogadaDespues),
       (55154, .derogadaDespues),
@@ -13539,12 +13492,12 @@ theorem «BOE-A-2007-18874».enlaces : fallosDestino «BOE-A-2007-18874».destin
       (57694, .derogadaDespues),
       (58106, .derogadaDespues),
       (58143, .derogadaDespues),
-      (58145, .derogadaAntesDeLaRedaccion),
+      (58145, .derogadaDespues),
       (58155, .derogadaDespues),
       (58172, .derogadaDespues),
       (58538, .derogadaDespues),
-      (58706, .derogadaAntesDeLaRedaccion),
-      (58720, .derogadaAntesDeLaRedaccion),
+      (58706, .derogadaDespues),
+      (58720, .derogadaDespues),
       (58722, .derogadaDespues),
       (58770, .derogadaDespues),
       (59201, .derogadaDespues),
@@ -13565,16 +13518,16 @@ def «BOE-A-2007-18875».destino : Destino := ⟨(.derogada 20200225), [
     ⟨52686, 20100415⟩,
     ⟨54714, 20111103⟩,
     ⟨54716, 20111103⟩,
-    ⟨54873, 20260326⟩,
+    ⟨54873, 20110730⟩,
     ⟨55630, 20111021⟩,
     ⟨55636, 20111021⟩,
     ⟨55659, 20111021⟩,
     ⟨56983, 20111126⟩,
-    ⟨59249, 20241228⟩,
-    ⟨59251, 20241228⟩,
-    ⟨59252, 20241228⟩,
-    ⟨59253, 20241228⟩,
-    ⟨59260, 20241228⟩,
+    ⟨59249, 20101229⟩,
+    ⟨59251, 20101229⟩,
+    ⟨59252, 20101229⟩,
+    ⟨59253, 20101229⟩,
+    ⟨59260, 20101229⟩,
     ⟨66497, 20130224⟩,
     ⟨66508, 20130224⟩,
     ⟨66699, 20121202⟩,
@@ -13605,18 +13558,12 @@ def «BOE-A-2007-18875».destino : Destino := ⟨(.derogada 20200225), [
     ⟨91673, 20180720⟩,
     ⟨99838, 20190122⟩,
     ⟨102416, 20200225⟩,
-    ⟨104289, 20211013⟩,
-    ⟨104297, 20211013⟩]⟩
+    ⟨104289, 20200318⟩,
+    ⟨104297, 20200318⟩]⟩
 
-/-- Ley 31/2007, de 30 de octubre, sobre procedimientos de contratación en los sectores del agua, la energía, los transportes y los servicios postales.: derogada 20200225; 51 enlaces, 8 en redacciones posteriores a la derogación:
-* enlace 54873: BOE-A-2011-13896 (Disposición adicional cuarta. Recursos contractuales de Cataluña. Creación del órgano Administrativo de Recursos Contractuales de Cataluña., redacción de 20260326)
-* enlace 59249: BOE-A-2011-8629 (Artículo 3. Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid., redacción de 20241228)
-* enlace 59251: BOE-A-2011-8629 (Artículo 3. Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid., redacción de 20241228)
-* enlace 59252: BOE-A-2011-8629 (Artículo 3. Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid., redacción de 20241228)
-* enlace 59253: BOE-A-2011-8629 (Artículo 3. Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid., redacción de 20241228)
-* enlace 59260: BOE-A-2011-8629 (Artículo 3. Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid., redacción de 20241228)
-* enlace 104289: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20211013)
-* enlace 104297: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20211013) -/
+/-- Ley 31/2007, de 30 de octubre, sobre procedimientos de contratación en los sectores del agua, la energía, los transportes y los servicios postales.: derogada 20200225; 51 enlaces, 2 en redacciones posteriores a la derogación:
+* enlace 104289: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20200318)
+* enlace 104297: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20200318) -/
 theorem «BOE-A-2007-18875».enlaces : fallosDestino «BOE-A-2007-18875».destino = [
       (27841, .derogadaDespues),
       (27844, .derogadaDespues),
@@ -13627,16 +13574,16 @@ theorem «BOE-A-2007-18875».enlaces : fallosDestino «BOE-A-2007-18875».destin
       (52686, .derogadaDespues),
       (54714, .derogadaDespues),
       (54716, .derogadaDespues),
-      (54873, .derogadaAntesDeLaRedaccion),
+      (54873, .derogadaDespues),
       (55630, .derogadaDespues),
       (55636, .derogadaDespues),
       (55659, .derogadaDespues),
       (56983, .derogadaDespues),
-      (59249, .derogadaAntesDeLaRedaccion),
-      (59251, .derogadaAntesDeLaRedaccion),
-      (59252, .derogadaAntesDeLaRedaccion),
-      (59253, .derogadaAntesDeLaRedaccion),
-      (59260, .derogadaAntesDeLaRedaccion),
+      (59249, .derogadaDespues),
+      (59251, .derogadaDespues),
+      (59252, .derogadaDespues),
+      (59253, .derogadaDespues),
+      (59260, .derogadaDespues),
       (66497, .derogadaDespues),
       (66508, .derogadaDespues),
       (66699, .derogadaDespues),
@@ -16585,7 +16532,7 @@ def «BOE-A-2007-20555».bloques : Norma where
     ⟨1326134, [], false, true⟩,
     ⟨1326136, [], false, true⟩,
     ⟨1326138, [], false, true⟩,
-    ⟨1326140, [], true, true⟩,
+    ⟨1326140, [], false, true⟩,
     ⟨1326142, [], false, true⟩,
     ⟨1326144, [], false, true⟩,
     ⟨1326146, [], false, true⟩,
@@ -16964,7 +16911,7 @@ def «BOE-A-2007-21092».destino : Destino := ⟨(.derogada 20241024), [
     ⟨64681, 20131020⟩,
     ⟨64702, 20210101⟩,
     ⟨93637, 20180307⟩,
-    ⟨121988, 20251023⟩,
+    ⟨121988, 20230101⟩,
     ⟨125071, 20230413⟩,
     ⟨125098, 20230413⟩,
     ⟨130065, 20230211⟩,
@@ -16974,15 +16921,14 @@ def «BOE-A-2007-21092».destino : Destino := ⟨(.derogada 20241024), [
     ⟨130223, 20230211⟩,
     ⟨131331, 20200111⟩]⟩
 
-/-- Real Decreto 1620/2007, de 7 de diciembre, por el que se establece el régimen jurídico de la reutilización de las aguas depuradas.: derogada 20241024; 14 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 121988: BOE-A-2022-23052 (Artículo 2. Ámbito de aplicación y criterios de identificar las zonas importantes., redacción de 20251023) -/
+/-- Real Decreto 1620/2007, de 7 de diciembre, por el que se establece el régimen jurídico de la reutilización de las aguas depuradas.: derogada 20241024; 14 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2007-21092».enlaces : fallosDestino «BOE-A-2007-21092».destino = [
       (46505, .derogadaDespues),
       (56038, .derogadaDespues),
       (64681, .derogadaDespues),
       (64702, .derogadaDespues),
       (93637, .derogadaDespues),
-      (121988, .derogadaAntesDeLaRedaccion),
+      (121988, .derogadaDespues),
       (125071, .derogadaDespues),
       (125098, .derogadaDespues),
       (130065, .derogadaDespues),

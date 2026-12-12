@@ -1628,7 +1628,7 @@ def «BOCL-h-2022-90195».bloques : Norma where
     ⟨1174, [], false, true⟩,
     ⟨1202, [], false, true⟩,
     ⟨1332, [], false, true⟩,
-    ⟨1578, [], true, true⟩,
+    ⟨1578, [], false, true⟩,
     ⟨2110, [], false, true⟩,
     ⟨2286, [], false, true⟩,
     ⟨2288, [], false, true⟩,
@@ -6106,22 +6106,22 @@ def «BOE-A-1889-4763».bloques : Norma where
     ⟨10042103841646112, [], false, true⟩,
     ⟨10042103841646172, [], false, true⟩,
     ⟨10042103841646174, [], false, true⟩,
-    ⟨10154507265725092, [], true, true⟩,
-    ⟨10154507265725096, [], true, true⟩,
-    ⟨10154507265725098, [], true, true⟩,
-    ⟨10154507265725102, [], true, true⟩,
+    ⟨10154507265725092, [], false, true⟩,
+    ⟨10154507265725096, [], false, true⟩,
+    ⟨10154507265725098, [], false, true⟩,
+    ⟨10154507265725102, [], false, true⟩,
     ⟨10163889562624784, [], false, true⟩,
     ⟨10163889562624788, [], false, true⟩,
     ⟨10163889562624792, [], false, true⟩,
-    ⟨10177608473421860, [], true, true⟩,
-    ⟨10177608473421864, [], true, true⟩,
-    ⟨10177608473421866, [], true, true⟩,
+    ⟨10177608473421860, [], false, true⟩,
+    ⟨10177608473421864, [], false, true⟩,
+    ⟨10177608473421866, [], false, true⟩,
     ⟨10177608473421870, [], true, true⟩,
     ⟨10177662491942772, [], false, true⟩,
     ⟨10177662491942774, [], false, true⟩,
-    ⟨10186367409837220, [], true, true⟩,
-    ⟨10186367409837224, [], true, true⟩,
-    ⟨10186367409837226, [], true, true⟩,
+    ⟨10186367409837220, [], false, true⟩,
+    ⟨10186367409837224, [], false, true⟩,
+    ⟨10186367409837226, [], false, true⟩,
     ⟨10186367409837234, [], false, true⟩,
     ⟨10484939468291220, [], false, true⟩,
     ⟨10484939468291222, [], false, true⟩,
@@ -7286,11 +7286,11 @@ def «BOE-A-1946-2453».bloques : Norma where
     ⟨1331692, [], false, true⟩,
     ⟨1331694, [], true, true⟩,
     ⟨1680900, [], false, true⟩,
-    ⟨3301068, [], true, true⟩,
+    ⟨3301068, [], false, true⟩,
     ⟨3301070, [], false, true⟩,
-    ⟨3301072, [], true, true⟩,
-    ⟨3303956, [], true, true⟩,
-    ⟨3303958, [], true, true⟩,
+    ⟨3301072, [], false, true⟩,
+    ⟨3303956, [], false, true⟩,
+    ⟨3303958, [], false, true⟩,
     ⟨3461384, [], false, true⟩,
     ⟨3498928, [], false, true⟩,
     ⟨3504704, [], false, true⟩,
@@ -8075,7 +8075,7 @@ def «BOE-A-1960-10906».bloques : Norma where
     ⟨1104, [], false, true⟩,
     ⟨1174, [], false, true⟩,
     ⟨41992, [], false, true⟩,
-    ⟨1595736, [], true, true⟩,
+    ⟨1595736, [], false, true⟩,
     ⟨1680900, [], false, true⟩,
     ⟨1680902, [], false, true⟩,
     ⟨1680904, [], false, true⟩,
@@ -8217,7 +8217,7 @@ def «BOE-A-1962-24365».bloques : Norma where
     ⟨1130, [], false, true⟩,
     ⟨1164, [], false, true⟩,
     ⟨1170, [], false, true⟩,
-    ⟨2396, [], true, true⟩,
+    ⟨2396, [], false, true⟩,
     ⟨41992, [], false, true⟩,
     ⟨42018, [], false, true⟩,
     ⟨91088, [], false, true⟩,
@@ -8435,7 +8435,7 @@ def «BOE-A-1964-2140».bloques : Norma where
     ⟨7362869899233190964, [], false, true⟩,
     ⟨7362869901452642068, [], false, true⟩,
     ⟨279789056270766774772, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := [35508, 35510, 35512, 35514, 1325748]
   citas := [
     ⟨8, 35272, none, true⟩,
@@ -9162,14 +9162,13 @@ theorem «BOE-A-1968-909».enlaces : fallosDestino «BOE-A-1968-909».destino = 
 def «BOE-A-1969-1129».destino : Destino := ⟨(.derogada 20200701), [
     ⟨49694, 20100901⟩,
     ⟨49712, 20100901⟩,
-    ⟨106111, 20251231⟩]⟩
+    ⟨106111, 20200701⟩]⟩
 
-/-- Decreto 2055/1969, de 25 de septiembre, por el que se regula el ejercicio de actividades subacuáticas.: derogada 20200701; 3 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 106111: BOE-A-2020-6745 (Disposición transitoria primera. Régimen provisional para los títulos deportivos y profesionales de buceo., redacción de 20251231) -/
+/-- Decreto 2055/1969, de 25 de septiembre, por el que se regula el ejercicio de actividades subacuáticas.: derogada 20200701; 3 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1969-1129».enlaces : fallosDestino «BOE-A-1969-1129».destino = [
       (49694, .derogadaDespues),
       (49712, .derogadaDespues),
-      (106111, .derogadaAntesDeLaRedaccion)] := by
+      (106111, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-1969-1187».bloques : Norma where
@@ -9182,14 +9181,14 @@ def «BOE-A-1969-1187».bloques : Norma where
     ⟨1633280, [], false, true⟩,
     ⟨62064680, [], false, true⟩,
     ⟨73175104, [], false, true⟩,
-    ⟨2028611584, [], true, true⟩,
+    ⟨2028611584, [], false, true⟩,
     ⟨2353436468, [], false, true⟩,
     ⟨4572887572, [], false, true⟩,
     ⟨74615909712, [], false, true⟩,
-    ⟨74707848660, [], true, true⟩,
-    ⟨76336328400, [], true, true⟩,
-    ⟨76444525040, [], true, true⟩,
-    ⟨76835360816, [], true, true⟩,
+    ⟨74707848660, [], false, true⟩,
+    ⟨76336328400, [], false, true⟩,
+    ⟨76444525040, [], false, true⟩,
+    ⟨76835360816, [], false, true⟩,
     ⟨167272292212, [], false, true⟩,
     ⟨183270358484, [], false, true⟩,
     ⟨189336103924, [], false, true⟩,
@@ -9200,20 +9199,20 @@ def «BOE-A-1969-1187».bloques : Norma where
     ⟨3370908604816, [], false, true⟩,
     ⟨7032207247732, [], false, true⟩,
     ⟨7048205314004, [], false, true⟩,
-    ⟨111822600804436, [], true, true⟩,
-    ⟨112021799772692, [], true, true⟩,
+    ⟨111822600804436, [], false, true⟩,
+    ⟨112021799772692, [], false, true⟩,
     ⟨241515232484856, [], false, true⟩,
     ⟨241541189954212, [], false, true⟩,
     ⟨264642397650980, [], false, true⟩,
     ⟨273401334066340, [], false, true⟩,
     ⟨4103101805816532, [], true, true⟩,
     ⟨4241509006683156, [], false, true⟩,
-    ⟨5919488939555497968, [], true, true⟩,
-    ⟨5919488939620642432, [], true, true⟩,
+    ⟨5919488939555497968, [], false, true⟩,
+    ⟨5919488939620642432, [], false, true⟩,
     ⟨224663635099893876756, [], false, true⟩,
-    ⟨224940579703113081936, [], true, true⟩,
-    ⟨224940579704833500624, [], true, true⟩,
-    ⟨224940579705332533040, [], true, true⟩,
+    ⟨224940579703113081936, [], false, true⟩,
+    ⟨224940579704833500624, [], false, true⟩,
+    ⟨224940579705332533040, [], false, true⟩,
     ⟨8547742028812174294180, [], true, true⟩,
     ⟨8547742028818202630672, [], true, true⟩,
     ⟨8876066124651739399808, [], false, true⟩,
@@ -9225,8 +9224,8 @@ def «BOE-A-1969-1187».bloques : Norma where
     ⟨12770913791286015913784400, [], false, true⟩,
     ⟨12770913791286017634203088, [], false, true⟩,
     ⟨12770913791286017742399728, [], false, true⟩,
-    ⟨12770913791286018133235504, [], true, true⟩,
-    ⟨12817039483997095624469904, [], true, true⟩,
+    ⟨12770913791286018133235504, [], false, true⟩,
+    ⟨12817039483997095624469904, [], false, true⟩,
     ⟨12817039483997111622536176, [], false, true⟩,
     ⟨12817039483997111659945124, [], false, true⟩,
     ⟨12817039483997117688281616, [], false, true⟩,
@@ -9246,10 +9245,8 @@ def «BOE-A-1969-1187».bloques : Norma where
   citas := [
     ⟨10427, 76444525040, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-1969-1187 con ancla: 1, 1 no resuelven:
-* enlace 10427: BOE-A-1994-1565 (Artículo 1.) → #aoctavo: `sinContenido` -/
-theorem «BOE-A-1969-1187».enlaces : bienFormada «BOE-A-1969-1187».bloques = true ∧ fallos «BOE-A-1969-1187».bloques = [
-      ⟨10427, .sinContenido⟩] := by
+/-- Enlaces del BOE a BOE-A-1969-1187 con ancla: 1, 0 no resuelven. -/
+theorem «BOE-A-1969-1187».enlaces : bienFormada «BOE-A-1969-1187».bloques = true ∧ fallos «BOE-A-1969-1187».bloques = [] := by
   decide +kernel
 
 def «BOE-A-1969-359».destino : Destino := ⟨(.derogada 20220524), [
@@ -9712,17 +9709,16 @@ theorem «BOE-A-1972-1094».enlaces : bienFormada «BOE-A-1972-1094».bloques = 
   decide +kernel
 
 def «BOE-A-1972-426».destino : Destino := ⟨(.derogada 20230701), [
-    ⟨362, 20241231⟩,
+    ⟨362, 20160901⟩,
     ⟨92366, 20181111⟩,
     ⟨92367, 20181111⟩,
     ⟨125819, 20230701⟩,
     ⟨133110, 20240625⟩]⟩
 
-/-- Decreto 584/1972, de 24 de febrero, de servidumbres aeronáuticas.: derogada 20230701; 5 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 362: BOA-d-2016-90453 (Artículo 13. Documentación precisa para la solicitud de autorización administrativa previa y de construcción., redacción de 20241231)
+/-- Decreto 584/1972, de 24 de febrero, de servidumbres aeronáuticas.: derogada 20230701; 5 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 133110: BOE-A-2024-11377 (Disposición adicional tercera. Infraestructuras para el uso de UAS., redacción de 20240625) -/
 theorem «BOE-A-1972-426».enlaces : fallosDestino «BOE-A-1972-426».destino = [
-      (362, .derogadaAntesDeLaRedaccion),
+      (362, .derogadaDespues),
       (92366, .derogadaDespues),
       (92367, .derogadaDespues),
       (125819, .derogadaDespues),
@@ -18159,7 +18155,7 @@ def «BOE-A-1980-21166».bloques : Norma where
     ⟨1128, [], false, true⟩,
     ⟨1174, [], false, true⟩,
     ⟨41992, [], false, true⟩,
-    ⟨42018, [], true, true⟩,
+    ⟨42018, [], false, true⟩,
     ⟨1595736, [], false, true⟩,
     ⟨73175104, [], false, true⟩,
     ⟨126967524, [], false, true⟩,

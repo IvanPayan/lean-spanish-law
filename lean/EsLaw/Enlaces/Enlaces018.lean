@@ -3469,42 +3469,32 @@ theorem «BOE-A-2023-24122».enlaces : fallosDestino «BOE-A-2023-24122».destin
   decide +kernel
 
 def «BOE-A-2023-24418».destino : Destino := ⟨(.derogada 20240510), [
-    ⟨94750, 20260614⟩,
-    ⟨94752, 20260614⟩,
-    ⟨94754, 20241214⟩,
-    ⟨94756, 20241214⟩,
+    ⟨94750, 20240510⟩,
+    ⟨94752, 20231004⟩,
+    ⟨94754, 20231004⟩,
+    ⟨94756, 20231004⟩,
     ⟨94757, 20240510⟩,
-    ⟨94758, 20241214⟩,
-    ⟨94759, 20241214⟩,
-    ⟨94761, 20241214⟩,
-    ⟨94762, 20241214⟩,
-    ⟨94763, 20241214⟩,
-    ⟨94765, 20241214⟩,
+    ⟨94758, 20240510⟩,
+    ⟨94759, 20240510⟩,
+    ⟨94761, 20240510⟩,
+    ⟨94762, 20240510⟩,
+    ⟨94763, 20240510⟩,
+    ⟨94765, 20240510⟩,
     ⟨133990, 20240510⟩]⟩
 
-/-- Decreto-ley 6/2023, de 2 de octubre, de medidas urgentes en materia de vivienda.: derogada 20240510; 12 enlaces, 10 en redacciones posteriores a la derogación:
-* enlace 94750: BOE-A-2018-806 (Disposición adicional decimoséptima. Norma temporal para facilitar la reconversión de locales existentes en viviendas., redacción de 20260614)
-* enlace 94752: BOE-A-2018-806 (Disposición adicional decimoséptima. Norma temporal para facilitar la reconversión de locales existentes en viviendas., redacción de 20260614)
-* enlace 94754: BOE-A-2018-806 (Disposición adicional decimoctava. Norma temporal para modificar la densidad de viviendas y para facilitar la división de viviendas unifamiliares entre medianeras., redacción de 20241214)
-* enlace 94756: BOE-A-2018-806 (Disposición adicional decimoctava. Norma temporal para modificar la densidad de viviendas y para facilitar la división de viviendas unifamiliares entre medianeras., redacción de 20241214)
-* enlace 94758: BOE-A-2018-806 (Disposición adicional vigésima. Norma temporal de cambio de uso y de aprovechamiento en los terrenos calificados como equipamientos públicos y privados., redacción de 20241214)
-* enlace 94759: BOE-A-2018-806 (Disposición adicional vigésima. Norma temporal de cambio de uso y de aprovechamiento en los terrenos calificados como equipamientos públicos y privados., redacción de 20241214)
-* enlace 94761: BOE-A-2018-806 (Disposición adicional vigésima. Norma temporal de cambio de uso y de aprovechamiento en los terrenos calificados como equipamientos públicos y privados., redacción de 20241214)
-* enlace 94762: BOE-A-2018-806 (Disposición adicional vigesimoprimera. Actuaciones para permitir el crecimiento en altura., redacción de 20241214)
-* enlace 94763: BOE-A-2018-806 (Disposición adicional vigesimoprimera. Actuaciones para permitir el crecimiento en altura., redacción de 20241214)
-* enlace 94765: BOE-A-2018-806 (Disposición adicional vigesimoprimera. Actuaciones para permitir el crecimiento en altura., redacción de 20241214) -/
+/-- Decreto-ley 6/2023, de 2 de octubre, de medidas urgentes en materia de vivienda.: derogada 20240510; 12 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2023-24418».enlaces : fallosDestino «BOE-A-2023-24418».destino = [
-      (94750, .derogadaAntesDeLaRedaccion),
-      (94752, .derogadaAntesDeLaRedaccion),
-      (94754, .derogadaAntesDeLaRedaccion),
-      (94756, .derogadaAntesDeLaRedaccion),
+      (94750, .derogadaDespues),
+      (94752, .derogadaDespues),
+      (94754, .derogadaDespues),
+      (94756, .derogadaDespues),
       (94757, .derogadaDespues),
-      (94758, .derogadaAntesDeLaRedaccion),
-      (94759, .derogadaAntesDeLaRedaccion),
-      (94761, .derogadaAntesDeLaRedaccion),
-      (94762, .derogadaAntesDeLaRedaccion),
-      (94763, .derogadaAntesDeLaRedaccion),
-      (94765, .derogadaAntesDeLaRedaccion),
+      (94758, .derogadaDespues),
+      (94759, .derogadaDespues),
+      (94761, .derogadaDespues),
+      (94762, .derogadaDespues),
+      (94763, .derogadaDespues),
+      (94765, .derogadaDespues),
       (133990, .derogadaDespues)] := by
   decide +kernel
 
@@ -18661,7 +18651,7 @@ def «BORM-s-2004-90027».bloques : Norma where
     ⟨50705000, [], false, true⟩,
     ⟨50705004, [], false, true⟩,
     ⟨50705006, [], false, true⟩,
-    ⟨50705008, [], true, true⟩,
+    ⟨50705008, [], false, true⟩,
     ⟨50705010, [], false, true⟩,
     ⟨50705012, [], false, true⟩,
     ⟨50705014, [], false, true⟩,
@@ -18826,15 +18816,14 @@ def «BORM-s-2005-90022».destino : Destino := ⟨(.derogada 20150506), [
     ⟨57563, 20081114⟩,
     ⟨57708, 20100101⟩,
     ⟨66448, 20120722⟩,
-    ⟨81081, 20260708⟩]⟩
+    ⟨81081, 20150506⟩]⟩
 
-/-- Decreto Legislativo 1/2005, de 10 de junio, por el que se aprueba el texto refundido de la Ley del Suelo de la Región de Murcia.: derogada 20150506; 4 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 81081: BOE-A-2015-4790 (Disposición transitoria quinta. Régimen del suelo en el planeamiento general no adaptado al texto refundido de la Ley del Suelo de la Región de Murcia., redacción de 20260708) -/
+/-- Decreto Legislativo 1/2005, de 10 de junio, por el que se aprueba el texto refundido de la Ley del Suelo de la Región de Murcia.: derogada 20150506; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BORM-s-2005-90022».enlaces : fallosDestino «BORM-s-2005-90022».destino = [
       (57563, .derogadaDespues),
       (57708, .derogadaDespues),
       (66448, .derogadaDespues),
-      (81081, .derogadaAntesDeLaRedaccion)] := by
+      (81081, .derogadaDespues)] := by
   decide +kernel
 
 def «DOCM-q-2002-90021».bloques : Norma where
@@ -18941,7 +18930,7 @@ def «DOCM-q-2002-90021».bloques : Norma where
     ⟨35512, [], false, true⟩,
     ⟨35514, [], false, true⟩,
     ⟨41992, [], false, true⟩,
-    ⟨42018, [], true, true⟩,
+    ⟨42018, [], false, true⟩,
     ⟨91088, [], false, true⟩,
     ⟨1325676, [], false, true⟩,
     ⟨1325748, [], false, true⟩,
@@ -18981,7 +18970,7 @@ def «DOCM-q-2002-90021».bloques : Norma where
     ⟨60636536, [], false, true⟩,
     ⟨60636538, [], false, true⟩,
     ⟨60636540, [], false, true⟩,
-    ⟨60636542, [], true, true⟩,
+    ⟨60636542, [], false, true⟩,
     ⟨73175104, [], false, true⟩,
     ⟨131137824, [], false, true⟩,
     ⟨131568700, [], false, true⟩,
@@ -18991,7 +18980,7 @@ def «DOCM-q-2002-90021».bloques : Norma where
     ⟨2304242868, [], false, true⟩,
     ⟨2304242870, [], false, true⟩,
     ⟨2304242872, [], false, true⟩,
-    ⟨2304242874, [], true, true⟩,
+    ⟨2304242874, [], false, true⟩,
     ⟨2428728072, [], false, true⟩,
     ⟨4998238582, [], false, true⟩,
     ⟨5052452116, [], false, true⟩,
@@ -19034,7 +19023,7 @@ def «DOE-e-2006-90037».bloques : Norma where
     ⟨918, [], false, true⟩,
     ⟨920, [], false, true⟩,
     ⟨922, [], false, true⟩,
-    ⟨924, [], true, true⟩,
+    ⟨924, [], false, true⟩,
     ⟨926, [], false, true⟩,
     ⟨928, [], false, true⟩,
     ⟨930, [], false, true⟩,

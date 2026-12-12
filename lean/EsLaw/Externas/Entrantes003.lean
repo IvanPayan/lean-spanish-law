@@ -1980,14 +1980,8 @@ def «BOE-A-1985-8402».entrantes : Norma := { «BOE-A-1985-8402» with citas :=
     ⟨3884, 18874368000, none, true⟩,
     ⟨3886, 18874368000, none, true⟩] }
 
-/-- Citas entrantes a BOE-A-1985-8402 desde otras normas: 3, 3 no resuelven:
-* cita 3977: BOE-A-1994-360 (Disposición final primera.) → «artículo 5.1 del Real Decreto-ley 2/1985, de 30 de abril»: `sinContenido`
-* cita 3884: BOE-A-1994-26003 (Disposición transitoria primera. Contratos celebrados a partir del 9 de mayo de 1985.) → «artículo 9.º del Real Decreto-ley 2/1985, de 30 de abril»: `sinContenido`
-* cita 3886: BOE-A-1994-26003 (Disposición transitoria primera. Contratos celebrados a partir del 9 de mayo de 1985.) → «artículo 9.º del Real Decreto-ley 2/1985, de 30 de abril»: `sinContenido` -/
-theorem «BOE-A-1985-8402».entrantes_remisiones : bienFormada «BOE-A-1985-8402».entrantes = true ∧ fallos «BOE-A-1985-8402».entrantes = [
-      ⟨3977, .sinContenido⟩,
-      ⟨3884, .sinContenido⟩,
-      ⟨3886, .sinContenido⟩] := by
+/-- Citas entrantes a BOE-A-1985-8402 desde otras normas: 3, 0 no resuelven. -/
+theorem «BOE-A-1985-8402».entrantes_remisiones : bienFormada «BOE-A-1985-8402».entrantes = true ∧ fallos «BOE-A-1985-8402».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-1985-874».entrantes : Norma := { «BOE-A-1985-874» with citas := [

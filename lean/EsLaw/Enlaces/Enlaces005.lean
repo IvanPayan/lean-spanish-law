@@ -53,12 +53,11 @@ theorem «BOE-A-1996-754».enlaces : bienFormada «BOE-A-1996-754».bloques = tr
   decide +kernel
 
 def «BOE-A-1996-767».destino : Destino := ⟨(.derogada 20201211), [
-    ⟨59295, 20231024⟩]⟩
+    ⟨59295, 20110520⟩]⟩
 
-/-- Real Decreto 2002/1995, de 7 de diciembre, por el que se aprueba la lista positiva de aditivos edulcorantes autorizados para su uso en la elaboración de productos alimenticios, así como sus condiciones de utilización.: derogada 20201211; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 59295: BOE-A-2011-8687 (Artículo 3. Materias primas., redacción de 20231024) -/
+/-- Real Decreto 2002/1995, de 7 de diciembre, por el que se aprueba la lista positiva de aditivos edulcorantes autorizados para su uso en la elaboración de productos alimenticios, así como sus condiciones de utilización.: derogada 20201211; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1996-767».enlaces : fallosDestino «BOE-A-1996-767».destino = [
-      (59295, .derogadaAntesDeLaRedaccion)] := by
+      (59295, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-1996-768».destino : Destino := ⟨(.derogada 20210214), [
@@ -71,13 +70,12 @@ def «BOE-A-1996-768».destino : Destino := ⟨(.derogada 20210214), [
     ⟨62743, 20120523⟩,
     ⟨67793, 20160222⟩,
     ⟨67794, 20160222⟩,
-    ⟨114486, 20220101⟩,
+    ⟨114486, 20210214⟩,
     ⟨114487, 20210214⟩,
     ⟨114488, 20210214⟩,
     ⟨119676, 20221110⟩]⟩
 
-/-- Ley 10/1995, de 23 de noviembre, de ordenación del territorio de Galicia.: derogada 20210214; 13 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 114486: BOE-A-2021-4519 (Disposición transitoria primera. Régimen transitorio de los procedimientos., redacción de 20220101)
+/-- Ley 10/1995, de 23 de noviembre, de ordenación del territorio de Galicia.: derogada 20210214; 13 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 119676: BOE-A-2022-18601 (Disposición adicional cuarta. Innecesariedad de declaración de interés autonómico., redacción de 20221110) -/
 theorem «BOE-A-1996-768».enlaces : fallosDestino «BOE-A-1996-768».destino = [
       (42300, .derogadaDespues),
@@ -89,7 +87,7 @@ theorem «BOE-A-1996-768».enlaces : fallosDestino «BOE-A-1996-768».destino = 
       (62743, .derogadaDespues),
       (67793, .derogadaDespues),
       (67794, .derogadaDespues),
-      (114486, .derogadaAntesDeLaRedaccion),
+      (114486, .derogadaDespues),
       (114487, .derogadaDespues),
       (114488, .derogadaDespues),
       (119676, .derogadaAntesDeLaRedaccion)] := by
@@ -371,7 +369,7 @@ def «BOE-A-1996-8930».bloques : Norma where
     ⟨1926924276, [], false, true⟩,
     ⟨1926975954, [], false, true⟩,
     ⟨2037895212, [], false, true⟩,
-    ⟨2304242868, [], true, true⟩,
+    ⟨2304242868, [], false, true⟩,
     ⟨2304242870, [], false, true⟩,
     ⟨3730475892, [], false, true⟩,
     ⟨4998238580, [], false, true⟩,
@@ -2003,10 +2001,10 @@ def «BOE-A-1997-20731».destino : Destino := ⟨(.derogada 20160526), [
     ⟨85495, 20160526⟩,
     ⟨85497, 20160526⟩,
     ⟨85498, 20160526⟩,
-    ⟨138064, 20250510⟩]⟩
+    ⟨138064, 20240701⟩]⟩
 
 /-- Real Decreto 1314/1997, de 1 de agosto, por el que se dictan las disposiciones de aplicación de la Directiva del Parlamento Europeo y del Consejo 95/16/CE, sobre ascensores.: derogada 20160526; 4 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 138064: BOE-A-2024-7258 (Disposición transitoria primera. Ascensores existentes incluidos en el ámbito de aplicación de esta instrucción técnica., redacción de 20250510) -/
+* enlace 138064: BOE-A-2024-7258 (Disposición transitoria primera. Ascensores existentes incluidos en el ámbito de aplicación de esta instrucción técnica., redacción de 20240701) -/
 theorem «BOE-A-1997-20731».enlaces : fallosDestino «BOE-A-1997-20731».destino = [
       (85495, .derogadaDespues),
       (85497, .derogadaDespues),
@@ -2552,15 +2550,14 @@ def «BOE-A-1997-2435».destino : Destino := ⟨(.derogada 20170621), [
     ⟨17178, 19980129⟩,
     ⟨24247, 20021225⟩,
     ⟨34433, 20060805⟩,
-    ⟨44901, 20260714⟩]⟩
+    ⟨44901, 20080409⟩]⟩
 
-/-- Ley 18/1996, de 27 de diciembre, de Relaciones con las Comunidades Catalanas del Exterior.: derogada 20170621; 4 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 44901: BOE-A-2008-3657 (Artículo 95. Requisitos de los solicitantes., redacción de 20260714) -/
+/-- Ley 18/1996, de 27 de diciembre, de Relaciones con las Comunidades Catalanas del Exterior.: derogada 20170621; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1997-2435».enlaces : fallosDestino «BOE-A-1997-2435».destino = [
       (17178, .derogadaDespues),
       (24247, .derogadaDespues),
       (34433, .derogadaDespues),
-      (44901, .derogadaAntesDeLaRedaccion)] := by
+      (44901, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-1997-24432».destino : Destino := ⟨(.derogada 20150723), [
@@ -2568,13 +2565,13 @@ def «BOE-A-1997-24432».destino : Destino := ⟨(.derogada 20150723), [
     ⟨12280, 20031214⟩,
     ⟨12281, 20031214⟩,
     ⟨16096, 19980604⟩,
-    ⟨16097, 20240306⟩,
-    ⟨16103, 20230713⟩,
+    ⟨16097, 19980604⟩,
+    ⟨16103, 20110921⟩,
     ⟨16113, 20110921⟩,
     ⟨16132, 19980604⟩,
-    ⟨16133, 20220101⟩,
-    ⟨16147, 20220101⟩,
-    ⟨16148, 20220101⟩,
+    ⟨16133, 20110921⟩,
+    ⟨16147, 20110921⟩,
+    ⟨16148, 19980604⟩,
     ⟨16157, 19980604⟩,
     ⟨16164, 20050923⟩,
     ⟨18891, 20000101⟩,
@@ -2603,25 +2600,20 @@ def «BOE-A-1997-24432».destino : Destino := ⟨(.derogada 20150723), [
     ⟨83014, 20150723⟩,
     ⟨83864, 20150911⟩]⟩
 
-/-- Ley 42/1997, de 14 de noviembre, Ordenadora de la Inspección de Trabajo y Seguridad Social.: derogada 20150723; 38 enlaces, 6 en redacciones posteriores a la derogación:
-* enlace 16097: BOE-A-1998-12816 (Artículo 1. Objeto, forma de iniciación y tramitación de los procedimientos., redacción de 20240306)
-* enlace 16103: BOE-A-1998-12816 (Artículo 4. Atribución de competencias sancionadoras., redacción de 20230713)
-* enlace 16133: BOE-A-1998-12816 (Artículo 17. Notificación de las actas de infracción, alegaciones y conformidad del sujeto responsable., redacción de 20220101)
-* enlace 16147: BOE-A-1998-12816 (Artículo 29. Procedimiento administrativo para la tramitación de expedientes liquidatorios por deudas a la Seguridad Social., redacción de 20220101)
-* enlace 16148: BOE-A-1998-12816 (Artículo 29. Procedimiento administrativo para la tramitación de expedientes liquidatorios por deudas a la Seguridad Social., redacción de 20220101)
+/-- Ley 42/1997, de 14 de noviembre, Ordenadora de la Inspección de Trabajo y Seguridad Social.: derogada 20150723; 38 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 83864: BOE-A-2015-9734 (Disposición final segunda. Unidad especial de la Inspección de Trabajo y Seguridad Social., redacción de 20150911) -/
 theorem «BOE-A-1997-24432».enlaces : fallosDestino «BOE-A-1997-24432».destino = [
       (12279, .derogadaDespues),
       (12280, .derogadaDespues),
       (12281, .derogadaDespues),
       (16096, .derogadaDespues),
-      (16097, .derogadaAntesDeLaRedaccion),
-      (16103, .derogadaAntesDeLaRedaccion),
+      (16097, .derogadaDespues),
+      (16103, .derogadaDespues),
       (16113, .derogadaDespues),
       (16132, .derogadaDespues),
-      (16133, .derogadaAntesDeLaRedaccion),
-      (16147, .derogadaAntesDeLaRedaccion),
-      (16148, .derogadaAntesDeLaRedaccion),
+      (16133, .derogadaDespues),
+      (16147, .derogadaDespues),
+      (16148, .derogadaDespues),
       (16157, .derogadaDespues),
       (16164, .derogadaDespues),
       (18891, .derogadaDespues),
@@ -4324,7 +4316,7 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨17924, 19990704⟩,
     ⟨17932, 19990711⟩,
     ⟨17935, 19990711⟩,
-    ⟨18317, 20251211⟩,
+    ⟨18317, 19991009⟩,
     ⟨18370, 19991013⟩,
     ⟨18378, 19991013⟩,
     ⟨18640, 20050707⟩,
@@ -4362,7 +4354,7 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨19981, 20030101⟩,
     ⟨20184, 20001020⟩,
     ⟨20289, 20070603⟩,
-    ⟨20317, 20170527⟩,
+    ⟨20317, 20001203⟩,
     ⟨20319, 20001203⟩,
     ⟨20327, 20100609⟩,
     ⟨20333, 20100609⟩,
@@ -4371,7 +4363,7 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨20541, 20010101⟩,
     ⟨20567, 20010101⟩,
     ⟨20760, 20010101⟩,
-    ⟨20761, 20180705⟩,
+    ⟨20761, 20010101⟩,
     ⟨20762, 20010101⟩,
     ⟨20764, 20010101⟩,
     ⟨20890, 20000301⟩,
@@ -4386,7 +4378,7 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨21991, 20010127⟩,
     ⟨22224, 20020101⟩,
     ⟨22528, 20050503⟩,
-    ⟨22780, 20170527⟩,
+    ⟨22780, 20050530⟩,
     ⟨22786, 20091118⟩,
     ⟨22801, 20010428⟩,
     ⟨23126, 20020630⟩,
@@ -4478,7 +4470,7 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨37322, 20070602⟩,
     ⟨37327, 20070603⟩,
     ⟨37717, 20070708⟩,
-    ⟨37722, 20230420⟩,
+    ⟨37722, 20130407⟩,
     ⟨37725, 20130407⟩,
     ⟨37732, 20130407⟩,
     ⟨37734, 20150926⟩,
@@ -4500,7 +4492,7 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨44132, 20090101⟩,
     ⟨46247, 20090802⟩,
     ⟨46915, 20091129⟩,
-    ⟨46930, 20170513⟩,
+    ⟨46930, 20091129⟩,
     ⟨47036, 20091205⟩,
     ⟨47341, 20100101⟩,
     ⟨47710, 20100101⟩,
@@ -4530,7 +4522,7 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨58702, 20110413⟩,
     ⟨58705, 20110413⟩,
     ⟨58819, 20110416⟩,
-    ⟨59073, 20190701⟩,
+    ⟨59073, 20110505⟩,
     ⟨59306, 20110610⟩,
     ⟨59392, 20220101⟩,
     ⟨59620, 20110605⟩,
@@ -4555,7 +4547,7 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨62928, 20120622⟩,
     ⟨62930, 20120622⟩,
     ⟨62933, 20120622⟩,
-    ⟨62934, 20180804⟩,
+    ⟨62934, 20120622⟩,
     ⟨62937, 20120622⟩,
     ⟨62939, 20141216⟩,
     ⟨62941, 20141216⟩,
@@ -4590,15 +4582,15 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨67321, 20130606⟩,
     ⟨67324, 20130606⟩,
     ⟨67583, 20130616⟩,
-    ⟨68133, 20211216⟩,
-    ⟨68136, 20211216⟩,
-    ⟨68137, 20211216⟩,
-    ⟨68138, 20211216⟩,
+    ⟨68133, 20140103⟩,
+    ⟨68136, 20140103⟩,
+    ⟨68137, 20140103⟩,
+    ⟨68138, 20140103⟩,
     ⟨68353, 20130901⟩,
     ⟨68367, 20130901⟩,
     ⟨68622, 20141005⟩,
     ⟨69348, 20140201⟩,
-    ⟨69995, 20200709⟩,
+    ⟨69995, 20150101⟩,
     ⟨72110, 20140327⟩,
     ⟨72597, 20140504⟩,
     ⟨72808, 20140511⟩,
@@ -4623,21 +4615,21 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨74785, 20140918⟩,
     ⟨74794, 20140918⟩,
     ⟨74821, 20140918⟩,
-    ⟨75258, 20221221⟩,
+    ⟨75258, 20151001⟩,
     ⟨75260, 20151001⟩,
     ⟨75263, 20151001⟩,
     ⟨75702, 20260613⟩,
-    ⟨75722, 20260613⟩,
+    ⟨75722, 20151018⟩,
     ⟨75728, 20151018⟩,
     ⟨75764, 20151018⟩,
-    ⟨75768, 20260613⟩,
+    ⟨75768, 20151018⟩,
     ⟨75787, 20151021⟩,
     ⟨75988, 20151113⟩,
     ⟨75989, 20151113⟩,
     ⟨76753, 20151101⟩,
     ⟨76814, 20160102⟩,
-    ⟨78071, 20200123⟩,
-    ⟨78072, 20200123⟩,
+    ⟨78071, 20151122⟩,
+    ⟨78072, 20151122⟩,
     ⟨78107, 20151122⟩,
     ⟨79387, 20150215⟩,
     ⟨79907, 20150301⟩,
@@ -4646,10 +4638,10 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨80202, 20150326⟩,
     ⟨80206, 20150326⟩,
     ⟨80209, 20150326⟩,
-    ⟨81750, 20221027⟩,
-    ⟨81895, 20220120⟩,
+    ⟨81750, 20150617⟩,
+    ⟨81895, 20150620⟩,
     ⟨82257, 20150701⟩,
-    ⟨82911, 20221228⟩,
+    ⟨82911, 20160617⟩,
     ⟨83007, 20150723⟩,
     ⟨84988, 20160102⟩,
     ⟨86163, 20160806⟩,
@@ -4657,31 +4649,10 @@ def «BOE-A-1997-7878».destino : Destino := ⟨(.derogada 20161002), [
     ⟨113882, 20210219⟩,
     ⟨143172, 20260613⟩]⟩
 
-/-- Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado.: derogada 20161002; 408 enlaces, 27 en redacciones posteriores a la derogación:
-* enlace 18317: BOE-A-1999-20006 (Artículo único. Aprobación del Estatuto., redacción de 20251211)
-* enlace 20317: BOE-A-2000-21833 (Artículo 1. Naturaleza jurídica, adscripción, fines y denominación., redacción de 20170527)
-* enlace 20761: BOE-A-2000-24357 (Artículo 53. Gerencia de Infraestructuras y Equipamiento de la Seguridad del Estado., redacción de 20180705)
+/-- Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado.: derogada 20161002; 408 enlaces, 6 en redacciones posteriores a la derogación:
 * enlace 21988: BOE-A-2001-1946 (Disposición adicional primera. Remisión normativa., redacción de 20260613)
-* enlace 22780: BOE-A-2001-8157 (Artículo 1. Naturaleza jurídica, adscripción, principios de actuación y denominación., redacción de 20170527)
-* enlace 37722: BOE-A-2007-13179 (Artículo 1. Naturaleza jurídica, adscripción y fines., redacción de 20230420)
-* enlace 46930: BOE-A-2009-18977 (Artículo 9. Director., redacción de 20170513)
-* enlace 59073: BOE-A-2011-7885 (Artículo único. Comité Asesor para la Prestación Ortoprotésica., redacción de 20190701)
 * enlace 59392: BOE-A-2011-9279 (Artículo 13. Instalaciones nucleares de titularidad pública., redacción de 20220101)
-* enlace 62934: BOE-A-2012-8346 (Artículo 18. Delegación de competencias en materia de gestión económica y financiera, redacción de 20180804)
-* enlace 68133: BOE-A-2013-8554 (Disposición adicional primera. La Agencia de Información y Control Alimentarios., redacción de 20211216)
-* enlace 68136: BOE-A-2013-8554 (Disposición adicional primera. La Agencia de Información y Control Alimentarios., redacción de 20211216)
-* enlace 68137: BOE-A-2013-8554 (Disposición adicional primera. La Agencia de Información y Control Alimentarios., redacción de 20211216)
-* enlace 68138: BOE-A-2013-8554 (Disposición adicional primera. La Agencia de Información y Control Alimentarios., redacción de 20211216)
-* enlace 69995: BOE-A-2014-12328 (Artículo 9. Exenciones., redacción de 20200709)
-* enlace 75258: BOE-A-2015-10440 (Artículo 26. Recursos de los administradores generales de infraestructuras ferroviarias., redacción de 20221221)
 * enlace 75702: BOE-A-2015-11162 (Disposición adicional sexta. Remisión normativa., redacción de 20260613)
-* enlace 75722: BOE-A-2015-11162 (Artículo 1. Naturaleza jurídica y adscripción., redacción de 20260613)
-* enlace 75768: BOE-A-2015-11162 (Artículo 16. De la Dirección General., redacción de 20260613)
-* enlace 78071: BOE-A-2015-12570 (3. Elementos básicos para la Planificación de Protección Civil ante el Riesgo de Maremotos, redacción de 20200123)
-* enlace 78072: BOE-A-2015-12570 (4. El Plan Estatal de Protección Civil ante el Riesgo de Maremotos, redacción de 20200123)
-* enlace 81750: BOE-A-2015-6645 (Artículo 8. Dirección General de Deportes., redacción de 20221027)
-* enlace 81895: BOE-A-2015-6789 (Artículo 52. FROB., redacción de 20220120)
-* enlace 82911: BOE-A-2015-8147 (Artículo 56. El Instituto de Contabilidad y Auditoría de Cuentas., redacción de 20221228)
 * enlace 113767: BOE-A-2021-21944 (Decimotercero. Delegación de competencias en el ámbito de la Fábrica Nacional de Moneda y Timbre-Real Casa de la Moneda., redacción de 20220101)
 * enlace 113882: BOE-A-2021-2527 (Artículo 13. Delegación de competencias en el ámbito de la Fábrica Nacional de Moneda y Timbre-Real Casa de la Moneda., redacción de 20210219)
 * enlace 143172: BOE-A-2026-12711 (Disposición adicional séptima. Remisión normativa., redacción de 20260613) -/
@@ -4762,7 +4733,7 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (17924, .derogadaDespues),
       (17932, .derogadaDespues),
       (17935, .derogadaDespues),
-      (18317, .derogadaAntesDeLaRedaccion),
+      (18317, .derogadaDespues),
       (18370, .derogadaDespues),
       (18378, .derogadaDespues),
       (18640, .derogadaDespues),
@@ -4800,7 +4771,7 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (19981, .derogadaDespues),
       (20184, .derogadaDespues),
       (20289, .derogadaDespues),
-      (20317, .derogadaAntesDeLaRedaccion),
+      (20317, .derogadaDespues),
       (20319, .derogadaDespues),
       (20327, .derogadaDespues),
       (20333, .derogadaDespues),
@@ -4809,7 +4780,7 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (20541, .derogadaDespues),
       (20567, .derogadaDespues),
       (20760, .derogadaDespues),
-      (20761, .derogadaAntesDeLaRedaccion),
+      (20761, .derogadaDespues),
       (20762, .derogadaDespues),
       (20764, .derogadaDespues),
       (20890, .derogadaDespues),
@@ -4824,7 +4795,7 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (21991, .derogadaDespues),
       (22224, .derogadaDespues),
       (22528, .derogadaDespues),
-      (22780, .derogadaAntesDeLaRedaccion),
+      (22780, .derogadaDespues),
       (22786, .derogadaDespues),
       (22801, .derogadaDespues),
       (23126, .derogadaDespues),
@@ -4916,7 +4887,7 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (37322, .derogadaDespues),
       (37327, .derogadaDespues),
       (37717, .derogadaDespues),
-      (37722, .derogadaAntesDeLaRedaccion),
+      (37722, .derogadaDespues),
       (37725, .derogadaDespues),
       (37732, .derogadaDespues),
       (37734, .derogadaDespues),
@@ -4938,7 +4909,7 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (44132, .derogadaDespues),
       (46247, .derogadaDespues),
       (46915, .derogadaDespues),
-      (46930, .derogadaAntesDeLaRedaccion),
+      (46930, .derogadaDespues),
       (47036, .derogadaDespues),
       (47341, .derogadaDespues),
       (47710, .derogadaDespues),
@@ -4968,7 +4939,7 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (58702, .derogadaDespues),
       (58705, .derogadaDespues),
       (58819, .derogadaDespues),
-      (59073, .derogadaAntesDeLaRedaccion),
+      (59073, .derogadaDespues),
       (59306, .derogadaDespues),
       (59392, .derogadaAntesDeLaRedaccion),
       (59620, .derogadaDespues),
@@ -4993,7 +4964,7 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (62928, .derogadaDespues),
       (62930, .derogadaDespues),
       (62933, .derogadaDespues),
-      (62934, .derogadaAntesDeLaRedaccion),
+      (62934, .derogadaDespues),
       (62937, .derogadaDespues),
       (62939, .derogadaDespues),
       (62941, .derogadaDespues),
@@ -5028,15 +4999,15 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (67321, .derogadaDespues),
       (67324, .derogadaDespues),
       (67583, .derogadaDespues),
-      (68133, .derogadaAntesDeLaRedaccion),
-      (68136, .derogadaAntesDeLaRedaccion),
-      (68137, .derogadaAntesDeLaRedaccion),
-      (68138, .derogadaAntesDeLaRedaccion),
+      (68133, .derogadaDespues),
+      (68136, .derogadaDespues),
+      (68137, .derogadaDespues),
+      (68138, .derogadaDespues),
       (68353, .derogadaDespues),
       (68367, .derogadaDespues),
       (68622, .derogadaDespues),
       (69348, .derogadaDespues),
-      (69995, .derogadaAntesDeLaRedaccion),
+      (69995, .derogadaDespues),
       (72110, .derogadaDespues),
       (72597, .derogadaDespues),
       (72808, .derogadaDespues),
@@ -5061,21 +5032,21 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (74785, .derogadaDespues),
       (74794, .derogadaDespues),
       (74821, .derogadaDespues),
-      (75258, .derogadaAntesDeLaRedaccion),
+      (75258, .derogadaDespues),
       (75260, .derogadaDespues),
       (75263, .derogadaDespues),
       (75702, .derogadaAntesDeLaRedaccion),
-      (75722, .derogadaAntesDeLaRedaccion),
+      (75722, .derogadaDespues),
       (75728, .derogadaDespues),
       (75764, .derogadaDespues),
-      (75768, .derogadaAntesDeLaRedaccion),
+      (75768, .derogadaDespues),
       (75787, .derogadaDespues),
       (75988, .derogadaDespues),
       (75989, .derogadaDespues),
       (76753, .derogadaDespues),
       (76814, .derogadaDespues),
-      (78071, .derogadaAntesDeLaRedaccion),
-      (78072, .derogadaAntesDeLaRedaccion),
+      (78071, .derogadaDespues),
+      (78072, .derogadaDespues),
       (78107, .derogadaDespues),
       (79387, .derogadaDespues),
       (79907, .derogadaDespues),
@@ -5084,10 +5055,10 @@ theorem «BOE-A-1997-7878».enlaces : fallosDestino «BOE-A-1997-7878».destino 
       (80202, .derogadaDespues),
       (80206, .derogadaDespues),
       (80209, .derogadaDespues),
-      (81750, .derogadaAntesDeLaRedaccion),
-      (81895, .derogadaAntesDeLaRedaccion),
+      (81750, .derogadaDespues),
+      (81895, .derogadaDespues),
       (82257, .derogadaDespues),
-      (82911, .derogadaAntesDeLaRedaccion),
+      (82911, .derogadaDespues),
       (83007, .derogadaDespues),
       (84988, .derogadaDespues),
       (86163, .derogadaDespues),
@@ -5671,31 +5642,27 @@ theorem «BOE-A-1998-1184».enlaces : fallosDestino «BOE-A-1998-1184».destino 
   decide +kernel
 
 def «BOE-A-1998-12159».destino : Destino := ⟨(.derogada 20140218), [
-    ⟨57366, 20240529⟩,
-    ⟨57370, 20240529⟩,
+    ⟨57366, 20111217⟩,
+    ⟨57370, 20111217⟩,
     ⟨59982, 20120816⟩,
     ⟨59986, 20120816⟩,
-    ⟨60080, 20240529⟩,
-    ⟨60084, 20240529⟩,
+    ⟨60080, 20120816⟩,
+    ⟨60084, 20120816⟩,
     ⟨60134, 20120831⟩,
     ⟨60138, 20120831⟩,
     ⟨71768, 20140218⟩,
     ⟨71771, 20140218⟩,
     ⟨123720, 20220513⟩]⟩
 
-/-- Real Decreto 930/1998, de 14 de mayo, sobre condiciones generales de idoneidad y titulación de determinadas profesiones de la Marina Mercante y del sector pesquero.: derogada 20140218; 11 enlaces, 5 en redacciones posteriores a la derogación:
-* enlace 57366: BOE-A-2011-19606 (Disposición adicional tercera. Titulaciones equivalentes y vinculación con capacitaciones profesionales., redacción de 20240529)
-* enlace 57370: BOE-A-2011-19606 (Disposición adicional tercera. Titulaciones equivalentes y vinculación con capacitaciones profesionales., redacción de 20240529)
-* enlace 60080: BOE-A-2012-10867 (Disposición adicional tercera. Titulaciones equivalentes y vinculación con capacitaciones profesionales., redacción de 20240529)
-* enlace 60084: BOE-A-2012-10867 (Disposición adicional tercera. Titulaciones equivalentes y vinculación con capacitaciones profesionales., redacción de 20240529)
+/-- Real Decreto 930/1998, de 14 de mayo, sobre condiciones generales de idoneidad y titulación de determinadas profesiones de la Marina Mercante y del sector pesquero.: derogada 20140218; 11 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 123720: BOE-A-2022-6047 (Disposición transitoria sexta. Autorizaciones a Patrón Costero Polivalente y Patrón Local de Pesca., redacción de 20220513) -/
 theorem «BOE-A-1998-12159».enlaces : fallosDestino «BOE-A-1998-12159».destino = [
-      (57366, .derogadaAntesDeLaRedaccion),
-      (57370, .derogadaAntesDeLaRedaccion),
+      (57366, .derogadaDespues),
+      (57370, .derogadaDespues),
       (59982, .derogadaDespues),
       (59986, .derogadaDespues),
-      (60080, .derogadaAntesDeLaRedaccion),
-      (60084, .derogadaAntesDeLaRedaccion),
+      (60080, .derogadaDespues),
+      (60084, .derogadaDespues),
       (60134, .derogadaDespues),
       (60138, .derogadaDespues),
       (71768, .derogadaDespues),
@@ -5712,7 +5679,7 @@ theorem «BOE-A-1998-12320».enlaces : fallosDestino «BOE-A-1998-12320».destin
   decide +kernel
 
 def «BOE-A-1998-12457».destino : Destino := ⟨(.derogada 20190102), [
-    ⟨21519, 20221130⟩,
+    ⟨21519, 20140729⟩,
     ⟨39094, 20070119⟩,
     ⟨39095, 20070119⟩,
     ⟨39096, 20070119⟩,
@@ -5720,10 +5687,9 @@ def «BOE-A-1998-12457».destino : Destino := ⟨(.derogada 20190102), [
     ⟨39098, 20070119⟩,
     ⟨92718, 20190102⟩]⟩
 
-/-- Ley 2/1998, de 26 de marzo, de Sociedades Cooperativas de Extremadura.: derogada 20190102; 7 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 21519: BOE-A-2001-13275 (Artículo 39. Convocatoria, quórum y votación., redacción de 20221130) -/
+/-- Ley 2/1998, de 26 de marzo, de Sociedades Cooperativas de Extremadura.: derogada 20190102; 7 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1998-12457».enlaces : fallosDestino «BOE-A-1998-12457».destino = [
-      (21519, .derogadaAntesDeLaRedaccion),
+      (21519, .derogadaDespues),
       (39094, .derogadaDespues),
       (39095, .derogadaDespues),
       (39096, .derogadaDespues),
@@ -5820,7 +5786,7 @@ def «BOE-A-1998-12816».bloques : Norma where
     ⟨95376923088, [], false, true⟩,
     ⟨241515232484856, [], false, true⟩,
     ⟨9725922689285104, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := []
   citas := [
     ⟨20880, 934, none, true⟩,
@@ -6578,10 +6544,10 @@ def «BOE-A-1998-16718».bloques : Norma where
     ⟨3301068, [], true, true⟩,
     ⟨3303956, [], true, true⟩,
     ⟨3306844, [], true, true⟩,
-    ⟨3309732, [], true, true⟩,
-    ⟨3312620, [], true, true⟩,
-    ⟨3315508, [], true, true⟩,
-    ⟨3318396, [], true, true⟩,
+    ⟨3309732, [], false, true⟩,
+    ⟨3312620, [], false, true⟩,
+    ⟨3315508, [], false, true⟩,
+    ⟨3318396, [], false, true⟩,
     ⟨3461384, [], false, true⟩,
     ⟨60636532, [], false, true⟩,
     ⟨60636534, [], false, true⟩,
@@ -7195,11 +7161,10 @@ def «BOE-A-1998-19112».destino : Destino := ⟨(.derogada 20250703), [
     ⟨49925, 20100130⟩,
     ⟨49928, 20100130⟩,
     ⟨54357, 20110715⟩,
-    ⟨93535, 20260811⟩,
+    ⟨93535, 20171231⟩,
     ⟨122134, 20240101⟩]⟩
 
-/-- Real Decreto 1749/1998, de 31 de julio, por el que se establecen las medidas de control aplicables a determinadas sustancias y sus residuos en los animales vivos y sus productos.: derogada 20250703; 15 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 93535: BOE-A-2018-1870 (Artículo 29.3-5 Cuota íntegra., redacción de 20260811) -/
+/-- Real Decreto 1749/1998, de 31 de julio, por el que se establecen las medidas de control aplicables a determinadas sustancias y sus residuos en los animales vivos y sus productos.: derogada 20250703; 15 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1998-19112».enlaces : fallosDestino «BOE-A-1998-19112».destino = [
       (20188, .derogadaDespues),
       (27727, .derogadaDespues),
@@ -7214,7 +7179,7 @@ theorem «BOE-A-1998-19112».enlaces : fallosDestino «BOE-A-1998-19112».destin
       (49925, .derogadaDespues),
       (49928, .derogadaDespues),
       (54357, .derogadaDespues),
-      (93535, .derogadaAntesDeLaRedaccion),
+      (93535, .derogadaDespues),
       (122134, .derogadaDespues)] := by
   decide +kernel
 
@@ -7937,7 +7902,7 @@ theorem «BOE-A-1998-21126».enlaces : fallosDestino «BOE-A-1998-21126».destin
 def «BOE-A-1998-23140».destino : Destino := ⟨(.derogada 20240102), [
     ⟨20202, 20001026⟩,
     ⟨23435, 20020718⟩,
-    ⟨31027, 20250102⟩,
+    ⟨31027, 20040414⟩,
     ⟨37495, 20070630⟩,
     ⟨37500, 20240102⟩,
     ⟨37508, 20070630⟩,
@@ -7951,15 +7916,13 @@ def «BOE-A-1998-23140».destino : Destino := ⟨(.derogada 20240102), [
     ⟨49975, 20100130⟩,
     ⟨95729, 20180711⟩,
     ⟨122078, 20221230⟩,
-    ⟨127973, 20250102⟩]⟩
+    ⟨127973, 20240102⟩]⟩
 
-/-- Real Decreto 1980/1998, de 18 de septiembre, por el que se establece un sistema de identificación y registro de los animales de la especie bovina.: derogada 20240102; 17 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 31027: BOE-A-2004-6426 (Artículo 3. Registro general de explotaciones ganaderas (REGA)., redacción de 20250102)
-* enlace 127973: BOE-A-2023-22499 (Artículo 15. Régimen de los medios de identificación., redacción de 20250102) -/
+/-- Real Decreto 1980/1998, de 18 de septiembre, por el que se establece un sistema de identificación y registro de los animales de la especie bovina.: derogada 20240102; 17 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1998-23140».enlaces : fallosDestino «BOE-A-1998-23140».destino = [
       (20202, .derogadaDespues),
       (23435, .derogadaDespues),
-      (31027, .derogadaAntesDeLaRedaccion),
+      (31027, .derogadaDespues),
       (37495, .derogadaDespues),
       (37500, .derogadaDespues),
       (37508, .derogadaDespues),
@@ -7973,7 +7936,7 @@ theorem «BOE-A-1998-23140».enlaces : fallosDestino «BOE-A-1998-23140».destin
       (49975, .derogadaDespues),
       (95729, .derogadaDespues),
       (122078, .derogadaDespues),
-      (127973, .derogadaAntesDeLaRedaccion)] := by
+      (127973, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-1998-23234».bloques : Norma where
@@ -8959,7 +8922,7 @@ def «BOE-A-1998-27864».destino : Destino := ⟨(.derogada 20150305), [
     ⟨23495, 20021026⟩,
     ⟨28488, 20040121⟩,
     ⟨28489, 20040121⟩,
-    ⟨47942, 20171211⟩,
+    ⟨47942, 20090215⟩,
     ⟨54579, 20111001⟩,
     ⟨70425, 20150305⟩,
     ⟨70426, 20150305⟩,
@@ -8967,8 +8930,7 @@ def «BOE-A-1998-27864».destino : Destino := ⟨(.derogada 20150305), [
     ⟨91023, 20170820⟩,
     ⟨93905, 20180406⟩]⟩
 
-/-- Ley Orgánica 8/1998, de 2 de diciembre, de Régimen Disciplinario de las Fuerzas Armadas.: derogada 20150305; 12 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 47942: BOE-A-2009-2508 (Artículo 4. Normas generales., redacción de 20171211)
+/-- Ley Orgánica 8/1998, de 2 de diciembre, de Régimen Disciplinario de las Fuerzas Armadas.: derogada 20150305; 12 enlaces, 2 en redacciones posteriores a la derogación:
 * enlace 91023: BOE-A-2017-9077 (Disposición transitoria única. Sanciones disciplinarias extraordinarias de la Ley Orgánica 8/1998, de 2 de diciembre, de Régimen Disciplinario de las Fuerzas Armadas., redacción de 20170820)
 * enlace 93905: BOE-A-2018-3764 (Artículo 19. Requisitos generales de los aspirantes., redacción de 20180406) -/
 theorem «BOE-A-1998-27864».enlaces : fallosDestino «BOE-A-1998-27864».destino = [
@@ -8977,7 +8939,7 @@ theorem «BOE-A-1998-27864».enlaces : fallosDestino «BOE-A-1998-27864».destin
       (23495, .derogadaDespues),
       (28488, .derogadaDespues),
       (28489, .derogadaDespues),
-      (47942, .derogadaAntesDeLaRedaccion),
+      (47942, .derogadaDespues),
       (54579, .derogadaDespues),
       (70425, .derogadaDespues),
       (70426, .derogadaDespues),
@@ -10201,16 +10163,14 @@ def «BOE-A-1998-5934».destino : Destino := ⟨(.derogada 20170305), [
     ⟨52921, 20120930⟩,
     ⟨59164, 20140812⟩,
     ⟨74658, 20140827⟩,
-    ⟨74665, 20220626⟩,
-    ⟨74668, 20220626⟩,
+    ⟨74665, 20140827⟩,
+    ⟨74668, 20140827⟩,
     ⟨75778, 20151021⟩,
     ⟨77408, 20151108⟩,
     ⟨77414, 20151108⟩,
     ⟨88347, 20170305⟩]⟩
 
-/-- Real Decreto 230/1998, de 16 de febrero, por el que se aprueba el Reglamento de explosivos.: derogada 20170305; 18 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 74665: BOE-A-2014-8926 (Artículo 2. Exigencia de autorización., redacción de 20220626)
-* enlace 74668: BOE-A-2014-8926 (Artículo 2. Exigencia de autorización., redacción de 20220626) -/
+/-- Real Decreto 230/1998, de 16 de febrero, por el que se aprueba el Reglamento de explosivos.: derogada 20170305; 18 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1998-5934».enlaces : fallosDestino «BOE-A-1998-5934».destino = [
       (12810, .derogadaDespues),
       (19212, .derogadaDespues),
@@ -10224,8 +10184,8 @@ theorem «BOE-A-1998-5934».enlaces : fallosDestino «BOE-A-1998-5934».destino 
       (52921, .derogadaDespues),
       (59164, .derogadaDespues),
       (74658, .derogadaDespues),
-      (74665, .derogadaAntesDeLaRedaccion),
-      (74668, .derogadaAntesDeLaRedaccion),
+      (74665, .derogadaDespues),
+      (74668, .derogadaDespues),
       (75778, .derogadaDespues),
       (77408, .derogadaDespues),
       (77414, .derogadaDespues),
@@ -10538,10 +10498,10 @@ theorem «BOE-A-1998-8789».enlaces : bienFormada «BOE-A-1998-8789».bloques = 
 def «BOE-A-1998-9478».destino : Destino := ⟨(.derogada 20110730), [
     ⟨9998, 20060101⟩,
     ⟨10001, 20100101⟩,
-    ⟨18226, 20221229⟩,
+    ⟨18226, 19990829⟩,
     ⟨20417, 20001224⟩,
     ⟨23438, 20020704⟩,
-    ⟨23499, 20130702⟩,
+    ⟨23499, 20020713⟩,
     ⟨32815, 20041228⟩,
     ⟨32816, 20041228⟩,
     ⟨32817, 20041228⟩,
@@ -10562,33 +10522,28 @@ def «BOE-A-1998-9478».destino : Destino := ⟨(.derogada 20110730), [
     ⟨44428, 20080214⟩,
     ⟨44431, 20080214⟩,
     ⟨44433, 20080214⟩,
-    ⟨44629, 20150101⟩,
+    ⟨44629, 20080116⟩,
     ⟨46286, 20090805⟩,
     ⟨48441, 20090616⟩,
     ⟨48737, 20090614⟩,
-    ⟨50831, 20260101⟩,
+    ⟨50831, 20101218⟩,
     ⟨51688, 20101231⟩,
     ⟨52350, 20100328⟩,
-    ⟨52925, 20120930⟩,
+    ⟨52925, 20100509⟩,
     ⟨52961, 20100509⟩,
     ⟨58038, 20110304⟩,
     ⟨58039, 20110304⟩,
     ⟨114895, 20210317⟩]⟩
 
-/-- Ley 10/1998, de 21 de abril, de Residuos.: derogada 20110730; 38 enlaces, 6 en redacciones posteriores a la derogación:
-* enlace 18226: BOE-A-1999-18193 (Artículo 12. Normas relativas a la eliminación de los PCB y aparatos que los contengan., redacción de 20221229)
-* enlace 23499: BOE-A-2002-15094 (Artículo único., redacción de 20130702)
-* enlace 44629: BOE-A-2008-3178 (Artículo 62. Equipamiento y actuaciones para el tratamiento de desechos generados por embarcaciones., redacción de 20150101)
-* enlace 50831: BOE-A-2010-18559 (Artículo 47. Supuestos de no sujeción y exenciones., redacción de 20260101)
-* enlace 52925: BOE-A-2010-7333 (Artículo 1. Objeto y ámbito de aplicación., redacción de 20120930)
+/-- Ley 10/1998, de 21 de abril, de Residuos.: derogada 20110730; 38 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 114895: BOE-A-2021-5137 (Disposición transitoria segunda. Adaptación al régimen de responsabilidad ampliada del sujeto productor., redacción de 20210317) -/
 theorem «BOE-A-1998-9478».enlaces : fallosDestino «BOE-A-1998-9478».destino = [
       (9998, .derogadaDespues),
       (10001, .derogadaDespues),
-      (18226, .derogadaAntesDeLaRedaccion),
+      (18226, .derogadaDespues),
       (20417, .derogadaDespues),
       (23438, .derogadaDespues),
-      (23499, .derogadaAntesDeLaRedaccion),
+      (23499, .derogadaDespues),
       (32815, .derogadaDespues),
       (32816, .derogadaDespues),
       (32817, .derogadaDespues),
@@ -10609,14 +10564,14 @@ theorem «BOE-A-1998-9478».enlaces : fallosDestino «BOE-A-1998-9478».destino 
       (44428, .derogadaDespues),
       (44431, .derogadaDespues),
       (44433, .derogadaDespues),
-      (44629, .derogadaAntesDeLaRedaccion),
+      (44629, .derogadaDespues),
       (46286, .derogadaDespues),
       (48441, .derogadaDespues),
       (48737, .derogadaDespues),
-      (50831, .derogadaAntesDeLaRedaccion),
+      (50831, .derogadaDespues),
       (51688, .derogadaDespues),
       (52350, .derogadaDespues),
-      (52925, .derogadaAntesDeLaRedaccion),
+      (52925, .derogadaDespues),
       (52961, .derogadaDespues),
       (58038, .derogadaDespues),
       (58039, .derogadaDespues),
@@ -11986,7 +11941,7 @@ def «BOE-A-1999-12599».bloques : Norma where
     ⟨241515232484856, [], false, true⟩,
     ⟨3991777570604914, [], false, true⟩,
     ⟨398426779060974354, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := []
   citas := [
     ⟨48383, 34900, none, true⟩,
@@ -12126,7 +12081,7 @@ def «BOE-A-1999-13022».bloques : Norma where
     ⟨1594260, [], false, true⟩,
     ⟨1594262, [], false, true⟩,
     ⟨1595736, [], false, true⟩,
-    ⟨2278716, [], true, true⟩,
+    ⟨2278716, [], false, true⟩,
     ⟨3301068, [], false, true⟩,
     ⟨3303956, [], false, true⟩,
     ⟨3306844, [], false, true⟩,
@@ -12414,7 +12369,7 @@ def «BOE-A-1999-15353».bloques : Norma where
     ⟨930, [], false, true⟩,
     ⟨932, [], false, true⟩,
     ⟨934, [], false, true⟩,
-    ⟨962, [], true, true⟩,
+    ⟨962, [], false, true⟩,
     ⟨1104, [], false, true⟩,
     ⟨1130, [], false, true⟩,
     ⟨1164, [], false, true⟩,
@@ -12547,7 +12502,7 @@ def «BOE-A-1999-15529».bloques : Norma where
     ⟨3507083387444, [], false, true⟩,
     ⟨133347010429300, [], false, true⟩,
     ⟨133363008495572, [], false, true⟩,
-    ⟨133369074241012, [], true, true⟩,
+    ⟨133369074241012, [], false, true⟩,
     ⟨134491166255220, [], false, true⟩,
     ⟨134507164321492, [], false, true⟩,
     ⟨137694802567796, [], false, true⟩,
@@ -12868,22 +12823,22 @@ def «BOE-A-1999-15798».destino : Destino := ⟨(.derogada 20151021), [
     ⟨42898, 20080809⟩,
     ⟨43750, 20150427⟩,
     ⟨48716, 20090614⟩,
-    ⟨48723, 20261024⟩,
+    ⟨48723, 20090614⟩,
     ⟨48732, 20090614⟩,
-    ⟨50934, 20210101⟩,
+    ⟨50934, 20101126⟩,
     ⟨50939, 20101126⟩,
     ⟨52929, 20100509⟩,
     ⟨55561, 20110130⟩,
-    ⟨59859, 20200123⟩,
-    ⟨59861, 20200123⟩,
+    ⟨59859, 20120810⟩,
+    ⟨59861, 20120810⟩,
     ⟨59872, 20120810⟩,
     ⟨59874, 20120810⟩,
     ⟨60413, 20120916⟩,
-    ⟨64697, 20170901⟩,
+    ⟨64697, 20131020⟩,
     ⟨74564, 20131228⟩,
     ⟨74875, 20140820⟩,
-    ⟨74877, 20160101⟩,
-    ⟨74893, 20241210⟩,
+    ⟨74877, 20140820⟩,
+    ⟨74893, 20140820⟩,
     ⟨74894, 20140820⟩,
     ⟨75780, 20151021⟩,
     ⟨75790, 20151021⟩,
@@ -12894,14 +12849,7 @@ def «BOE-A-1999-15798».destino : Destino := ⟨(.derogada 20151021), [
     ⟨80051, 20150101⟩,
     ⟨150811, 20080101⟩]⟩
 
-/-- Real Decreto 1254/1999, de 16 de julio, por el que se aprueban medidas de control de los riesgos inherentes a los accidentes graves en los que intervengan sustancias peligrosas.: derogada 20151021; 33 enlaces, 7 en redacciones posteriores a la derogación:
-* enlace 48723: BOE-A-2009-9841 (Artículo 18. Contenido del plan de gestión de residuos mineros., redacción de 20261024)
-* enlace 50934: BOE-A-2010-19046 (Artículo 12. Conselleria competente en materia de protección civil y gestión de emergencias., redacción de 20210101)
-* enlace 59859: BOE-A-2012-10653 (1. Objeto y ámbito, redacción de 20200123)
-* enlace 59861: BOE-A-2012-10653 (1. Objeto y ámbito, redacción de 20200123)
-* enlace 64697: BOE-A-2013-10949 (Artículo 14. Criterios de modificación sustancial., redacción de 20170901)
-* enlace 74877: BOE-A-2014-9626 (Artículo 27. Solicitud., redacción de 20160101)
-* enlace 74893: BOE-A-2014-9626 (Artículo 53. Solicitud., redacción de 20241210) -/
+/-- Real Decreto 1254/1999, de 16 de julio, por el que se aprueban medidas de control de los riesgos inherentes a los accidentes graves en los que intervengan sustancias peligrosas.: derogada 20151021; 33 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1999-15798».enlaces : fallosDestino «BOE-A-1999-15798».destino = [
       (14797, .derogadaDespues),
       (14798, .derogadaDespues),
@@ -12911,22 +12859,22 @@ theorem «BOE-A-1999-15798».enlaces : fallosDestino «BOE-A-1999-15798».destin
       (42898, .derogadaDespues),
       (43750, .derogadaDespues),
       (48716, .derogadaDespues),
-      (48723, .derogadaAntesDeLaRedaccion),
+      (48723, .derogadaDespues),
       (48732, .derogadaDespues),
-      (50934, .derogadaAntesDeLaRedaccion),
+      (50934, .derogadaDespues),
       (50939, .derogadaDespues),
       (52929, .derogadaDespues),
       (55561, .derogadaDespues),
-      (59859, .derogadaAntesDeLaRedaccion),
-      (59861, .derogadaAntesDeLaRedaccion),
+      (59859, .derogadaDespues),
+      (59861, .derogadaDespues),
       (59872, .derogadaDespues),
       (59874, .derogadaDespues),
       (60413, .derogadaDespues),
-      (64697, .derogadaAntesDeLaRedaccion),
+      (64697, .derogadaDespues),
       (74564, .derogadaDespues),
       (74875, .derogadaDespues),
-      (74877, .derogadaAntesDeLaRedaccion),
-      (74893, .derogadaAntesDeLaRedaccion),
+      (74877, .derogadaDespues),
+      (74893, .derogadaDespues),
       (74894, .derogadaDespues),
       (75780, .derogadaDespues),
       (75790, .derogadaDespues),
@@ -13752,7 +13700,7 @@ def «BOE-A-1999-1826».bloques : Norma where
     ⟨57846, [], false, true⟩,
     ⟨57848, [], false, true⟩,
     ⟨59304, [], false, true⟩,
-    ⟨59306, [], true, true⟩,
+    ⟨59306, [], false, true⟩,
     ⟨59308, [], true, true⟩,
     ⟨59310, [], false, true⟩,
     ⟨88926, [], false, true⟩,
@@ -13830,11 +13778,11 @@ def «BOE-A-1999-1826».bloques : Norma where
     ⟨2449579432, [], false, true⟩,
     ⟨2507963240, [], false, true⟩,
     ⟨76373872008, [], false, true⟩,
-    ⟨89429044662, [], true, true⟩,
-    ⟨89429044664, [], true, true⟩,
-    ⟨89429044666, [], true, true⟩,
+    ⟨89429044662, [], false, true⟩,
+    ⟨89429044664, [], false, true⟩,
+    ⟨89429044666, [], false, true⟩,
     ⟨89429044668, [], true, true⟩,
-    ⟨89429044670, [], true, true⟩,
+    ⟨89429044670, [], false, true⟩,
     ⟨93149054756, [], false, true⟩,
     ⟨95367639460, [], false, true⟩,
     ⟨3539412202388, [], false, true⟩,
@@ -14175,7 +14123,7 @@ def «BOE-A-1999-20063».bloques : Norma where
     ⟨133347010429300, [], false, true⟩,
     ⟨133363008495572, [], false, true⟩,
     ⟨241515232484856, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := [1164]
   citas := [
     ⟨66706, 930, none, true⟩]
@@ -14537,7 +14485,7 @@ def «BOE-A-1999-22670».destino : Destino := ⟨(.derogada 20141130), [
     ⟨70332, 20141130⟩,
     ⟨70333, 20141130⟩,
     ⟨70335, 20141130⟩,
-    ⟨70336, 20160101⟩,
+    ⟨70336, 20141130⟩,
     ⟨70337, 20141130⟩,
     ⟨70338, 20141130⟩,
     ⟨70339, 20141130⟩,
@@ -14584,8 +14532,7 @@ def «BOE-A-1999-22670».destino : Destino := ⟨(.derogada 20141130), [
     ⟨141232, 20260116⟩,
     ⟨141233, 20260116⟩]⟩
 
-/-- Ley 42/1999, de 25 de noviembre, de Régimen del Personal del Cuerpo de la Guardia Civil.: derogada 20141130; 71 enlaces, 31 en redacciones posteriores a la derogación:
-* enlace 70336: BOE-A-2014-12408 (Disposición transitoria sexta., redacción de 20160101)
+/-- Ley 42/1999, de 25 de noviembre, de Régimen del Personal del Cuerpo de la Guardia Civil.: derogada 20141130; 71 enlaces, 30 en redacciones posteriores a la derogación:
 * enlace 79267: BOE-A-2015-14285 (Artículo 1. Finalidad., redacción de 20151231)
 * enlace 79273: BOE-A-2015-14285 (Artículo 16. Convalidaciones y reconocimiento de créditos., redacción de 20151231)
 * enlace 89567: BOE-A-2017-5862 (Disposición transitoria tercera. Ascensos en las escalas a extinguir de la Ley 42/1999, de 25 de noviembre, de Régimen del Personal del Cuerpo de la Guardia Civil., redacción de 20170528)
@@ -14642,7 +14589,7 @@ theorem «BOE-A-1999-22670».enlaces : fallosDestino «BOE-A-1999-22670».destin
       (70332, .derogadaDespues),
       (70333, .derogadaDespues),
       (70335, .derogadaDespues),
-      (70336, .derogadaAntesDeLaRedaccion),
+      (70336, .derogadaDespues),
       (70337, .derogadaDespues),
       (70338, .derogadaDespues),
       (70339, .derogadaDespues),
@@ -15303,12 +15250,11 @@ theorem «BOE-A-1999-24183».enlaces : bienFormada «BOE-A-1999-24183».bloques 
   decide +kernel
 
 def «BOE-A-1999-24267».destino : Destino := ⟨(.derogada 20130919), [
-    ⟨42165, 20230318⟩]⟩
+    ⟨42165, 20080613⟩]⟩
 
-/-- Real Decreto 1912/1999, de 17 de diciembre por el que se aprueba el Reglamento de ejecución de la Ley 32/1999, de 8 de octubre, de Solidaridad con las Víctimas del Terrorismo.: derogada 20130919; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 42165: BOE-A-2008-10128 (Vigésimo octavo., redacción de 20230318) -/
+/-- Real Decreto 1912/1999, de 17 de diciembre por el que se aprueba el Reglamento de ejecución de la Ley 32/1999, de 8 de octubre, de Solidaridad con las Víctimas del Terrorismo.: derogada 20130919; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1999-24267».enlaces : fallosDestino «BOE-A-1999-24267».destino = [
-      (42165, .derogadaAntesDeLaRedaccion)] := by
+      (42165, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-1999-24419».bloques : Norma where
@@ -16504,7 +16450,7 @@ def «BOE-A-1999-2944».bloques : Norma where
     ⟨50375702, [], false, true⟩,
     ⟨50375704, [], false, true⟩,
     ⟨50375706, [], false, true⟩,
-    ⟨50375708, [], true, true⟩,
+    ⟨50375708, [], false, true⟩,
     ⟨50375710, [], false, true⟩,
     ⟨50375768, [], false, true⟩,
     ⟨50375770, [], false, true⟩,

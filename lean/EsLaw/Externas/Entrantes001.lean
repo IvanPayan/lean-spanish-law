@@ -2152,10 +2152,8 @@ theorem «BOE-A-1968-1060».entrantes_remisiones : bienFormada «BOE-A-1968-1060
 def «BOE-A-1969-1187».entrantes : Norma := { «BOE-A-1969-1187» with citas := [
     ⟨3697, 16777216000, some 2, true⟩] }
 
-/-- Citas entrantes a BOE-A-1969-1187 desde otras normas: 1, 1 no resuelven:
-* cita 3697: BOE-A-1994-1565 (Artículo 1.) → «artículo 8.2 del Decreto 2346/1969, de 25 de septiembre»: `sinContenido` -/
-theorem «BOE-A-1969-1187».entrantes_remisiones : bienFormada «BOE-A-1969-1187».entrantes = true ∧ fallos «BOE-A-1969-1187».entrantes = [
-      ⟨3697, .sinContenido⟩] := by
+/-- Citas entrantes a BOE-A-1969-1187 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-1969-1187».entrantes_remisiones : bienFormada «BOE-A-1969-1187».entrantes = true ∧ fallos «BOE-A-1969-1187».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-1970-1000».entrantes : Norma := { «BOE-A-1970-1000» with citas := [

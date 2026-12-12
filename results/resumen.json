@@ -12,45 +12,45 @@
    "Normas": 8900,
    "Texto": 10672
   },
-  "teoremas_con_fallos": 2692
+  "teoremas_con_fallos": 2687
  },
  "internas": {
   "total": 123401,
   "por_estado": {
-   "ok": 119587,
+   "ok": 119594,
    "articuloNoExiste": 2491,
    "apartadoNoExiste": 394,
    "numeroAntiguo": 1,
-   "sinContenido": 909,
+   "sinContenido": 902,
    "caducado": 19
   },
   "explicitas": 37064,
   "explicitas_por_estado": {
-   "ok": 36590,
+   "ok": 36593,
    "numeroAntiguo": 1,
-   "sinContenido": 337,
+   "sinContenido": 334,
    "apartadoNoExiste": 71,
    "articuloNoExiste": 55,
    "caducado": 10
   },
-  "fallos": 3814
+  "fallos": 3807
  },
  "externas_articulo": {
   "total": 58215,
   "destinos": 2280,
   "por_estado": {
-   "ok": 56959,
-   "sinContenido": 1001,
+   "ok": 56963,
+   "sinContenido": 997,
    "articuloNoExiste": 80,
    "apartadoNoExiste": 152,
    "caducado": 23
   },
-  "fallos": 1256,
-  "candidatos": 1519,
-  "normas_con_candidatos": 747,
+  "fallos": 1252,
+  "candidatos": 1461,
+  "normas_con_candidatos": 707,
   "por_relacion": {
-   "redactada_tras": 332,
-   "rota_por_cambio": 1039,
+   "redactada_tras": 276,
+   "rota_por_cambio": 1037,
    "anterior": 99,
    "sin_fecha": 49
   }
@@ -61,29 +61,29 @@
   "comprobados": 124406,
   "destinos": 4906,
   "por_estado": {
-   "ok": 108107,
-   "derogadaDespues": 13607,
+   "ok": 108165,
+   "derogadaDespues": 14267,
    "caducado": 50,
-   "derogadaAntesDeLaRedaccion": 1206,
+   "derogadaAntesDeLaRedaccion": 546,
    "vigenciaAgotada": 394,
-   "sinContenido": 1028,
+   "sinContenido": 970,
    "anulada": 14
   },
-  "fallos": 2692,
-  "normas_con_enlaces_tras_derogacion": 569,
+  "fallos": 1974,
+  "normas_con_enlaces_tras_derogacion": 274,
   "enlace_boe_a_otro_articulo": 343
  },
  "reformas": {
-  "total": 1959,
+  "total": 1898,
   "por_origen": {
-   "externa/cita_anterior_al_destino": 63,
-   "externa/reforma_posterior": 931,
+   "externa/cita_anterior_al_destino": 68,
+   "externa/reforma_posterior": 984,
    "externa/sin_rastro": 198,
-   "externa/ya_mal_al_redactar": 327,
+   "externa/ya_mal_al_redactar": 211,
    "interna/cita_anterior_al_destino": 3,
-   "interna/reforma_posterior": 241,
+   "interna/reforma_posterior": 291,
    "interna/sin_rastro": 112,
-   "interna/ya_mal_al_redactar": 84
+   "interna/ya_mal_al_redactar": 31
   },
   "principales": [
    {
@@ -95,13 +95,13 @@
    {
     "reforma": "BOE-A-2023-7052",
     "titulo": "Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera.",
-    "remisiones_rotas": 50,
-    "normas_afectadas": 26
+    "remisiones_rotas": 57,
+    "normas_afectadas": 27
    },
    {
     "reforma": "BOE-A-2015-11724",
     "titulo": "Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social.",
-    "remisiones_rotas": 37,
+    "remisiones_rotas": 39,
     "normas_afectadas": 27
    },
    {
@@ -109,6 +109,12 @@
     "titulo": "Real Decreto 88/2026, de 11 de febrero, por el que se aprueba el Reglamento general de suministro, comercialización y agregación de energía eléctrica.",
     "remisiones_rotas": 30,
     "normas_afectadas": 18
+   },
+   {
+    "reforma": "BOE-A-2022-22128",
+    "titulo": "Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.",
+    "remisiones_rotas": 26,
+    "normas_afectadas": 17
    },
    {
     "reforma": "BOE-A-2002-25037",
@@ -123,10 +129,10 @@
     "normas_afectadas": 2
    },
    {
-    "reforma": "BOE-A-2022-22128",
-    "titulo": "Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.",
-    "remisiones_rotas": 24,
-    "normas_afectadas": 17
+    "reforma": "BOE-A-2025-76",
+    "titulo": "Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.",
+    "remisiones_rotas": 23,
+    "normas_afectadas": 16
    },
    {
     "reforma": "BOE-A-2016-3407",
@@ -135,16 +141,10 @@
     "normas_afectadas": 8
    },
    {
-    "reforma": "BOE-A-2025-76",
-    "titulo": "Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.",
-    "remisiones_rotas": 20,
-    "normas_afectadas": 15
-   },
-   {
-    "reforma": "BOE-A-2024-11613",
-    "titulo": "Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.",
+    "reforma": "BOE-A-2003-23936",
+    "titulo": "Ley 62/2003, de 30 de diciembre, de medidas fiscales, administrativas y del orden social.",
     "remisiones_rotas": 18,
-    "normas_afectadas": 14
+    "normas_afectadas": 9
    }
   ]
  },

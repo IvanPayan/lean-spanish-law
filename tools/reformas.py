@@ -5,6 +5,9 @@ externas a una norma del corpus) se leen las versiones del bloque citado en el X
 (`<version id_norma=… fecha_vigencia=…>`) y se compara con la fecha de vigencia de la redacción que
 cita:
 
+La fecha de la cita es la de la versión más antigua del precepto que cita desde la que la frase citada sigue en el
+texto (corpus.fecha_frase): la última versión puede deberse a un cambio en otro apartado.
+
 - precepto vacío o caducado: la reforma es la versión que lo vació (la última). Si entró en vigor
   después de la redacción que cita, `reforma_posterior`; si antes, `ya_mal_al_redactar`.
 - apartado que no existe: la reforma es la primera versión del precepto posterior a la cita, si la
@@ -75,8 +78,9 @@ def main():
         for r in csv.DictReader(gzip.open(os.path.join(raiz, 'results', f), 'rt', encoding='utf-8')):
             if r['ambito'] != 'interna_explicita' or r['estado'] not in VACIO | APART | NOEX: continue
             ids = bloques(r['norma'])[1].get(r['art'], [])
-            origen, idn, fv = atribuir(r['norma'], ids[0] if len(ids) == 1 else '', r['estado'], r['desde_vigencia'])
-            out.append(dict(tipo='interna', origen=r['norma'], desde=r['desde'], fecha_cita=r['desde_vigencia'],
+            fc = corpus.fecha_frase(raiz, r['norma'], r['cita'], titulo=r['desde']) or r['desde_vigencia']   # desde cuándo está la cita
+            origen, idn, fv = atribuir(r['norma'], ids[0] if len(ids) == 1 else '', r['estado'], fc)
+            out.append(dict(tipo='interna', origen=r['norma'], desde=r['desde'], fecha_cita=fc,
                             destino=r['norma'], precepto=r['art'] + (f".{r['apt']}" if r['apt'] else ''), estado=r['estado'],
                             origen_del_fallo=origen, reforma=idn, vigencia_reforma=fv, titulo_reforma=titulo(idn) if idn else ''))
     for r in csv.DictReader(gzip.open(os.path.join(raiz, 'results', 'ext_enlaces.csv.gz'), 'rt', encoding='utf-8')):
@@ -88,8 +92,9 @@ def main():
             k = json.loads(r['claves'])[0] if r['claves'] else None
             ids = porclave.get(k[0], []) if k else []
             bid, prec = (ids[0] if len(ids) == 1 else ''), (k[0] + (f'.{k[1]}' if k[1] else '') if k else r['art'])
-        origen, idn, fv = atribuir(r['destino'], bid, r['estado'], r['desde_version'])
-        out.append(dict(tipo='externa', origen=r['norma'], desde=r['desde'], fecha_cita=r['desde_version'],
+        fc = corpus.fecha_frase(raiz, r['norma'], r['texto_enlace'], bid=r['bloque']) or r['desde_version']
+        origen, idn, fv = atribuir(r['destino'], bid, r['estado'], fc)
+        out.append(dict(tipo='externa', origen=r['norma'], desde=r['desde'], fecha_cita=fc,
                         destino=r['destino'], precepto=prec, estado=r['estado'],
                         origen_del_fallo=origen, reforma=idn, vigencia_reforma=fv, titulo_reforma=titulo(idn) if idn else ''))
     with gzip.open(os.path.join(raiz, 'results', 'reformas.csv.gz'), 'wt', newline='', encoding='utf-8') as fh:

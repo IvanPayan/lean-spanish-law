@@ -15,9 +15,9 @@
  "interna_implicita|ARTICULO_CADUCADO": 5,
  "interna_implicita|ARTICULO_NO_EXISTE": 1512,
  "interna_implicita|ARTICULO_NO_EXISTE_EN_NORMA_MODIFICADORA": 475,
- "interna_implicita|ARTICULO_SIN_CONTENIDO": 441,
+ "interna_implicita|ARTICULO_SIN_CONTENIDO": 438,
  "interna_implicita|norma_sin_articulos": 405,
- "interna_implicita|ok": 58515,
+ "interna_implicita|ok": 58518,
  "normas_analizadas": 6865,
  "normas_sin_xml": 0,
  "preceptos_excluidos": 12982

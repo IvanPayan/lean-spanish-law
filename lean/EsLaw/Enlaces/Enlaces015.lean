@@ -4299,11 +4299,11 @@ theorem «BOE-A-2015-8647».enlaces : bienFormada «BOE-A-2015-8647».bloques = 
   decide +kernel
 
 def «BOE-A-2015-8648».destino : Destino := ⟨(.derogada 20170801), [
-    ⟨92042, 20241225⟩,
+    ⟨92042, 20190922⟩,
     ⟨92110, 20240711⟩]⟩
 
 /-- Real Decreto 740/2015, de 31 de julio, por el que se regula el potencial de producción vitícola, y se modifica el Real Decreto 1079/2014, de 19 de diciembre, para la aplicación de las medidas del programa de apoyo 2014-2018 al sector vitivinícola.: derogada 20170801; 2 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 92042: BOE-A-2018-14803 (Artículo 10. Criterios de prioridad., redacción de 20241225)
+* enlace 92042: BOE-A-2018-14803 (Artículo 10. Criterios de prioridad., redacción de 20190922)
 * enlace 92110: BOE-A-2018-14803 (Disposición transitoria primera. Plantaciones ilegales de viñedo., redacción de 20240711) -/
 theorem «BOE-A-2015-8648».enlaces : fallosDestino «BOE-A-2015-8648».destino = [
       (92042, .derogadaAntesDeLaRedaccion),
@@ -5465,14 +5465,13 @@ theorem «BOE-A-2016-10303».enlaces : fallosDestino «BOE-A-2016-10303».destin
   decide +kernel
 
 def «BOE-A-2016-10459».destino : Destino := ⟨(.derogada 20180623), [
-    ⟨15962, 20250918⟩,
+    ⟨15962, 20171223⟩,
     ⟨89398, 20170513⟩,
     ⟨89403, 20170513⟩]⟩
 
-/-- Real Decreto 424/2016, de 11 de noviembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20180623; 3 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 15962: BOE-A-1997-86 (Artículo 1. Naturaleza y atribuciones., redacción de 20250918) -/
+/-- Real Decreto 424/2016, de 11 de noviembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20180623; 3 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2016-10459».enlaces : fallosDestino «BOE-A-2016-10459».destino = [
-      (15962, .derogadaAntesDeLaRedaccion),
+      (15962, .derogadaDespues),
       (89398, .derogadaDespues),
       (89403, .derogadaDespues)] := by
   decide +kernel
@@ -5733,13 +5732,12 @@ theorem «BOE-A-2016-11738».enlaces : bienFormada «BOE-A-2016-11738».bloques 
 
 def «BOE-A-2016-11950».destino : Destino := ⟨(.derogada 20240102), [
     ⟨128003, 20240102⟩,
-    ⟨128005, 20250102⟩]⟩
+    ⟨128005, 20240102⟩]⟩
 
-/-- Real Decreto 676/2016, de 16 de diciembre, por el que se regula el sistema de identificación y registro de los animales de la especie equina.: derogada 20240102; 2 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 128005: BOE-A-2023-22499 (Disposición transitoria cuarta. Periodo transitorio para el uso de medios de identificación codificados con base en el Real Decreto 685/2013, de 16 de septiembre, y al Real Decreto 676/2016, de 16 de diciembre., redacción de 20250102) -/
+/-- Real Decreto 676/2016, de 16 de diciembre, por el que se regula el sistema de identificación y registro de los animales de la especie equina.: derogada 20240102; 2 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2016-11950».enlaces : fallosDestino «BOE-A-2016-11950».destino = [
       (128003, .derogadaDespues),
-      (128005, .derogadaAntesDeLaRedaccion)] := by
+      (128005, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2016-12048».bloques : Norma where
@@ -11501,12 +11499,11 @@ theorem «BOE-A-2017-14858».enlaces : fallosDestino «BOE-A-2017-14858».destin
   decide +kernel
 
 def «BOE-A-2017-14861».destino : Destino := ⟨(.derogada 20230331), [
-    ⟨121429, 20251105⟩]⟩
+    ⟨121429, 20230331⟩]⟩
 
-/-- Real Decreto 1035/2017, de 15 de diciembre, por el que se regula el establecimiento y cambio de puerto base de los buques pesqueros, y por el que se modifica el Real Decreto 1549/2009, de 9 de octubre, sobre ordenación del sector pesquero y adaptación al Fondo Europeo de la Pesca.: derogada 20230331; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 121429: BOE-A-2022-23044 (Disposición transitoria primera. Tramitación de los expedientes y procedimientos iniciados al amparo del Real Decreto 1549/2009, de 9 de octubre y del Real Decreto 1035/2017 de 15 de diciembre., redacción de 20251105) -/
+/-- Real Decreto 1035/2017, de 15 de diciembre, por el que se regula el establecimiento y cambio de puerto base de los buques pesqueros, y por el que se modifica el Real Decreto 1549/2009, de 9 de octubre, sobre ordenación del sector pesquero y adaptación al Fondo Europeo de la Pesca.: derogada 20230331; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2017-14861».enlaces : fallosDestino «BOE-A-2017-14861».destino = [
-      (121429, .derogadaAntesDeLaRedaccion)] := by
+      (121429, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2017-15290».bloques : Norma where
@@ -12957,7 +12954,7 @@ def «BOE-A-2017-490».bloques : Norma where
     ⟨928, [], false, true⟩,
     ⟨930, [], false, true⟩,
     ⟨932, [], false, true⟩,
-    ⟨934, [], true, true⟩,
+    ⟨934, [], false, true⟩,
     ⟨1104, [], false, true⟩,
     ⟨1164, [], false, true⟩,
     ⟨1170, [], false, true⟩,
@@ -12999,7 +12996,7 @@ def «BOE-A-2017-490».bloques : Norma where
     ⟨3459908, [], false, true⟩,
     ⟨50375616, [], false, true⟩,
     ⟨50375618, [], false, true⟩,
-    ⟨50375620, [], true, true⟩,
+    ⟨50375620, [], false, true⟩,
     ⟨50485360, [], false, true⟩]
   caducados := [1325678, 1325680]
   citas := [
@@ -14843,12 +14840,11 @@ theorem «BOE-A-2017-7769».enlaces : bienFormada «BOE-A-2017-7769».bloques = 
   decide +kernel
 
 def «BOE-A-2017-7979».destino : Destino := ⟨(.derogada 20180721), [
-    ⟨15961, 20250918⟩]⟩
+    ⟨15961, 20171223⟩]⟩
 
-/-- Real Decreto 703/2017, de 7 de julio, por el que se desarrolla la estructura orgánica básica del Ministerio de Empleo y Seguridad Social y se modifica el Real Decreto 424/2016, de 11 de noviembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20180721; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 15961: BOE-A-1997-86 (Artículo 1. Naturaleza y atribuciones., redacción de 20250918) -/
+/-- Real Decreto 703/2017, de 7 de julio, por el que se desarrolla la estructura orgánica básica del Ministerio de Empleo y Seguridad Social y se modifica el Real Decreto 424/2016, de 11 de noviembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20180721; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2017-7979».enlaces : fallosDestino «BOE-A-2017-7979».destino = [
-      (15961, .derogadaAntesDeLaRedaccion)] := by
+      (15961, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2017-7983».destino : Destino := ⟨(.derogada 20230722), [
@@ -14870,7 +14866,7 @@ theorem «BOE-A-2017-7983».enlaces : fallosDestino «BOE-A-2017-7983».destino 
   decide +kernel
 
 def «BOE-A-2017-9016».destino : Destino := ⟨(.derogada 20181031), [
-    ⟨92044, 20241225⟩,
+    ⟨92044, 20190922⟩,
     ⟨92112, 20240711⟩,
     ⟨109862, 20210902⟩,
     ⟨122203, 20230302⟩,
@@ -14878,7 +14874,7 @@ def «BOE-A-2017-9016».destino : Destino := ⟨(.derogada 20181031), [
     ⟨144891, 20261031⟩]⟩
 
 /-- Real Decreto 772/2017, de 28 de julio, por el que se regula el potencial de producción vitícola.: derogada 20181031; 6 enlaces, 6 en redacciones posteriores a la derogación:
-* enlace 92044: BOE-A-2018-14803 (Artículo 10. Criterios de prioridad., redacción de 20241225)
+* enlace 92044: BOE-A-2018-14803 (Artículo 10. Criterios de prioridad., redacción de 20190922)
 * enlace 92112: BOE-A-2018-14803 (Disposición transitoria primera. Plantaciones ilegales de viñedo., redacción de 20240711)
 * enlace 109862: BOE-A-2021-14318 (Disposición adicional segunda. Sistema informatizado., redacción de 20210902)
 * enlace 122203: BOE-A-2022-23054 (Disposición adicional tercera. Integración de datos., redacción de 20230302)
@@ -15179,13 +15175,12 @@ theorem «BOE-A-2018-11066».enlaces : bienFormada «BOE-A-2018-11066».bloques 
   decide +kernel
 
 def «BOE-A-2018-11139».destino : Destino := ⟨(.derogada 20240425), [
-    ⟨39319, 20260613⟩,
+    ⟨39319, 20190418⟩,
     ⟨95999, 20190916⟩]⟩
 
-/-- Real Decreto 998/2018, de 3 de agosto, por el que se desarrolla la estructura orgánica básica del Ministerio de Industria, Comercio y Turismo.: derogada 20240425; 2 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 39319: BOE-A-2007-18582 (Artículo 1. Naturaleza jurídica, adscripción y denominación., redacción de 20260613) -/
+/-- Real Decreto 998/2018, de 3 de agosto, por el que se desarrolla la estructura orgánica básica del Ministerio de Industria, Comercio y Turismo.: derogada 20240425; 2 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2018-11139».enlaces : fallosDestino «BOE-A-2018-11139».destino = [
-      (39319, .derogadaAntesDeLaRedaccion),
+      (39319, .derogadaDespues),
       (95999, .derogadaDespues)] := by
   decide +kernel
 
@@ -15851,17 +15846,15 @@ def «BOE-A-2018-15056».destino : Destino := ⟨(.derogada 20231015), [
     ⟨105852, 20201001⟩,
     ⟨105865, 20200611⟩,
     ⟨105876, 20200611⟩,
-    ⟨119257, 20260725⟩,
-    ⟨119339, 20250731⟩,
+    ⟨119257, 20221027⟩,
+    ⟨119339, 20221027⟩,
     ⟨119393, 20221027⟩,
     ⟨119394, 20230101⟩,
     ⟨119395, 20230101⟩,
     ⟨127852, 20231019⟩,
     ⟨130884, 20230302⟩]⟩
 
-/-- Real Decreto 1363/2018, de 2 de noviembre, para la aplicación de las medidas del programa de apoyo 2019-2023 al sector vitivinícola español.: derogada 20231015; 15 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 119257: BOE-A-2022-17475 (Artículo 5. Requisitos de admisibilidad., redacción de 20260725)
-* enlace 119339: BOE-A-2022-17475 (Artículo 35. Requisitos de admisibilidad del solicitante., redacción de 20250731)
+/-- Real Decreto 1363/2018, de 2 de noviembre, para la aplicación de las medidas del programa de apoyo 2019-2023 al sector vitivinícola español.: derogada 20231015; 15 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 127852: BOE-A-2023-21476 (Artículo 6. Excepciones temporales al Reglamento Delegado (UE) 2016/1149 para las operaciones de reestructuración y reconversión de viñedos e inversiones en bodegas., redacción de 20231019) -/
 theorem «BOE-A-2018-15056».enlaces : fallosDestino «BOE-A-2018-15056».destino = [
       (105828, .derogadaDespues),
@@ -15872,8 +15865,8 @@ theorem «BOE-A-2018-15056».enlaces : fallosDestino «BOE-A-2018-15056».destin
       (105852, .derogadaDespues),
       (105865, .derogadaDespues),
       (105876, .derogadaDespues),
-      (119257, .derogadaAntesDeLaRedaccion),
-      (119339, .derogadaAntesDeLaRedaccion),
+      (119257, .derogadaDespues),
+      (119339, .derogadaDespues),
       (119393, .derogadaDespues),
       (119394, .derogadaDespues),
       (119395, .derogadaDespues),

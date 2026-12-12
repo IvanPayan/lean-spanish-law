@@ -1,14 +1,14 @@
 {
- "total": 1959,
+ "total": 1898,
  "por_origen": {
-  "externa/cita_anterior_al_destino": 63,
-  "externa/reforma_posterior": 931,
+  "externa/cita_anterior_al_destino": 68,
+  "externa/reforma_posterior": 984,
   "externa/sin_rastro": 198,
-  "externa/ya_mal_al_redactar": 327,
+  "externa/ya_mal_al_redactar": 211,
   "interna/cita_anterior_al_destino": 3,
-  "interna/reforma_posterior": 241,
+  "interna/reforma_posterior": 291,
   "interna/sin_rastro": 112,
-  "interna/ya_mal_al_redactar": 84
+  "interna/ya_mal_al_redactar": 31
  },
  "reformas": [
   {
@@ -20,13 +20,13 @@
   {
    "reforma": "BOE-A-2023-7052",
    "titulo": "Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera.",
-   "remisiones_rotas": 50,
-   "normas_afectadas": 26
+   "remisiones_rotas": 57,
+   "normas_afectadas": 27
   },
   {
    "reforma": "BOE-A-2015-11724",
    "titulo": "Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social.",
-   "remisiones_rotas": 37,
+   "remisiones_rotas": 39,
    "normas_afectadas": 27
   },
   {
@@ -34,6 +34,12 @@
    "titulo": "Real Decreto 88/2026, de 11 de febrero, por el que se aprueba el Reglamento general de suministro, comercialización y agregación de energía eléctrica.",
    "remisiones_rotas": 30,
    "normas_afectadas": 18
+  },
+  {
+   "reforma": "BOE-A-2022-22128",
+   "titulo": "Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.",
+   "remisiones_rotas": 26,
+   "normas_afectadas": 17
   },
   {
    "reforma": "BOE-A-2002-25037",
@@ -48,10 +54,10 @@
    "normas_afectadas": 2
   },
   {
-   "reforma": "BOE-A-2022-22128",
-   "titulo": "Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.",
-   "remisiones_rotas": 24,
-   "normas_afectadas": 17
+   "reforma": "BOE-A-2025-76",
+   "titulo": "Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.",
+   "remisiones_rotas": 23,
+   "normas_afectadas": 16
   },
   {
    "reforma": "BOE-A-2016-3407",
@@ -60,22 +66,16 @@
    "normas_afectadas": 8
   },
   {
-   "reforma": "BOE-A-2025-76",
-   "titulo": "Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.",
-   "remisiones_rotas": 20,
-   "normas_afectadas": 15
+   "reforma": "BOE-A-2003-23936",
+   "titulo": "Ley 62/2003, de 30 de diciembre, de medidas fiscales, administrativas y del orden social.",
+   "remisiones_rotas": 18,
+   "normas_afectadas": 9
   },
   {
    "reforma": "BOE-A-2024-11613",
    "titulo": "Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.",
    "remisiones_rotas": 18,
    "normas_afectadas": 14
-  },
-  {
-   "reforma": "BOE-A-2003-23936",
-   "titulo": "Ley 62/2003, de 30 de diciembre, de medidas fiscales, administrativas y del orden social.",
-   "remisiones_rotas": 17,
-   "normas_afectadas": 8
   },
   {
    "reforma": "BOE-A-2026-22083",
@@ -92,8 +92,20 @@
   {
    "reforma": "BOE-A-2003-10463",
    "titulo": "Ley 13/2003, de 23 de mayo, reguladora del contrato de concesión de obras públicas.",
-   "remisiones_rotas": 14,
+   "remisiones_rotas": 15,
    "normas_afectadas": 2
+  },
+  {
+   "reforma": "BOE-A-2020-4859",
+   "titulo": "Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.",
+   "remisiones_rotas": 15,
+   "normas_afectadas": 10
+  },
+  {
+   "reforma": "BOE-A-2004-18908",
+   "titulo": "Real Decreto Legislativo 6/2004, de 29 de octubre, por el que se aprueba el texto refundido de la Ley de ordenación y supervisión de los seguros privados.",
+   "remisiones_rotas": 14,
+   "normas_afectadas": 10
   },
   {
    "reforma": "BOE-A-2010-16131",
@@ -102,16 +114,16 @@
    "normas_afectadas": 7
   },
   {
-   "reforma": "BOE-A-2020-4859",
-   "titulo": "Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.",
-   "remisiones_rotas": 14,
-   "normas_afectadas": 9
-  },
-  {
    "reforma": "BOE-A-2013-13723",
    "titulo": "Ley 26/2013, de 27 de diciembre, de cajas de ahorros y fundaciones bancarias.",
    "remisiones_rotas": 13,
    "normas_afectadas": 9
+  },
+  {
+   "reforma": "BOE-A-2023-11022",
+   "titulo": "Ley 11/2023, de 8 de mayo, de trasposición de Directivas de la Unión Europea en materia de accesibilidad de determinados productos y servicios, migración de personas altamente cualificadas, tributaria y digitalización de actuaciones notariales y registrales; y por la que se modifica la Ley 12/2011, de 27 de mayo, sobre responsabilidad civil por daños nucleares o producidos por materiales radiactivos.",
+   "remisiones_rotas": 13,
+   "normas_afectadas": 12
   },
   {
    "reforma": "BOE-A-2023-625",
@@ -132,6 +144,12 @@
    "normas_afectadas": 7
   },
   {
+   "reforma": "BOE-A-2014-12327",
+   "titulo": "",
+   "remisiones_rotas": 12,
+   "normas_afectadas": 8
+  },
+  {
    "reforma": "BOE-A-2013-7061",
    "titulo": "",
    "remisiones_rotas": 11,
@@ -141,24 +159,6 @@
    "reforma": "BOE-A-1996-1579",
    "titulo": "Real Decreto 2064/1995, de 22 de diciembre, por el que se aprueba el Reglamento General sobre Cotización y Liquidación de otros Derechos de la Seguridad Social.",
    "remisiones_rotas": 11,
-   "normas_afectadas": 6
-  },
-  {
-   "reforma": "BOE-A-2003-13471",
-   "titulo": "Ley 19/2003, de 4 de julio, sobre régimen jurídico de los movimientos de capitales y de las transacciones económicas con el exterior y sobre determinadas medidas de prevención del blanqueo de capitales.",
-   "remisiones_rotas": 11,
-   "normas_afectadas": 4
-  },
-  {
-   "reforma": "BOE-A-2014-12327",
-   "titulo": "",
-   "remisiones_rotas": 11,
-   "normas_afectadas": 7
-  },
-  {
-   "reforma": "BOE-A-2015-11723",
-   "titulo": "Real Decreto Legislativo 7/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley de Suelo y Rehabilitación Urbana.",
-   "remisiones_rotas": 10,
    "normas_afectadas": 6
   }
  ]

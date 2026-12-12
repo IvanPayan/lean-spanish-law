@@ -9,13 +9,12 @@ namespace EsLaw.Enlaces
 open EsLaw
 
 def «BOE-A-2003-7872».destino : Destino := ⟨(.derogada 20230414), [
-    ⟨98314, 20250621⟩,
+    ⟨98314, 20190301⟩,
     ⟨125988, 20230414⟩]⟩
 
-/-- Ley 1/2003, de 20 de marzo, de Cooperativas de las Illes Balears.: derogada 20230414; 2 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 98314: BOE-A-2019-3911 (Artículo 5. Definiciones., redacción de 20250621) -/
+/-- Ley 1/2003, de 20 de marzo, de Cooperativas de las Illes Balears.: derogada 20230414; 2 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2003-7872».enlaces : fallosDestino «BOE-A-2003-7872».destino = [
-      (98314, .derogadaAntesDeLaRedaccion),
+      (98314, .derogadaDespues),
       (125988, .derogadaDespues)] := by
   decide +kernel
 
@@ -25,8 +24,8 @@ def «BOE-A-2003-811».destino : Destino := ⟨(.derogada 20211223), [
     ⟨63592, 20120131⟩,
     ⟨63593, 20120131⟩,
     ⟨112415, 20211123⟩,
-    ⟨112430, 20240322⟩,
-    ⟨112435, 20260323⟩,
+    ⟨112430, 20211223⟩,
+    ⟨112435, 20211223⟩,
     ⟨132654, 20230501⟩,
     ⟨146609, 20260323⟩,
     ⟨149101, 20200619⟩,
@@ -34,9 +33,7 @@ def «BOE-A-2003-811».destino : Destino := ⟨(.derogada 20211223), [
     ⟨150166, 20210713⟩,
     ⟨150195, 20211218⟩]⟩
 
-/-- Ley 7/2002, de 17 de diciembre, de Ordenación Urbanística de Andalucía.: derogada 20211223; 13 enlaces, 4 en redacciones posteriores a la derogación:
-* enlace 112430: BOE-A-2021-20916 (Disposición adicional cuarta. Desafectación de vías pecuarias sujetas a planeamiento urbanístico., redacción de 20240322)
-* enlace 112435: BOE-A-2021-20916 (Disposición transitoria segunda. Vigencia, innovación y adaptación de los planes e instrumentos vigentes., redacción de 20260323)
+/-- Ley 7/2002, de 17 de diciembre, de Ordenación Urbanística de Andalucía.: derogada 20211223; 13 enlaces, 2 en redacciones posteriores a la derogación:
 * enlace 132654: BOE-A-2023-9957 (Artículo 7. Oficina Andaluza de Economía Circular., redacción de 20230501)
 * enlace 146609: BOE-A-2026-422 (Artículo 67. Procedimiento y contenido de la declaración., redacción de 20260323) -/
 theorem «BOE-A-2003-811».enlaces : fallosDestino «BOE-A-2003-811».destino = [
@@ -45,8 +42,8 @@ theorem «BOE-A-2003-811».enlaces : fallosDestino «BOE-A-2003-811».destino = 
       (63592, .derogadaDespues),
       (63593, .derogadaDespues),
       (112415, .derogadaDespues),
-      (112430, .derogadaAntesDeLaRedaccion),
-      (112435, .derogadaAntesDeLaRedaccion),
+      (112430, .derogadaDespues),
+      (112435, .derogadaDespues),
       (132654, .derogadaAntesDeLaRedaccion),
       (146609, .derogadaAntesDeLaRedaccion),
       (149101, .derogadaDespues),
@@ -1489,7 +1486,7 @@ def «BOE-A-2004-10070».bloques : Norma where
     ⟨3306850, [], false, true⟩,
     ⟨3306852, [], false, true⟩,
     ⟨3309732, [], false, true⟩,
-    ⟨3309734, [], true, true⟩,
+    ⟨3309734, [], false, true⟩,
     ⟨3309736, [], false, true⟩,
     ⟨3309738, [], false, true⟩,
     ⟨3312620, [], false, true⟩,
@@ -2338,17 +2335,15 @@ def «BOE-A-2004-16384».destino : Destino := ⟨(.derogada 20160218), [
     ⟨42358, 20080614⟩,
     ⟨48409, 20091216⟩,
     ⟨48411, 20091216⟩,
-    ⟨48485, 20250101⟩,
+    ⟨48485, 20090318⟩,
     ⟨57075, 20111211⟩,
     ⟨57085, 20111211⟩,
     ⟨57087, 20111211⟩,
-    ⟨62512, 20180101⟩,
+    ⟨62512, 20111222⟩,
     ⟨74559, 20131228⟩,
     ⟨86297, 20160727⟩]⟩
 
-/-- Ley 7/2004, de 16 de julio, gallega para la igualdad de mujeres y hombres.: derogada 20160218; 23 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 48485: BOE-A-2009-807 (Artículo 40. Consejo Gallego de Bienestar Social., redacción de 20250101)
-* enlace 62512: BOE-A-2012-550 (Artículo 37. Composición del Consejo Gallego de Acción Voluntaria., redacción de 20180101)
+/-- Ley 7/2004, de 16 de julio, gallega para la igualdad de mujeres y hombres.: derogada 20160218; 23 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 86297: BOE-A-2016-8271 (Artículo 5. Igualdad de género y composición equilibrada., redacción de 20160727) -/
 theorem «BOE-A-2004-16384».enlaces : fallosDestino «BOE-A-2004-16384».destino = [
       (21544, .derogadaDespues),
@@ -2367,11 +2362,11 @@ theorem «BOE-A-2004-16384».enlaces : fallosDestino «BOE-A-2004-16384».destin
       (42358, .derogadaDespues),
       (48409, .derogadaDespues),
       (48411, .derogadaDespues),
-      (48485, .derogadaAntesDeLaRedaccion),
+      (48485, .derogadaDespues),
       (57075, .derogadaDespues),
       (57085, .derogadaDespues),
       (57087, .derogadaDespues),
-      (62512, .derogadaAntesDeLaRedaccion),
+      (62512, .derogadaDespues),
       (74559, .derogadaDespues),
       (86297, .derogadaAntesDeLaRedaccion)] := by
   decide +kernel
@@ -3192,7 +3187,7 @@ def «BOE-A-2004-18908».bloques : Norma where
     ⟨241515232484856, [], false, true⟩,
     ⟨5068305638689848, [], false, true⟩,
     ⟨192449457245463224, [], false, true⟩,
-    ⟨320830677534479352437, [], true, true⟩,
+    ⟨320830677534479352437, [], false, true⟩,
     ⟨924813737541446342160951559516, [], false, true⟩,
     ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := []
@@ -5087,7 +5082,7 @@ def «BOE-A-2004-21908».bloques : Norma where
     ⟨5098940373430152, [], true, true⟩,
     ⟨398426779060974354, [], false, true⟩,
     ⟨279789056270766774772, [], true, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩,
+    ⟨61919760983444921512119114559391836, [], false, true⟩,
     ⟨383356424149135361717112343334095829632237780684, [], true, true⟩]
   caducados := [962, 1325992, 1325994, 1326052, 1326054, 1326056, 1326058, 1326060, 1326062, 1326064, 1326066, 1326068, 1326070, 1326128, 1326130, 1326132, 1326134, 1326136, 1326138, 1326140, 1326142, 1326144, 1326146, 1326204, 1326206, 1594262, 3350170, 3350172, 60636534, 60674078, 127360892, 127360894, 2304242870]
   citas := [
@@ -5111,21 +5106,19 @@ theorem «BOE-A-2004-21908».enlaces : bienFormada «BOE-A-2004-21908».bloques 
 def «BOE-A-2004-2316».destino : Destino := ⟨(.derogada 20160113), [
     ⟨16734, 20100101⟩,
     ⟨39466, 20130918⟩,
-    ⟨46732, 20230323⟩,
-    ⟨46761, 20230323⟩,
+    ⟨46732, 20100321⟩,
+    ⟨46761, 20100321⟩,
     ⟨48942, 20131020⟩,
     ⟨70709, 20140209⟩,
     ⟨73821, 20140705⟩,
     ⟨150814, 20130101⟩]⟩
 
-/-- Real Decreto 223/2004, de 6 de febrero, por el que se regulan los ensayos clínicos con medicamentos.: derogada 20160113; 8 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 46732: BOE-A-2009-17606 (Artículo 30. Investigaciones clínicas., redacción de 20230323)
-* enlace 46761: BOE-A-2009-17607 (Artículo 26. Investigaciones clínicas., redacción de 20230323) -/
+/-- Real Decreto 223/2004, de 6 de febrero, por el que se regulan los ensayos clínicos con medicamentos.: derogada 20160113; 8 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2004-2316».enlaces : fallosDestino «BOE-A-2004-2316».destino = [
       (16734, .derogadaDespues),
       (39466, .derogadaDespues),
-      (46732, .derogadaAntesDeLaRedaccion),
-      (46761, .derogadaAntesDeLaRedaccion),
+      (46732, .derogadaDespues),
+      (46761, .derogadaDespues),
       (48942, .derogadaDespues),
       (70709, .derogadaDespues),
       (73821, .derogadaDespues),
@@ -5442,7 +5435,7 @@ def «BOE-A-2004-3453».bloques : Norma where
     ⟨35430, [], false, true⟩,
     ⟨35432, [], false, true⟩,
     ⟨35434, [], false, true⟩,
-    ⟨35436, [], true, true⟩,
+    ⟨35436, [], false, true⟩,
     ⟨35438, [], false, true⟩,
     ⟨35496, [], false, true⟩,
     ⟨35498, [], false, true⟩,
@@ -7246,7 +7239,7 @@ def «BOE-A-2004-4456».destino : Destino := ⟨(.derogada 20150101), [
     ⟨7681, 20141129⟩,
     ⟨8093, 20070101⟩,
     ⟨8117, 20150101⟩,
-    ⟨9004, 20220410⟩,
+    ⟨9004, 20061201⟩,
     ⟨9781, 20081226⟩,
     ⟨10443, 20061231⟩,
     ⟨11269, 20071121⟩,
@@ -7259,7 +7252,7 @@ def «BOE-A-2004-4456».destino : Destino := ⟨(.derogada 20150101), [
     ⟨26847, 20070224⟩,
     ⟨28648, 20060318⟩,
     ⟨28773, 20040806⟩,
-    ⟨28792, 20150712⟩,
+    ⟨28792, 20081119⟩,
     ⟨29822, 20050101⟩,
     ⟨29825, 20050101⟩,
     ⟨30737, 20040313⟩,
@@ -7267,9 +7260,9 @@ def «BOE-A-2004-4456».destino : Destino := ⟨(.derogada 20150101), [
     ⟨30769, 20061201⟩,
     ⟨30770, 20061201⟩,
     ⟨30771, 20061201⟩,
-    ⟨30772, 20220311⟩,
-    ⟨30773, 20220311⟩,
-    ⟨30796, 20160101⟩,
+    ⟨30772, 20040313⟩,
+    ⟨30773, 20040313⟩,
+    ⟨30796, 20040313⟩,
     ⟨30819, 20121031⟩,
     ⟨32221, 20051120⟩,
     ⟨32222, 20051120⟩,
@@ -7278,27 +7271,27 @@ def «BOE-A-2004-4456».destino : Destino := ⟨(.derogada 20150101), [
     ⟨33950, 20060719⟩,
     ⟨33951, 20060719⟩,
     ⟨33952, 20060719⟩,
-    ⟨34930, 20261008⟩,
+    ⟨34930, 20070101⟩,
     ⟨35100, 20140101⟩,
     ⟨35195, 20140101⟩,
     ⟨35648, 20070118⟩,
     ⟨35651, 20070118⟩,
-    ⟨37063, 20241024⟩,
+    ⟨37063, 20060607⟩,
     ⟨37671, 20080101⟩,
-    ⟨38087, 20150430⟩,
-    ⟨38439, 20190101⟩,
-    ⟨38574, 20230425⟩,
+    ⟨38087, 20070101⟩,
+    ⟨38439, 20080101⟩,
+    ⟨38574, 20080101⟩,
     ⟨38678, 20130101⟩,
-    ⟨38685, 20230425⟩,
+    ⟨38685, 20130101⟩,
     ⟨38742, 20130101⟩,
     ⟨40495, 20080101⟩,
     ⟨40498, 20080101⟩,
-    ⟨40815, 20150515⟩,
+    ⟨40815, 20071230⟩,
     ⟨40826, 20071230⟩,
     ⟨41558, 20070401⟩,
     ⟨41559, 20070401⟩,
     ⟨42406, 20110101⟩,
-    ⟨43302, 20240201⟩,
+    ⟨43302, 20081118⟩,
     ⟨43963, 20090101⟩,
     ⟨43966, 20090101⟩,
     ⟨45408, 20080422⟩,
@@ -7320,7 +7313,7 @@ def «BOE-A-2004-4456».destino : Destino := ⟨(.derogada 20150101), [
     ⟨55443, 20111015⟩,
     ⟨57444, 20120101⟩,
     ⟨59282, 20110101⟩,
-    ⟨59428, 20180705⟩,
+    ⟨59428, 20110529⟩,
     ⟨59680, 20121018⟩,
     ⟨60724, 20121031⟩,
     ⟨60731, 20121031⟩,
@@ -7333,8 +7326,8 @@ def «BOE-A-2004-4456».destino : Destino := ⟨(.derogada 20150101), [
     ⟨61630, 20131031⟩,
     ⟨61635, 20130101⟩,
     ⟨61914, 20140101⟩,
-    ⟨62389, 20170715⟩,
-    ⟨62390, 20170715⟩,
+    ⟨62389, 20120331⟩,
+    ⟨62390, 20120527⟩,
     ⟨63177, 20120701⟩,
     ⟨63180, 20120701⟩,
     ⟨63726, 20120621⟩,
@@ -7355,9 +7348,9 @@ def «BOE-A-2004-4456».destino : Destino := ⟨(.derogada 20150101), [
     ⟨70232, 20150101⟩,
     ⟨70233, 20150101⟩,
     ⟨70240, 20150101⟩,
-    ⟨70241, 20241222⟩,
+    ⟨70241, 20150101⟩,
     ⟨70244, 20150101⟩,
-    ⟨70246, 20180705⟩,
+    ⟨70246, 20150101⟩,
     ⟨70251, 20150101⟩,
     ⟨70252, 20150101⟩,
     ⟨70261, 20150101⟩,
@@ -7375,28 +7368,10 @@ def «BOE-A-2004-4456».destino : Destino := ⟨(.derogada 20150101), [
     ⟨75050, 20140808⟩,
     ⟨83615, 20150724⟩]⟩
 
-/-- Real Decreto Legislativo 4/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley del Impuesto sobre Sociedades.: derogada 20150101; 134 enlaces, 22 en redacciones posteriores a la derogación:
-* enlace 9004: BOE-A-1992-28740 (Artículo 79. Base imponible. Reglas especiales., redacción de 20220410)
-* enlace 28792: BOE-A-2004-14532 (Artículo 13. Base para el cálculo de la obligación de retener e ingresar a cuenta., redacción de 20150712)
-* enlace 30772: BOE-A-2004-4527 (Artículo 18. Determinación de la base imponible., redacción de 20220311)
-* enlace 30773: BOE-A-2004-4527 (Artículo 18. Determinación de la base imponible., redacción de 20220311)
-* enlace 30796: BOE-A-2004-4527 (Artículo 31. Obligación de retener e ingresar a cuenta., redacción de 20160101)
-* enlace 34930: BOE-A-2006-20764 (Artículo 7. Rentas exentas., redacción de 20261008)
-* enlace 37063: BOE-A-2006-9958 (Disposición transitoria primera. De la constitución e inicio de la actividad ordinaria de la Corporación RTVE y las sociedades prestadoras del servicio público., redacción de 20241024)
-* enlace 38087: BOE-A-2007-13908 (Artículo 9. Conceptos de inversión incentivables., redacción de 20150430)
-* enlace 38439: BOE-A-2007-15984 (Disposición adicional primera. Efectos de la falta de resolución en plazo de determinados procedimientos tributarios., redacción de 20190101)
-* enlace 38574: BOE-A-2007-15984 (Artículo 5. Contenido del Censo de Empresarios, Profesionales y Retenedores., redacción de 20230425)
-* enlace 38685: BOE-A-2007-15984 (Artículo 42 ter. Obligación de información sobre valores, derechos, seguros y rentas depositados, gestionados u obtenidas en el extranjero., redacción de 20230425)
-* enlace 40815: BOE-A-2007-22439 (Artículo 21. Incentivos fiscales., redacción de 20150515)
-* enlace 43302: BOE-A-2008-18497 (Artículo 2. Obligados a presentar el modelo 216., redacción de 20240201)
-* enlace 59428: BOE-A-2011-9280 (Artículo 48. Impuesto sobre actividades de juego., redacción de 20180705)
-* enlace 62389: BOE-A-2012-4441 (Disposición adicional primera. Declaración tributaria especial., redacción de 20170715)
-* enlace 62390: BOE-A-2012-4441 (Disposición adicional primera. Declaración tributaria especial., redacción de 20170715)
+/-- Real Decreto Legislativo 4/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley del Impuesto sobre Sociedades.: derogada 20150101; 134 enlaces, 4 en redacciones posteriores a la derogación:
 * enlace 64487: BOE-A-2013-10074 (Disposición final decimocuarta. Entrada en vigor., redacción de 20180904)
 * enlace 64488: BOE-A-2013-10074 (Disposición final decimocuarta. Entrada en vigor., redacción de 20180904)
 * enlace 64489: BOE-A-2013-10074 (Disposición final decimocuarta. Entrada en vigor., redacción de 20180904)
-* enlace 70241: BOE-A-2014-12328 (Disposición transitoria decimosexta. Régimen transitorio aplicable a las pérdidas por deterioro de los valores representativos de la participación en el capital o en los fondos propios de entidades, y a las rentas negativas obtenidas en el extranjero a través de un establecimiento permanente, generadas en períodos impositivos iniciados con anterioridad a 1 de enero de 2013., redacción de 20241222)
-* enlace 70246: BOE-A-2014-12328 (Disposición transitoria vigésima. Régimen transitorio de la reducción de ingresos procedentes de determinados activos intangibles del contribuyente disponibles con anterioridad a 1 de julio de 2016., redacción de 20180705)
 * enlace 83615: BOE-A-2015-9206 (Artículo 5. Definiciones., redacción de 20150724) -/
 theorem «BOE-A-2004-4456».enlaces : fallosDestino «BOE-A-2004-4456».destino = [
       (489, .derogadaDespues),
@@ -7405,7 +7380,7 @@ theorem «BOE-A-2004-4456».enlaces : fallosDestino «BOE-A-2004-4456».destino 
       (7681, .derogadaDespues),
       (8093, .derogadaDespues),
       (8117, .derogadaDespues),
-      (9004, .derogadaAntesDeLaRedaccion),
+      (9004, .derogadaDespues),
       (9781, .derogadaDespues),
       (10443, .derogadaDespues),
       (11269, .derogadaDespues),
@@ -7418,7 +7393,7 @@ theorem «BOE-A-2004-4456».enlaces : fallosDestino «BOE-A-2004-4456».destino 
       (26847, .derogadaDespues),
       (28648, .derogadaDespues),
       (28773, .derogadaDespues),
-      (28792, .derogadaAntesDeLaRedaccion),
+      (28792, .derogadaDespues),
       (29822, .derogadaDespues),
       (29825, .derogadaDespues),
       (30737, .derogadaDespues),
@@ -7426,9 +7401,9 @@ theorem «BOE-A-2004-4456».enlaces : fallosDestino «BOE-A-2004-4456».destino 
       (30769, .derogadaDespues),
       (30770, .derogadaDespues),
       (30771, .derogadaDespues),
-      (30772, .derogadaAntesDeLaRedaccion),
-      (30773, .derogadaAntesDeLaRedaccion),
-      (30796, .derogadaAntesDeLaRedaccion),
+      (30772, .derogadaDespues),
+      (30773, .derogadaDespues),
+      (30796, .derogadaDespues),
       (30819, .derogadaDespues),
       (32221, .derogadaDespues),
       (32222, .derogadaDespues),
@@ -7437,27 +7412,27 @@ theorem «BOE-A-2004-4456».enlaces : fallosDestino «BOE-A-2004-4456».destino 
       (33950, .derogadaDespues),
       (33951, .derogadaDespues),
       (33952, .derogadaDespues),
-      (34930, .derogadaAntesDeLaRedaccion),
+      (34930, .derogadaDespues),
       (35100, .derogadaDespues),
       (35195, .derogadaDespues),
       (35648, .derogadaDespues),
       (35651, .derogadaDespues),
-      (37063, .derogadaAntesDeLaRedaccion),
+      (37063, .derogadaDespues),
       (37671, .derogadaDespues),
-      (38087, .derogadaAntesDeLaRedaccion),
-      (38439, .derogadaAntesDeLaRedaccion),
-      (38574, .derogadaAntesDeLaRedaccion),
+      (38087, .derogadaDespues),
+      (38439, .derogadaDespues),
+      (38574, .derogadaDespues),
       (38678, .derogadaDespues),
-      (38685, .derogadaAntesDeLaRedaccion),
+      (38685, .derogadaDespues),
       (38742, .derogadaDespues),
       (40495, .derogadaDespues),
       (40498, .derogadaDespues),
-      (40815, .derogadaAntesDeLaRedaccion),
+      (40815, .derogadaDespues),
       (40826, .derogadaDespues),
       (41558, .derogadaDespues),
       (41559, .derogadaDespues),
       (42406, .derogadaDespues),
-      (43302, .derogadaAntesDeLaRedaccion),
+      (43302, .derogadaDespues),
       (43963, .derogadaDespues),
       (43966, .derogadaDespues),
       (45408, .derogadaDespues),
@@ -7479,7 +7454,7 @@ theorem «BOE-A-2004-4456».enlaces : fallosDestino «BOE-A-2004-4456».destino 
       (55443, .derogadaDespues),
       (57444, .derogadaDespues),
       (59282, .derogadaDespues),
-      (59428, .derogadaAntesDeLaRedaccion),
+      (59428, .derogadaDespues),
       (59680, .derogadaDespues),
       (60724, .derogadaDespues),
       (60731, .derogadaDespues),
@@ -7492,8 +7467,8 @@ theorem «BOE-A-2004-4456».enlaces : fallosDestino «BOE-A-2004-4456».destino 
       (61630, .derogadaDespues),
       (61635, .derogadaDespues),
       (61914, .derogadaDespues),
-      (62389, .derogadaAntesDeLaRedaccion),
-      (62390, .derogadaAntesDeLaRedaccion),
+      (62389, .derogadaDespues),
+      (62390, .derogadaDespues),
       (63177, .derogadaDespues),
       (63180, .derogadaDespues),
       (63726, .derogadaDespues),
@@ -7514,9 +7489,9 @@ theorem «BOE-A-2004-4456».enlaces : fallosDestino «BOE-A-2004-4456».destino 
       (70232, .derogadaDespues),
       (70233, .derogadaDespues),
       (70240, .derogadaDespues),
-      (70241, .derogadaAntesDeLaRedaccion),
+      (70241, .derogadaDespues),
       (70244, .derogadaDespues),
-      (70246, .derogadaAntesDeLaRedaccion),
+      (70246, .derogadaDespues),
       (70251, .derogadaDespues),
       (70252, .derogadaDespues),
       (70261, .derogadaDespues),
@@ -9351,7 +9326,7 @@ theorem «BOE-A-2005-12101».enlaces : fallosDestino «BOE-A-2005-12101».destin
   decide +kernel
 
 def «BOE-A-2005-12378».destino : Destino := ⟨(.derogada 20130711), [
-    ⟨36937, 20230101⟩,
+    ⟨36937, 20060527⟩,
     ⟨48993, 20101014⟩,
     ⟨48995, 20101014⟩,
     ⟨61115, 20121118⟩,
@@ -9359,10 +9334,9 @@ def «BOE-A-2005-12378».destino : Destino := ⟨(.derogada 20130711), [
     ⟨67868, 20130711⟩,
     ⟨67869, 20130711⟩]⟩
 
-/-- Real Decreto 824/2005, de 8 de julio, sobre productos fertilizantes.: derogada 20130711; 7 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 36937: BOE-A-2006-9189 (Artículo 1. Creación y funciones del Comité de Expertos en Fertilización., redacción de 20230101) -/
+/-- Real Decreto 824/2005, de 8 de julio, sobre productos fertilizantes.: derogada 20130711; 7 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2005-12378».enlaces : fallosDestino «BOE-A-2005-12378».destino = [
-      (36937, .derogadaAntesDeLaRedaccion),
+      (36937, .derogadaDespues),
       (48993, .derogadaDespues),
       (48995, .derogadaDespues),
       (61115, .derogadaDespues),
@@ -9596,15 +9570,14 @@ theorem «BOE-A-2005-13113».enlaces : fallosDestino «BOE-A-2005-13113».destin
 
 def «BOE-A-2005-13120».destino : Destino := ⟨(.derogada 20131001), [
     ⟨37497, 20070630⟩,
-    ⟨37501, 20240102⟩,
+    ⟨37501, 20070630⟩,
     ⟨49901, 20100130⟩,
     ⟨49976, 20100130⟩]⟩
 
-/-- Real Decreto 947 /2005, de 29 de julio, por el que se establece un sistema de identificación y registro de los animales de las especies ovina y caprina.: derogada 20131001; 4 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 37501: BOE-A-2007-12694 (Artículo 4. Registro general de identificación individual de animales., redacción de 20240102) -/
+/-- Real Decreto 947 /2005, de 29 de julio, por el que se establece un sistema de identificación y registro de los animales de las especies ovina y caprina.: derogada 20131001; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2005-13120».enlaces : fallosDestino «BOE-A-2005-13120».destino = [
       (37497, .derogadaDespues),
-      (37501, .derogadaAntesDeLaRedaccion),
+      (37501, .derogadaDespues),
       (49901, .derogadaDespues),
       (49976, .derogadaDespues)] := by
   decide +kernel
@@ -10706,23 +10679,19 @@ theorem «BOE-A-2005-15844».enlaces : bienFormada «BOE-A-2005-15844».bloques 
 def «BOE-A-2005-16092».destino : Destino := ⟨(.derogada 20210729), [
     ⟨53301, 20100630⟩,
     ⟨62146, 20110421⟩,
-    ⟨101866, 20221222⟩,
-    ⟨101867, 20221222⟩,
-    ⟨108904, 20230513⟩,
-    ⟨108905, 20230513⟩]⟩
+    ⟨101866, 20201211⟩,
+    ⟨101867, 20201211⟩,
+    ⟨108904, 20210729⟩,
+    ⟨108905, 20210729⟩]⟩
 
-/-- Real Decreto 1084/2005, de 16 de septiembre, de ordenación de la avicultura de carne.: derogada 20210729; 6 enlaces, 4 en redacciones posteriores a la derogación:
-* enlace 101866: BOE-A-2020-15872 (Artículo 19. Suministro directo de pequeñas cantidades de carne de aves de corral, de lagomorfos y de caza silvestre., redacción de 20221222)
-* enlace 101867: BOE-A-2020-15872 (Artículo 19. Suministro directo de pequeñas cantidades de carne de aves de corral, de lagomorfos y de caza silvestre., redacción de 20221222)
-* enlace 108904: BOE-A-2021-12609 (Disposición final séptima. Entrada en vigor., redacción de 20230513)
-* enlace 108905: BOE-A-2021-12609 (Disposición final séptima. Entrada en vigor., redacción de 20230513) -/
+/-- Real Decreto 1084/2005, de 16 de septiembre, de ordenación de la avicultura de carne.: derogada 20210729; 6 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2005-16092».enlaces : fallosDestino «BOE-A-2005-16092».destino = [
       (53301, .derogadaDespues),
       (62146, .derogadaDespues),
-      (101866, .derogadaAntesDeLaRedaccion),
-      (101867, .derogadaAntesDeLaRedaccion),
-      (108904, .derogadaAntesDeLaRedaccion),
-      (108905, .derogadaAntesDeLaRedaccion)] := by
+      (101866, .derogadaDespues),
+      (101867, .derogadaDespues),
+      (108904, .derogadaDespues),
+      (108905, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2005-16585».destino : Destino := ⟨(.derogada 20170101), [
@@ -10973,9 +10942,9 @@ theorem «BOE-A-2005-18265».enlaces : bienFormada «BOE-A-2005-18265».bloques 
   decide +kernel
 
 def «BOE-A-2005-18356».destino : Destino := ⟨(.derogada 20120721), [
-    ⟨26390, 20221019⟩,
-    ⟨28088, 20250812⟩,
-    ⟨28090, 20250812⟩,
+    ⟨26390, 20131031⟩,
+    ⟨28088, 20071018⟩,
+    ⟨28090, 20071018⟩,
     ⟨28782, 20110101⟩,
     ⟨28798, 20150712⟩,
     ⟨36619, 20060427⟩,
@@ -10987,48 +10956,39 @@ def «BOE-A-2005-18356».destino : Destino := ⟨(.derogada 20120721), [
     ⟨47973, 20110827⟩,
     ⟨48797, 20100630⟩,
     ⟨58376, 20110112⟩,
-    ⟨58380, 20130525⟩,
-    ⟨58382, 20130525⟩,
-    ⟨58383, 20130525⟩,
-    ⟨58384, 20130525⟩,
+    ⟨58380, 20110112⟩,
+    ⟨58382, 20110112⟩,
+    ⟨58383, 20110112⟩,
+    ⟨58384, 20110112⟩,
     ⟨58385, 20110112⟩,
     ⟨58387, 20110112⟩,
-    ⟨58388, 20120805⟩,
+    ⟨58388, 20110112⟩,
     ⟨58392, 20110112⟩,
-    ⟨58398, 20120805⟩,
+    ⟨58398, 20110112⟩,
     ⟨58408, 20110112⟩,
     ⟨58410, 20110112⟩,
-    ⟨58413, 20120805⟩,
+    ⟨58413, 20110112⟩,
     ⟨58416, 20110112⟩,
     ⟨58417, 20110112⟩,
     ⟨64046, 20120721⟩,
     ⟨77220, 20160205⟩,
     ⟨77564, 20151108⟩,
     ⟨93986, 20180627⟩,
-    ⟨105245, 20220926⟩,
+    ⟨105245, 20200901⟩,
     ⟨140179, 20251018⟩]⟩
 
-/-- Real Decreto 1309/2005, de 4 de noviembre, por el que se aprueba el Reglamento de la Ley 35/2003, de 4 de noviembre, de instituciones de inversión colectiva, y se adapta el régimen tributario de las instituciones de inversión colectiva.: derogada 20120721; 34 enlaces, 16 en redacciones posteriores a la derogación:
-* enlace 26390: BOE-A-2003-20331 (Artículo 40. Concepto, objeto social y reserva de actividad y de denominación., redacción de 20221019)
-* enlace 28088: BOE-A-2003-7253 (Artículo 10. Condicionantes., redacción de 20250812)
-* enlace 28090: BOE-A-2003-7253 (Artículo 10. Condicionantes., redacción de 20250812)
+/-- Real Decreto 1309/2005, de 4 de noviembre, por el que se aprueba el Reglamento de la Ley 35/2003, de 4 de noviembre, de instituciones de inversión colectiva, y se adapta el régimen tributario de las instituciones de inversión colectiva.: derogada 20120721; 34 enlaces, 7 en redacciones posteriores a la derogación:
+* enlace 26390: BOE-A-2003-20331 (Artículo 40. Concepto, objeto social y reserva de actividad y de denominación., redacción de 20131031)
 * enlace 28798: BOE-A-2004-14532 (Disposición adicional primera. Comercialización transfronteriza de acciones o participaciones de instituciones de inversión colectiva españolas., redacción de 20150712)
-* enlace 58380: BOE-A-2011-551 (Norma 2.ª Instrumentos que incorporan un derivado implícito y requisitos de liquidez., redacción de 20130525)
-* enlace 58382: BOE-A-2011-551 (Norma 2.ª Instrumentos que incorporan un derivado implícito y requisitos de liquidez., redacción de 20130525)
-* enlace 58383: BOE-A-2011-551 (Norma 2.ª Instrumentos que incorporan un derivado implícito y requisitos de liquidez., redacción de 20130525)
-* enlace 58384: BOE-A-2011-551 (Norma 2.ª Instrumentos que incorporan un derivado implícito y requisitos de liquidez., redacción de 20130525)
-* enlace 58388: BOE-A-2011-551 (Norma 4.ª Criterios específicos para el cómputo de la exposición por riesgo de mercado en la operativa con instrumentos derivados., redacción de 20120805)
-* enlace 58398: BOE-A-2011-551 (Norma 21.ª Cómputo del riesgo de contraparte por la utilización de instrumentos financieros derivados., redacción de 20120805)
-* enlace 58413: BOE-A-2011-551 (Norma 26.ª IIC con objetivo concreto de rentabilidad garantizado., redacción de 20120805)
 * enlace 77220: BOE-A-2015-11932 (Artículo 10. Entrega del indicador de riesgo y de las alertas sobre liquidez y complejidad., redacción de 20160205)
 * enlace 77564: BOE-A-2015-12056 (Artículo 23. Designación y destitución del administrador provisional., redacción de 20151108)
 * enlace 93986: BOE-A-2018-4247 (Disposición transitoria única. Advertencias en extractos de posición en relación con instrumentos financieros especialmente complejos que con carácter general no resultan adecuados para clientes minoristas o con instrumentos financieros que a su vez son pasivos admisibles para la recapitalización interna., redacción de 20180627)
-* enlace 105245: BOE-A-2020-4859 (Artículo 578. Régimen especial del concurso de acreedores., redacción de 20220926)
+* enlace 105245: BOE-A-2020-4859 (Artículo 578. Régimen especial del concurso de acreedores., redacción de 20200901)
 * enlace 140179: BOE-A-2025-20793 (Artículo 2. Principios aplicables a las operaciones de préstamo de valores., redacción de 20251018) -/
 theorem «BOE-A-2005-18356».enlaces : fallosDestino «BOE-A-2005-18356».destino = [
       (26390, .derogadaAntesDeLaRedaccion),
-      (28088, .derogadaAntesDeLaRedaccion),
-      (28090, .derogadaAntesDeLaRedaccion),
+      (28088, .derogadaDespues),
+      (28090, .derogadaDespues),
       (28782, .derogadaDespues),
       (28798, .derogadaAntesDeLaRedaccion),
       (36619, .derogadaDespues),
@@ -11040,18 +11000,18 @@ theorem «BOE-A-2005-18356».enlaces : fallosDestino «BOE-A-2005-18356».destin
       (47973, .derogadaDespues),
       (48797, .derogadaDespues),
       (58376, .derogadaDespues),
-      (58380, .derogadaAntesDeLaRedaccion),
-      (58382, .derogadaAntesDeLaRedaccion),
-      (58383, .derogadaAntesDeLaRedaccion),
-      (58384, .derogadaAntesDeLaRedaccion),
+      (58380, .derogadaDespues),
+      (58382, .derogadaDespues),
+      (58383, .derogadaDespues),
+      (58384, .derogadaDespues),
       (58385, .derogadaDespues),
       (58387, .derogadaDespues),
-      (58388, .derogadaAntesDeLaRedaccion),
+      (58388, .derogadaDespues),
       (58392, .derogadaDespues),
-      (58398, .derogadaAntesDeLaRedaccion),
+      (58398, .derogadaDespues),
       (58408, .derogadaDespues),
       (58410, .derogadaDespues),
-      (58413, .derogadaAntesDeLaRedaccion),
+      (58413, .derogadaDespues),
       (58416, .derogadaDespues),
       (58417, .derogadaDespues),
       (64046, .derogadaDespues),
@@ -11360,14 +11320,13 @@ theorem «BOE-A-2005-18769».enlaces : fallosDestino «BOE-A-2005-18769».destin
   decide +kernel
 
 def «BOE-A-2005-18771».destino : Destino := ⟨(.derogada 20231129), [
-    ⟨35105, 20261008⟩,
+    ⟨35105, 20150101⟩,
     ⟨101009, 20210116⟩,
     ⟨129941, 20221231⟩]⟩
 
-/-- Orden EHA/3537/2005, de 10 de noviembre, por la que se desarrolla el artículo 27.4 de la Ley 24/1988, de 28 de julio, del Mercado de Valores.: derogada 20231129; 3 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 35105: BOE-A-2006-20764 (Disposición adicional vigésima sexta. Planes de Ahorro a Largo Plazo., redacción de 20261008) -/
+/-- Orden EHA/3537/2005, de 10 de noviembre, por la que se desarrolla el artículo 27.4 de la Ley 24/1988, de 28 de julio, del Mercado de Valores.: derogada 20231129; 3 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2005-18771».enlaces : fallosDestino «BOE-A-2005-18771».destino = [
-      (35105, .derogadaAntesDeLaRedaccion),
+      (35105, .derogadaDespues),
       (101009, .derogadaDespues),
       (129941, .derogadaDespues)] := by
   decide +kernel
@@ -11733,7 +11692,7 @@ theorem «BOE-A-2005-19251».enlaces : fallosDestino «BOE-A-2005-19251».destin
   decide +kernel
 
 def «BOE-A-2005-19412».destino : Destino := ⟨(.derogada 20141114), [
-    ⟨40816, 20150515⟩,
+    ⟨40816, 20071230⟩,
     ⟨50428, 20101030⟩,
     ⟨50429, 20101030⟩,
     ⟨50430, 20101030⟩,
@@ -11743,10 +11702,9 @@ def «BOE-A-2005-19412».destino : Destino := ⟨(.derogada 20141114), [
     ⟨69739, 20141114⟩,
     ⟨69740, 20141114⟩]⟩
 
-/-- Ley 25/2005, de 24 de noviembre, reguladora de las entidades de capital-riesgo y sus sociedades gestoras.: derogada 20141114; 9 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 40816: BOE-A-2007-22439 (Artículo 21. Incentivos fiscales., redacción de 20150515) -/
+/-- Ley 25/2005, de 24 de noviembre, reguladora de las entidades de capital-riesgo y sus sociedades gestoras.: derogada 20141114; 9 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2005-19412».enlaces : fallosDestino «BOE-A-2005-19412».destino = [
-      (40816, .derogadaAntesDeLaRedaccion),
+      (40816, .derogadaDespues),
       (50428, .derogadaDespues),
       (50429, .derogadaDespues),
       (50430, .derogadaDespues),
@@ -12590,7 +12548,7 @@ theorem «BOE-A-2005-2530».enlaces : bienFormada «BOE-A-2005-2530».bloques = 
 def «BOE-A-2005-323».destino : Destino := ⟨(.derogada 20140316), [
     ⟨32258, 20051123⟩,
     ⟨33143, 20060915⟩,
-    ⟨33167, 20170303⟩,
+    ⟨33167, 20050416⟩,
     ⟨33190, 20050416⟩,
     ⟨35319, 20080318⟩,
     ⟨35333, 20061207⟩,
@@ -12609,12 +12567,11 @@ def «BOE-A-2005-323».destino : Destino := ⟨(.derogada 20140316), [
     ⟨42009, 20070610⟩,
     ⟨49394, 20101106⟩]⟩
 
-/-- Real Decreto 2393/2004, de 30 de diciembre, por el que se aprueba el Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.: derogada 20140316; 20 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 33167: BOE-A-2005-6098 (Sexto., redacción de 20170303) -/
+/-- Real Decreto 2393/2004, de 30 de diciembre, por el que se aprueba el Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.: derogada 20140316; 20 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2005-323».enlaces : fallosDestino «BOE-A-2005-323».destino = [
       (32258, .derogadaDespues),
       (33143, .derogadaDespues),
-      (33167, .derogadaAntesDeLaRedaccion),
+      (33167, .derogadaDespues),
       (33190, .derogadaDespues),
       (35319, .derogadaDespues),
       (35333, .derogadaDespues),
@@ -12708,8 +12665,8 @@ def «BOE-A-2005-3941».bloques : Norma where
     ⟨1130, [], false, true⟩,
     ⟨1134, [], false, true⟩,
     ⟨1164, [], false, true⟩,
-    ⟨2286, [], true, true⟩,
-    ⟨2288, [], true, true⟩,
+    ⟨2286, [], false, true⟩,
+    ⟨2288, [], false, true⟩,
     ⟨2290, [], false, true⟩,
     ⟨2292, [], false, true⟩,
     ⟨34888, [], false, true⟩,
@@ -12746,10 +12703,10 @@ def «BOE-A-2005-3941».bloques : Norma where
     ⟨35118, [], false, true⟩,
     ⟨35120, [], true, true⟩,
     ⟨36596, [], false, true⟩,
-    ⟨36622, [], true, true⟩,
+    ⟨36622, [], false, true⟩,
     ⟨41992, [], false, true⟩,
     ⟨42018, [], false, true⟩,
-    ⟨42022, [], true, true⟩,
+    ⟨42022, [], false, true⟩,
     ⟨42980, [], false, true⟩,
     ⟨1328564, [], false, true⟩,
     ⟨1328566, [], false, true⟩,
@@ -13018,7 +12975,7 @@ def «BOE-A-2005-4573».bloques : Norma where
     ⟨1594262, [], false, true⟩,
     ⟨1594264, [], false, true⟩,
     ⟨1631804, [], false, true⟩,
-    ⟨1631806, [], true, true⟩,
+    ⟨1631806, [], false, true⟩,
     ⟨1695340, [], false, true⟩,
     ⟨1695342, [], false, true⟩,
     ⟨1735772, [], false, true⟩,
@@ -13931,20 +13888,20 @@ def «BOE-A-2005-8986».bloques : Norma where
     ⟨88926, [], false, true⟩,
     ⟨88928, [], false, true⟩,
     ⟨88930, [], false, true⟩,
-    ⟨88932, [], true, true⟩,
+    ⟨88932, [], false, true⟩,
     ⟨73175104, [], false, true⟩,
     ⟨128409228, [], false, true⟩,
-    ⟨128409230, [], true, true⟩,
+    ⟨128409230, [], false, true⟩,
     ⟨128412116, [], false, true⟩,
-    ⟨128412118, [], true, true⟩,
-    ⟨128415004, [], true, true⟩,
+    ⟨128412118, [], false, true⟩,
+    ⟨128415004, [], false, true⟩,
     ⟨1915181668, [], false, true⟩,
     ⟨1923412468, [], false, true⟩,
     ⟨4881077604, [], false, true⟩,
     ⟨92356703076, [], false, true⟩,
     ⟨92841397712, [], false, true⟩,
     ⟨183009619508, [], false, true⟩,
-    ⟨183101558456, [], true, true⟩,
+    ⟨183101558456, [], false, true⟩,
     ⟨184838234836, [], false, true⟩,
     ⟨185229070612, [], false, true⟩,
     ⟨3507083387444, [], true, true⟩,
@@ -13965,7 +13922,7 @@ def «BOE-A-2005-8986».bloques : Norma where
     ⟨137710800634068, [], false, true⟩,
     ⟨137716866379508, [], false, true⟩,
     ⟨241515232484856, [], false, true⟩,
-    ⟨266750175155108, [], true, true⟩]
+    ⟨266750175155108, [], false, true⟩]
   caducados := [184730038196]
   citas := [
     ⟨28541, 1915181668, none, true⟩,
@@ -14000,16 +13957,15 @@ theorem «BOE-A-2005-9874».enlaces : fallosDestino «BOE-A-2005-9874».destino 
 def «BOE-A-2006-1».destino : Destino := ⟨(.derogada 20220719), [
     ⟨51607, 20101116⟩,
     ⟨90882, 20170629⟩,
-    ⟨150523, 20260101⟩,
+    ⟨150523, 20161119⟩,
     ⟨150627, 20231230⟩]⟩
 
-/-- Ley Foral 15/2005, de 5 de diciembre, de promoción, atención y protección a la infancia y a la adolescencia.: derogada 20220719; 4 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 150523: BON-n-2008-90013 (Artículo 62. Deducciones de la cuota., redacción de 20260101)
+/-- Ley Foral 15/2005, de 5 de diciembre, de promoción, atención y protección a la infancia y a la adolescencia.: derogada 20220719; 4 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 150627: BON-n-2008-90013 (Disposición adicional sexagésima sexta. Deducción por mínimos personales y familiares aplicables en 2023., redacción de 20231230) -/
 theorem «BOE-A-2006-1».enlaces : fallosDestino «BOE-A-2006-1».destino = [
       (51607, .derogadaDespues),
       (90882, .derogadaDespues),
-      (150523, .derogadaAntesDeLaRedaccion),
+      (150523, .derogadaDespues),
       (150627, .derogadaAntesDeLaRedaccion)] := by
   decide +kernel
 
@@ -14826,7 +14782,7 @@ def «BOE-A-2006-12916».destino : Destino := ⟨(.derogada 20200206), [
     ⟨24079, 20200206⟩,
     ⟨37962, 20071012⟩,
     ⟨37973, 20071012⟩,
-    ⟨40846, 20201113⟩,
+    ⟨40846, 20081229⟩,
     ⟨48019, 20090305⟩,
     ⟨48020, 20090305⟩,
     ⟨54025, 20110925⟩,
@@ -14849,8 +14805,7 @@ def «BOE-A-2006-12916».destino : Destino := ⟨(.derogada 20200206), [
     ⟨115414, 20210422⟩,
     ⟨115415, 20210422⟩]⟩
 
-/-- Ley 26/2006, de 17 de julio, de mediación de seguros y reaseguros privados.: derogada 20200206; 26 enlaces, 4 en redacciones posteriores a la derogación:
-* enlace 40846: BOE-A-2007-22440 (Artículo 2. Obligación de disponer de un medio de interlocución telemática para la prestación de servicios al público de especial trascendencia económica., redacción de 20201113)
+/-- Ley 26/2006, de 17 de julio, de mediación de seguros y reaseguros privados.: derogada 20200206; 26 enlaces, 3 en redacciones posteriores a la derogación:
 * enlace 115413: BOE-A-2021-6309 (Disposición adicional única. Régimen de adaptación a las obligaciones de formación y requisitos de información estadístico-contable en la distribución de seguros y reaseguros privados., redacción de 20210422)
 * enlace 115414: BOE-A-2021-6309 (Disposición transitoria primera. Cursos de formación inicial y formación continua impartidos conforme a la Ley 26/2006, de 17 de julio, de mediación de seguros y reaseguros privados, y a su normativa de desarrollo., redacción de 20210422)
 * enlace 115415: BOE-A-2021-6309 (Disposición transitoria primera. Cursos de formación inicial y formación continua impartidos conforme a la Ley 26/2006, de 17 de julio, de mediación de seguros y reaseguros privados, y a su normativa de desarrollo., redacción de 20210422) -/
@@ -14859,7 +14814,7 @@ theorem «BOE-A-2006-12916».enlaces : fallosDestino «BOE-A-2006-12916».destin
       (24079, .derogadaDespues),
       (37962, .derogadaDespues),
       (37973, .derogadaDespues),
-      (40846, .derogadaAntesDeLaRedaccion),
+      (40846, .derogadaDespues),
       (48019, .derogadaDespues),
       (48020, .derogadaDespues),
       (54025, .derogadaDespues),
@@ -15003,8 +14958,8 @@ def «BOE-A-2006-13011».destino : Destino := ⟨(.derogada 20161002), [
     ⟨45303, 20080115⟩,
     ⟨45304, 20080115⟩,
     ⟨45306, 20080115⟩,
-    ⟨45311, 20180208⟩,
-    ⟨45312, 20180208⟩,
+    ⟨45311, 20080115⟩,
+    ⟨45312, 20080115⟩,
     ⟨45314, 20100609⟩,
     ⟨45320, 20080115⟩,
     ⟨45329, 20080115⟩,
@@ -15024,23 +14979,18 @@ def «BOE-A-2006-13011».destino : Destino := ⟨(.derogada 20161002), [
     ⟨63898, 20150730⟩,
     ⟨63899, 20150730⟩,
     ⟨65909, 20140101⟩,
-    ⟨69996, 20200709⟩,
+    ⟨69996, 20150101⟩,
     ⟨70735, 20141224⟩,
     ⟨70740, 20141224⟩,
-    ⟨70770, 20260613⟩,
+    ⟨70770, 20141224⟩,
     ⟨71368, 20150101⟩,
-    ⟨75274, 20181228⟩,
+    ⟨75274, 20151001⟩,
     ⟨76662, 20160101⟩,
     ⟨83551, 20151001⟩,
     ⟨83578, 20151001⟩,
     ⟨90702, 20170531⟩]⟩
 
-/-- Ley 28/2006, de 18 de julio, de Agencias estatales para la mejora de los servicios públicos.: derogada 20161002; 53 enlaces, 6 en redacciones posteriores a la derogación:
-* enlace 45311: BOE-A-2008-591 (Artículo 11. Presidente del CSIC., redacción de 20180208)
-* enlace 45312: BOE-A-2008-591 (Artículo 11. Presidente del CSIC., redacción de 20180208)
-* enlace 69996: BOE-A-2014-12328 (Artículo 9. Exenciones., redacción de 20200709)
-* enlace 70770: BOE-A-2014-13360 (Artículo 25. Funciones del Director de la Agencia., redacción de 20260613)
-* enlace 75274: BOE-A-2015-10440 (Artículo 65. Agencia Estatal de Seguridad Ferroviaria., redacción de 20181228)
+/-- Ley 28/2006, de 18 de julio, de Agencias estatales para la mejora de los servicios públicos.: derogada 20161002; 53 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 90702: BOE-A-2017-7768 (II. Estructura de los ámbitos de negociación, participación y representación sindical, redacción de 20170531) -/
 theorem «BOE-A-2006-13011».enlaces : fallosDestino «BOE-A-2006-13011».destino = [
       (7735, .derogadaDespues),
@@ -15065,8 +15015,8 @@ theorem «BOE-A-2006-13011».enlaces : fallosDestino «BOE-A-2006-13011».destin
       (45303, .derogadaDespues),
       (45304, .derogadaDespues),
       (45306, .derogadaDespues),
-      (45311, .derogadaAntesDeLaRedaccion),
-      (45312, .derogadaAntesDeLaRedaccion),
+      (45311, .derogadaDespues),
+      (45312, .derogadaDespues),
       (45314, .derogadaDespues),
       (45320, .derogadaDespues),
       (45329, .derogadaDespues),
@@ -15086,12 +15036,12 @@ theorem «BOE-A-2006-13011».enlaces : fallosDestino «BOE-A-2006-13011».destin
       (63898, .derogadaDespues),
       (63899, .derogadaDespues),
       (65909, .derogadaDespues),
-      (69996, .derogadaAntesDeLaRedaccion),
+      (69996, .derogadaDespues),
       (70735, .derogadaDespues),
       (70740, .derogadaDespues),
-      (70770, .derogadaAntesDeLaRedaccion),
+      (70770, .derogadaDespues),
       (71368, .derogadaDespues),
-      (75274, .derogadaAntesDeLaRedaccion),
+      (75274, .derogadaDespues),
       (76662, .derogadaDespues),
       (83551, .derogadaDespues),
       (83578, .derogadaDespues),
@@ -16208,19 +16158,18 @@ def «BOE-A-2006-14017».destino : Destino := ⟨(.derogada 20160608), [
     ⟨39023, 20070919⟩,
     ⟨39033, 20100314⟩,
     ⟨43256, 20090411⟩,
-    ⟨73964, 20240223⟩,
+    ⟨73964, 20140629⟩,
     ⟨85619, 20160608⟩,
     ⟨85620, 20160608⟩]⟩
 
-/-- Real Decreto 889/2006, de 21 de julio, por el que se regula el control metrológico del Estado sobre instrumentos de medida.: derogada 20160608; 8 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 73964: BOE-A-2014-7536 (Artículo 49. Condiciones generales de prestación del servicio., redacción de 20240223) -/
+/-- Real Decreto 889/2006, de 21 de julio, por el que se regula el control metrológico del Estado sobre instrumentos de medida.: derogada 20160608; 8 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2006-14017».enlaces : fallosDestino «BOE-A-2006-14017».destino = [
       (39019, .derogadaDespues),
       (39022, .derogadaDespues),
       (39023, .derogadaDespues),
       (39033, .derogadaDespues),
       (43256, .derogadaDespues),
-      (73964, .derogadaAntesDeLaRedaccion),
+      (73964, .derogadaDespues),
       (85619, .derogadaDespues),
       (85620, .derogadaDespues)] := by
   decide +kernel
@@ -17250,8 +17199,8 @@ theorem «BOE-A-2006-16212».enlaces : bienFormada «BOE-A-2006-16212».bloques 
   decide +kernel
 
 def «BOE-A-2006-16336».destino : Destino := ⟨(.derogada 20230129), [
-    ⟨59844, 20260614⟩,
-    ⟨59847, 20260614⟩,
+    ⟨59844, 20230129⟩,
+    ⟨59847, 20230129⟩,
     ⟨118119, 20220618⟩,
     ⟨118425, 20220814⟩,
     ⟨118426, 20220814⟩,
@@ -17259,15 +17208,12 @@ def «BOE-A-2006-16336».destino : Destino := ⟨(.derogada 20230129), [
     ⟨118428, 20220814⟩,
     ⟨129728, 20230129⟩,
     ⟨129729, 20230129⟩,
-    ⟨129730, 20230310⟩]⟩
+    ⟨129730, 20230129⟩]⟩
 
-/-- Ley 10/2006, de 26 de julio, integral de la juventud.: derogada 20230129; 10 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 59844: BOE-A-2012-10610 (Disposición adicional vigésimo segunda. Regulación reglamentaria de los albergues como empresas turísticas de alojamiento., redacción de 20260614)
-* enlace 59847: BOE-A-2012-10610 (Disposición adicional vigésimo segunda. Regulación reglamentaria de los albergues como empresas turísticas de alojamiento., redacción de 20260614)
-* enlace 129730: BOE-A-2023-2979 (Disposición transitoria cuarta. Régimen transitorio aplicable a las instalaciones consideradas albergues juveniles de acuerdo con la normativa anterior., redacción de 20230310) -/
+/-- Ley 10/2006, de 26 de julio, integral de la juventud.: derogada 20230129; 10 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2006-16336».enlaces : fallosDestino «BOE-A-2006-16336».destino = [
-      (59844, .derogadaAntesDeLaRedaccion),
-      (59847, .derogadaAntesDeLaRedaccion),
+      (59844, .derogadaDespues),
+      (59847, .derogadaDespues),
       (118119, .derogadaDespues),
       (118425, .derogadaDespues),
       (118426, .derogadaDespues),
@@ -17275,13 +17221,13 @@ theorem «BOE-A-2006-16336».enlaces : fallosDestino «BOE-A-2006-16336».destin
       (118428, .derogadaDespues),
       (129728, .derogadaDespues),
       (129729, .derogadaDespues),
-      (129730, .derogadaAntesDeLaRedaccion)] := by
+      (129730, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2006-1703».destino : Destino := ⟨(.derogada 20190316), [
     ⟨22819, 20091118⟩,
     ⟨22822, 20091118⟩,
-    ⟨34927, 20261008⟩,
+    ⟨34927, 20070101⟩,
     ⟨40059, 20080101⟩,
     ⟨40612, 20080101⟩,
     ⟨41455, 20180101⟩,
@@ -17300,16 +17246,15 @@ def «BOE-A-2006-1703».destino : Destino := ⟨(.derogada 20190316), [
     ⟨90391, 20170629⟩,
     ⟨95390, 20180705⟩,
     ⟨129558, 20231229⟩,
-    ⟨138421, 20240802⟩]⟩
+    ⟨138421, 20240601⟩]⟩
 
-/-- Real Decreto 63/2006, de 27 de enero, por el que se aprueba el Estatuto del personal investigador en formación.: derogada 20190316; 22 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 34927: BOE-A-2006-20764 (Artículo 7. Rentas exentas., redacción de 20261008)
+/-- Real Decreto 63/2006, de 27 de enero, por el que se aprueba el Estatuto del personal investigador en formación.: derogada 20190316; 22 enlaces, 2 en redacciones posteriores a la derogación:
 * enlace 129558: BOE-A-2023-26452 (Disposición final undécima. Habilitación normativa., redacción de 20231229)
-* enlace 138421: BOE-A-2024-8713 (Disposición adicional segunda. Convenios especiales, de carácter extraordinario, previstos en la disposición final undécima del Real Decreto-ley 8/2023, de 27 de diciembre, por el que se adoptan medidas para afrontar las consecuencias económicas y sociales derivadas de los conflictos en Ucrania y Oriente Próximo, así como para paliar los efectos de la sequía., redacción de 20240802) -/
+* enlace 138421: BOE-A-2024-8713 (Disposición adicional segunda. Convenios especiales, de carácter extraordinario, previstos en la disposición final undécima del Real Decreto-ley 8/2023, de 27 de diciembre, por el que se adoptan medidas para afrontar las consecuencias económicas y sociales derivadas de los conflictos en Ucrania y Oriente Próximo, así como para paliar los efectos de la sequía., redacción de 20240601) -/
 theorem «BOE-A-2006-1703».enlaces : fallosDestino «BOE-A-2006-1703».destino = [
       (22819, .derogadaDespues),
       (22822, .derogadaDespues),
-      (34927, .derogadaAntesDeLaRedaccion),
+      (34927, .derogadaDespues),
       (40059, .derogadaDespues),
       (40612, .derogadaDespues),
       (41455, .derogadaDespues),

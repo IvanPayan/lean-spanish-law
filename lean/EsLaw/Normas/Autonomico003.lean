@@ -3806,7 +3806,7 @@ def «BOE-A-1998-23233» : Norma where
     ⟨257949696000, [], false, true⟩,
     ⟨260046848000, [], false, true⟩,
     ⟨262144000000, [], false, true⟩,
-    ⟨264241152000, [], true, true⟩,
+    ⟨264241152000, [], false, true⟩,
     ⟨266338304000, [], false, true⟩,
     ⟨268435456000, [], false, true⟩,
     ⟨270532608000, [], false, true⟩,
@@ -9152,7 +9152,7 @@ def «BOE-A-1999-2944» : Norma where
     ⟨236978176192, [1, 2, 3, 4], false, true⟩,
     ⟨239075328000, [1, 2], false, true⟩,
     ⟨241172480000, [], false, true⟩,
-    ⟨243269632000, [], true, true⟩,
+    ⟨243269632000, [], false, true⟩,
     ⟨245366784000, [], false, true⟩,
     ⟨247463936000, [], false, true⟩,
     ⟨249561088000, [], false, true⟩,
@@ -9660,10 +9660,8 @@ def «BOE-A-1999-2944» : Norma where
 
 /-- Ley 11/1998, de 14 de diciembre, sobre el Régimen Específico de Tasas de la Comunidad Autónoma de las Islas Baleares.
 
-41 remisiones internas, 1 no resuelven:
-* cita 5: Artículo 114 → «artículo 116» (explícita): `sinContenido` -/
-theorem «BOE-A-1999-2944».remisiones : bienFormada «BOE-A-1999-2944» = true ∧ fallos «BOE-A-1999-2944» = [
-      ⟨5, .sinContenido⟩] := by
+41 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-1999-2944».remisiones : bienFormada «BOE-A-1999-2944» = true ∧ fallos «BOE-A-1999-2944» = [] := by
   decide +kernel
 
 /-- Ley 12/1998, de 21 de diciembre, del Patrimonio Histórico de las Illes Balears. (Ley; texto consolidado actualizado el 03/12/2026) -/

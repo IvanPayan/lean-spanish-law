@@ -249,12 +249,11 @@ theorem «BOE-A-2009-441».enlaces : bienFormada «BOE-A-2009-441».bloques = tr
   decide +kernel
 
 def «BOE-A-2009-4688».destino : Destino := ⟨(.derogada 20201211), [
-    ⟨59297, 20231024⟩]⟩
+    ⟨59297, 20110520⟩]⟩
 
-/-- Real Decreto 299/2009, de 6 de marzo, por el que se establecen las normas de identidad y pureza de los edulcorantes utilizados en los productos alimenticios.: derogada 20201211; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 59297: BOE-A-2011-8687 (Artículo 3. Materias primas., redacción de 20231024) -/
+/-- Real Decreto 299/2009, de 6 de marzo, por el que se establecen las normas de identidad y pureza de los edulcorantes utilizados en los productos alimenticios.: derogada 20201211; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2009-4688».enlaces : fallosDestino «BOE-A-2009-4688».destino = [
-      (59297, .derogadaAntesDeLaRedaccion)] := by
+      (59297, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2009-4726».destino : Destino := ⟨(.derogada 20190402), [
@@ -285,17 +284,14 @@ def «BOE-A-2009-503».destino : Destino := ⟨(.derogada 20151206), [
     ⟨46524, 20091025⟩,
     ⟨46527, 20091025⟩,
     ⟨46529, 20091025⟩,
-    ⟨46531, 20250608⟩,
-    ⟨46532, 20250608⟩,
+    ⟨46531, 20091025⟩,
+    ⟨46532, 20091025⟩,
     ⟨49085, 20100716⟩,
     ⟨54054, 20110629⟩,
     ⟨54059, 20110629⟩,
-    ⟨54060, 20230316⟩]⟩
+    ⟨54060, 20110629⟩]⟩
 
-/-- Real Decreto 2062/2008, de 12 de diciembre, por el que se desarrolla la Ley 55/2007, de 28 de diciembre, del Cine.: derogada 20151206; 15 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 46531: BOE-A-2009-16839 (Artículo 104. Órganos de asesoramiento de ayudas., redacción de 20250608)
-* enlace 46532: BOE-A-2009-16839 (Artículo 104. Órganos de asesoramiento de ayudas., redacción de 20250608)
-* enlace 54060: BOE-A-2011-11110 (Artículo 4. Procedimientos para el cumplimiento de las obligaciones de control de asistencia y declaración de rendimientos., redacción de 20230316) -/
+/-- Real Decreto 2062/2008, de 12 de diciembre, por el que se desarrolla la Ley 55/2007, de 28 de diciembre, del Cine.: derogada 20151206; 15 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2009-503».enlaces : fallosDestino «BOE-A-2009-503».destino = [
       (46513, .derogadaDespues),
       (46517, .derogadaDespues),
@@ -306,12 +302,12 @@ theorem «BOE-A-2009-503».enlaces : fallosDestino «BOE-A-2009-503».destino = 
       (46524, .derogadaDespues),
       (46527, .derogadaDespues),
       (46529, .derogadaDespues),
-      (46531, .derogadaAntesDeLaRedaccion),
-      (46532, .derogadaAntesDeLaRedaccion),
+      (46531, .derogadaDespues),
+      (46532, .derogadaDespues),
       (49085, .derogadaDespues),
       (54054, .derogadaDespues),
       (54059, .derogadaDespues),
-      (54060, .derogadaAntesDeLaRedaccion)] := by
+      (54060, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2009-5085».bloques : Norma where
@@ -553,15 +549,14 @@ def «BOE-A-2009-5618».destino : Destino := ⟨(.derogada 20140330), [
     ⟨50148, 20100926⟩,
     ⟨51631, 20110413⟩,
     ⟨51656, 20110429⟩,
-    ⟨52719, 20140619⟩,
+    ⟨52719, 20100422⟩,
     ⟨57132, 20111208⟩,
     ⟨61273, 20130101⟩,
     ⟨61275, 20130101⟩,
     ⟨63912, 20120715⟩,
     ⟨66446, 20130217⟩]⟩
 
-/-- Real Decreto 485/2009, de 3 de abril, por el que se regula la puesta en marcha del suministro de último recurso en el sector de la energía eléctrica.: derogada 20140330; 14 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 52719: BOE-A-2010-6291 (Artículo 2. Derechos de Cobro susceptibles de cesión al Fondo de Titulización., redacción de 20140619) -/
+/-- Real Decreto 485/2009, de 3 de abril, por el que se regula la puesta en marcha del suministro de último recurso en el sector de la energía eléctrica.: derogada 20140330; 14 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2009-5618».enlaces : fallosDestino «BOE-A-2009-5618».destino = [
       (39028, .derogadaDespues),
       (45889, .derogadaDespues),
@@ -571,7 +566,7 @@ theorem «BOE-A-2009-5618».enlaces : fallosDestino «BOE-A-2009-5618».destino 
       (50148, .derogadaDespues),
       (51631, .derogadaDespues),
       (51656, .derogadaDespues),
-      (52719, .derogadaAntesDeLaRedaccion),
+      (52719, .derogadaDespues),
       (57132, .derogadaDespues),
       (61273, .derogadaDespues),
       (61275, .derogadaDespues),
@@ -1518,7 +1513,7 @@ def «BOE-A-2009-9043».bloques : Norma where
     ⟨1104, [], false, true⟩,
     ⟨1972, [], false, true⟩,
     ⟨2110, [], false, true⟩,
-    ⟨2290, [], true, true⟩,
+    ⟨2290, [], false, true⟩,
     ⟨2548, [], false, true⟩,
     ⟨34888, [], false, true⟩,
     ⟨34890, [], false, true⟩,
@@ -1538,7 +1533,7 @@ def «BOE-A-2009-9043».bloques : Norma where
     ⟨34974, [], false, true⟩,
     ⟨34976, [], false, true⟩,
     ⟨34978, [], false, true⟩,
-    ⟨42980, [], true, true⟩,
+    ⟨42980, [], false, true⟩,
     ⟨1325676, [], false, true⟩,
     ⟨1325680, [], false, true⟩,
     ⟨1325682, [], false, true⟩,
@@ -1559,14 +1554,14 @@ def «BOE-A-2009-9043».bloques : Norma where
     ⟨1594262, [], false, true⟩,
     ⟨1594264, [], false, true⟩,
     ⟨1594266, [], false, true⟩,
-    ⟨1631804, [], true, true⟩,
+    ⟨1631804, [], false, true⟩,
     ⟨2229620, [], false, true⟩,
     ⟨2847652, [], false, true⟩,
     ⟨3301068, [], true, true⟩,
-    ⟨3303956, [], true, true⟩,
+    ⟨3303956, [], false, true⟩,
     ⟨3679396, [], false, true⟩,
-    ⟨60636532, [], true, true⟩,
-    ⟨60674076, [], true, true⟩,
+    ⟨60636532, [], false, true⟩,
+    ⟨60674076, [], false, true⟩,
     ⟨73175104, [], false, true⟩,
     ⟨2007719400, [], false, true⟩,
     ⟨2304242868, [], true, true⟩,
@@ -2002,23 +1997,21 @@ theorem «BOE-A-2009-9973».enlaces : bienFormada «BOE-A-2009-9973».bloques = 
   decide +kernel
 
 def «BOE-A-2010-10103».destino : Destino := ⟨(.derogada 20170219), [
-    ⟨38418, 20210701⟩,
+    ⟨38418, 20130414⟩,
     ⟨59987, 20120816⟩,
-    ⟨60085, 20240529⟩,
+    ⟨60085, 20120816⟩,
     ⟨88151, 20170219⟩,
     ⟨88152, 20170219⟩,
     ⟨100020, 20190516⟩,
     ⟨100021, 20190516⟩]⟩
 
-/-- Real Decreto 795/2010, de 16 de junio, por el que se regula la comercialización y manipulación de gases fluorados y equipos basados en los mismos, así como la certificación de los profesionales que los utilizan.: derogada 20170219; 7 enlaces, 4 en redacciones posteriores a la derogación:
-* enlace 38418: BOE-A-2007-15820 (Artículo 37. Requisitos para el ejercicio de la actividad., redacción de 20210701)
-* enlace 60085: BOE-A-2012-10867 (Disposición adicional tercera. Titulaciones equivalentes y vinculación con capacitaciones profesionales., redacción de 20240529)
+/-- Real Decreto 795/2010, de 16 de junio, por el que se regula la comercialización y manipulación de gases fluorados y equipos basados en los mismos, así como la certificación de los profesionales que los utilizan.: derogada 20170219; 7 enlaces, 2 en redacciones posteriores a la derogación:
 * enlace 100020: BOE-A-2019-7219 (Artículo 2. Registro unificado sobre certificados y centros de formación de gases fluorados. Naturaleza jurídica, ámbito de aplicación y contenido., redacción de 20190516)
 * enlace 100021: BOE-A-2019-7219 (Disposición transitoria única. Certificaciones existentes., redacción de 20190516) -/
 theorem «BOE-A-2010-10103».enlaces : fallosDestino «BOE-A-2010-10103».destino = [
-      (38418, .derogadaAntesDeLaRedaccion),
+      (38418, .derogadaDespues),
       (59987, .derogadaDespues),
-      (60085, .derogadaAntesDeLaRedaccion),
+      (60085, .derogadaDespues),
       (88151, .derogadaDespues),
       (88152, .derogadaDespues),
       (100020, .derogadaAntesDeLaRedaccion),
@@ -3220,17 +3213,13 @@ def «BOE-A-2010-10714».destino : Destino := ⟨(.derogada 20251207), [
     ⟨99556, 20241214⟩,
     ⟨101519, 20201020⟩,
     ⟨101520, 20201020⟩,
-    ⟨140463, 20260614⟩,
-    ⟨140477, 20260614⟩,
-    ⟨140481, 20260614⟩,
-    ⟨140485, 20260614⟩,
+    ⟨140463, 20250724⟩,
+    ⟨140477, 20250724⟩,
+    ⟨140481, 20250724⟩,
+    ⟨140485, 20250724⟩,
     ⟨143539, 20260714⟩]⟩
 
-/-- Ley 4/2010, de 16 de junio, de medidas urgentes para el impulso de la inversión en las Illes Balears.: derogada 20251207; 11 enlaces, 5 en redacciones posteriores a la derogación:
-* enlace 140463: BOE-A-2025-22026 (Disposición adicional segunda. Delimitación de la superficie del Distrito de Innovación de Nou Llevant y declaración como inversión de interés autonómico de los equipamientos, proyectos y/o actuaciones que tienen que ejecutarse en dicha superficie., redacción de 20260614)
-* enlace 140477: BOE-A-2025-22026 (Disposición final novena. Medidas de agilización y simplificación en promociones de viviendas de titularidad pública declaradas como inversión de interés autonómico de las Illes Balears., redacción de 20260614)
-* enlace 140481: BOE-A-2025-22026 (Disposición final novena. Medidas de agilización y simplificación en promociones de viviendas de titularidad pública declaradas como inversión de interés autonómico de las Illes Balears., redacción de 20260614)
-* enlace 140485: BOE-A-2025-22026 (Disposición final novena. Medidas de agilización y simplificación en promociones de viviendas de titularidad pública declaradas como inversión de interés autonómico de las Illes Balears., redacción de 20260614)
+/-- Ley 4/2010, de 16 de junio, de medidas urgentes para el impulso de la inversión en las Illes Balears.: derogada 20251207; 11 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 143539: BOE-A-2026-15579 (Disposición adicional sexta. Referencias de la Ley 4/2025, de 18 de julio, de actuaciones urgentes destinadas a la obtención de suelo mediante proyectos residenciales estratégicos en las Illes Balears a inversiones de interés autonómico., redacción de 20260714) -/
 theorem «BOE-A-2010-10714».enlaces : fallosDestino «BOE-A-2010-10714».destino = [
       (59832, .derogadaDespues),
@@ -3239,10 +3228,10 @@ theorem «BOE-A-2010-10714».enlaces : fallosDestino «BOE-A-2010-10714».destin
       (99556, .derogadaDespues),
       (101519, .derogadaDespues),
       (101520, .derogadaDespues),
-      (140463, .derogadaAntesDeLaRedaccion),
-      (140477, .derogadaAntesDeLaRedaccion),
-      (140481, .derogadaAntesDeLaRedaccion),
-      (140485, .derogadaAntesDeLaRedaccion),
+      (140463, .derogadaDespues),
+      (140477, .derogadaDespues),
+      (140481, .derogadaDespues),
+      (140485, .derogadaDespues),
       (143539, .derogadaAntesDeLaRedaccion)] := by
   decide +kernel
 
@@ -3485,7 +3474,7 @@ def «BOE-A-2010-10828».bloques : Norma where
     ⟨1594260, [], false, true⟩,
     ⟨1595736, [], false, true⟩,
     ⟨1631804, [], false, true⟩,
-    ⟨1631806, [], true, true⟩,
+    ⟨1631806, [], false, true⟩,
     ⟨1633280, [], false, true⟩,
     ⟨3461384, [], false, true⟩,
     ⟨60636532, [], false, true⟩,
@@ -4638,17 +4627,15 @@ def «BOE-A-2010-12629».destino : Destino := ⟨(.derogada 20210520), [
     ⟨112017, 20210101⟩,
     ⟨112025, 20210101⟩,
     ⟨112033, 20210101⟩,
-    ⟨116233, 20250601⟩,
-    ⟨116234, 20250601⟩,
-    ⟨116242, 20220927⟩,
-    ⟨116243, 20220927⟩,
+    ⟨116233, 20241210⟩,
+    ⟨116234, 20241210⟩,
+    ⟨116242, 20210520⟩,
+    ⟨116243, 20210520⟩,
     ⟨151465, 20210129⟩]⟩
 
-/-- Ley 10/2010, de 9 de julio, de ordenación y gestión de la Función Pública Valenciana.: derogada 20210520; 22 enlaces, 4 en redacciones posteriores a la derogación:
-* enlace 116233: BOE-A-2021-8880 (Disposición adicional tercera. Integración en los cuerpos, escalas o agrupación profesional funcionarial de la Administración de la Generalitat., redacción de 20250601)
-* enlace 116234: BOE-A-2021-8880 (Disposición adicional tercera. Integración en los cuerpos, escalas o agrupación profesional funcionarial de la Administración de la Generalitat., redacción de 20250601)
-* enlace 116242: BOE-A-2021-8880 (Disposición transitoria cuarta. Procedimientos especiales de acceso a determinados grupos y subgrupos profesionales., redacción de 20220927)
-* enlace 116243: BOE-A-2021-8880 (Disposición transitoria cuarta. Procedimientos especiales de acceso a determinados grupos y subgrupos profesionales., redacción de 20220927) -/
+/-- Ley 10/2010, de 9 de julio, de ordenación y gestión de la Función Pública Valenciana.: derogada 20210520; 22 enlaces, 2 en redacciones posteriores a la derogación:
+* enlace 116233: BOE-A-2021-8880 (Disposición adicional tercera. Integración en los cuerpos, escalas o agrupación profesional funcionarial de la Administración de la Generalitat., redacción de 20241210)
+* enlace 116234: BOE-A-2021-8880 (Disposición adicional tercera. Integración en los cuerpos, escalas o agrupación profesional funcionarial de la Administración de la Generalitat., redacción de 20241210) -/
 theorem «BOE-A-2010-12629».enlaces : fallosDestino «BOE-A-2010-12629».destino = [
       (58905, .derogadaDespues),
       (58906, .derogadaDespues),
@@ -4669,8 +4656,8 @@ theorem «BOE-A-2010-12629».enlaces : fallosDestino «BOE-A-2010-12629».destin
       (112033, .derogadaDespues),
       (116233, .derogadaAntesDeLaRedaccion),
       (116234, .derogadaAntesDeLaRedaccion),
-      (116242, .derogadaAntesDeLaRedaccion),
-      (116243, .derogadaAntesDeLaRedaccion),
+      (116242, .derogadaDespues),
+      (116243, .derogadaDespues),
       (151465, .derogadaDespues)] := by
   decide +kernel
 
@@ -6583,7 +6570,7 @@ def «BOE-A-2010-13883».bloques : Norma where
     ⟨41992, [], false, true⟩,
     ⟨42018, [], false, true⟩,
     ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], true, true⟩,
+    ⟨1325678, [], false, true⟩,
     ⟨1325748, [], false, true⟩,
     ⟨1325750, [], false, true⟩,
     ⟨1325752, [], false, true⟩,
@@ -8219,7 +8206,7 @@ theorem «BOE-A-2010-17861».enlaces : bienFormada «BOE-A-2010-17861».bloques 
 
 def «BOE-A-2010-17976».destino : Destino := ⟨(.derogada 20140611), [
     ⟨64784, 20130202⟩,
-    ⟨66026, 20180705⟩,
+    ⟨66026, 20131228⟩,
     ⟨66422, 20130217⟩,
     ⟨67928, 20130714⟩,
     ⟨68177, 20130803⟩,
@@ -8229,12 +8216,11 @@ def «BOE-A-2010-17976».destino : Destino := ⟨(.derogada 20140611), [
     ⟨73112, 20140611⟩,
     ⟨75543, 20151011⟩]⟩
 
-/-- Real Decreto 1565/2010, de 19 de noviembre, por el que se regulan y modifican determinados aspectos relativos a la actividad de producción de energía eléctrica en régimen especial.: derogada 20140611; 10 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 66026: BOE-A-2013-13645 (Disposición final tercera. Nuevo régimen jurídico y económico de la actividad de producción a partir de fuentes de energía renovables, cogeneración y residuos con régimen económico primado., redacción de 20180705)
+/-- Real Decreto 1565/2010, de 19 de noviembre, por el que se regulan y modifican determinados aspectos relativos a la actividad de producción de energía eléctrica en régimen especial.: derogada 20140611; 10 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 75543: BOE-A-2015-10927 (Disposición transitoria tercera. Adecuación de las instalaciones que realicen autoconsumo de energía eléctrica a la entrada en vigor del real decreto., redacción de 20151011) -/
 theorem «BOE-A-2010-17976».enlaces : fallosDestino «BOE-A-2010-17976».destino = [
       (64784, .derogadaDespues),
-      (66026, .derogadaAntesDeLaRedaccion),
+      (66026, .derogadaDespues),
       (66422, .derogadaDespues),
       (67928, .derogadaDespues),
       (68177, .derogadaDespues),
@@ -10762,7 +10748,7 @@ theorem «BOE-A-2010-5218».enlaces : fallosDestino «BOE-A-2010-5218».destino 
 
 def «BOE-A-2010-5292».destino : Destino := ⟨(.derogada 20220709), [
     ⟨25171, 20170707⟩,
-    ⟨25597, 20221228⟩,
+    ⟨25597, 20201119⟩,
     ⟨31611, 20121210⟩,
     ⟨31615, 20121210⟩,
     ⟨31619, 20121210⟩,
@@ -10849,8 +10835,8 @@ def «BOE-A-2010-5292».destino : Destino := ⟨(.derogada 20220709), [
     ⟨74190, 20141031⟩,
     ⟨74192, 20141031⟩,
     ⟨78696, 20201211⟩,
-    ⟨79014, 20230603⟩,
-    ⟨79017, 20230603⟩,
+    ⟨79014, 20160301⟩,
+    ⟨79017, 20160301⟩,
     ⟨80048, 20170210⟩,
     ⟨80050, 20150101⟩,
     ⟨81022, 20200709⟩,
@@ -10862,7 +10848,7 @@ def «BOE-A-2010-5292».destino : Destino := ⟨(.derogada 20220709), [
     ⟨93523, 20171231⟩,
     ⟨94664, 20180524⟩,
     ⟨94666, 20180524⟩,
-    ⟨101236, 20230915⟩,
+    ⟨101236, 20201105⟩,
     ⟨101251, 20201105⟩,
     ⟨101263, 20201105⟩,
     ⟨114094, 20210220⟩,
@@ -10872,17 +10858,13 @@ def «BOE-A-2010-5292».destino : Destino := ⟨(.derogada 20220709), [
     ⟨124623, 20220719⟩,
     ⟨126158, 20230416⟩]⟩
 
-/-- Ley 7/2010, de 31 de marzo, General de la Comunicación Audiovisual.: derogada 20220709; 110 enlaces, 7 en redacciones posteriores a la derogación:
-* enlace 25597: BOE-A-2003-13471 (Artículo 7 bis. Suspensión del régimen de liberalización de determinadas inversiones extranjeras directas en España., redacción de 20221228)
+/-- Ley 7/2010, de 31 de marzo, General de la Comunicación Audiovisual.: derogada 20220709; 110 enlaces, 3 en redacciones posteriores a la derogación:
 * enlace 67407: BOE-A-2013-5940 (Artículo 29. Potestad sancionadora., redacción de 20250123)
-* enlace 79014: BOE-A-2015-14022 (Artículo 6. Acreditación del coste mediante informe especial emitido por un auditor de cuentas., redacción de 20230603)
-* enlace 79017: BOE-A-2015-14022 (Artículo 7. Documentación para la acreditación directa del coste de películas de cortometraje ante el Instituto de la Cinematografía y de las Artes Audiovisuales O.A., redacción de 20230603)
-* enlace 101236: BOE-A-2020-13495 (Artículo 3. Definiciones., redacción de 20230915)
 * enlace 124623: BOE-A-2022-8641 (Disposición adicional segunda. Publicidad y programación televisiva y de otros medios audiovisuales., redacción de 20220719)
 * enlace 126158: BOE-A-2023-14347 (Artículo 40. Acceso a publicaciones y contenidos audiovisuales., redacción de 20230416) -/
 theorem «BOE-A-2010-5292».enlaces : fallosDestino «BOE-A-2010-5292».destino = [
       (25171, .derogadaDespues),
-      (25597, .derogadaAntesDeLaRedaccion),
+      (25597, .derogadaDespues),
       (31611, .derogadaDespues),
       (31615, .derogadaDespues),
       (31619, .derogadaDespues),
@@ -10969,8 +10951,8 @@ theorem «BOE-A-2010-5292».enlaces : fallosDestino «BOE-A-2010-5292».destino 
       (74190, .derogadaDespues),
       (74192, .derogadaDespues),
       (78696, .derogadaDespues),
-      (79014, .derogadaAntesDeLaRedaccion),
-      (79017, .derogadaAntesDeLaRedaccion),
+      (79014, .derogadaDespues),
+      (79017, .derogadaDespues),
       (80048, .derogadaDespues),
       (80050, .derogadaDespues),
       (81022, .derogadaDespues),
@@ -10982,7 +10964,7 @@ theorem «BOE-A-2010-5292».enlaces : fallosDestino «BOE-A-2010-5292».destino 
       (93523, .derogadaDespues),
       (94664, .derogadaDespues),
       (94666, .derogadaDespues),
-      (101236, .derogadaAntesDeLaRedaccion),
+      (101236, .derogadaDespues),
       (101251, .derogadaDespues),
       (101263, .derogadaDespues),
       (114094, .derogadaDespues),
@@ -12289,7 +12271,7 @@ def «BOE-A-2010-6710».bloques : Norma where
   articulos := [
     ⟨1952, [], false, true⟩,
     ⟨36616, [], false, true⟩,
-    ⟨1461412, [], true, true⟩,
+    ⟨1461412, [], false, true⟩,
     ⟨1579820, [], true, true⟩,
     ⟨1799310, [], true, true⟩,
     ⟨1799312, [], true, true⟩,
@@ -12307,14 +12289,14 @@ def «BOE-A-2010-6710».bloques : Norma where
     ⟨2507963240, [], false, true⟩,
     ⟨2976995700, [], true, true⟩,
     ⟨2976995702, [], false, true⟩,
-    ⟨2976995704, [], true, true⟩,
+    ⟨2976995704, [], false, true⟩,
     ⟨2976995706, [], true, true⟩,
-    ⟨2976995708, [], true, true⟩,
-    ⟨2976995710, [], true, true⟩,
-    ⟨2976995712, [], true, true⟩,
-    ⟨2976995714, [], true, true⟩,
-    ⟨2976995716, [], true, true⟩,
-    ⟨2976995718, [], true, true⟩,
+    ⟨2976995708, [], false, true⟩,
+    ⟨2976995710, [], false, true⟩,
+    ⟨2976995712, [], false, true⟩,
+    ⟨2976995714, [], false, true⟩,
+    ⟨2976995716, [], false, true⟩,
+    ⟨2976995718, [], false, true⟩,
     ⟨89428708616, [], false, true⟩,
     ⟨92365986704, [], false, true⟩,
     ⟨92841397712, [], false, true⟩,
@@ -12363,7 +12345,7 @@ def «BOE-A-2010-6710».bloques : Norma where
     ⟨182541644137541927341, [], false, true⟩,
     ⟨182541644137541927343, [], false, true⟩,
     ⟨182541644137541927345, [], false, true⟩,
-    ⟨182541644137541927349, [], true, true⟩,
+    ⟨182541644137541927349, [], false, true⟩,
     ⟨182541646620037480879, [], false, true⟩,
     ⟨182541646620037480881, [], false, true⟩,
     ⟨182541646620037480885, [], false, true⟩,
@@ -14362,7 +14344,7 @@ def «BOE-A-2011-1013».bloques : Norma where
     ⟨137710800634068, [], false, true⟩,
     ⟨137716866379508, [], false, true⟩,
     ⟨241515232484856, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := []
   citas := [
     ⟨79023, 918, none, true⟩,
@@ -14793,15 +14775,15 @@ theorem «BOE-A-2011-11344».enlaces : bienFormada «BOE-A-2011-11344».bloques 
 
 def «BOE-A-2011-11345».destino : Destino := ⟨(.derogada 20160617), [
     ⟨276, 20140910⟩,
-    ⟨16777, 20210522⟩,
+    ⟨16777, 20120401⟩,
     ⟨37273, 20140221⟩,
     ⟨37274, 20140221⟩,
     ⟨61053, 20121117⟩,
     ⟨64127, 20120721⟩,
     ⟨64128, 20120721⟩,
     ⟨64920, 20140101⟩,
-    ⟨65948, 20210522⟩,
-    ⟨69667, 20230407⟩,
+    ⟨65948, 20131228⟩,
+    ⟨69667, 20141114⟩,
     ⟨73427, 20140628⟩,
     ⟨73474, 20140628⟩,
     ⟨73476, 20140628⟩,
@@ -14819,23 +14801,20 @@ def «BOE-A-2011-11345».destino : Destino := ⟨(.derogada 20160617), [
     ⟨101701, 20210101⟩,
     ⟨109440, 20210131⟩]⟩
 
-/-- Real Decreto Legislativo 1/2011, de 1 de julio, por el que se aprueba el texto refundido de la Ley de Auditoría de Cuentas.: derogada 20160617; 26 enlaces, 5 en redacciones posteriores a la derogación:
-* enlace 16777: BOE-A-1998-23284 (Artículo 62. Contabilidad e información., redacción de 20210522)
-* enlace 65948: BOE-A-2013-13645 (Artículo 20. Contabilidad e información., redacción de 20210522)
-* enlace 69667: BOE-A-2014-11714 (Artículo 67. Obligaciones de información, de auditoría y contables., redacción de 20230407)
+/-- Real Decreto Legislativo 1/2011, de 1 de julio, por el que se aprueba el texto refundido de la Ley de Auditoría de Cuentas.: derogada 20160617; 26 enlaces, 2 en redacciones posteriores a la derogación:
 * enlace 101701: BOE-A-2020-15602 (Norma 3. Cuentas anuales individuales, redacción de 20210101)
 * enlace 109440: BOE-A-2021-1351 (Disposición transitoria segunda. Formación práctica., redacción de 20210131) -/
 theorem «BOE-A-2011-11345».enlaces : fallosDestino «BOE-A-2011-11345».destino = [
       (276, .derogadaDespues),
-      (16777, .derogadaAntesDeLaRedaccion),
+      (16777, .derogadaDespues),
       (37273, .derogadaDespues),
       (37274, .derogadaDespues),
       (61053, .derogadaDespues),
       (64127, .derogadaDespues),
       (64128, .derogadaDespues),
       (64920, .derogadaDespues),
-      (65948, .derogadaAntesDeLaRedaccion),
-      (69667, .derogadaAntesDeLaRedaccion),
+      (65948, .derogadaDespues),
+      (69667, .derogadaDespues),
       (73427, .derogadaDespues),
       (73474, .derogadaDespues),
       (73476, .derogadaDespues),
@@ -16224,7 +16203,7 @@ def «BOE-A-2011-13046».destino : Destino := ⟨(.derogada 20220410), [
     ⟨114854, 20210317⟩,
     ⟨114856, 20210317⟩,
     ⟨114857, 20210317⟩,
-    ⟨114865, 20230101⟩,
+    ⟨114865, 20210317⟩,
     ⟨114867, 20210317⟩,
     ⟨114868, 20210317⟩,
     ⟨114869, 20210317⟩,
@@ -16272,7 +16251,7 @@ def «BOE-A-2011-13046».destino : Destino := ⟨(.derogada 20220410), [
     ⟨122391, 20220217⟩,
     ⟨123365, 20220421⟩,
     ⟨123366, 20220421⟩,
-    ⟨123373, 20230126⟩,
+    ⟨123373, 20220421⟩,
     ⟨123382, 20220421⟩,
     ⟨123384, 20220421⟩,
     ⟨123385, 20220421⟩,
@@ -16293,11 +16272,10 @@ def «BOE-A-2011-13046».destino : Destino := ⟨(.derogada 20220410), [
     ⟨139671, 20250828⟩,
     ⟨151401, 20200818⟩]⟩
 
-/-- Ley 22/2011, de 28 de julio, de residuos y suelos contaminados.: derogada 20220410; 299 enlaces, 21 en redacciones posteriores a la derogación:
-* enlace 114865: BOE-A-2021-5137 (Artículo 55. Obligaciones de información., redacción de 20230101)
+/-- Ley 22/2011, de 28 de julio, de residuos y suelos contaminados.: derogada 20220410; 299 enlaces, 20 en redacciones posteriores a la derogación:
 * enlace 123365: BOE-A-2022-5142 (Artículo 1. Objeto., redacción de 20220421)
 * enlace 123366: BOE-A-2022-5142 (Artículo 2. Ámbito de aplicación., redacción de 20220421)
-* enlace 123373: BOE-A-2022-5142 (Artículo 3. Finalidades de las garantías financieras a formalizar., redacción de 20230126)
+* enlace 123373: BOE-A-2022-5142 (Artículo 3. Finalidades de las garantías financieras a formalizar., redacción de 20220421)
 * enlace 123382: BOE-A-2022-5142 (Artículo 4. Constitución de la fianza., redacción de 20220421)
 * enlace 123384: BOE-A-2022-5142 (Artículo 6. Condiciones de la fianza constituida en la modalidad de seguro de caución., redacción de 20220421)
 * enlace 123385: BOE-A-2022-5142 (Artículo 8. Formalización del seguro de responsabilidad civil por daños a terceros o garantía financiera equivalente para hacer frente a las responsabilidades por daños a las personas o las cosas., redacción de 20220421)
@@ -16547,7 +16525,7 @@ theorem «BOE-A-2011-13046».enlaces : fallosDestino «BOE-A-2011-13046».destin
       (114854, .derogadaDespues),
       (114856, .derogadaDespues),
       (114857, .derogadaDespues),
-      (114865, .derogadaAntesDeLaRedaccion),
+      (114865, .derogadaDespues),
       (114867, .derogadaDespues),
       (114868, .derogadaDespues),
       (114869, .derogadaDespues),
@@ -16678,8 +16656,8 @@ def «BOE-A-2011-13118».destino : Destino := ⟨(.derogada 20230723), [
     ⟨53100, 20240529⟩,
     ⟨53519, 20240529⟩,
     ⟨53559, 20240529⟩,
-    ⟨57302, 20240529⟩,
-    ⟨57346, 20240529⟩,
+    ⟨57302, 20111216⟩,
+    ⟨57346, 20111217⟩,
     ⟨58596, 20240529⟩,
     ⟨58626, 20240529⟩,
     ⟨58677, 20240529⟩,
@@ -16697,7 +16675,7 @@ def «BOE-A-2011-13118».destino : Destino := ⟨(.derogada 20230723), [
     ⟨60021, 20120816⟩,
     ⟨60025, 20240529⟩,
     ⟨60036, 20120816⟩,
-    ⟨60060, 20240529⟩,
+    ⟨60060, 20120816⟩,
     ⟨60088, 20120816⟩,
     ⟨60112, 20120831⟩,
     ⟨60114, 20120831⟩,
@@ -16705,8 +16683,8 @@ def «BOE-A-2011-13118».destino : Destino := ⟨(.derogada 20230723), [
     ⟨60123, 20240529⟩,
     ⟨60142, 20120831⟩,
     ⟨60849, 20121110⟩,
-    ⟨66383, 20240529⟩,
-    ⟨88306, 20240529⟩,
+    ⟨66383, 20130106⟩,
+    ⟨88306, 20170305⟩,
     ⟨89480, 20230320⟩,
     ⟨90848, 20170709⟩,
     ⟨90852, 20240529⟩,
@@ -16725,7 +16703,7 @@ def «BOE-A-2011-13118».destino : Destino := ⟨(.derogada 20230723), [
     ⟨126231, 20230618⟩,
     ⟨127365, 20230723⟩]⟩
 
-/-- Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.: derogada 20230723; 56 enlaces, 24 en redacciones posteriores a la derogación:
+/-- Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.: derogada 20230723; 56 enlaces, 19 en redacciones posteriores a la derogación:
 * enlace 43451: BOE-A-2008-18993 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529)
 * enlace 45584: BOE-A-2008-750 (Artículo 15. Convalidaciones y exenciones., redacción de 20240529)
 * enlace 46846: BOE-A-2009-18476 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529)
@@ -16735,18 +16713,13 @@ def «BOE-A-2011-13118».destino : Destino := ⟨(.derogada 20230723), [
 * enlace 53100: BOE-A-2010-8069 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529)
 * enlace 53519: BOE-A-2010-9270 (Artículo 15. Convalidaciones y exenciones., redacción de 20240529)
 * enlace 53559: BOE-A-2010-9272 (Artículo 15. Convalidaciones y exenciones., redacción de 20240529)
-* enlace 57302: BOE-A-2011-19534 (Artículo 15. Convalidaciones y exenciones., redacción de 20240529)
-* enlace 57346: BOE-A-2011-19606 (Artículo 15. Convalidaciones y exenciones., redacción de 20240529)
 * enlace 58596: BOE-A-2011-6230 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529)
 * enlace 58626: BOE-A-2011-6235 (Artículo 15. Convalidaciones y exenciones., redacción de 20240529)
 * enlace 58677: BOE-A-2011-6236 (Artículo 15. Convalidaciones y exenciones., redacción de 20240529)
 * enlace 59926: BOE-A-2012-10863 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529)
 * enlace 59971: BOE-A-2012-10864 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529)
 * enlace 60025: BOE-A-2012-10865 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529)
-* enlace 60060: BOE-A-2012-10867 (Artículo 15. Convalidaciones y exenciones., redacción de 20240529)
 * enlace 60123: BOE-A-2012-11209 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529)
-* enlace 66383: BOE-A-2013-155 (Artículo 15. Convalidaciones y exenciones., redacción de 20240529)
-* enlace 88306: BOE-A-2017-2309 (Artículo 15. Convalidaciones y exenciones., redacción de 20240529)
 * enlace 90852: BOE-A-2017-7982 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529)
 * enlace 94062: BOE-A-2018-4748 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529)
 * enlace 104022: BOE-A-2020-2738 (Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención., redacción de 20240529) -/
@@ -16761,8 +16734,8 @@ theorem «BOE-A-2011-13118».enlaces : fallosDestino «BOE-A-2011-13118».destin
       (53100, .derogadaAntesDeLaRedaccion),
       (53519, .derogadaAntesDeLaRedaccion),
       (53559, .derogadaAntesDeLaRedaccion),
-      (57302, .derogadaAntesDeLaRedaccion),
-      (57346, .derogadaAntesDeLaRedaccion),
+      (57302, .derogadaDespues),
+      (57346, .derogadaDespues),
       (58596, .derogadaAntesDeLaRedaccion),
       (58626, .derogadaAntesDeLaRedaccion),
       (58677, .derogadaAntesDeLaRedaccion),
@@ -16780,7 +16753,7 @@ theorem «BOE-A-2011-13118».enlaces : fallosDestino «BOE-A-2011-13118».destin
       (60021, .derogadaDespues),
       (60025, .derogadaAntesDeLaRedaccion),
       (60036, .derogadaDespues),
-      (60060, .derogadaAntesDeLaRedaccion),
+      (60060, .derogadaDespues),
       (60088, .derogadaDespues),
       (60112, .derogadaDespues),
       (60114, .derogadaDespues),
@@ -16788,8 +16761,8 @@ theorem «BOE-A-2011-13118».enlaces : fallosDestino «BOE-A-2011-13118».destin
       (60123, .derogadaAntesDeLaRedaccion),
       (60142, .derogadaDespues),
       (60849, .derogadaDespues),
-      (66383, .derogadaAntesDeLaRedaccion),
-      (88306, .derogadaAntesDeLaRedaccion),
+      (66383, .derogadaDespues),
+      (88306, .derogadaDespues),
       (89480, .derogadaDespues),
       (90848, .derogadaDespues),
       (90852, .derogadaAntesDeLaRedaccion),

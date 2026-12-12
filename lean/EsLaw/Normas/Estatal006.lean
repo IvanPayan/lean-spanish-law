@@ -8280,7 +8280,7 @@ def «BOE-A-1995-5917» : Norma where
     ⟨33554432000, [], false, true⟩,
     ⟨35651584000, [], false, true⟩,
     ⟨37748736000, [1, 2, 3, 4], false, true⟩,
-    ⟨39845888000, [], true, true⟩,
+    ⟨39845888000, [], false, true⟩,
     ⟨41943040000, [], false, true⟩,
     ⟨44040192000, [], false, true⟩,
     ⟨46137344000, [1, 2, 3], false, true⟩,

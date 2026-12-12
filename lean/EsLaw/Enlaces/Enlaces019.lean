@@ -84,7 +84,7 @@ def «DOGC-f-2008-90015».bloques : Norma where
     ⟨35286, [], false, true⟩,
     ⟨41992, [], false, true⟩,
     ⟨42018, [], false, true⟩,
-    ⟨42022, [], true, true⟩,
+    ⟨42022, [], false, true⟩,
     ⟨42980, [], false, true⟩,
     ⟨1595736, [], false, true⟩,
     ⟨1633280, [], false, true⟩,

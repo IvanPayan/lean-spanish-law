@@ -9734,7 +9734,7 @@ def «BOE-A-2008-2490» : Norma where
     ⟨100663296000, [], false, true⟩,
     ⟨102760448000, [1, 2], false, true⟩,
     ⟨104857600000, [1, 2, 3], false, true⟩,
-    ⟨106954752000, [], true, true⟩,
+    ⟨106954752000, [], false, true⟩,
     ⟨109051904000, [1, 2, 3], false, true⟩,
     ⟨111149056000, [1, 2], false, true⟩]
   citas := [

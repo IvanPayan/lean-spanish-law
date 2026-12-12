@@ -832,7 +832,7 @@ def «BOE-A-2000-1546».destino : Destino := ⟨(.derogada 20230420), [
     ⟨35437, 20120715⟩,
     ⟨35454, 20110918⟩,
     ⟨35456, 20061217⟩,
-    ⟨48103, 20230601⟩,
+    ⟨48103, 20090401⟩,
     ⟨48116, 20090401⟩,
     ⟨48134, 20090401⟩,
     ⟨48141, 20090401⟩,
@@ -858,8 +858,7 @@ def «BOE-A-2000-1546».destino : Destino := ⟨(.derogada 20230420), [
     ⟨150799, 20160207⟩,
     ⟨150800, 20160207⟩]⟩
 
-/-- Real Decreto 1971/1999, de 23 de diciembre, de procedimiento para el reconocimiento, declaración y calificación del grado de minusvalía.: derogada 20230420; 36 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 48103: BOE-A-2009-4724 (Artículo 2. Situaciones protegidas., redacción de 20230601) -/
+/-- Real Decreto 1971/1999, de 23 de diciembre, de procedimiento para el reconocimiento, declaración y calificación del grado de minusvalía.: derogada 20230420; 36 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2000-1546».enlaces : fallosDestino «BOE-A-2000-1546».destino = [
       (123, .derogadaDespues),
       (136, .derogadaDespues),
@@ -872,7 +871,7 @@ theorem «BOE-A-2000-1546».enlaces : fallosDestino «BOE-A-2000-1546».destino 
       (35437, .derogadaDespues),
       (35454, .derogadaDespues),
       (35456, .derogadaDespues),
-      (48103, .derogadaAntesDeLaRedaccion),
+      (48103, .derogadaDespues),
       (48116, .derogadaDespues),
       (48134, .derogadaDespues),
       (48141, .derogadaDespues),
@@ -1160,7 +1159,7 @@ theorem «BOE-A-2000-19137».enlaces : bienFormada «BOE-A-2000-19137».bloques 
 def «BOE-A-2000-20977».destino : Destino := ⟨(.derogada 20220807), [
     ⟨19141, 20160101⟩,
     ⟨28319, 20030703⟩,
-    ⟨39396, 20230129⟩,
+    ⟨39396, 20061224⟩,
     ⟨57549, 20110105⟩,
     ⟨58915, 20110403⟩,
     ⟨73935, 20140627⟩,
@@ -1170,13 +1169,12 @@ def «BOE-A-2000-20977».destino : Destino := ⟨(.derogada 20220807), [
     ⟨100604, 20181230⟩,
     ⟨125878, 20230303⟩]⟩
 
-/-- Ley 8/2000, de 27 de octubre, de Consejos Insulares.: derogada 20220807; 11 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 39396: BOE-A-2007-1894 (Artículo 16. Potestades genéricas que se reservan el Gobierno y la Administración de las Illes Balears., redacción de 20230129)
+/-- Ley 8/2000, de 27 de octubre, de Consejos Insulares.: derogada 20220807; 11 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 125878: BOE-A-2023-13669 (Artículo 9. Competencias de los consejos insulares., redacción de 20230303) -/
 theorem «BOE-A-2000-20977».enlaces : fallosDestino «BOE-A-2000-20977».destino = [
       (19141, .derogadaDespues),
       (28319, .derogadaDespues),
-      (39396, .derogadaAntesDeLaRedaccion),
+      (39396, .derogadaDespues),
       (57549, .derogadaDespues),
       (58915, .derogadaDespues),
       (73935, .derogadaDespues),
@@ -1789,7 +1787,7 @@ def «BOE-A-2000-24019».bloques : Norma where
     ⟨1932082244, [], true, true⟩,
     ⟨1935923284, [], true, true⟩,
     ⟨2304242868, [], false, true⟩,
-    ⟨2304242870, [], true, true⟩,
+    ⟨2304242870, [], false, true⟩,
     ⟨2304242872, [], false, true⟩,
     ⟨2304242874, [], false, true⟩,
     ⟨72750653652, [], false, true⟩,
@@ -2569,13 +2567,13 @@ def «BOE-A-2000-3088».bloques : Norma where
     ⟨35284, [], false, true⟩,
     ⟨41992, [], false, true⟩,
     ⟨91088, [], false, true⟩,
-    ⟨91114, [], true, true⟩,
+    ⟨91114, [], false, true⟩,
     ⟨1325676, [], false, true⟩,
     ⟨1334340, [], true, true⟩,
     ⟨1334342, [], true, true⟩,
     ⟨1594260, [], false, true⟩,
     ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], true, true⟩,
+    ⟨1594264, [], false, true⟩,
     ⟨1595736, [], false, true⟩,
     ⟨1680900, [], false, true⟩,
     ⟨3301068, [], false, true⟩,
@@ -2587,10 +2585,10 @@ def «BOE-A-2000-3088».bloques : Norma where
     ⟨3306844, [], false, true⟩,
     ⟨3461384, [], false, true⟩,
     ⟨60636532, [], false, true⟩,
-    ⟨60636534, [], true, true⟩,
+    ⟨60636534, [], false, true⟩,
     ⟨73175104, [], false, true⟩,
     ⟨2037895212, [], false, true⟩,
-    ⟨2304242868, [], true, true⟩,
+    ⟨2304242868, [], false, true⟩,
     ⟨92841397712, [], false, true⟩,
     ⟨133347010429300, [], false, true⟩,
     ⟨133363008495572, [], false, true⟩,
@@ -3971,7 +3969,7 @@ theorem «BOE-A-2000-414».enlaces : bienFormada «BOE-A-2000-414».bloques = tr
   decide +kernel
 
 def «BOE-A-2000-4447».destino : Destino := ⟨(.derogada 20200214), [
-    ⟨31030, 20250102⟩,
+    ⟨31030, 20040414⟩,
     ⟨42270, 20080704⟩,
     ⟨42276, 20080704⟩,
     ⟨46259, 20090805⟩,
@@ -3984,11 +3982,10 @@ def «BOE-A-2000-4447».destino : Destino := ⟨(.derogada 20200214), [
     ⟨48252, 20090412⟩,
     ⟨107708, 20200802⟩]⟩
 
-/-- Real Decreto 324/2000, de 3 de marzo, por el que se establecen normas básicas de ordenación de las explotaciones porcinas.: derogada 20200214; 12 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 31030: BOE-A-2004-6426 (Artículo 3. Registro general de explotaciones ganaderas (REGA)., redacción de 20250102)
+/-- Real Decreto 324/2000, de 3 de marzo, por el que se establecen normas básicas de ordenación de las explotaciones porcinas.: derogada 20200214; 12 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 107708: BOE-A-2020-9793 (Artículo 55. Restricción de nuevas explotaciones porcinas o sus ampliaciones., redacción de 20200802) -/
 theorem «BOE-A-2000-4447».enlaces : fallosDestino «BOE-A-2000-4447».destino = [
-      (31030, .derogadaAntesDeLaRedaccion),
+      (31030, .derogadaDespues),
       (42270, .derogadaDespues),
       (42276, .derogadaDespues),
       (46259, .derogadaDespues),
@@ -4538,17 +4535,15 @@ theorem «BOE-A-2000-641».enlaces : bienFormada «BOE-A-2000-641».bloques = tr
 def «BOE-A-2000-727».destino : Destino := ⟨(.derogada 20110529), [
     ⟨50862, 20101203⟩,
     ⟨50871, 20101203⟩,
-    ⟨51430, 20141028⟩,
-    ⟨51439, 20141028⟩]⟩
+    ⟨51430, 20110101⟩,
+    ⟨51439, 20110101⟩]⟩
 
-/-- Real Decreto 2069/1999, de 30 de diciembre, por el que se aprueba el Estatuto de la entidad pública empresarial Loterías y Apuestas del Estado.: derogada 20110529; 4 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 51430: BOE-A-2010-19703 (Disposición adicional cuadragésima. Reordenación de la actividad de Loterías y Apuestas del Estado., redacción de 20141028)
-* enlace 51439: BOE-A-2010-19703 (Disposición adicional cuadragésima. Reordenación de la actividad de Loterías y Apuestas del Estado., redacción de 20141028) -/
+/-- Real Decreto 2069/1999, de 30 de diciembre, por el que se aprueba el Estatuto de la entidad pública empresarial Loterías y Apuestas del Estado.: derogada 20110529; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2000-727».enlaces : fallosDestino «BOE-A-2000-727».destino = [
       (50862, .derogadaDespues),
       (50871, .derogadaDespues),
-      (51430, .derogadaAntesDeLaRedaccion),
-      (51439, .derogadaAntesDeLaRedaccion)] := by
+      (51430, .derogadaDespues),
+      (51439, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2000-79».destino : Destino := ⟨(.derogada 20130118), [
@@ -5466,7 +5461,7 @@ def «BOE-A-2001-14276».bloques : Norma where
     ⟨10559881795387407901748, [], false, true⟩,
     ⟨10559881795389627352852, [], false, true⟩,
     ⟨401275508224821405784564, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := []
   citas := [
     ⟨80221, 920, none, true⟩,
@@ -7122,19 +7117,16 @@ def «BOE-A-2001-16695».destino : Destino := ⟨(.derogada 20220922), [
     ⟨34354, 20220723⟩,
     ⟨65393, 20140717⟩,
     ⟨81985, 20150129⟩,
-    ⟨118086, 20240101⟩,
-    ⟨118088, 20240101⟩,
+    ⟨118086, 20220922⟩,
+    ⟨118088, 20220922⟩,
     ⟨118100, 20240101⟩,
     ⟨118101, 20240101⟩,
-    ⟨118102, 20240101⟩,
+    ⟨118102, 20220922⟩,
     ⟨118103, 20220922⟩]⟩
 
-/-- Ley 2/2001, de 25 de junio, de Ordenación Territorial y Régimen Urbanístico del Suelo de Cantabria.: derogada 20220922; 21 enlaces, 5 en redacciones posteriores a la derogación:
-* enlace 118086: BOE-A-2022-13844 (Disposición adicional primera. Modificaciones en la Ley de Cantabria 2/2004, de 27 de septiembre, del Plan de Ordenación del Litoral., redacción de 20240101)
-* enlace 118088: BOE-A-2022-13844 (Disposición adicional primera. Modificaciones en la Ley de Cantabria 2/2004, de 27 de septiembre, del Plan de Ordenación del Litoral., redacción de 20240101)
+/-- Ley 2/2001, de 25 de junio, de Ordenación Territorial y Régimen Urbanístico del Suelo de Cantabria.: derogada 20220922; 21 enlaces, 2 en redacciones posteriores a la derogación:
 * enlace 118100: BOE-A-2022-13844 (Disposición transitoria primera. Normativa aplicable y adaptación de planes anteriores., redacción de 20240101)
-* enlace 118101: BOE-A-2022-13844 (Disposición transitoria primera. Normativa aplicable y adaptación de planes anteriores., redacción de 20240101)
-* enlace 118102: BOE-A-2022-13844 (Disposición transitoria primera. Normativa aplicable y adaptación de planes anteriores., redacción de 20240101) -/
+* enlace 118101: BOE-A-2022-13844 (Disposición transitoria primera. Normativa aplicable y adaptación de planes anteriores., redacción de 20240101) -/
 theorem «BOE-A-2001-16695».enlaces : fallosDestino «BOE-A-2001-16695».destino = [
       (23597, .derogadaDespues),
       (23598, .derogadaDespues),
@@ -7151,11 +7143,11 @@ theorem «BOE-A-2001-16695».enlaces : fallosDestino «BOE-A-2001-16695».destin
       (34354, .derogadaDespues),
       (65393, .derogadaDespues),
       (81985, .derogadaDespues),
-      (118086, .derogadaAntesDeLaRedaccion),
-      (118088, .derogadaAntesDeLaRedaccion),
+      (118086, .derogadaDespues),
+      (118088, .derogadaDespues),
       (118100, .derogadaAntesDeLaRedaccion),
       (118101, .derogadaAntesDeLaRedaccion),
-      (118102, .derogadaAntesDeLaRedaccion),
+      (118102, .derogadaDespues),
       (118103, .derogadaDespues)] := by
   decide +kernel
 
@@ -8884,7 +8876,7 @@ def «BOE-A-2001-24515».destino : Destino := ⟨(.derogada 20230412), [
     ⟨42068, 20070513⟩,
     ⟨42265, 20080702⟩,
     ⟨42266, 20080702⟩,
-    ⟨42326, 20240101⟩,
+    ⟨42326, 20080620⟩,
     ⟨42329, 20080620⟩,
     ⟨42331, 20080620⟩,
     ⟨42332, 20080620⟩,
@@ -8936,7 +8928,7 @@ def «BOE-A-2001-24515».destino : Destino := ⟨(.derogada 20230412), [
     ⟨59468, 20111202⟩,
     ⟨59474, 20111202⟩,
     ⟨59480, 20111202⟩,
-    ⟨59481, 20261121⟩,
+    ⟨59481, 20111202⟩,
     ⟨59511, 20220907⟩,
     ⟨59513, 20220907⟩,
     ⟨59514, 20111202⟩,
@@ -8949,7 +8941,7 @@ def «BOE-A-2001-24515».destino : Destino := ⟨(.derogada 20230412), [
     ⟨62355, 20120115⟩,
     ⟨63042, 20120715⟩,
     ⟨64885, 20131026⟩,
-    ⟨64890, 20250722⟩,
+    ⟨64890, 20140101⟩,
     ⟨65465, 20140101⟩,
     ⟨65498, 20141108⟩,
     ⟨65777, 20140101⟩,
@@ -9042,13 +9034,13 @@ def «BOE-A-2001-24515».destino : Destino := ⟨(.derogada 20230412), [
     ⟨104504, 20200402⟩,
     ⟨104506, 20200402⟩,
     ⟨107211, 20200123⟩,
-    ⟨108912, 20261023⟩,
+    ⟨108912, 20210817⟩,
     ⟨109220, 20210131⟩,
     ⟨109234, 20210131⟩,
     ⟨109235, 20210131⟩,
     ⟨110076, 20210722⟩,
     ⟨110077, 20210722⟩,
-    ⟨110474, 20261023⟩,
+    ⟨110474, 20211019⟩,
     ⟨110488, 20211019⟩,
     ⟨110490, 20211019⟩,
     ⟨110496, 20211019⟩,
@@ -9109,12 +9101,7 @@ def «BOE-A-2001-24515».destino : Destino := ⟨(.derogada 20230412), [
     ⟨148664, 20130112⟩,
     ⟨150690, 20080123⟩]⟩
 
-/-- Ley Orgánica 6/2001, de 21 de diciembre, de Universidades.: derogada 20230412; 435 enlaces, 9 en redacciones posteriores a la derogación:
-* enlace 42326: BOE-A-2008-11590 (Artículo 1. Reconocimiento de la Universitat Internacional Valenciana., redacción de 20240101)
-* enlace 59481: BOE-A-2011-9617 (Artículo 17. Movilidad del personal de investigación., redacción de 20261121)
-* enlace 64890: BOE-A-2013-11692 (Artículo 4. Ámbito de aplicación., redacción de 20250722)
-* enlace 108912: BOE-A-2021-12613 (Artículo 13. Condiciones y requisitos básicos para la adscripción y funcionamiento de los centros docentes adscritos a universidades., redacción de 20261023)
-* enlace 110474: BOE-A-2021-15781 (Artículo 3. Títulos universitarios oficiales., redacción de 20261023)
+/-- Ley Orgánica 6/2001, de 21 de diciembre, de Universidades.: derogada 20230412; 435 enlaces, 4 en redacciones posteriores a la derogación:
 * enlace 133066: BOE-A-2024-11377 (Artículo 30. Obtención de un certificado de instructor, examinador y evaluador de pilotos a distancia., redacción de 20240905)
 * enlace 142856: BOE-A-2026-12036 (Artículo 5. Funciones., redacción de 20260606)
 * enlace 148646: BOJA-b-2013-90010 (Artículo 5. Creación, reconocimiento y reserva de denominación., redacción de 20240217)
@@ -9331,7 +9318,7 @@ theorem «BOE-A-2001-24515».enlaces : fallosDestino «BOE-A-2001-24515».destin
       (42068, .derogadaDespues),
       (42265, .derogadaDespues),
       (42266, .derogadaDespues),
-      (42326, .derogadaAntesDeLaRedaccion),
+      (42326, .derogadaDespues),
       (42329, .derogadaDespues),
       (42331, .derogadaDespues),
       (42332, .derogadaDespues),
@@ -9383,7 +9370,7 @@ theorem «BOE-A-2001-24515».enlaces : fallosDestino «BOE-A-2001-24515».destin
       (59468, .derogadaDespues),
       (59474, .derogadaDespues),
       (59480, .derogadaDespues),
-      (59481, .derogadaAntesDeLaRedaccion),
+      (59481, .derogadaDespues),
       (59511, .derogadaDespues),
       (59513, .derogadaDespues),
       (59514, .derogadaDespues),
@@ -9396,7 +9383,7 @@ theorem «BOE-A-2001-24515».enlaces : fallosDestino «BOE-A-2001-24515».destin
       (62355, .derogadaDespues),
       (63042, .derogadaDespues),
       (64885, .derogadaDespues),
-      (64890, .derogadaAntesDeLaRedaccion),
+      (64890, .derogadaDespues),
       (65465, .derogadaDespues),
       (65498, .derogadaDespues),
       (65777, .derogadaDespues),
@@ -9489,13 +9476,13 @@ theorem «BOE-A-2001-24515».enlaces : fallosDestino «BOE-A-2001-24515».destin
       (104504, .derogadaDespues),
       (104506, .derogadaDespues),
       (107211, .derogadaDespues),
-      (108912, .derogadaAntesDeLaRedaccion),
+      (108912, .derogadaDespues),
       (109220, .derogadaDespues),
       (109234, .derogadaDespues),
       (109235, .derogadaDespues),
       (110076, .derogadaDespues),
       (110077, .derogadaDespues),
-      (110474, .derogadaAntesDeLaRedaccion),
+      (110474, .derogadaDespues),
       (110488, .derogadaDespues),
       (110490, .derogadaDespues),
       (110496, .derogadaDespues),
@@ -10739,24 +10726,22 @@ theorem «BOE-A-2001-425».enlaces : fallosDestino «BOE-A-2001-425».destino = 
 
 def «BOE-A-2001-4298».destino : Destino := ⟨(.derogada 20111016), [
     ⟨22886, 20010528⟩,
-    ⟨34539, 20200701⟩,
+    ⟨34539, 20070304⟩,
     ⟨55462, 20111016⟩,
     ⟨55464, 20111016⟩,
     ⟨55465, 20111016⟩,
     ⟨55466, 20111016⟩,
-    ⟨55467, 20260530⟩]⟩
+    ⟨55467, 20111016⟩]⟩
 
-/-- Real Decreto 222/2001, de 2 de marzo, por el que se dictan las disposiciones de aplicación de la Directiva 1999/36/CE, del Consejo, de 29 de abril, relativa a equipos a presión transportables.: derogada 20111016; 7 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 34539: BOE-A-2006-15345 (Artículo 3. Definiciones., redacción de 20200701)
-* enlace 55467: BOE-A-2011-16174 (Artículo 2. Definiciones., redacción de 20260530) -/
+/-- Real Decreto 222/2001, de 2 de marzo, por el que se dictan las disposiciones de aplicación de la Directiva 1999/36/CE, del Consejo, de 29 de abril, relativa a equipos a presión transportables.: derogada 20111016; 7 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2001-4298».enlaces : fallosDestino «BOE-A-2001-4298».destino = [
       (22886, .derogadaDespues),
-      (34539, .derogadaAntesDeLaRedaccion),
+      (34539, .derogadaDespues),
       (55462, .derogadaDespues),
       (55464, .derogadaDespues),
       (55465, .derogadaDespues),
       (55466, .derogadaDespues),
-      (55467, .derogadaAntesDeLaRedaccion)] := by
+      (55467, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2001-542».bloques : Norma where
@@ -11386,17 +11371,15 @@ theorem «BOE-A-2001-6588».enlaces : bienFormada «BOE-A-2001-6588».bloques = 
 def «BOE-A-2001-7026».destino : Destino := ⟨(.derogada 20190203), [
     ⟨36779, 20060506⟩,
     ⟨85507, 20160508⟩,
-    ⟨148542, 20220331⟩,
-    ⟨148543, 20220331⟩]⟩
+    ⟨148542, 20060101⟩,
+    ⟨148543, 20060101⟩]⟩
 
-/-- Ley 4/2001, de 14 de marzo, del Gobierno de las Illes Balears.: derogada 20190203; 4 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 148542: BOIB-i-2005-90013 (Artículo 12. Establecimiento de las bases., redacción de 20220331)
-* enlace 148543: BOIB-i-2005-90013 (Artículo 12. Establecimiento de las bases., redacción de 20220331) -/
+/-- Ley 4/2001, de 14 de marzo, del Gobierno de las Illes Balears.: derogada 20190203; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2001-7026».enlaces : fallosDestino «BOE-A-2001-7026».destino = [
       (36779, .derogadaDespues),
       (85507, .derogadaDespues),
-      (148542, .derogadaAntesDeLaRedaccion),
-      (148543, .derogadaAntesDeLaRedaccion)] := by
+      (148542, .derogadaDespues),
+      (148543, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2001-7425».bloques : Norma where
@@ -11953,7 +11936,7 @@ def «BOE-A-2002-12018».destino : Destino := ⟨(.derogada 20220421), [
     ⟨36657, 20131230⟩,
     ⟨36666, 20060524⟩,
     ⟨36672, 20210119⟩,
-    ⟨36682, 20240628⟩,
+    ⟨36682, 20060524⟩,
     ⟨36696, 20210119⟩,
     ⟨39533, 20071109⟩,
     ⟨39545, 20071109⟩,
@@ -11973,7 +11956,7 @@ def «BOE-A-2002-12018».destino : Destino := ⟨(.derogada 20220421), [
     ⟨71832, 20140306⟩,
     ⟨75064, 20140901⟩,
     ⟨75774, 20151018⟩,
-    ⟨75916, 20230302⟩,
+    ⟨75916, 20151113⟩,
     ⟨75965, 20211231⟩,
     ⟨75998, 20151113⟩,
     ⟨80185, 20150324⟩,
@@ -11993,9 +11976,7 @@ def «BOE-A-2002-12018».destino : Destino := ⟨(.derogada 20220421), [
     ⟨127418, 20230723⟩,
     ⟨127420, 20230723⟩]⟩
 
-/-- Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional.: derogada 20220421; 49 enlaces, 4 en redacciones posteriores a la derogación:
-* enlace 36682: BOE-A-2006-7899 (Disposición adicional octava. Cuerpos de catedráticos., redacción de 20240628)
-* enlace 75916: BOE-A-2015-11430 (Artículo 11. Contrato formativo., redacción de 20230302)
+/-- Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional.: derogada 20220421; 49 enlaces, 2 en redacciones posteriores a la derogación:
 * enlace 127418: BOE-A-2023-16889 (Disposición adicional decimocuarta. Centros de referencia nacional en el ámbito de la formación profesional., redacción de 20230723)
 * enlace 127420: BOE-A-2023-16889 (Disposición adicional decimosexta. Referencias contenidas en el Real Decreto 62/2022, de 25 de enero, de flexibilización de los requisitos exigibles para impartir ofertas de formación profesional conducentes a la obtención de certificados de profesionalidad, así como de la oferta de formación profesional en centros del sistema educativo y de formación profesional para el empleo., redacción de 20230723) -/
 theorem «BOE-A-2002-12018».enlaces : fallosDestino «BOE-A-2002-12018».destino = [
@@ -12009,7 +11990,7 @@ theorem «BOE-A-2002-12018».enlaces : fallosDestino «BOE-A-2002-12018».destin
       (36657, .derogadaDespues),
       (36666, .derogadaDespues),
       (36672, .derogadaDespues),
-      (36682, .derogadaAntesDeLaRedaccion),
+      (36682, .derogadaDespues),
       (36696, .derogadaDespues),
       (39533, .derogadaDespues),
       (39545, .derogadaDespues),
@@ -12029,7 +12010,7 @@ theorem «BOE-A-2002-12018».enlaces : fallosDestino «BOE-A-2002-12018».destin
       (71832, .derogadaDespues),
       (75064, .derogadaDespues),
       (75774, .derogadaDespues),
-      (75916, .derogadaAntesDeLaRedaccion),
+      (75916, .derogadaDespues),
       (75965, .derogadaDespues),
       (75998, .derogadaDespues),
       (80185, .derogadaDespues),
@@ -12059,12 +12040,11 @@ theorem «BOE-A-2002-1215».enlaces : fallosDestino «BOE-A-2002-1215».destino 
   decide +kernel
 
 def «BOE-A-2002-12303».destino : Destino := ⟨(.derogada 20130226), [
-    ⟨38523, 20190101⟩]⟩
+    ⟨38523, 20080101⟩]⟩
 
-/-- Orden HAC/1554/2002, de 17 de junio, por la que se aprueban las normas de gestión del Impuesto sobre Ventas Minoristas de Determinados Hidrocarburos.: derogada 20130226; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 38523: BOE-A-2007-15984 (Disposición adicional primera. Efectos de la falta de resolución en plazo de determinados procedimientos tributarios., redacción de 20190101) -/
+/-- Orden HAC/1554/2002, de 17 de junio, por la que se aprueban las normas de gestión del Impuesto sobre Ventas Minoristas de Determinados Hidrocarburos.: derogada 20130226; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2002-12303».enlaces : fallosDestino «BOE-A-2002-12303».destino = [
-      (38523, .derogadaAntesDeLaRedaccion)] := by
+      (38523, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2002-12507».bloques : Norma where
@@ -12180,7 +12160,7 @@ theorem «BOE-A-2002-12893».enlaces : fallosDestino «BOE-A-2002-12893».destin
   decide +kernel
 
 def «BOE-A-2002-12995».destino : Destino := ⟨(.derogada 20170101), [
-    ⟨2011, 20170901⟩,
+    ⟨2011, 20131020⟩,
     ⟨6389, 20151211⟩,
     ⟨10003, 20030401⟩,
     ⟨10004, 20030401⟩,
@@ -12230,26 +12210,26 @@ def «BOE-A-2002-12995».destino : Destino := ⟨(.derogada 20170101), [
     ⟨57665, 20100101⟩,
     ⟨57666, 20100101⟩,
     ⟨57667, 20100101⟩,
-    ⟨57669, 20250608⟩,
+    ⟨57669, 20160423⟩,
     ⟨57691, 20100101⟩,
     ⟨59082, 20111015⟩,
     ⟨59083, 20111015⟩,
     ⟨64655, 20131020⟩,
-    ⟨64672, 20170901⟩,
+    ⟨64672, 20131020⟩,
     ⟨64673, 20131020⟩,
     ⟨64674, 20131020⟩,
     ⟨64679, 20131020⟩,
     ⟨64682, 20131020⟩,
-    ⟨64686, 20170901⟩,
-    ⟨64687, 20170901⟩,
-    ⟨64688, 20170901⟩,
+    ⟨64686, 20131020⟩,
+    ⟨64687, 20131020⟩,
+    ⟨64688, 20131020⟩,
     ⟨64694, 20131020⟩,
     ⟨64695, 20131020⟩,
     ⟨64696, 20131020⟩,
-    ⟨64698, 20210101⟩,
-    ⟨64699, 20210101⟩,
-    ⟨64700, 20210101⟩,
-    ⟨64703, 20210101⟩,
+    ⟨64698, 20131020⟩,
+    ⟨64699, 20131020⟩,
+    ⟨64700, 20131020⟩,
+    ⟨64703, 20131020⟩,
     ⟨64709, 20131020⟩,
     ⟨64710, 20131020⟩,
     ⟨64711, 20131020⟩,
@@ -12261,7 +12241,7 @@ def «BOE-A-2002-12995».destino : Destino := ⟨(.derogada 20170101), [
     ⟨64732, 20131020⟩,
     ⟨64738, 20131020⟩,
     ⟨64742, 20131020⟩,
-    ⟨64747, 20170901⟩,
+    ⟨64747, 20131020⟩,
     ⟨64750, 20131020⟩,
     ⟨64752, 20131020⟩,
     ⟨67282, 20130531⟩,
@@ -12312,7 +12292,7 @@ def «BOE-A-2002-12995».destino : Destino := ⟨(.derogada 20170101), [
     ⟨93592, 20180303⟩,
     ⟨95003, 20221231⟩,
     ⟨95005, 20221231⟩,
-    ⟨95020, 20231230⟩,
+    ⟨95020, 20221231⟩,
     ⟨99357, 20190222⟩,
     ⟨99420, 20190222⟩,
     ⟨103588, 20210101⟩,
@@ -12322,26 +12302,15 @@ def «BOE-A-2002-12995».destino : Destino := ⟨(.derogada 20170101), [
     ⟨123582, 20230101⟩,
     ⟨123592, 20230101⟩,
     ⟨123594, 20230101⟩,
-    ⟨124428, 20261030⟩,
+    ⟨124428, 20220519⟩,
     ⟨125069, 20230413⟩,
     ⟨125077, 20230413⟩,
     ⟨147876, 20260620⟩,
     ⟨147884, 20260620⟩]⟩
 
-/-- Ley 16/2002, de 1 de julio, de Prevención y Control Integrados de la Contaminación.: derogada 20170101; 147 enlaces, 48 en redacciones posteriores a la derogación:
-* enlace 2011: BOE-A-1975-8450 (Disposición adicional única. Eficacia jurídica del anexo IV., redacción de 20170901)
+/-- Ley 16/2002, de 1 de julio, de Prevención y Control Integrados de la Contaminación.: derogada 20170101; 147 enlaces, 37 en redacciones posteriores a la derogación:
 * enlace 11723: BOE-A-1995-13535 (Disposición adicional cuarta. Comisión de Cooperación en materia de Calidad Ambiental., redacción de 20170901)
 * enlace 55620: BOE-A-2011-1645 (Disposición adicional tercera. Comisión de Cooperación en materia de Calidad Ambiental., redacción de 20170901)
-* enlace 57669: BOE-A-2011-2547 (Artículo 40. Comunicación previa al inicio de la explotación., redacción de 20250608)
-* enlace 64672: BOE-A-2013-10949 (Artículo 2. Definiciones., redacción de 20170901)
-* enlace 64686: BOE-A-2013-10949 (Artículo 10. Contenido de la autorización ambiental integrada., redacción de 20170901)
-* enlace 64687: BOE-A-2013-10949 (Artículo 10. Contenido de la autorización ambiental integrada., redacción de 20170901)
-* enlace 64688: BOE-A-2013-10949 (Artículo 10. Contenido de la autorización ambiental integrada., redacción de 20170901)
-* enlace 64698: BOE-A-2013-10949 (Artículo 15. Procedimiento simplificado de modificación sustancial de la autorización., redacción de 20210101)
-* enlace 64699: BOE-A-2013-10949 (Artículo 15. Procedimiento simplificado de modificación sustancial de la autorización., redacción de 20210101)
-* enlace 64700: BOE-A-2013-10949 (Artículo 15. Procedimiento simplificado de modificación sustancial de la autorización., redacción de 20210101)
-* enlace 64703: BOE-A-2013-10949 (Artículo 15. Procedimiento simplificado de modificación sustancial de la autorización., redacción de 20210101)
-* enlace 64747: BOE-A-2013-10949 (Artículo 47. Exención por vida útil limitada., redacción de 20170901)
 * enlace 87285: BOE-A-2017-12902 (Artículo 126. Reglas para el establecimiento de prescripciones técnicas., redacción de 20180309)
 * enlace 87422: BOE-A-2017-12949 (Artículo 30. Resolución., redacción de 20171026)
 * enlace 87805: BOE-A-2017-15368 (Artículo 2. Ámbito de aplicación., redacción de 20171224)
@@ -12362,7 +12331,7 @@ def «BOE-A-2002-12995».destino : Destino := ⟨(.derogada 20170101), [
 * enlace 93592: BOE-A-2018-2981 (Artículo 1. Objeto y ámbito de aplicación., redacción de 20180303)
 * enlace 95003: BOE-A-2018-8953 (Artículo 31. Conceptos y definiciones., redacción de 20221231)
 * enlace 95005: BOE-A-2018-8953 (Artículo 31. Conceptos y definiciones., redacción de 20221231)
-* enlace 95020: BOE-A-2018-8953 (Artículo 37. Cuota íntegra., redacción de 20231230)
+* enlace 95020: BOE-A-2018-8953 (Artículo 37. Cuota íntegra., redacción de 20221231)
 * enlace 99357: BOE-A-2019-5577 (Artículo 19. Efectos., redacción de 20190222)
 * enlace 99420: BOE-A-2019-5577 (Artículo 76. Planes de inspección., redacción de 20190222)
 * enlace 103588: BOE-A-2020-17340 (Disposición final decimosegunda. Cláusula de salvaguardia de rango reglamentario., redacción de 20210101)
@@ -12372,13 +12341,13 @@ def «BOE-A-2002-12995».destino : Destino := ⟨(.derogada 20170101), [
 * enlace 123582: BOE-A-2022-5809 (Artículo 87. Conceptos y definiciones., redacción de 20230101)
 * enlace 123592: BOE-A-2022-5809 (Artículo 95. Normas generales de aplicación del impuesto., redacción de 20230101)
 * enlace 123594: BOE-A-2022-5809 (Artículo 95. Normas generales de aplicación del impuesto., redacción de 20230101)
-* enlace 124428: BOE-A-2022-8121 (Artículo 2. Definiciones., redacción de 20261030)
+* enlace 124428: BOE-A-2022-8121 (Artículo 2. Definiciones., redacción de 20220519)
 * enlace 125069: BOE-A-2023-10347 (Artículo 43. Informe del organismo de cuenca., redacción de 20230413)
 * enlace 125077: BOE-A-2023-10347 (Artículo 63. Inicio de la actividad., redacción de 20230413)
 * enlace 147876: BOE-A-2026-7558 (Artículo 61. Procedimiento., redacción de 20260620)
 * enlace 147884: BOE-A-2026-7558 (Artículo 65. Comprobación e inicio de la actividad., redacción de 20260620) -/
 theorem «BOE-A-2002-12995».enlaces : fallosDestino «BOE-A-2002-12995».destino = [
-      (2011, .derogadaAntesDeLaRedaccion),
+      (2011, .derogadaDespues),
       (6389, .derogadaDespues),
       (10003, .derogadaDespues),
       (10004, .derogadaDespues),
@@ -12428,26 +12397,26 @@ theorem «BOE-A-2002-12995».enlaces : fallosDestino «BOE-A-2002-12995».destin
       (57665, .derogadaDespues),
       (57666, .derogadaDespues),
       (57667, .derogadaDespues),
-      (57669, .derogadaAntesDeLaRedaccion),
+      (57669, .derogadaDespues),
       (57691, .derogadaDespues),
       (59082, .derogadaDespues),
       (59083, .derogadaDespues),
       (64655, .derogadaDespues),
-      (64672, .derogadaAntesDeLaRedaccion),
+      (64672, .derogadaDespues),
       (64673, .derogadaDespues),
       (64674, .derogadaDespues),
       (64679, .derogadaDespues),
       (64682, .derogadaDespues),
-      (64686, .derogadaAntesDeLaRedaccion),
-      (64687, .derogadaAntesDeLaRedaccion),
-      (64688, .derogadaAntesDeLaRedaccion),
+      (64686, .derogadaDespues),
+      (64687, .derogadaDespues),
+      (64688, .derogadaDespues),
       (64694, .derogadaDespues),
       (64695, .derogadaDespues),
       (64696, .derogadaDespues),
-      (64698, .derogadaAntesDeLaRedaccion),
-      (64699, .derogadaAntesDeLaRedaccion),
-      (64700, .derogadaAntesDeLaRedaccion),
-      (64703, .derogadaAntesDeLaRedaccion),
+      (64698, .derogadaDespues),
+      (64699, .derogadaDespues),
+      (64700, .derogadaDespues),
+      (64703, .derogadaDespues),
       (64709, .derogadaDespues),
       (64710, .derogadaDespues),
       (64711, .derogadaDespues),
@@ -12459,7 +12428,7 @@ theorem «BOE-A-2002-12995».enlaces : fallosDestino «BOE-A-2002-12995».destin
       (64732, .derogadaDespues),
       (64738, .derogadaDespues),
       (64742, .derogadaDespues),
-      (64747, .derogadaAntesDeLaRedaccion),
+      (64747, .derogadaDespues),
       (64750, .derogadaDespues),
       (64752, .derogadaDespues),
       (67282, .derogadaDespues),
@@ -13598,15 +13567,13 @@ theorem «BOE-A-2002-1697».enlaces : fallosDestino «BOE-A-2002-1697».destino 
   decide +kernel
 
 def «BOE-A-2002-17521».destino : Destino := ⟨(.derogada 20141018), [
-    ⟨45884, 20170613⟩,
-    ⟨47102, 20170613⟩]⟩
+    ⟨45884, 20090123⟩,
+    ⟨47102, 20091219⟩]⟩
 
-/-- Real Decreto 912/2002, de 6 de septiembre, por el que se desarrolla la estructura básica de los Ejércitos.: derogada 20141018; 2 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 45884: BOE-A-2009-1016 (Artículo 6. Órganos de Dirección., redacción de 20170613)
-* enlace 47102: BOE-A-2009-20298 (Artículo 5. Órganos de Dirección., redacción de 20170613) -/
+/-- Real Decreto 912/2002, de 6 de septiembre, por el que se desarrolla la estructura básica de los Ejércitos.: derogada 20141018; 2 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2002-17521».enlaces : fallosDestino «BOE-A-2002-17521».destino = [
-      (45884, .derogadaAntesDeLaRedaccion),
-      (47102, .derogadaAntesDeLaRedaccion)] := by
+      (45884, .derogadaDespues),
+      (47102, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2002-18099».bloques : Norma where
@@ -13985,14 +13952,13 @@ def «BOE-A-2002-21185».destino : Destino := ⟨(.derogada 20211001), [
     ⟨62049, 20170124⟩,
     ⟨62393, 20120401⟩,
     ⟨66264, 20170101⟩,
-    ⟨102776, 20261029⟩,
+    ⟨102776, 20211001⟩,
     ⟨103612, 20211001⟩,
     ⟨103613, 20211001⟩,
     ⟨103614, 20211001⟩,
     ⟨107060, 20200726⟩]⟩
 
-/-- Orden ECO/2692/2002, de 28 de octubre, por la que se regulan los procedimientos de liquidación de la retribución de las actividades reguladas del sector gas natural y de las cuotas con destinos específicos y se establece el sistema de información que deben presentar las empresas.: derogada 20211001; 20 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 102776: BOE-A-2020-17279 (Artículo 12. Liquidación y abono de los cargos., redacción de 20261029) -/
+/-- Orden ECO/2692/2002, de 28 de octubre, por la que se regulan los procedimientos de liquidación de la retribución de las actividades reguladas del sector gas natural y de las cuotas con destinos específicos y se establece el sistema de información que deben presentar las empresas.: derogada 20211001; 20 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2002-21185».enlaces : fallosDestino «BOE-A-2002-21185».destino = [
       (16811, .derogadaDespues),
       (16812, .derogadaDespues),
@@ -14009,7 +13975,7 @@ theorem «BOE-A-2002-21185».enlaces : fallosDestino «BOE-A-2002-21185».destin
       (62049, .derogadaDespues),
       (62393, .derogadaDespues),
       (66264, .derogadaDespues),
-      (102776, .derogadaAntesDeLaRedaccion),
+      (102776, .derogadaDespues),
       (103612, .derogadaDespues),
       (103613, .derogadaDespues),
       (103614, .derogadaDespues),
@@ -14263,7 +14229,7 @@ def «BOE-A-2002-22649».bloques : Norma where
     ⟨35050, [], false, true⟩,
     ⟨35052, [], false, true⟩,
     ⟨35054, [], false, true⟩,
-    ⟨35056, [], true, true⟩,
+    ⟨35056, [], false, true⟩,
     ⟨35058, [], false, true⟩,
     ⟨35116, [], false, true⟩,
     ⟨35118, [], false, true⟩,
@@ -14570,20 +14536,16 @@ def «BOE-A-2002-2286».destino : Destino := ⟨(.derogada 20190627), [
     ⟨91572, 20180807⟩,
     ⟨91573, 20180807⟩,
     ⟨91574, 20180807⟩,
-    ⟨96884, 20200525⟩,
-    ⟨96885, 20250923⟩,
-    ⟨96886, 20250923⟩,
+    ⟨96884, 20190627⟩,
+    ⟨96885, 20190627⟩,
+    ⟨96886, 20190627⟩,
     ⟨96887, 20190627⟩,
     ⟨96888, 20190627⟩,
     ⟨96889, 20190627⟩,
-    ⟨96890, 20221130⟩,
+    ⟨96890, 20190627⟩,
     ⟨96891, 20200525⟩]⟩
 
-/-- Ley 15/2001, de 14 de diciembre, del Suelo y Ordenación Territorial de Extremadura.: derogada 20190627; 17 enlaces, 5 en redacciones posteriores a la derogación:
-* enlace 96884: BOE-A-2019-1790 (Disposición transitoria primera. Planes Territoriales vigentes o en tramitación en el momento de entrada en vigor de esta ley., redacción de 20200525)
-* enlace 96885: BOE-A-2019-1790 (Disposición transitoria segunda. Régimen urbanístico del suelo de los municipios con planes e instrumentos de ordenación urbanística vigentes en el momento de entrada en vigor de esta ley., redacción de 20250923)
-* enlace 96886: BOE-A-2019-1790 (Disposición transitoria segunda. Régimen urbanístico del suelo de los municipios con planes e instrumentos de ordenación urbanística vigentes en el momento de entrada en vigor de esta ley., redacción de 20250923)
-* enlace 96890: BOE-A-2019-1790 (Disposición transitoria cuarta. Planes e instrumentos de ordenación urbanística en tramitación en el momento de entrada en vigor de esta ley., redacción de 20221130)
+/-- Ley 15/2001, de 14 de diciembre, del Suelo y Ordenación Territorial de Extremadura.: derogada 20190627; 17 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 96891: BOE-A-2019-1790 (Disposición transitoria sexta. Calificaciones urbanísticas y calificaciones rústicas., redacción de 20200525) -/
 theorem «BOE-A-2002-2286».enlaces : fallosDestino «BOE-A-2002-2286».destino = [
       (25753, .derogadaDespues),
@@ -14595,13 +14557,13 @@ theorem «BOE-A-2002-2286».enlaces : fallosDestino «BOE-A-2002-2286».destino 
       (91572, .derogadaDespues),
       (91573, .derogadaDespues),
       (91574, .derogadaDespues),
-      (96884, .derogadaAntesDeLaRedaccion),
-      (96885, .derogadaAntesDeLaRedaccion),
-      (96886, .derogadaAntesDeLaRedaccion),
+      (96884, .derogadaDespues),
+      (96885, .derogadaDespues),
+      (96886, .derogadaDespues),
       (96887, .derogadaDespues),
       (96888, .derogadaDespues),
       (96889, .derogadaDespues),
-      (96890, .derogadaAntesDeLaRedaccion),
+      (96890, .derogadaDespues),
       (96891, .derogadaAntesDeLaRedaccion)] := by
   decide +kernel
 
@@ -16825,13 +16787,12 @@ theorem «BOE-A-2002-3285».enlaces : fallosDestino «BOE-A-2002-3285».destino 
 
 def «BOE-A-2002-3366».destino : Destino := ⟨(.derogada 20201211), [
     ⟨51015, 20101217⟩,
-    ⟨59296, 20231024⟩]⟩
+    ⟨59296, 20110520⟩]⟩
 
-/-- Real Decreto 142/2002, de 1 de febrero, por el que se aprueba la lista positiva de aditivos distintos de colorantes y edulcorantes para su uso en la elaboración de productos alimenticios, así como sus condiciones de utilización.: derogada 20201211; 2 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 59296: BOE-A-2011-8687 (Artículo 3. Materias primas., redacción de 20231024) -/
+/-- Real Decreto 142/2002, de 1 de febrero, por el que se aprueba la lista positiva de aditivos distintos de colorantes y edulcorantes para su uso en la elaboración de productos alimenticios, así como sus condiciones de utilización.: derogada 20201211; 2 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2002-3366».enlaces : fallosDestino «BOE-A-2002-3366».destino = [
       (51015, .derogadaDespues),
-      (59296, .derogadaAntesDeLaRedaccion)] := by
+      (59296, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2002-3590».bloques : Norma where

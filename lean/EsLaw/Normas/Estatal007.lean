@@ -10314,7 +10314,7 @@ def «BOE-A-1998-29343» : Norma where
     ⟨96468992000, [], true, true⟩,
     ⟨98566144000, [], true, true⟩,
     ⟨100663296000, [], true, true⟩,
-    ⟨102760448000, [], true, true⟩]
+    ⟨102760448000, [], false, true⟩]
   citas := [
     ⟨0, 35651584000, none, true⟩]
 

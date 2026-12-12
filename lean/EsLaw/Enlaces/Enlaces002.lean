@@ -1069,13 +1069,13 @@ def «BOE-A-1981-8598».destino : Destino := ⟨(.derogada 20220708), [
     ⟨67261, 20130515⟩,
     ⟨67273, 20130515⟩,
     ⟨69990, 20150429⟩,
-    ⟨70059, 20241222⟩,
+    ⟨70059, 20150101⟩,
     ⟨73321, 20210429⟩,
     ⟨80865, 20150429⟩,
     ⟨80866, 20150429⟩,
     ⟨80867, 20150429⟩,
     ⟨88446, 20170101⟩,
-    ⟨88506, 20260101⟩,
+    ⟨88506, 20170101⟩,
     ⟨89763, 20170118⟩,
     ⟨98198, 20190616⟩,
     ⟨98228, 20230101⟩,
@@ -1083,9 +1083,7 @@ def «BOE-A-1981-8598».destino : Destino := ⟨(.derogada 20220708), [
     ⟨111441, 20211223⟩,
     ⟨111445, 20211104⟩]⟩
 
-/-- Ley 2/1981, de 25 de marzo, de regulación del mercado hipotecario.: derogada 20220708; 58 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 70059: BOE-A-2014-12328 (Artículo 29. El tipo de gravamen., redacción de 20241222)
-* enlace 88506: BOE-A-2017-2356 (Artículo 51. Tipos de gravamen., redacción de 20260101)
+/-- Ley 2/1981, de 25 de marzo, de regulación del mercado hipotecario.: derogada 20220708; 58 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 98228: BOE-A-2019-3814 (Disposición adicional décima tercera., redacción de 20230101) -/
 theorem «BOE-A-1981-8598».enlaces : fallosDestino «BOE-A-1981-8598».destino = [
       (1313, .derogadaDespues),
@@ -1133,13 +1131,13 @@ theorem «BOE-A-1981-8598».enlaces : fallosDestino «BOE-A-1981-8598».destino 
       (67261, .derogadaDespues),
       (67273, .derogadaDespues),
       (69990, .derogadaDespues),
-      (70059, .derogadaAntesDeLaRedaccion),
+      (70059, .derogadaDespues),
       (73321, .derogadaDespues),
       (80865, .derogadaDespues),
       (80866, .derogadaDespues),
       (80867, .derogadaDespues),
       (88446, .derogadaDespues),
-      (88506, .derogadaAntesDeLaRedaccion),
+      (88506, .derogadaDespues),
       (89763, .derogadaDespues),
       (98198, .derogadaDespues),
       (98228, .derogadaAntesDeLaRedaccion),
@@ -1279,21 +1277,20 @@ def «BOE-A-1982-10344».destino : Destino := ⟨(.derogada 20120618), [
     ⟨6835, 19890705⟩,
     ⟨6837, 19890705⟩,
     ⟨17400, 19990101⟩,
-    ⟨23622, 20230202⟩,
+    ⟨23622, 20020131⟩,
     ⟨59559, 20111202⟩,
     ⟨59560, 20111202⟩,
     ⟨59561, 20111202⟩,
     ⟨59562, 20111202⟩]⟩
 
-/-- Real Decreto-ley 7/1982, de 30 de abril, por el que se crea el Instituto de Astrofísica de Canarias y se establece su régimen jurídico.: derogada 20120618; 10 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 23622: BOE-A-2002-1754 (Disposición adicional primera. Aplicación del real decreto a otros entes públicos de investigación., redacción de 20230202) -/
+/-- Real Decreto-ley 7/1982, de 30 de abril, por el que se crea el Instituto de Astrofísica de Canarias y se establece su régimen jurídico.: derogada 20120618; 10 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1982-10344».enlaces : fallosDestino «BOE-A-1982-10344».destino = [
       (6832, .derogadaDespues),
       (6834, .derogadaDespues),
       (6835, .derogadaDespues),
       (6837, .derogadaDespues),
       (17400, .derogadaDespues),
-      (23622, .derogadaAntesDeLaRedaccion),
+      (23622, .derogadaDespues),
       (59559, .derogadaDespues),
       (59560, .derogadaDespues),
       (59561, .derogadaDespues),
@@ -2478,20 +2475,18 @@ theorem «BOE-A-1982-2938».enlaces : bienFormada «BOE-A-1982-2938».bloques = 
 
 def «BOE-A-1982-31526».destino : Destino := ⟨(.derogada 20170609), [
     ⟨45270, 20100523⟩,
-    ⟨57204, 20200709⟩,
-    ⟨57209, 20200709⟩,
+    ⟨57204, 20111209⟩,
+    ⟨57209, 20111209⟩,
     ⟨72953, 20141209⟩,
     ⟨72954, 20141209⟩,
     ⟨72955, 20141209⟩,
     ⟨72956, 20141209⟩]⟩
 
-/-- Real Decreto 3275/1982, de 12 de noviembre, sobre condiciones técnicas y garantías de seguridad en centrales eléctricas y centros de transformación.: derogada 20170609; 7 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 57204: BOE-A-2011-19242 (Artículo 14. Protecciones., redacción de 20200709)
-* enlace 57209: BOE-A-2011-19242 (Artículo 14. Protecciones., redacción de 20200709) -/
+/-- Real Decreto 3275/1982, de 12 de noviembre, sobre condiciones técnicas y garantías de seguridad en centrales eléctricas y centros de transformación.: derogada 20170609; 7 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1982-31526».enlaces : fallosDestino «BOE-A-1982-31526».destino = [
       (45270, .derogadaDespues),
-      (57204, .derogadaAntesDeLaRedaccion),
-      (57209, .derogadaAntesDeLaRedaccion),
+      (57204, .derogadaDespues),
+      (57209, .derogadaDespues),
       (72953, .derogadaDespues),
       (72954, .derogadaDespues),
       (72955, .derogadaDespues),
@@ -2983,7 +2978,7 @@ def «BOE-A-1982-9983».destino : Destino := ⟨(.derogada 20131204), [
     ⟨12557, 19960101⟩,
     ⟨14210, 19960301⟩,
     ⟨14214, 19960301⟩,
-    ⟨14395, 20220101⟩,
+    ⟨14395, 19960403⟩,
     ⟨17261, 19990101⟩,
     ⟨17267, 19990101⟩,
     ⟨17332, 19990101⟩,
@@ -3027,13 +3022,13 @@ def «BOE-A-1982-9983».destino : Destino := ⟨(.derogada 20131204), [
     ⟨35633, 20070118⟩,
     ⟨35767, 20070118⟩,
     ⟨35853, 20061231⟩,
-    ⟨36427, 20260101⟩,
+    ⟨36427, 20060408⟩,
     ⟨36508, 20060423⟩,
     ⟨37981, 20070715⟩,
     ⟨40472, 20080101⟩,
     ⟨40475, 20080101⟩,
     ⟨40621, 20080101⟩,
-    ⟨42205, 20230318⟩,
+    ⟨42205, 20080613⟩,
     ⟨43941, 20090101⟩,
     ⟨43944, 20090101⟩,
     ⟨44091, 20090101⟩,
@@ -3046,7 +3041,7 @@ def «BOE-A-1982-9983».destino : Destino := ⟨(.derogada 20131204), [
     ⟨51380, 20110101⟩,
     ⟨54768, 20121228⟩,
     ⟨57441, 20120101⟩,
-    ⟨58127, 20150101⟩,
+    ⟨58127, 20110306⟩,
     ⟨61601, 20130101⟩,
     ⟨61606, 20130101⟩,
     ⟨61817, 20130101⟩,
@@ -3061,17 +3056,13 @@ def «BOE-A-1982-9983».destino : Destino := ⟨(.derogada 20131204), [
     ⟨63771, 20120708⟩,
     ⟨63953, 20121228⟩,
     ⟨65165, 20131204⟩,
-    ⟨76827, 20220101⟩,
+    ⟨76827, 20160102⟩,
     ⟨92139, 20181031⟩,
     ⟨110312, 20210930⟩,
     ⟨131124, 20230901⟩]⟩
 
-/-- Ley 13/1982, de 7 de abril, de integración social de los minusválidos.: derogada 20131204; 118 enlaces, 8 en redacciones posteriores a la derogación:
-* enlace 14395: BOE-A-1996-7391 (Artículo 3. Ámbito de aplicación., redacción de 20220101)
-* enlace 36427: BOE-A-2006-6248 (Artículo 2. Ámbito de aplicación., redacción de 20260101)
-* enlace 42205: BOE-A-2008-10128 (Cuadragésimo segundo., redacción de 20230318)
-* enlace 58127: BOE-A-2011-4117 (Artículo 35. Sostenibilidad en la gestión de las empresas públicas y de las Mutuas Colaboradoras con la Seguridad Social., redacción de 20150101)
-* enlace 76827: BOE-A-2015-11724 (Artículo 72. Registro de Prestaciones Sociales Públicas., redacción de 20220101)
+/-- Ley 13/1982, de 7 de abril, de integración social de los minusválidos.: derogada 20131204; 118 enlaces, 4 en redacciones posteriores a la derogación:
+* enlace 76827: BOE-A-2015-11724 (Artículo 72. Registro de Prestaciones Sociales Públicas., redacción de 20160102)
 * enlace 92139: BOE-A-2018-14806 (Artículo 1. Subsidio de movilidad y compensación por gastos de transporte., redacción de 20181031)
 * enlace 110312: BOE-A-2021-15771 (Artículo 8. Financiación mediante subvenciones. Cuestiones generales., redacción de 20210930)
 * enlace 131124: BOE-A-2023-625 (Artículo 15. Bonificaciones por la contratación indefinida de personas trabajadoras readmitidas tras haber cesado en la empresa por incapacidad permanente total o absoluta., redacción de 20230901) -/
@@ -3112,7 +3103,7 @@ theorem «BOE-A-1982-9983».enlaces : fallosDestino «BOE-A-1982-9983».destino 
       (12557, .derogadaDespues),
       (14210, .derogadaDespues),
       (14214, .derogadaDespues),
-      (14395, .derogadaAntesDeLaRedaccion),
+      (14395, .derogadaDespues),
       (17261, .derogadaDespues),
       (17267, .derogadaDespues),
       (17332, .derogadaDespues),
@@ -3156,13 +3147,13 @@ theorem «BOE-A-1982-9983».enlaces : fallosDestino «BOE-A-1982-9983».destino 
       (35633, .derogadaDespues),
       (35767, .derogadaDespues),
       (35853, .derogadaDespues),
-      (36427, .derogadaAntesDeLaRedaccion),
+      (36427, .derogadaDespues),
       (36508, .derogadaDespues),
       (37981, .derogadaDespues),
       (40472, .derogadaDespues),
       (40475, .derogadaDespues),
       (40621, .derogadaDespues),
-      (42205, .derogadaAntesDeLaRedaccion),
+      (42205, .derogadaDespues),
       (43941, .derogadaDespues),
       (43944, .derogadaDespues),
       (44091, .derogadaDespues),
@@ -3175,7 +3166,7 @@ theorem «BOE-A-1982-9983».enlaces : fallosDestino «BOE-A-1982-9983».destino 
       (51380, .derogadaDespues),
       (54768, .derogadaDespues),
       (57441, .derogadaDespues),
-      (58127, .derogadaAntesDeLaRedaccion),
+      (58127, .derogadaDespues),
       (61601, .derogadaDespues),
       (61606, .derogadaDespues),
       (61817, .derogadaDespues),
@@ -4460,7 +4451,7 @@ def «BOE-A-1984-1668».bloques : Norma where
     ⟨928, [], false, true⟩,
     ⟨930, [], false, true⟩,
     ⟨932, [], false, true⟩,
-    ⟨934, [], true, true⟩,
+    ⟨934, [], false, true⟩,
     ⟨1104, [], false, true⟩,
     ⟨1130, [], false, true⟩,
     ⟨1174, [], false, true⟩,
@@ -6727,7 +6718,7 @@ def «BOE-A-1985-11578».bloques : Norma where
     ⟨241541189954212, [], false, true⟩,
     ⟨264642397650980, [], false, true⟩,
     ⟨273401334066340, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := []
   citas := [
     ⟨5033, 34888, none, true⟩,
@@ -7902,7 +7893,7 @@ def «BOE-A-1985-12666».bloques : Norma where
     ⟨60581810, [], false, true⟩,
     ⟨60581812, [], false, true⟩,
     ⟨60581814, [], false, true⟩,
-    ⟨60581816, [], true, true⟩,
+    ⟨60581816, [], false, true⟩,
     ⟨60581818, [], false, true⟩,
     ⟨60581820, [], false, true⟩,
     ⟨60581822, [], false, true⟩,
@@ -8411,7 +8402,7 @@ def «BOE-A-1985-12666».bloques : Norma where
     ⟨38452207774369673493742503433797608, [], false, true⟩,
     ⟨38452207774369673493742503434242444, [], false, true⟩,
     ⟨38452207774369673493742503434389428, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩,
+    ⟨61919760983444921512119114559391836, [], false, true⟩,
     ⟨1409548760459452135451480391591386440, [], false, true⟩,
     ⟨1410486769705188325016244069027947860, [], false, true⟩,
     ⟨1410486769705188325016246739400130964, [], false, true⟩,
@@ -10146,11 +10137,10 @@ def «BOE-A-1985-16766».destino : Destino := ⟨(.derogada 20131229), [
     ⟨48991, 20100714⟩,
     ⟨57969, 20110220⟩,
     ⟨59590, 20110518⟩,
-    ⟨66093, 20140628⟩,
+    ⟨66093, 20131229⟩,
     ⟨66889, 20130324⟩]⟩
 
-/-- Ley 31/1985, de 2 de agosto, de Regulación de las Normas Básicas sobre Organos Rectores de las Cajas de Ahorros.: derogada 20131229; 57 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 66093: BOE-A-2013-13723 (Disposición transitoria primera. Cajas de ahorros de ejercicio indirecto., redacción de 20140628) -/
+/-- Ley 31/1985, de 2 de agosto, de Regulación de las Normas Básicas sobre Organos Rectores de las Cajas de Ahorros.: derogada 20131229; 57 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1985-16766».enlaces : fallosDestino «BOE-A-1985-16766».destino = [
       (673, .derogadaDespues),
       (679, .derogadaDespues),
@@ -10207,7 +10197,7 @@ theorem «BOE-A-1985-16766».enlaces : fallosDestino «BOE-A-1985-16766».destin
       (48991, .derogadaDespues),
       (57969, .derogadaDespues),
       (59590, .derogadaDespues),
-      (66093, .derogadaAntesDeLaRedaccion),
+      (66093, .derogadaDespues),
       (66889, .derogadaDespues)] := by
   decide +kernel
 
@@ -10222,31 +10212,23 @@ def «BOE-A-1985-1696».destino : Destino := ⟨(.derogada 20160110), [
     ⟨50938, 20101126⟩,
     ⟨50942, 20101126⟩,
     ⟨54498, 20110901⟩,
-    ⟨59855, 20200123⟩,
-    ⟨59856, 20200123⟩,
+    ⟨59855, 20120810⟩,
+    ⟨59856, 20120810⟩,
     ⟨59875, 20120810⟩,
-    ⟨66339, 20200123⟩,
+    ⟨66339, 20130212⟩,
     ⟨66353, 20130212⟩,
     ⟨67212, 20130116⟩,
     ⟨68281, 20130804⟩,
-    ⟨72758, 20191106⟩,
-    ⟨75265, 20181228⟩,
+    ⟨72758, 20140511⟩,
+    ⟨75265, 20151001⟩,
     ⟨75816, 20151021⟩,
     ⟨78068, 20151122⟩,
-    ⟨78073, 20200123⟩,
-    ⟨78080, 20200123⟩,
-    ⟨78081, 20200123⟩,
+    ⟨78073, 20151122⟩,
+    ⟨78080, 20151122⟩,
+    ⟨78081, 20151122⟩,
     ⟨80502, 20150414⟩]⟩
 
-/-- Ley 2/1985, de 21 de enero, sobre protección civil.: derogada 20160110; 25 enlaces, 8 en redacciones posteriores a la derogación:
-* enlace 59855: BOE-A-2012-10653 (1. Objeto y ámbito, redacción de 20200123)
-* enlace 59856: BOE-A-2012-10653 (1. Objeto y ámbito, redacción de 20200123)
-* enlace 66339: BOE-A-2013-1421 (1. Objeto y ámbito, redacción de 20200123)
-* enlace 72758: BOE-A-2014-4950 (Artículo 4. Servicios de telecomunicaciones para la defensa nacional, la seguridad pública, la seguridad vial y la protección civil., redacción de 20191106)
-* enlace 75265: BOE-A-2015-10440 (Artículo 37. Medidas especiales en caso de perturbaciones del tráfico ferroviario., redacción de 20181228)
-* enlace 78073: BOE-A-2015-12570 (5. El Plan de Comunidad Autónoma, redacción de 20200123)
-* enlace 78080: BOE-A-2015-12571 (1. Objeto y ámbito, redacción de 20200123)
-* enlace 78081: BOE-A-2015-12571 (1. Objeto y ámbito, redacción de 20200123) -/
+/-- Ley 2/1985, de 21 de enero, sobre protección civil.: derogada 20160110; 25 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1985-1696».enlaces : fallosDestino «BOE-A-1985-1696».destino = [
       (7024, .derogadaDespues),
       (16075, .derogadaDespues),
@@ -10258,20 +10240,20 @@ theorem «BOE-A-1985-1696».enlaces : fallosDestino «BOE-A-1985-1696».destino 
       (50938, .derogadaDespues),
       (50942, .derogadaDespues),
       (54498, .derogadaDespues),
-      (59855, .derogadaAntesDeLaRedaccion),
-      (59856, .derogadaAntesDeLaRedaccion),
+      (59855, .derogadaDespues),
+      (59856, .derogadaDespues),
       (59875, .derogadaDespues),
-      (66339, .derogadaAntesDeLaRedaccion),
+      (66339, .derogadaDespues),
       (66353, .derogadaDespues),
       (67212, .derogadaDespues),
       (68281, .derogadaDespues),
-      (72758, .derogadaAntesDeLaRedaccion),
-      (75265, .derogadaAntesDeLaRedaccion),
+      (72758, .derogadaDespues),
+      (75265, .derogadaDespues),
       (75816, .derogadaDespues),
       (78068, .derogadaDespues),
-      (78073, .derogadaAntesDeLaRedaccion),
-      (78080, .derogadaAntesDeLaRedaccion),
-      (78081, .derogadaAntesDeLaRedaccion),
+      (78073, .derogadaDespues),
+      (78080, .derogadaDespues),
+      (78081, .derogadaDespues),
       (80502, .derogadaDespues)] := by
   decide +kernel
 
@@ -10723,7 +10705,7 @@ theorem «BOE-A-1985-26398».enlaces : bienFormada «BOE-A-1985-26398».bloques 
 def «BOE-A-1985-26400».destino : Destino := ⟨(.derogada 20210219), [
     ⟨22659, 20010119⟩,
     ⟨25491, 20030428⟩,
-    ⟨25494, 20230323⟩,
+    ⟨25494, 20030428⟩,
     ⟨25978, 20021224⟩,
     ⟨37146, 20070509⟩,
     ⟨37148, 20070509⟩,
@@ -10736,12 +10718,11 @@ def «BOE-A-1985-26400».destino : Destino := ⟨(.derogada 20210219), [
     ⟨113995, 20210219⟩,
     ⟨113996, 20210219⟩]⟩
 
-/-- Ley 6/1985, de 13 de noviembre, del Patrimonio de la Comunidad Antónoma de Castilla-La Mancha.: derogada 20210219; 14 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 25494: BOE-A-2003-11048 (Artículo 15. Desafectación., redacción de 20230323) -/
+/-- Ley 6/1985, de 13 de noviembre, del Patrimonio de la Comunidad Antónoma de Castilla-La Mancha.: derogada 20210219; 14 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1985-26400».enlaces : fallosDestino «BOE-A-1985-26400».destino = [
       (22659, .derogadaDespues),
       (25491, .derogadaDespues),
-      (25494, .derogadaAntesDeLaRedaccion),
+      (25494, .derogadaDespues),
       (25978, .derogadaDespues),
       (37146, .derogadaDespues),
       (37148, .derogadaDespues),
@@ -11129,11 +11110,10 @@ def «BOE-A-1985-4455».destino : Destino := ⟨(.derogada 20141224), [
     ⟨11543, 19940501⟩,
     ⟨16855, 19981017⟩,
     ⟨36957, 20060528⟩,
-    ⟨39338, 20260613⟩,
+    ⟨39338, 20071027⟩,
     ⟨43255, 20090411⟩]⟩
 
-/-- Ley 3/1985, de 18 de marzo, de Metrología.: derogada 20141224; 10 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 39338: BOE-A-2007-18582 (Artículo 10. El Director., redacción de 20260613) -/
+/-- Ley 3/1985, de 18 de marzo, de Metrología.: derogada 20141224; 10 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1985-4455».enlaces : fallosDestino «BOE-A-1985-4455».destino = [
       (6354, .derogadaDespues),
       (7877, .derogadaDespues),
@@ -11143,7 +11123,7 @@ theorem «BOE-A-1985-4455».enlaces : fallosDestino «BOE-A-1985-4455».destino 
       (11543, .derogadaDespues),
       (16855, .derogadaDespues),
       (36957, .derogadaDespues),
-      (39338, .derogadaAntesDeLaRedaccion),
+      (39338, .derogadaDespues),
       (43255, .derogadaDespues)] := by
   decide +kernel
 
@@ -11259,14 +11239,14 @@ def «BOE-A-1985-5392».bloques : Norma where
     ⟨930, [], false, true⟩,
     ⟨932, [], false, true⟩,
     ⟨934, [], false, true⟩,
-    ⟨1104, [], true, true⟩,
+    ⟨1104, [], false, true⟩,
     ⟨1116, [], false, true⟩,
     ⟨1130, [], false, true⟩,
     ⟨1164, [], false, true⟩,
     ⟨1170, [], false, true⟩,
     ⟨2396, [], false, true⟩,
     ⟨2422, [], false, true⟩,
-    ⟨2426, [], true, true⟩,
+    ⟨2426, [], false, true⟩,
     ⟨34888, [], false, true⟩,
     ⟨34890, [], false, true⟩,
     ⟨34892, [], false, true⟩,
@@ -11363,7 +11343,7 @@ def «BOE-A-1985-5392».bloques : Norma where
     ⟨91114, [], false, true⟩,
     ⟨91118, [], false, true⟩,
     ⟨92076, [], false, true⟩,
-    ⟨92228, [], true, true⟩,
+    ⟨92228, [], false, true⟩,
     ⟨1325748, [], false, true⟩,
     ⟨1325750, [], false, true⟩,
     ⟨1325752, [], false, true⟩,
@@ -11421,10 +11401,10 @@ def «BOE-A-1985-5392».bloques : Norma where
     ⟨60636534, [], false, true⟩,
     ⟨60636536, [], false, true⟩,
     ⟨60636538, [], false, true⟩,
-    ⟨60636540, [], true, true⟩,
+    ⟨60636540, [], false, true⟩,
     ⟨60674076, [], false, true⟩,
     ⟨60674078, [], false, true⟩,
-    ⟨60674080, [], true, true⟩,
+    ⟨60674080, [], false, true⟩,
     ⟨73175104, [], false, true⟩,
     ⟨126967524, [], false, true⟩,
     ⟨132959304, [], false, true⟩,
@@ -11442,7 +11422,7 @@ def «BOE-A-1985-5392».bloques : Norma where
     ⟨2304242870, [], false, true⟩,
     ⟨2304242872, [], false, true⟩,
     ⟨2304242874, [], false, true⟩,
-    ⟨2304242876, [], true, true⟩,
+    ⟨2304242876, [], false, true⟩,
     ⟨2353436468, [], false, true⟩,
     ⟨2445375416, [], false, true⟩,
     ⟨4073855156, [], false, true⟩,
@@ -11995,62 +11975,8 @@ def «BOE-A-1985-5392».bloques : Norma where
     ⟨26902, 7362869899233190964, none, true⟩,
     ⟨97620, 7362869899233190964, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-1985-5392 con ancla: 511, 68 no resuelven:
-* enlace 7427: BOE-A-1990-19817 (Artículo 9 bis.) → #tx: `sinContenido`
-* enlace 11914: BOE-A-1995-16401 (Disposición adicional undécima bis. Régimen Presupuestario, económico-financiero, de contabilidad, de intervención, control financiero y control de eficacia del municipio de Pamplona.) → #tx: `sinContenido`
-* enlace 26897: BOE-A-2003-23103 (Disposición transitoria primera. Adecuación de los municipios a las previsiones del título X de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local.) → #tx: `sinContenido`
-* enlace 28767: BOE-A-2004-14472 (Artículo 1.) → #tx: `sinContenido`
-* enlace 28769: BOE-A-2004-14472 (Disposición adicional única.) → #tx: `sinContenido`
-* enlace 30501: BOE-A-2004-3751 (Artículo único.) → #tx: `sinContenido`
-* enlace 30583: BOE-A-2004-4214 (Disposición adicional segunda. Régimen especial de los municipios de gran población.) → #tx: `sinContenido`
-* enlace 31155: BOE-A-2005-1083 (Artículo único.) → #tx: `sinContenido`
-* enlace 31167: BOE-A-2005-11039 (Artículo único.) → #tx: `sinContenido`
-* enlace 31168: BOE-A-2005-11039 (Disposición transitoria.) → #tx: `sinContenido`
-* enlace 32332: BOE-A-2005-20122 (Artículo 1.) → #tx: `sinContenido`
-* enlace 32841: BOE-A-2005-2532 (Artículo primero.) → #tx: `sinContenido`
-* enlace 32842: BOE-A-2005-2533 (Artículo 1.) → #tx: `sinContenido`
-* enlace 32843: BOE-A-2005-2534 (Artículo 1.) → #tx: `sinContenido`
-* enlace 32844: BOE-A-2005-2535 (Artículo primero.) → #tx: `sinContenido`
-* enlace 32845: BOE-A-2005-2536 (Artículo primero.) → #tx: `sinContenido`
-* enlace 32846: BOE-A-2005-2537 (Artículo primero.) → #tx: `sinContenido`
-* enlace 34405: BOE-A-2006-14667 (Artículo único.) → #tx: `sinContenido`
-* enlace 34406: BOE-A-2006-14667 (Disposición transitoria.) → #tx: `sinContenido`
-* enlace 36100: BOE-A-2006-2782 (Artículo único.) → #tx: `sinContenido`
-* enlace 36101: BOE-A-2006-2782 (Disposición transitoria.) → #tx: `sinContenido`
-* enlace 36224: BOE-A-2006-4583 (Artículo 1. Régimen especial de Barcelona.) → #tx: `sinContenido`
-* enlace 36844: BOE-A-2006-8646 (Artículo 1.) → #tx: `sinContenido`
-* enlace 42687: BOE-A-2008-12585 (Artículo 1.) → #tx: `sinContenido`
-* enlace 48294: BOE-A-2009-701 (Artículo 2. Tramitación municipal.) → #tx: `sinContenido`
-* enlace 48295: BOE-A-2009-701 (Artículo 3. Solicitud.) → #tx: `sinContenido`
-* enlace 48299: BOE-A-2009-701 (Artículo 4. Tramitación parlamentaria.) → #tx: `sinContenido`
-* enlace 48300: BOE-A-2009-701 (Artículo 5. Publicación y efectos.) → #tx: `sinContenido`
-* enlace 48780: BOE-A-2010-10218 (Artículo único. Municipio de gran población.) → #tx: `sinContenido`
-* enlace 48781: BOE-A-2010-10218 (Disposición transitoria única. Desarrollo.) → #tx: `sinContenido`
-* enlace 53489: BOE-A-2010-9159 (Artículo único. Municipio de gran población.) → #tx: `sinContenido`
-* enlace 53490: BOE-A-2010-9159 (Disposición transitoria única. Desarrollo.) → #tx: `sinContenido`
-* enlace 53659: BOE-A-2010-9719 (Artículo único. Municipio de gran población) → #tx: `sinContenido`
-* enlace 53660: BOE-A-2010-9719 (Disposición transitoria única. Desarrollo.) → #tx: `sinContenido`
-* enlace 80479: BOE-A-2015-4029 (Artículo 5. Organización como municipio de gran población.) → #tx: `sinContenido`
-* enlace 87331: BOE-A-2017-12902 (Artículo 333. La Oficina Nacional de Evaluación.) → #tx: `sinContenido`
-* enlace 89348: BOE-A-2017-5192 (Disposición adicional primera. Municipios de gran población y regímenes especiales de Madrid y Barcelona.) → #tx: `sinContenido`
-* enlace 93834: BOE-A-2018-3760 (Artículo 7. Secretaría.) → #tx: `sinContenido`
-* enlace 93858: BOE-A-2018-3760 (Disposición adicional cuarta. Municipios de Gran Población.) → #tx: `sinContenido`
-* enlace 93859: BOE-A-2018-3760 (Disposición adicional cuarta. Municipios de Gran Población.) → #tx: `sinContenido`
-* enlace 93863: BOE-A-2018-3760 (Disposición adicional octava. Ejercicio electrónico de las funciones reservadas.) → #tx: `sinContenido`
-* enlace 95797: BOE-A-2018-98 (Artículo 69 bis.) → #tx: `sinContenido`
-* enlace 97621: BOE-A-2019-2714 (Artículo primero.) → #tx: `sinContenido`
-* enlace 108270: BOE-A-2021-11233 (Disposición adicional primera. Medidas para el ámbito local.) → #tx: `sinContenido`
-* enlace 112212: BOE-A-2021-20475 (Artículo 3. El Pleno de la Oficina Nacional de Evaluación.) → #tx: `sinContenido`
-* enlace 112731: BOE-A-2021-21315 (Artículo 26. Zonas Básicas de Servicios Sociales.) → #tx: `sinContenido`
-* enlace 112799: BOE-A-2021-21651 (Disposición adicional primera. Medidas para el ámbito local.) → #tx: `sinContenido`
-* enlace 138299: BOE-A-2024-8368 (Artículo único.) → #tx: `sinContenido`
+/-- Enlaces del BOE a BOE-A-1985-5392 con ancla: 511, 14 no resuelven:
 * enlace 73989: BOE-A-2014-754 (Artículo 1. Objeto y ámbito de aplicación.) → #a87: `sinContenido`
-* enlace 66184: BOE-A-2013-13756 (Disposición adicional cuarta. Especialidades de las Ciudades de Ceuta y Melilla.) → #txi: `sinContenido`
-* enlace 75343: BOE-A-2015-10566 (Artículo 25. Principio de legalidad.) → #txi: `sinContenido`
-* enlace 75344: BOE-A-2015-10566 (Artículo 27. Principio de tipicidad.) → #txi: `sinContenido`
-* enlace 132566: BOE-A-2023-9167 (Artículo 4. Tipicidad.) → #txi: `sinContenido`
-* enlace 132697: BOE-A-2023-9957 (Artículo 79. Principios de la potestad sancionadora y del procedimiento sancionador.) → #txi: `sinContenido`
-* enlace 146106: BOE-A-2026-3012 (Artículo 8. Régimen sancionador.) → #txi: `sinContenido`
 * enlace 30674: BOE-A-2004-4214 (Artículo 168. Procedimiento de elaboración y aprobación inicial.) → #a57bis: `sinContenido`
 * enlace 69444: BOE-A-2014-10706 (Artículo 10. Convenios y consorcios.) → #a57bis: `sinContenido`
 * enlace 69595: BOE-A-2014-11446 (Artículo 4. Adaptación de convenios, acuerdos y demás instrumentos de cooperación ya suscritos.) → #a57bis: `sinContenido`
@@ -12065,61 +11991,7 @@ def «BOE-A-1985-5392».bloques : Norma where
 * enlace 73311: BOE-A-2014-6667 (Artículo 3. Convenios, acuerdos y demás instrumentos de cooperación.) → #a57bis: `sinContenido`
 * enlace 83897: BOE-A-2015-9801 (Artículo 11. Anticipos de financiación a favor de determinados municipios.) → #decimosexta: `sinContenido` -/
 theorem «BOE-A-1985-5392».enlaces : bienFormada «BOE-A-1985-5392».bloques = true ∧ fallos «BOE-A-1985-5392».bloques = [
-      ⟨7427, .sinContenido⟩,
-      ⟨11914, .sinContenido⟩,
-      ⟨26897, .sinContenido⟩,
-      ⟨28767, .sinContenido⟩,
-      ⟨28769, .sinContenido⟩,
-      ⟨30501, .sinContenido⟩,
-      ⟨30583, .sinContenido⟩,
-      ⟨31155, .sinContenido⟩,
-      ⟨31167, .sinContenido⟩,
-      ⟨31168, .sinContenido⟩,
-      ⟨32332, .sinContenido⟩,
-      ⟨32841, .sinContenido⟩,
-      ⟨32842, .sinContenido⟩,
-      ⟨32843, .sinContenido⟩,
-      ⟨32844, .sinContenido⟩,
-      ⟨32845, .sinContenido⟩,
-      ⟨32846, .sinContenido⟩,
-      ⟨34405, .sinContenido⟩,
-      ⟨34406, .sinContenido⟩,
-      ⟨36100, .sinContenido⟩,
-      ⟨36101, .sinContenido⟩,
-      ⟨36224, .sinContenido⟩,
-      ⟨36844, .sinContenido⟩,
-      ⟨42687, .sinContenido⟩,
-      ⟨48294, .sinContenido⟩,
-      ⟨48295, .sinContenido⟩,
-      ⟨48299, .sinContenido⟩,
-      ⟨48300, .sinContenido⟩,
-      ⟨48780, .sinContenido⟩,
-      ⟨48781, .sinContenido⟩,
-      ⟨53489, .sinContenido⟩,
-      ⟨53490, .sinContenido⟩,
-      ⟨53659, .sinContenido⟩,
-      ⟨53660, .sinContenido⟩,
-      ⟨80479, .sinContenido⟩,
-      ⟨87331, .sinContenido⟩,
-      ⟨89348, .sinContenido⟩,
-      ⟨93834, .sinContenido⟩,
-      ⟨93858, .sinContenido⟩,
-      ⟨93859, .sinContenido⟩,
-      ⟨93863, .sinContenido⟩,
-      ⟨95797, .sinContenido⟩,
-      ⟨97621, .sinContenido⟩,
-      ⟨108270, .sinContenido⟩,
-      ⟨112212, .sinContenido⟩,
-      ⟨112731, .sinContenido⟩,
-      ⟨112799, .sinContenido⟩,
-      ⟨138299, .sinContenido⟩,
       ⟨73989, .sinContenido⟩,
-      ⟨66184, .sinContenido⟩,
-      ⟨75343, .sinContenido⟩,
-      ⟨75344, .sinContenido⟩,
-      ⟨132566, .sinContenido⟩,
-      ⟨132697, .sinContenido⟩,
-      ⟨146106, .sinContenido⟩,
       ⟨30674, .sinContenido⟩,
       ⟨69444, .sinContenido⟩,
       ⟨69595, .sinContenido⟩,
@@ -12366,11 +12238,11 @@ def «BOE-A-1985-8402».bloques : Norma where
     ⟨920, [], false, true⟩,
     ⟨922, [], false, true⟩,
     ⟨924, [], false, true⟩,
-    ⟨926, [], true, true⟩,
+    ⟨926, [], false, true⟩,
     ⟨928, [], false, true⟩,
     ⟨930, [], false, true⟩,
-    ⟨932, [], true, true⟩,
-    ⟨934, [], true, true⟩,
+    ⟨932, [], false, true⟩,
+    ⟨934, [], false, true⟩,
     ⟨1174, [], false, true⟩,
     ⟨1202, [], false, true⟩,
     ⟨1332, [], false, true⟩,
@@ -12382,14 +12254,8 @@ def «BOE-A-1985-8402».bloques : Norma where
     ⟨10979, 934, none, true⟩,
     ⟨10982, 934, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-1985-8402 con ancla: 3, 3 no resuelven:
-* enlace 11300: BOE-A-1994-360 (Disposición final primera.) → #a5: `sinContenido`
-* enlace 10979: BOE-A-1994-26003 (Disposición transitoria primera. Contratos celebrados a partir del 9 de mayo de 1985.) → #a9: `sinContenido`
-* enlace 10982: BOE-A-1994-26003 (Disposición transitoria primera. Contratos celebrados a partir del 9 de mayo de 1985.) → #a9: `sinContenido` -/
-theorem «BOE-A-1985-8402».enlaces : bienFormada «BOE-A-1985-8402».bloques = true ∧ fallos «BOE-A-1985-8402».bloques = [
-      ⟨11300, .sinContenido⟩,
-      ⟨10979, .sinContenido⟩,
-      ⟨10982, .sinContenido⟩] := by
+/-- Enlaces del BOE a BOE-A-1985-8402 con ancla: 3, 0 no resuelven. -/
+theorem «BOE-A-1985-8402».enlaces : bienFormada «BOE-A-1985-8402».bloques = true ∧ fallos «BOE-A-1985-8402».bloques = [] := by
   decide +kernel
 
 def «BOE-A-1985-874».bloques : Norma where
@@ -12447,18 +12313,18 @@ def «BOE-A-1985-9680».destino : Destino := ⟨(.derogada 20140628), [
     ⟨30517, 20040304⟩,
     ⟨30518, 20040304⟩,
     ⟨30520, 20060213⟩,
-    ⟨35119, 20141017⟩,
+    ⟨35119, 20140705⟩,
     ⟨35122, 20150515⟩,
     ⟨38695, 20080101⟩,
     ⟨38696, 20110731⟩,
     ⟨39616, 20080101⟩,
     ⟨39621, 20080101⟩,
-    ⟨48980, 20150101⟩,
-    ⟨48982, 20150101⟩,
-    ⟨48984, 20150101⟩,
-    ⟨48985, 20150101⟩,
-    ⟨48988, 20150101⟩,
-    ⟨48989, 20150101⟩,
+    ⟨48980, 20100714⟩,
+    ⟨48982, 20100714⟩,
+    ⟨48984, 20100714⟩,
+    ⟨48985, 20100714⟩,
+    ⟨48988, 20100714⟩,
+    ⟨48989, 20100714⟩,
     ⟨54509, 20110728⟩,
     ⟨54527, 20110728⟩,
     ⟨57967, 20110220⟩,
@@ -12478,15 +12344,9 @@ def «BOE-A-1985-9680».destino : Destino := ⟨(.derogada 20140628), [
     ⟨150610, 20151231⟩,
     ⟨151165, 20100901⟩]⟩
 
-/-- Ley 13/1985, de 25 de mayo, de coeficientes de inversión, recursos propios y obligaciones de información de los intermediarios financieros.: derogada 20140628; 53 enlaces, 11 en redacciones posteriores a la derogación:
-* enlace 35119: BOE-A-2006-20764 (Disposición adicional trigésima novena. Compensación e integración de rentas negativas derivadas de deuda subordinada o de participaciones preferentes generadas con anterioridad a 1 de enero de 2015., redacción de 20141017)
+/-- Ley 13/1985, de 25 de mayo, de coeficientes de inversión, recursos propios y obligaciones de información de los intermediarios financieros.: derogada 20140628; 53 enlaces, 5 en redacciones posteriores a la derogación:
+* enlace 35119: BOE-A-2006-20764 (Disposición adicional trigésima novena. Compensación e integración de rentas negativas derivadas de deuda subordinada o de participaciones preferentes generadas con anterioridad a 1 de enero de 2015., redacción de 20140705)
 * enlace 35122: BOE-A-2006-20764 (Disposición adicional cuadragésima cuarta. Reglas especiales de cuantificación de rentas derivadas de deuda subordinada o de participaciones preferentes., redacción de 20150515)
-* enlace 48980: BOE-A-2010-11086 (Artículo 7. Régimen fiscal., redacción de 20150101)
-* enlace 48982: BOE-A-2010-11086 (Artículo 7. Régimen fiscal., redacción de 20150101)
-* enlace 48984: BOE-A-2010-11086 (Artículo 7. Régimen fiscal., redacción de 20150101)
-* enlace 48985: BOE-A-2010-11086 (Artículo 7. Régimen fiscal., redacción de 20150101)
-* enlace 48988: BOE-A-2010-11086 (Artículo 7. Régimen fiscal., redacción de 20150101)
-* enlace 48989: BOE-A-2010-11086 (Artículo 7. Régimen fiscal., redacción de 20150101)
 * enlace 70100: BOE-A-2014-12328 (Artículo 58. Definición del grupo fiscal. Entidad dominante. Entidades dependientes., redacción de 20150101)
 * enlace 70265: BOE-A-2014-12328 (Disposición transitoria vigésima sexta. Régimen de consolidación fiscal de los grupos formados por entidades de crédito integrantes de un sistema institucional de protección de las cajas de ahorros., redacción de 20150101)
 * enlace 150610: BON-n-2008-90013 (Disposición adicional cuadragésima. Compensación de rentas negativas derivadas de deuda subordinada o de participaciones preferentes generadas con anterioridad a 1 de enero de 2015., redacción de 20151231) -/
@@ -12520,12 +12380,12 @@ theorem «BOE-A-1985-9680».enlaces : fallosDestino «BOE-A-1985-9680».destino 
       (38696, .derogadaDespues),
       (39616, .derogadaDespues),
       (39621, .derogadaDespues),
-      (48980, .derogadaAntesDeLaRedaccion),
-      (48982, .derogadaAntesDeLaRedaccion),
-      (48984, .derogadaAntesDeLaRedaccion),
-      (48985, .derogadaAntesDeLaRedaccion),
-      (48988, .derogadaAntesDeLaRedaccion),
-      (48989, .derogadaAntesDeLaRedaccion),
+      (48980, .derogadaDespues),
+      (48982, .derogadaDespues),
+      (48984, .derogadaDespues),
+      (48985, .derogadaDespues),
+      (48988, .derogadaDespues),
+      (48989, .derogadaDespues),
       (54509, .derogadaDespues),
       (54527, .derogadaDespues),
       (57967, .derogadaDespues),
@@ -13857,10 +13717,10 @@ theorem «BOE-A-1986-12725».enlaces : fallosDestino «BOE-A-1986-12725».destin
 
 def «BOE-A-1986-13027».destino : Destino := ⟨(.derogada 20100827), [
     ⟨8529, 19920101⟩,
-    ⟨89381, 20190331⟩]⟩
+    ⟨89381, 20170514⟩]⟩
 
 /-- Real decreto-ley 2/1986, de 23 de mayo, sobre el servicio público de estiba y desestiba de buques.: derogada 20100827; 2 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 89381: BOE-A-2017-5270 (Artículo 3. Requisitos de capacitación de los trabajadores para la prestación del servicio portuario de manipulación de mercancías., redacción de 20190331) -/
+* enlace 89381: BOE-A-2017-5270 (Artículo 3. Requisitos de capacitación de los trabajadores para la prestación del servicio portuario de manipulación de mercancías., redacción de 20170514) -/
 theorem «BOE-A-1986-13027».enlaces : fallosDestino «BOE-A-1986-13027».destino = [
       (8529, .derogadaDespues),
       (89381, .derogadaAntesDeLaRedaccion)] := by
@@ -13921,7 +13781,7 @@ def «BOE-A-1986-17236».destino : Destino := ⟨(.derogada 20140628), [
     ⟨23929, 20030523⟩,
     ⟨25442, 20110125⟩,
     ⟨33077, 20050322⟩,
-    ⟨33268, 20150620⟩,
+    ⟨33268, 20050424⟩,
     ⟨33279, 20050424⟩,
     ⟨41550, 20081119⟩,
     ⟨48565, 20090529⟩,
@@ -13929,13 +13789,10 @@ def «BOE-A-1986-17236».destino : Destino := ⟨(.derogada 20140628), [
     ⟨54503, 20110728⟩,
     ⟨54534, 20110728⟩,
     ⟨60942, 20121115⟩,
-    ⟨61425, 20141017⟩,
-    ⟨62996, 20181206⟩]⟩
+    ⟨61425, 20121228⟩,
+    ⟨62996, 20120702⟩]⟩
 
-/-- Real Decreto Legislativo 1298/1986, de 28 de junio, por el que se adaptan las normas legales en materia de establecimientos de crédito al ordenamiento jurídico de la Comunidad Económica Europea.: derogada 20140628; 19 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 33268: BOE-A-2005-6562 (Artículo 2. Ámbito de aplicación., redacción de 20150620)
-* enlace 61425: BOE-A-2012-15650 (Artículo 19. Impuesto sobre los Depósitos en las Entidades de Crédito., redacción de 20141017)
-* enlace 62996: BOE-A-2012-8374 (Artículo 2. Definiciones., redacción de 20181206) -/
+/-- Real Decreto Legislativo 1298/1986, de 28 de junio, por el que se adaptan las normas legales en materia de establecimientos de crédito al ordenamiento jurídico de la Comunidad Económica Europea.: derogada 20140628; 19 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1986-17236».enlaces : fallosDestino «BOE-A-1986-17236».destino = [
       (7176, .derogadaDespues),
       (9379, .derogadaDespues),
@@ -13946,7 +13803,7 @@ theorem «BOE-A-1986-17236».enlaces : fallosDestino «BOE-A-1986-17236».destin
       (23929, .derogadaDespues),
       (25442, .derogadaDespues),
       (33077, .derogadaDespues),
-      (33268, .derogadaAntesDeLaRedaccion),
+      (33268, .derogadaDespues),
       (33279, .derogadaDespues),
       (41550, .derogadaDespues),
       (48565, .derogadaDespues),
@@ -13954,8 +13811,8 @@ theorem «BOE-A-1986-17236».enlaces : fallosDestino «BOE-A-1986-17236».destin
       (54503, .derogadaDespues),
       (54534, .derogadaDespues),
       (60942, .derogadaDespues),
-      (61425, .derogadaAntesDeLaRedaccion),
-      (62996, .derogadaAntesDeLaRedaccion)] := by
+      (61425, .derogadaDespues),
+      (62996, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-1986-17958».bloques : Norma where
@@ -14158,7 +14015,7 @@ def «BOE-A-1986-18374».bloques : Norma where
     ⟨167272292212, [], false, true⟩,
     ⟨183270358484, [], false, true⟩,
     ⟨241515232484856, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := []
   citas := [
     ⟨9546, 920, none, true⟩,
@@ -14447,7 +14304,7 @@ def «BOE-A-1986-2277».bloques : Norma where
     ⟨60636534, [], false, true⟩,
     ⟨73175104, [], false, true⟩,
     ⟨2304242868, [], false, true⟩,
-    ⟨2304242870, [], true, true⟩,
+    ⟨2304242870, [], false, true⟩,
     ⟨2353436468, [], false, true⟩,
     ⟨4572887572, [], true, true⟩,
     ⟨167272292212, [], false, true⟩,
@@ -15800,7 +15657,7 @@ def «BOE-A-1986-9479».destino : Destino := ⟨(.derogada 20111202), [
     ⟨28342, 20030516⟩,
     ⟨28348, 20030516⟩,
     ⟨37547, 20070705⟩,
-    ⟨42421, 20240718⟩,
+    ⟨42421, 20080102⟩,
     ⟨44121, 20090101⟩,
     ⟨44133, 20090101⟩,
     ⟨45305, 20080115⟩,
@@ -15813,8 +15670,7 @@ def «BOE-A-1986-9479».destino : Destino := ⟨(.derogada 20111202), [
     ⟨50988, 20101120⟩,
     ⟨59567, 20111202⟩]⟩
 
-/-- Ley 13/1986, de 14 de abril, de Fomento y Coordinación General de la Investigación Científica y Técnica.: derogada 20111202; 48 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 42421: BOE-A-2008-1183 (Artículo 32. Organismos públicos de investigación., redacción de 20240718) -/
+/-- Ley 13/1986, de 14 de abril, de Fomento y Coordinación General de la Investigación Científica y Técnica.: derogada 20111202; 48 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-1986-9479».enlaces : fallosDestino «BOE-A-1986-9479».destino = [
       (6603, .derogadaDespues),
       (6833, .derogadaDespues),
@@ -15852,7 +15708,7 @@ theorem «BOE-A-1986-9479».enlaces : fallosDestino «BOE-A-1986-9479».destino 
       (28342, .derogadaDespues),
       (28348, .derogadaDespues),
       (37547, .derogadaDespues),
-      (42421, .derogadaAntesDeLaRedaccion),
+      (42421, .derogadaDespues),
       (44121, .derogadaDespues),
       (44133, .derogadaDespues),
       (45305, .derogadaDespues),
@@ -15894,7 +15750,7 @@ def «BOE-A-1986-9865».bloques : Norma where
     ⟨1594262, [], false, true⟩,
     ⟨1594264, [], false, true⟩,
     ⟨1594266, [], false, true⟩,
-    ⟨1595736, [], true, true⟩,
+    ⟨1595736, [], false, true⟩,
     ⟨3461384, [], false, true⟩,
     ⟨3498928, [], false, true⟩,
     ⟨53315600, [], false, true⟩,
@@ -16815,7 +16671,7 @@ def «BOE-A-1987-12636».bloques : Norma where
     ⟨7362869901452642068, [], false, true⟩,
     ⟨279789056264738438280, [], false, true⟩,
     ⟨279789056270766774772, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩,
+    ⟨61919760983444921512119114559391836, [], false, true⟩,
     ⟨5934247001793810996504874638882345404504417752788916808438450031747399355695236145838950054643296094701467670687616158307376648854846614961082978554494134107800643158604386400535189981, [], false, true⟩]
   caducados := []
   citas := [
@@ -17724,7 +17580,7 @@ def «BOE-A-1987-17803».bloques : Norma where
     ⟨10186367409837220, [], false, true⟩,
     ⟨10794751209847860, [], false, true⟩,
     ⟨398426779060974354, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := [1174, 1326128, 1326130, 1326132, 1326134, 1326136, 1326138, 1326140, 1326142, 1326144, 1326146, 1326204, 1326206, 1326208, 1326210, 1326212, 1326214, 1326216, 1326218, 1326220, 1326222, 1326280, 1326282, 1326284, 1326286, 1326288, 1326290, 1326292, 1326294, 1326296, 1326298, 1326356, 1326358, 1326360, 1326362, 1326364, 1326366, 1326368, 1326370, 1326372, 1631808, 60674082, 10154507265725098, 10154507265725100, 10177608473421866, 10177608473421868, 10186367409837222]
   citas := [
     ⟨7533, 918, none, true⟩,

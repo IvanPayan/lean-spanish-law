@@ -1103,7 +1103,7 @@ def «BOE-A-2003-10623».bloques : Norma where
     ⟨934, [], false, true⟩,
     ⟨1104, [], false, true⟩,
     ⟨1118, [], false, true⟩,
-    ⟨1164, [], true, true⟩,
+    ⟨1164, [], false, true⟩,
     ⟨1170, [], false, true⟩,
     ⟨1174, [], false, true⟩,
     ⟨1202, [], false, true⟩,
@@ -2036,7 +2036,7 @@ theorem «BOE-A-2003-12100».enlaces : bienFormada «BOE-A-2003-12100».bloques 
 
 def «BOE-A-2003-1267».destino : Destino := ⟨(.derogada 20160319), [
     ⟨37073, 20120812⟩,
-    ⟨42318, 20160323⟩,
+    ⟨42318, 20150101⟩,
     ⟨60298, 20120812⟩,
     ⟨60300, 20120812⟩,
     ⟨60328, 20120812⟩,
@@ -2049,33 +2049,25 @@ def «BOE-A-2003-1267».destino : Destino := ⟨(.derogada 20160319), [
     ⟨67795, 20140726⟩,
     ⟨67798, 20130707⟩,
     ⟨68013, 20210130⟩,
-    ⟨85020, 20250101⟩,
-    ⟨85021, 20250101⟩,
-    ⟨85022, 20240101⟩,
-    ⟨85023, 20240101⟩,
-    ⟨85024, 20240101⟩,
-    ⟨85025, 20240101⟩,
-    ⟨85026, 20240101⟩,
+    ⟨85020, 20160319⟩,
+    ⟨85021, 20160319⟩,
+    ⟨85022, 20160319⟩,
+    ⟨85023, 20160319⟩,
+    ⟨85024, 20160319⟩,
+    ⟨85025, 20160319⟩,
+    ⟨85026, 20160319⟩,
     ⟨85027, 20160319⟩,
     ⟨85028, 20160319⟩,
     ⟨85651, 20160816⟩,
-    ⟨85654, 20190101⟩]⟩
+    ⟨85654, 20160816⟩]⟩
 
-/-- Ley 9/2002, de 30 de diciembre, de Ordenación Urbanística y Protección del Medio Rural de Galicia.: derogada 20160319; 25 enlaces, 11 en redacciones posteriores a la derogación:
-* enlace 42318: BOE-A-2008-11587 (Disposición transitoria primera. Expedientes administrativos de regularización no resueltos., redacción de 20160323)
+/-- Ley 9/2002, de 30 de diciembre, de Ordenación Urbanística y Protección del Medio Rural de Galicia.: derogada 20160319; 25 enlaces, 3 en redacciones posteriores a la derogación:
 * enlace 68013: BOE-A-2013-8086 (Disposición transitoria cuarta. Tramos urbanos en planeamiento no adaptado., redacción de 20210130)
-* enlace 85020: BOE-A-2016-3191 (Disposición transitoria primera. Régimen de aplicación a los municipios con planeamiento no adaptado y a los municipios sin planeamiento., redacción de 20250101)
-* enlace 85021: BOE-A-2016-3191 (Disposición transitoria primera. Régimen de aplicación a los municipios con planeamiento no adaptado y a los municipios sin planeamiento., redacción de 20250101)
-* enlace 85022: BOE-A-2016-3191 (Disposición transitoria segunda. Adaptación del planeamiento., redacción de 20240101)
-* enlace 85023: BOE-A-2016-3191 (Disposición transitoria segunda. Adaptación del planeamiento., redacción de 20240101)
-* enlace 85024: BOE-A-2016-3191 (Disposición transitoria segunda. Adaptación del planeamiento., redacción de 20240101)
-* enlace 85025: BOE-A-2016-3191 (Disposición transitoria segunda. Adaptación del planeamiento., redacción de 20240101)
-* enlace 85026: BOE-A-2016-3191 (Disposición transitoria cuarta. Explotaciones e instalaciones de apoyo a la actividad agropecuaria y forestal existentes., redacción de 20240101)
 * enlace 85651: BOE-A-2016-5942 (Disposición adicional cuarta. Condiciones para la habilitación a los ayuntamientos en el trámite de autorizaciones de las intervenciones por medio de convenios específicos., redacción de 20160816)
-* enlace 85654: BOE-A-2016-5942 (Disposición transitoria cuarta. Planeamiento municipal., redacción de 20190101) -/
+* enlace 85654: BOE-A-2016-5942 (Disposición transitoria cuarta. Planeamiento municipal., redacción de 20160816) -/
 theorem «BOE-A-2003-1267».enlaces : fallosDestino «BOE-A-2003-1267».destino = [
       (37073, .derogadaDespues),
-      (42318, .derogadaAntesDeLaRedaccion),
+      (42318, .derogadaDespues),
       (60298, .derogadaDespues),
       (60300, .derogadaDespues),
       (60328, .derogadaDespues),
@@ -2088,13 +2080,13 @@ theorem «BOE-A-2003-1267».enlaces : fallosDestino «BOE-A-2003-1267».destino 
       (67795, .derogadaDespues),
       (67798, .derogadaDespues),
       (68013, .derogadaAntesDeLaRedaccion),
-      (85020, .derogadaAntesDeLaRedaccion),
-      (85021, .derogadaAntesDeLaRedaccion),
-      (85022, .derogadaAntesDeLaRedaccion),
-      (85023, .derogadaAntesDeLaRedaccion),
-      (85024, .derogadaAntesDeLaRedaccion),
-      (85025, .derogadaAntesDeLaRedaccion),
-      (85026, .derogadaAntesDeLaRedaccion),
+      (85020, .derogadaDespues),
+      (85021, .derogadaDespues),
+      (85022, .derogadaDespues),
+      (85023, .derogadaDespues),
+      (85024, .derogadaDespues),
+      (85025, .derogadaDespues),
+      (85026, .derogadaDespues),
       (85027, .derogadaDespues),
       (85028, .derogadaDespues),
       (85651, .derogadaAntesDeLaRedaccion),
@@ -3516,17 +3508,16 @@ theorem «BOE-A-2003-14405».enlaces : bienFormada «BOE-A-2003-14405».bloques 
 def «BOE-A-2003-14408».destino : Destino := ⟨(.derogada 20230102), [
     ⟨34707, 20061026⟩,
     ⟨49047, 20100715⟩,
-    ⟨74891, 20241210⟩,
+    ⟨74891, 20140820⟩,
     ⟨96369, 20200102⟩,
     ⟨96372, 20200102⟩,
     ⟨116824, 20230102⟩]⟩
 
-/-- Real Decreto 865/2003, de 4 de julio, por el que se establecen los criterios higiénico-sanitarios para la prevención y control de la legionelosis.: derogada 20230102; 6 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 74891: BOE-A-2014-9626 (Artículo 53. Solicitud., redacción de 20241210) -/
+/-- Real Decreto 865/2003, de 4 de julio, por el que se establecen los criterios higiénico-sanitarios para la prevención y control de la legionelosis.: derogada 20230102; 6 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2003-14408».enlaces : fallosDestino «BOE-A-2003-14408».destino = [
       (34707, .derogadaDespues),
       (49047, .derogadaDespues),
-      (74891, .derogadaAntesDeLaRedaccion),
+      (74891, .derogadaDespues),
       (96369, .derogadaDespues),
       (96372, .derogadaDespues),
       (116824, .derogadaDespues)] := by
@@ -4535,7 +4526,7 @@ def «BOE-A-2003-19801».bloques : Norma where
     ⟨2286, [], false, true⟩,
     ⟨2288, [], false, true⟩,
     ⟨2290, [], false, true⟩,
-    ⟨2292, [], true, true⟩,
+    ⟨2292, [], false, true⟩,
     ⟨1325676, [], false, true⟩,
     ⟨1325678, [], false, true⟩,
     ⟨1325680, [], false, true⟩,
@@ -4571,12 +4562,12 @@ def «BOE-A-2003-19801».bloques : Norma where
     ⟨1337228, [], false, true⟩,
     ⟨1337242, [], true, true⟩,
     ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], true, true⟩,
+    ⟨1594262, [], false, true⟩,
     ⟨1594266, [], true, true⟩,
     ⟨1594270, [], true, true⟩,
-    ⟨1631804, [], true, true⟩,
+    ⟨1631804, [], false, true⟩,
     ⟨1631806, [], true, true⟩,
-    ⟨1631810, [], true, true⟩,
+    ⟨1631810, [], false, true⟩,
     ⟨1680900, [], false, true⟩,
     ⟨1680902, [], false, true⟩,
     ⟨1680904, [], false, true⟩,
@@ -4588,7 +4579,7 @@ def «BOE-A-2003-19801».bloques : Norma where
     ⟨1735772, [], false, true⟩,
     ⟨1735774, [], false, true⟩,
     ⟨3301068, [], true, true⟩,
-    ⟨3303956, [], true, true⟩,
+    ⟨3303956, [], false, true⟩,
     ⟨3306844, [], true, true⟩,
     ⟨50375616, [], false, true⟩,
     ⟨50375618, [], false, true⟩,
@@ -4753,7 +4744,7 @@ def «BOE-A-2003-20253».destino : Destino := ⟨(.derogada 20140511), [
     ⟨40508, 20080101⟩,
     ⟨40510, 20080101⟩,
     ⟨40511, 20080101⟩,
-    ⟨40841, 20201113⟩,
+    ⟨40841, 20081229⟩,
     ⟨40857, 20071230⟩,
     ⟨43073, 20080220⟩,
     ⟨43075, 20080220⟩,
@@ -4777,10 +4768,10 @@ def «BOE-A-2003-20253».destino : Destino := ⟨(.derogada 20140511), [
     ⟨51227, 20110101⟩,
     ⟨51228, 20110101⟩,
     ⟨52323, 20100325⟩,
-    ⟨52325, 20160916⟩,
-    ⟨52327, 20160916⟩,
+    ⟨52325, 20100325⟩,
+    ⟨52327, 20100325⟩,
     ⟨52329, 20100325⟩,
-    ⟨53843, 20191004⟩,
+    ⟨53843, 20110716⟩,
     ⟨57452, 20120101⟩,
     ⟨58136, 20110306⟩,
     ⟨58520, 20110402⟩,
@@ -4803,11 +4794,11 @@ def «BOE-A-2003-20253».destino : Destino := ⟨(.derogada 20140511), [
     ⟨67339, 20130606⟩,
     ⟨67340, 20130606⟩,
     ⟨67341, 20130606⟩,
-    ⟨67379, 20220709⟩,
-    ⟨67380, 20220709⟩,
-    ⟨67381, 20220709⟩,
-    ⟨67382, 20220709⟩,
-    ⟨67385, 20220709⟩,
+    ⟨67379, 20130606⟩,
+    ⟨67380, 20130606⟩,
+    ⟨67381, 20130606⟩,
+    ⟨67382, 20130606⟩,
+    ⟨67385, 20130606⟩,
     ⟨67886, 20130713⟩,
     ⟨67888, 20130713⟩,
     ⟨68357, 20130901⟩,
@@ -4820,16 +4811,7 @@ def «BOE-A-2003-20253».destino : Destino := ⟨(.derogada 20140511), [
     ⟨88681, 20170328⟩,
     ⟨117104, 20220630⟩]⟩
 
-/-- Ley 32/2003, de 3 de noviembre, General de Telecomunicaciones.: derogada 20140511; 210 enlaces, 11 en redacciones posteriores a la derogación:
-* enlace 40841: BOE-A-2007-22440 (Artículo 2. Obligación de disponer de un medio de interlocución telemática para la prestación de servicios al público de especial trascendencia económica., redacción de 20201113)
-* enlace 52325: BOE-A-2010-4851 (Artículo 2. Declaración responsable ante el Registro de empresas instaladoras de telecomunicación., redacción de 20160916)
-* enlace 52327: BOE-A-2010-4851 (Artículo 2. Declaración responsable ante el Registro de empresas instaladoras de telecomunicación., redacción de 20160916)
-* enlace 53843: BOE-A-2011-10457 (Artículo 2. Proyecto técnico., redacción de 20191004)
-* enlace 67379: BOE-A-2013-5940 (Artículo 12. Resolución de conflictos., redacción de 20220709)
-* enlace 67380: BOE-A-2013-5940 (Artículo 12. Resolución de conflictos., redacción de 20220709)
-* enlace 67381: BOE-A-2013-5940 (Artículo 12. Resolución de conflictos., redacción de 20220709)
-* enlace 67382: BOE-A-2013-5940 (Artículo 12. Resolución de conflictos., redacción de 20220709)
-* enlace 67385: BOE-A-2013-5940 (Artículo 12. Resolución de conflictos., redacción de 20220709)
+/-- Ley 32/2003, de 3 de noviembre, General de Telecomunicaciones.: derogada 20140511; 210 enlaces, 2 en redacciones posteriores a la derogación:
 * enlace 88681: BOE-A-2017-2460 (Disposición adicional segunda. Registro público de concesiones., redacción de 20170328)
 * enlace 117104: BOE-A-2022-10757 (Disposición transitoria primera. Normativa anterior a la entrada en vigor de esta ley., redacción de 20220630) -/
 theorem «BOE-A-2003-20253».enlaces : fallosDestino «BOE-A-2003-20253».destino = [
@@ -4977,7 +4959,7 @@ theorem «BOE-A-2003-20253».enlaces : fallosDestino «BOE-A-2003-20253».destin
       (40508, .derogadaDespues),
       (40510, .derogadaDespues),
       (40511, .derogadaDespues),
-      (40841, .derogadaAntesDeLaRedaccion),
+      (40841, .derogadaDespues),
       (40857, .derogadaDespues),
       (43073, .derogadaDespues),
       (43075, .derogadaDespues),
@@ -5001,10 +4983,10 @@ theorem «BOE-A-2003-20253».enlaces : fallosDestino «BOE-A-2003-20253».destin
       (51227, .derogadaDespues),
       (51228, .derogadaDespues),
       (52323, .derogadaDespues),
-      (52325, .derogadaAntesDeLaRedaccion),
-      (52327, .derogadaAntesDeLaRedaccion),
+      (52325, .derogadaDespues),
+      (52327, .derogadaDespues),
       (52329, .derogadaDespues),
-      (53843, .derogadaAntesDeLaRedaccion),
+      (53843, .derogadaDespues),
       (57452, .derogadaDespues),
       (58136, .derogadaDespues),
       (58520, .derogadaDespues),
@@ -5027,11 +5009,11 @@ theorem «BOE-A-2003-20253».enlaces : fallosDestino «BOE-A-2003-20253».destin
       (67339, .derogadaDespues),
       (67340, .derogadaDespues),
       (67341, .derogadaDespues),
-      (67379, .derogadaAntesDeLaRedaccion),
-      (67380, .derogadaAntesDeLaRedaccion),
-      (67381, .derogadaAntesDeLaRedaccion),
-      (67382, .derogadaAntesDeLaRedaccion),
-      (67385, .derogadaAntesDeLaRedaccion),
+      (67379, .derogadaDespues),
+      (67380, .derogadaDespues),
+      (67381, .derogadaDespues),
+      (67382, .derogadaDespues),
+      (67385, .derogadaDespues),
       (67886, .derogadaDespues),
       (67888, .derogadaDespues),
       (68357, .derogadaDespues),
@@ -8171,7 +8153,7 @@ def «BOE-A-2003-20978».destino : Destino := ⟨(.derogada 20151001), [
     ⟨30141, 20131231⟩,
     ⟨30152, 20041231⟩,
     ⟨30160, 20041231⟩,
-    ⟨33118, 20180616⟩,
+    ⟨33118, 20050410⟩,
     ⟨34294, 20060803⟩,
     ⟨34295, 20060803⟩,
     ⟨34296, 20060803⟩,
@@ -8180,7 +8162,7 @@ def «BOE-A-2003-20978».destino : Destino := ⟨(.derogada 20151001), [
     ⟨40481, 20080101⟩,
     ⟨50596, 20101109⟩,
     ⟨50610, 20101109⟩,
-    ⟨54084, 20250601⟩,
+    ⟨54084, 20110703⟩,
     ⟨58886, 20110425⟩,
     ⟨64425, 20120722⟩,
     ⟨65363, 20131215⟩,
@@ -8219,17 +8201,14 @@ def «BOE-A-2003-20978».destino : Destino := ⟨(.derogada 20151001), [
     ⟨71821, 20140302⟩,
     ⟨73974, 20140629⟩,
     ⟨73978, 20140629⟩,
-    ⟨74018, 20201031⟩,
+    ⟨74018, 20140720⟩,
     ⟨74020, 20140720⟩,
     ⟨75302, 20151001⟩,
     ⟨78871, 20150213⟩,
     ⟨78874, 20150213⟩,
     ⟨78875, 20150213⟩]⟩
 
-/-- Ley 39/2003, de 17 de noviembre, del Sector Ferroviario.: derogada 20151001; 67 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 33118: BOE-A-2005-5754 (Artículo 4. Contenido de la declaración sobre la red., redacción de 20180616)
-* enlace 54084: BOE-A-2011-11344 (Artículo 4. Condiciones mínimas que deben reunir las explotaciones equinas, registro y autorización., redacción de 20250601)
-* enlace 74018: BOE-A-2014-7651 (Artículo 14. Procedimiento de investigación., redacción de 20201031) -/
+/-- Ley 39/2003, de 17 de noviembre, del Sector Ferroviario.: derogada 20151001; 67 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2003-20978».enlaces : fallosDestino «BOE-A-2003-20978».destino = [
       (30090, .derogadaDespues),
       (30093, .derogadaDespues),
@@ -8244,7 +8223,7 @@ theorem «BOE-A-2003-20978».enlaces : fallosDestino «BOE-A-2003-20978».destin
       (30141, .derogadaDespues),
       (30152, .derogadaDespues),
       (30160, .derogadaDespues),
-      (33118, .derogadaAntesDeLaRedaccion),
+      (33118, .derogadaDespues),
       (34294, .derogadaDespues),
       (34295, .derogadaDespues),
       (34296, .derogadaDespues),
@@ -8253,7 +8232,7 @@ theorem «BOE-A-2003-20978».enlaces : fallosDestino «BOE-A-2003-20978».destin
       (40481, .derogadaDespues),
       (50596, .derogadaDespues),
       (50610, .derogadaDespues),
-      (54084, .derogadaAntesDeLaRedaccion),
+      (54084, .derogadaDespues),
       (58886, .derogadaDespues),
       (64425, .derogadaDespues),
       (65363, .derogadaDespues),
@@ -8292,7 +8271,7 @@ theorem «BOE-A-2003-20978».enlaces : fallosDestino «BOE-A-2003-20978».destin
       (71821, .derogadaDespues),
       (73974, .derogadaDespues),
       (73978, .derogadaDespues),
-      (74018, .derogadaAntesDeLaRedaccion),
+      (74018, .derogadaDespues),
       (74020, .derogadaDespues),
       (75302, .derogadaDespues),
       (78871, .derogadaDespues),
@@ -8595,7 +8574,7 @@ def «BOE-A-2003-21339».bloques : Norma where
     ⟨1594268, [], false, true⟩,
     ⟨1594270, [], false, true⟩,
     ⟨1595736, [], false, true⟩,
-    ⟨1631804, [], true, true⟩,
+    ⟨1631804, [], false, true⟩,
     ⟨3461384, [], false, true⟩,
     ⟨3498928, [], false, true⟩,
     ⟨50499652, [], false, true⟩,
@@ -10618,17 +10597,14 @@ def «BOE-A-2003-21615».destino : Destino := ⟨(.derogada 20111021), [
     ⟨51226, 20110101⟩,
     ⟨55729, 20111021⟩,
     ⟨55731, 20111021⟩,
-    ⟨55749, 20230526⟩,
-    ⟨55750, 20230526⟩,
+    ⟨55749, 20111021⟩,
+    ⟨55750, 20111021⟩,
     ⟨55754, 20111021⟩,
     ⟨55760, 20111021⟩,
     ⟨55763, 20111021⟩,
-    ⟨59179, 20140812⟩]⟩
+    ⟨59179, 20110514⟩]⟩
 
-/-- Ley 48/2003, de 26 de noviembre, de régimen económico y de prestación de servicios de los puertos de interés general.: derogada 20111021; 25 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 55749: BOE-A-2011-16467 (Disposición transitoria segunda. Régimen transitorio de las Leyes 27/1992, de 24 de noviembre, de Puertos del Estado y de la Marina Mercante, y de la Ley 48/2003, de 26 de noviembre, de régimen económico y de prestación de servicios de los puertos de interés general, cuya vigencia se mantiene., redacción de 20230526)
-* enlace 55750: BOE-A-2011-16467 (Disposición transitoria segunda. Régimen transitorio de las Leyes 27/1992, de 24 de noviembre, de Puertos del Estado y de la Marina Mercante, y de la Ley 48/2003, de 26 de noviembre, de régimen económico y de prestación de servicios de los puertos de interés general, cuya vigencia se mantiene., redacción de 20230526)
-* enlace 59179: BOE-A-2011-8339 (Artículo 9. Presentación del DUE., redacción de 20140812) -/
+/-- Ley 48/2003, de 26 de noviembre, de régimen económico y de prestación de servicios de los puertos de interés general.: derogada 20111021; 25 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2003-21615».enlaces : fallosDestino «BOE-A-2003-21615».destino = [
       (27413, .derogadaDespues),
       (27416, .derogadaDespues),
@@ -10649,12 +10625,12 @@ theorem «BOE-A-2003-21615».enlaces : fallosDestino «BOE-A-2003-21615».destin
       (51226, .derogadaDespues),
       (55729, .derogadaDespues),
       (55731, .derogadaDespues),
-      (55749, .derogadaAntesDeLaRedaccion),
-      (55750, .derogadaAntesDeLaRedaccion),
+      (55749, .derogadaDespues),
+      (55750, .derogadaDespues),
       (55754, .derogadaDespues),
       (55760, .derogadaDespues),
       (55763, .derogadaDespues),
-      (59179, .derogadaAntesDeLaRedaccion)] := by
+      (59179, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2003-21619».bloques : Norma where
@@ -10945,7 +10921,7 @@ def «BOE-A-2003-22066».destino : Destino := ⟨(.derogada 20131204), [
     ⟨13031, 20100303⟩,
     ⟨14415, 20130224⟩,
     ⟨14432, 20050720⟩,
-    ⟨26699, 20201001⟩,
+    ⟨26699, 20110803⟩,
     ⟨29658, 20041218⟩,
     ⟨31131, 20050615⟩,
     ⟨32360, 20051218⟩,
@@ -10956,7 +10932,7 @@ def «BOE-A-2003-22066».destino : Destino := ⟨(.derogada 20131204), [
     ⟨35453, 20110918⟩,
     ⟨35455, 20061217⟩,
     ⟨36371, 20100312⟩,
-    ⟨36659, 20210119⟩,
+    ⟨36659, 20060524⟩,
     ⟨36710, 20060524⟩,
     ⟨36947, 20060528⟩,
     ⟨37404, 20070624⟩,
@@ -11008,7 +10984,7 @@ def «BOE-A-2003-22066».destino : Destino := ⟨(.derogada 20131204), [
     ⟨58604, 20110408⟩,
     ⟨58645, 20110408⟩,
     ⟨58696, 20110408⟩,
-    ⟨58996, 20191228⟩,
+    ⟨58996, 20110922⟩,
     ⟨59936, 20120816⟩,
     ⟨59989, 20120816⟩,
     ⟨60035, 20120816⟩,
@@ -11019,27 +10995,24 @@ def «BOE-A-2003-22066».destino : Destino := ⟨(.derogada 20131204), [
     ⟨65166, 20131204⟩,
     ⟨66398, 20130106⟩,
     ⟨74585, 20140101⟩,
-    ⟨79663, 20160521⟩,
-    ⟨81421, 20170210⟩,
+    ⟨79663, 20141219⟩,
+    ⟨81421, 20150524⟩,
     ⟨91450, 20180714⟩,
-    ⟨97860, 20230421⟩,
+    ⟨97860, 20190326⟩,
     ⟨140830, 20251217⟩]⟩
 
-/-- Ley 51/2003, de 2 de diciembre, de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad.: derogada 20131204; 82 enlaces, 9 en redacciones posteriores a la derogación:
-* enlace 26699: BOE-A-2003-21340 (Artículo 22. Acceso a la formación especializada., redacción de 20201001)
-* enlace 36659: BOE-A-2006-7899 (Artículo 110. Accesibilidad, sostenibilidad y relaciones con el entorno., redacción de 20210119)
-* enlace 58996: BOE-A-2011-7752 (Artículo 41. Reserva de plazas., redacción de 20191228)
+/-- Ley 51/2003, de 2 de diciembre, de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad.: derogada 20131204; 82 enlaces, 6 en redacciones posteriores a la derogación:
 * enlace 74585: BOE-A-2014-884 (Artículo 15. Edad., redacción de 20140101)
-* enlace 79663: BOE-A-2015-184 (Artículo 3. Principios generales., redacción de 20160521)
-* enlace 81421: BOE-A-2015-5677 (Disposición adicional primera. Definiciones., redacción de 20170210)
+* enlace 79663: BOE-A-2015-184 (Artículo 3. Principios generales., redacción de 20141219)
+* enlace 81421: BOE-A-2015-5677 (Disposición adicional primera. Definiciones., redacción de 20150524)
 * enlace 91450: BOE-A-2018-10996 (Artículo 26. Condiciones de accesibilidad., redacción de 20180714)
-* enlace 97860: BOE-A-2019-3217 (Artículo 3. La visita pública., redacción de 20230421)
+* enlace 97860: BOE-A-2019-3217 (Artículo 3. La visita pública., redacción de 20190326)
 * enlace 140830: BOE-A-2025-24011 (Disposición adicional cuarta. Contratos formativos concertados con personas con discapacidad., redacción de 20251217) -/
 theorem «BOE-A-2003-22066».enlaces : fallosDestino «BOE-A-2003-22066».destino = [
       (13031, .derogadaDespues),
       (14415, .derogadaDespues),
       (14432, .derogadaDespues),
-      (26699, .derogadaAntesDeLaRedaccion),
+      (26699, .derogadaDespues),
       (29658, .derogadaDespues),
       (31131, .derogadaDespues),
       (32360, .derogadaDespues),
@@ -11050,7 +11023,7 @@ theorem «BOE-A-2003-22066».enlaces : fallosDestino «BOE-A-2003-22066».destin
       (35453, .derogadaDespues),
       (35455, .derogadaDespues),
       (36371, .derogadaDespues),
-      (36659, .derogadaAntesDeLaRedaccion),
+      (36659, .derogadaDespues),
       (36710, .derogadaDespues),
       (36947, .derogadaDespues),
       (37404, .derogadaDespues),
@@ -11102,7 +11075,7 @@ theorem «BOE-A-2003-22066».enlaces : fallosDestino «BOE-A-2003-22066».destin
       (58604, .derogadaDespues),
       (58645, .derogadaDespues),
       (58696, .derogadaDespues),
-      (58996, .derogadaAntesDeLaRedaccion),
+      (58996, .derogadaDespues),
       (59936, .derogadaDespues),
       (59989, .derogadaDespues),
       (60035, .derogadaDespues),
@@ -11361,8 +11334,8 @@ theorem «BOE-A-2003-23101».enlaces : bienFormada «BOE-A-2003-23101».bloques 
   decide +kernel
 
 def «BOE-A-2003-23102».destino : Destino := ⟨(.derogada 20151113), [
-    ⟨10331, 20190331⟩,
-    ⟨19910, 20261119⟩,
+    ⟨10331, 20120212⟩,
+    ⟨19910, 20120708⟩,
     ⟨29948, 20050101⟩,
     ⟨29949, 20050101⟩,
     ⟨29957, 20050101⟩,
@@ -11387,7 +11360,7 @@ def «BOE-A-2003-23102».destino : Destino := ⟨(.derogada 20151113), [
     ⟨37993, 20070715⟩,
     ⟨37995, 20070715⟩,
     ⟨37996, 20070715⟩,
-    ⟨40230, 20260410⟩,
+    ⟨40230, 20080114⟩,
     ⟨40643, 20080101⟩,
     ⟨40644, 20080101⟩,
     ⟨42407, 20080124⟩,
@@ -11449,7 +11422,7 @@ def «BOE-A-2003-23102».destino : Destino := ⟨(.derogada 20151113), [
     ⟨68562, 20130919⟩,
     ⟨69281, 20141017⟩,
     ⟨69282, 20141017⟩,
-    ⟨70527, 20180117⟩,
+    ⟨70527, 20141221⟩,
     ⟨71318, 20150101⟩,
     ⟨71361, 20150101⟩,
     ⟨71362, 20150101⟩,
@@ -11471,11 +11444,7 @@ def «BOE-A-2003-23102».destino : Destino := ⟨(.derogada 20151113), [
     ⟨98766, 20190331⟩,
     ⟨123343, 20220421⟩]⟩
 
-/-- Ley 56/2003, de 16 de diciembre, de Empleo.: derogada 20151113; 109 enlaces, 10 en redacciones posteriores a la derogación:
-* enlace 10331: BOE-A-1994-12554 (Artículo 1. Concepto., redacción de 20190331)
-* enlace 19910: BOE-A-2000-15060 (Artículo 16. Infracciones muy graves., redacción de 20261119)
-* enlace 40230: BOE-A-2007-21492 (Disposición adicional tercera. Evaluación y seguimiento del cumplimiento de la norma., redacción de 20260410)
-* enlace 70527: BOE-A-2014-13249 (Disposición adicional segunda. Distribución de competencias., redacción de 20180117)
+/-- Ley 56/2003, de 16 de diciembre, de Empleo.: derogada 20151113; 109 enlaces, 6 en redacciones posteriores a la derogación:
 * enlace 76629: BOE-A-2015-11644 (Disposición adicional septuagésima séptima. Plan Integral de Empleo de Canarias., redacción de 20160101)
 * enlace 76654: BOE-A-2015-11644 (Disposición adicional nonagésima. Gestión de los servicios y programas establecidos en la letra h) del artículo 13 de la Ley 56/2003, de 16 de diciembre, de Empleo., redacción de 20160101)
 * enlace 76655: BOE-A-2015-11644 (Disposición adicional nonagésima. Gestión de los servicios y programas establecidos en la letra h) del artículo 13 de la Ley 56/2003, de 16 de diciembre, de Empleo., redacción de 20160101)
@@ -11483,8 +11452,8 @@ def «BOE-A-2003-23102».destino : Destino := ⟨(.derogada 20151113), [
 * enlace 98766: BOE-A-2019-4674 (Artículo 3. Autorización de miembros o de socios de EURES en España, que no sean Servicios Públicos de Empleo., redacción de 20190331)
 * enlace 123343: BOE-A-2022-5139 (Disposición adicional segunda. Participación del Consejo General del Sistema Nacional de Empleo en el Sistema de Formación Profesional., redacción de 20220421) -/
 theorem «BOE-A-2003-23102».enlaces : fallosDestino «BOE-A-2003-23102».destino = [
-      (10331, .derogadaAntesDeLaRedaccion),
-      (19910, .derogadaAntesDeLaRedaccion),
+      (10331, .derogadaDespues),
+      (19910, .derogadaDespues),
       (29948, .derogadaDespues),
       (29949, .derogadaDespues),
       (29957, .derogadaDespues),
@@ -11509,7 +11478,7 @@ theorem «BOE-A-2003-23102».enlaces : fallosDestino «BOE-A-2003-23102».destin
       (37993, .derogadaDespues),
       (37995, .derogadaDespues),
       (37996, .derogadaDespues),
-      (40230, .derogadaAntesDeLaRedaccion),
+      (40230, .derogadaDespues),
       (40643, .derogadaDespues),
       (40644, .derogadaDespues),
       (42407, .derogadaDespues),
@@ -11571,7 +11540,7 @@ theorem «BOE-A-2003-23102».enlaces : fallosDestino «BOE-A-2003-23102».destin
       (68562, .derogadaDespues),
       (69281, .derogadaDespues),
       (69282, .derogadaDespues),
-      (70527, .derogadaAntesDeLaRedaccion),
+      (70527, .derogadaDespues),
       (71318, .derogadaDespues),
       (71361, .derogadaDespues),
       (71362, .derogadaDespues),
@@ -13835,12 +13804,11 @@ theorem «BOE-A-2003-23191».enlaces : bienFormada «BOE-A-2003-23191».bloques 
   decide +kernel
 
 def «BOE-A-2003-23288».destino : Destino := ⟨(.derogada 20150210), [
-    ⟨47101, 20170613⟩]⟩
+    ⟨47101, 20091219⟩]⟩
 
-/-- Orden DEF/3537/2003, de 10 de diciembre, por la que se desarrolla la estructura orgánica básica de los Ejércitos.: derogada 20150210; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 47101: BOE-A-2009-20298 (Artículo 5. Órganos de Dirección., redacción de 20170613) -/
+/-- Orden DEF/3537/2003, de 10 de diciembre, por la que se desarrolla la estructura orgánica básica de los Ejércitos.: derogada 20150210; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2003-23288».enlaces : fallosDestino «BOE-A-2003-23288».destino = [
-      (47101, .derogadaAntesDeLaRedaccion)] := by
+      (47101, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2003-23292».bloques : Norma where
@@ -13922,14 +13890,14 @@ theorem «BOE-A-2003-23292».enlaces : bienFormada «BOE-A-2003-23292».bloques 
 def «BOE-A-2003-23399».destino : Destino := ⟨(.derogada 20201113), [
     ⟨4753, 20130922⟩,
     ⟨15755, 20040320⟩,
-    ⟨22477, 20240509⟩,
+    ⟨22477, 20051120⟩,
     ⟨23233, 20071230⟩,
     ⟨32348, 20060101⟩,
     ⟨33436, 20050713⟩,
     ⟨33441, 20050713⟩,
     ⟨33552, 20050531⟩,
     ⟨33638, 20050713⟩,
-    ⟨33648, 20210114⟩,
+    ⟨33648, 20050615⟩,
     ⟨34283, 20060901⟩,
     ⟨34286, 20060901⟩,
     ⟨34696, 20061025⟩,
@@ -13950,7 +13918,7 @@ def «BOE-A-2003-23399».destino : Destino := ⟨(.derogada 20201113), [
     ⟨44578, 20080222⟩,
     ⟨44936, 20071220⟩,
     ⟨45565, 20080117⟩,
-    ⟨45931, 20210907⟩,
+    ⟨45931, 20141001⟩,
     ⟨46682, 20091104⟩,
     ⟨46787, 20091111⟩,
     ⟨47055, 20090309⟩,
@@ -13964,7 +13932,7 @@ def «BOE-A-2003-23399».destino : Destino := ⟨(.derogada 20201113), [
     ⟨52326, 20160916⟩,
     ⟨52328, 20100325⟩,
     ⟨52360, 20160603⟩,
-    ⟨52363, 20240701⟩,
+    ⟨52363, 20160603⟩,
     ⟨53596, 20101001⟩,
     ⟨53600, 20101001⟩,
     ⟨54406, 20210430⟩,
@@ -14015,11 +13983,7 @@ def «BOE-A-2003-23399».destino : Destino := ⟨(.derogada 20201113), [
     ⟨107747, 20210619⟩,
     ⟨112507, 20220101⟩]⟩
 
-/-- Ley 59/2003, de 19 de diciembre, de firma electrónica.: derogada 20201113; 94 enlaces, 8 en redacciones posteriores a la derogación:
-* enlace 22477: BOE-A-2001-24965 (Artículo 112. Presentación de títulos por vía telemática en los Registros de la Propiedad, Mercantiles o de bienes muebles., redacción de 20240509)
-* enlace 33648: BOE-A-2005-9964 (Segundo. Tratamiento arancelario favorable en razón de su destino especial., redacción de 20210114)
-* enlace 45931: BOE-A-2009-10480 (Segundo. Requisitos previos., redacción de 20210907)
-* enlace 52363: BOE-A-2010-5210 (Artículo 8. Forma y condiciones generales para la presentación telemática por internet del modelo 361., redacción de 20240701)
+/-- Ley 59/2003, de 19 de diciembre, de firma electrónica.: derogada 20201113; 94 enlaces, 4 en redacciones posteriores a la derogación:
 * enlace 54406: BOE-A-2011-12628 (Artículo 80. Medios de publicidad del Registro Civil., redacción de 20210430)
 * enlace 103091: BOE-A-2020-17339 (Artículo 112. Información a suministrar por las Corporaciones locales., redacción de 20210101)
 * enlace 107747: BOE-A-2021-10162 (Disposición final primera. Referencia normativa., redacción de 20210619)
@@ -14027,14 +13991,14 @@ def «BOE-A-2003-23399».destino : Destino := ⟨(.derogada 20201113), [
 theorem «BOE-A-2003-23399».enlaces : fallosDestino «BOE-A-2003-23399».destino = [
       (4753, .derogadaDespues),
       (15755, .derogadaDespues),
-      (22477, .derogadaAntesDeLaRedaccion),
+      (22477, .derogadaDespues),
       (23233, .derogadaDespues),
       (32348, .derogadaDespues),
       (33436, .derogadaDespues),
       (33441, .derogadaDespues),
       (33552, .derogadaDespues),
       (33638, .derogadaDespues),
-      (33648, .derogadaAntesDeLaRedaccion),
+      (33648, .derogadaDespues),
       (34283, .derogadaDespues),
       (34286, .derogadaDespues),
       (34696, .derogadaDespues),
@@ -14055,7 +14019,7 @@ theorem «BOE-A-2003-23399».enlaces : fallosDestino «BOE-A-2003-23399».destin
       (44578, .derogadaDespues),
       (44936, .derogadaDespues),
       (45565, .derogadaDespues),
-      (45931, .derogadaAntesDeLaRedaccion),
+      (45931, .derogadaDespues),
       (46682, .derogadaDespues),
       (46787, .derogadaDespues),
       (47055, .derogadaDespues),
@@ -14069,7 +14033,7 @@ theorem «BOE-A-2003-23399».enlaces : fallosDestino «BOE-A-2003-23399».destin
       (52326, .derogadaDespues),
       (52328, .derogadaDespues),
       (52360, .derogadaDespues),
-      (52363, .derogadaAntesDeLaRedaccion),
+      (52363, .derogadaDespues),
       (53596, .derogadaDespues),
       (53600, .derogadaDespues),
       (54406, .derogadaAntesDeLaRedaccion),
@@ -15334,15 +15298,13 @@ def «BOE-A-2003-322».destino : Destino := ⟨(.derogada 20190103), [
     ⟨34474, 20070101⟩,
     ⟨41734, 20070703⟩,
     ⟨41735, 20070703⟩,
-    ⟨42794, 20260501⟩,
+    ⟨42794, 20080814⟩,
     ⟨54165, 20140101⟩,
-    ⟨71511, 20250101⟩,
+    ⟨71511, 20141205⟩,
     ⟨94254, 20180929⟩,
     ⟨98662, 20190309⟩]⟩
 
-/-- Ley 6/2002, de 10 de diciembre, de Régimen Jurídico del Gobierno y de la Administración de la Comunidad Autónoma de Cantabria.: derogada 20190103; 10 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 42794: BOE-A-2008-13911 (Artículo 13. Otras funciones., redacción de 20260501)
-* enlace 71511: BOE-A-2014-13624 (Artículo 25. Supuestos de no sujeción y exenciones., redacción de 20250101)
+/-- Ley 6/2002, de 10 de diciembre, de Régimen Jurídico del Gobierno y de la Administración de la Comunidad Autónoma de Cantabria.: derogada 20190103; 10 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 98662: BOE-A-2019-4565 (Disposición adicional tercera. Reglamento de informes de impacto de género., redacción de 20190309) -/
 theorem «BOE-A-2003-322».enlaces : fallosDestino «BOE-A-2003-322».destino = [
       (34304, .derogadaDespues),
@@ -15350,9 +15312,9 @@ theorem «BOE-A-2003-322».enlaces : fallosDestino «BOE-A-2003-322».destino = 
       (34474, .derogadaDespues),
       (41734, .derogadaDespues),
       (41735, .derogadaDespues),
-      (42794, .derogadaAntesDeLaRedaccion),
+      (42794, .derogadaDespues),
       (54165, .derogadaDespues),
-      (71511, .derogadaAntesDeLaRedaccion),
+      (71511, .derogadaDespues),
       (94254, .derogadaDespues),
       (98662, .derogadaAntesDeLaRedaccion)] := by
   decide +kernel
@@ -15556,7 +15518,7 @@ def «BOE-A-2003-3596».destino : Destino := ⟨(.derogada 20230112), [
     ⟨33606, 20050603⟩,
     ⟨37797, 20150913⟩,
     ⟨48224, 20090401⟩,
-    ⟨59284, 20231024⟩,
+    ⟨59284, 20110520⟩,
     ⟨59595, 20160731⟩,
     ⟨64974, 20131120⟩,
     ⟨64975, 20131120⟩,
@@ -15570,8 +15532,7 @@ def «BOE-A-2003-3596».destino : Destino := ⟨(.derogada 20230112), [
     ⟨117030, 20220630⟩,
     ⟨131312, 20200111⟩]⟩
 
-/-- Real Decreto 140/2003, de 7 de febrero, por el que se establecen los criterios sanitarios de la calidad del agua de consumo humano.: derogada 20230112; 21 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 59284: BOE-A-2011-8687 (Artículo 3. Materias primas., redacción de 20231024) -/
+/-- Real Decreto 140/2003, de 7 de febrero, por el que se establecen los criterios sanitarios de la calidad del agua de consumo humano.: derogada 20230112; 21 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2003-3596».enlaces : fallosDestino «BOE-A-2003-3596».destino = [
       (33601, .derogadaDespues),
       (33602, .derogadaDespues),
@@ -15581,7 +15542,7 @@ theorem «BOE-A-2003-3596».enlaces : fallosDestino «BOE-A-2003-3596».destino 
       (33606, .derogadaDespues),
       (37797, .derogadaDespues),
       (48224, .derogadaDespues),
-      (59284, .derogadaAntesDeLaRedaccion),
+      (59284, .derogadaDespues),
       (59595, .derogadaDespues),
       (64974, .derogadaDespues),
       (64975, .derogadaDespues),
@@ -15811,7 +15772,7 @@ def «BOE-A-2003-4607».bloques : Norma where
     ⟨1594262, [], false, true⟩,
     ⟨1594264, [], false, true⟩,
     ⟨1594266, [], false, true⟩,
-    ⟨1594270, [], true, true⟩,
+    ⟨1594270, [], false, true⟩,
     ⟨1595736, [], false, true⟩,
     ⟨1631806, [], false, true⟩,
     ⟨1633280, [], false, true⟩,
@@ -15821,7 +15782,7 @@ def «BOE-A-2003-4607».bloques : Norma where
     ⟨3301068, [], false, true⟩,
     ⟨3303956, [], false, true⟩,
     ⟨3379212, [], false, true⟩,
-    ⟨3379288, [], true, true⟩,
+    ⟨3379288, [], false, true⟩,
     ⟨3379364, [], false, true⟩,
     ⟨3461384, [], false, true⟩,
     ⟨3498928, [], false, true⟩,
@@ -15829,7 +15790,7 @@ def «BOE-A-2003-4607».bloques : Norma where
     ⟨60636532, [], false, true⟩,
     ⟨60636534, [], false, true⟩,
     ⟨60636536, [], false, true⟩,
-    ⟨60636540, [], true, true⟩,
+    ⟨60636540, [], false, true⟩,
     ⟨60636542, [], false, true⟩,
     ⟨60674076, [], false, true⟩,
     ⟨60674080, [], false, true⟩,
@@ -15839,7 +15800,7 @@ def «BOE-A-2003-4607».bloques : Norma where
     ⟨1922973492, [], false, true⟩,
     ⟨1940203300, [], false, true⟩,
     ⟨2304242868, [], false, true⟩,
-    ⟨2304242872, [], true, true⟩,
+    ⟨2304242872, [], false, true⟩,
     ⟨2304242874, [], false, true⟩,
     ⟨2428728072, [], false, true⟩,
     ⟨2507963240, [], false, true⟩,
@@ -16730,12 +16691,11 @@ theorem «BOE-A-2003-613».enlaces : bienFormada «BOE-A-2003-613».bloques = tr
   decide +kernel
 
 def «BOE-A-2003-6488».destino : Destino := ⟨(.derogada 20241010), [
-    ⟨31032, 20250102⟩]⟩
+    ⟨31032, 20040414⟩]⟩
 
-/-- Real Decreto 372/2003, de 28 de marzo, por el que se establece y regula el Registro general de establecimientos de gallinas ponedoras.: derogada 20241010; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 31032: BOE-A-2004-6426 (Artículo 3. Registro general de explotaciones ganaderas (REGA)., redacción de 20250102) -/
+/-- Real Decreto 372/2003, de 28 de marzo, por el que se establece y regula el Registro general de establecimientos de gallinas ponedoras.: derogada 20241010; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2003-6488».enlaces : fallosDestino «BOE-A-2003-6488».destino = [
-      (31032, .derogadaAntesDeLaRedaccion)] := by
+      (31032, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2003-6690».destino : Destino := ⟨(.derogada 20180323), [
@@ -17323,14 +17283,13 @@ theorem «BOE-A-2003-7533».enlaces : fallosDestino «BOE-A-2003-7533».destino 
   decide +kernel
 
 def «BOE-A-2003-7534».destino : Destino := ⟨(.derogada 20230401), [
-    ⟨58732, 20240605⟩,
+    ⟨58732, 20110625⟩,
     ⟨132561, 20230401⟩,
     ⟨132562, 20230401⟩]⟩
 
-/-- Ley 1/2003, de 27 de febrero, de Cooperación para el Desarrollo.: derogada 20230401; 3 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 58732: BOE-A-2011-6649 (Artículo 32. Subvenciones de concesión directa por razones que dificulten su convocatoria pública., redacción de 20240605) -/
+/-- Ley 1/2003, de 27 de febrero, de Cooperación para el Desarrollo.: derogada 20230401; 3 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2003-7534».enlaces : fallosDestino «BOE-A-2003-7534».destino = [
-      (58732, .derogadaAntesDeLaRedaccion),
+      (58732, .derogadaDespues),
       (132561, .derogadaDespues),
       (132562, .derogadaDespues)] := by
   decide +kernel

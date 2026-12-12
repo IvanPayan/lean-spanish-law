@@ -11,14 +11,13 @@ open EsLaw
 def «BOE-A-2013-10103».destino : Destino := ⟨(.derogada 20240102), [
     ⟨78011, 20180731⟩,
     ⟨121904, 20230101⟩,
-    ⟨128004, 20250102⟩]⟩
+    ⟨128004, 20240102⟩]⟩
 
-/-- Real Decreto 685/2013, de 16 de septiembre, por el que se establece un sistema de identificación y registro de los animales de las especies ovina y caprina.: derogada 20240102; 3 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 128004: BOE-A-2023-22499 (Disposición transitoria cuarta. Periodo transitorio para el uso de medios de identificación codificados con base en el Real Decreto 685/2013, de 16 de septiembre, y al Real Decreto 676/2016, de 16 de diciembre., redacción de 20250102) -/
+/-- Real Decreto 685/2013, de 16 de septiembre, por el que se establece un sistema de identificación y registro de los animales de las especies ovina y caprina.: derogada 20240102; 3 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2013-10103».enlaces : fallosDestino «BOE-A-2013-10103».destino = [
       (78011, .derogadaDespues),
       (121904, .derogadaDespues),
-      (128004, .derogadaAntesDeLaRedaccion)] := by
+      (128004, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2013-10415».bloques : Norma where
@@ -2593,7 +2592,7 @@ def «BOE-A-2013-13232».bloques : Norma where
     ⟨1695340, [], false, true⟩,
     ⟨3459908, [], false, true⟩,
     ⟨3459910, [], false, true⟩,
-    ⟨50375620, [], true, true⟩,
+    ⟨50375620, [], false, true⟩,
     ⟨50485360, [], false, true⟩,
     ⟨50485362, [], false, true⟩]
   caducados := [1325676, 1325678, 1325680, 1325682, 1325684, 1325686, 1325688, 1325690, 50375616, 50375618]
@@ -4877,13 +4876,12 @@ theorem «BOE-A-2013-1927».enlaces : bienFormada «BOE-A-2013-1927».bloques = 
   decide +kernel
 
 def «BOE-A-2013-1969».destino : Destino := ⟨(.derogada 20240701), [
-    ⟨85438, 20260530⟩,
+    ⟨85438, 20160526⟩,
     ⟨85494, 20160526⟩]⟩
 
-/-- Real Decreto 88/2013, de 8 de febrero, por el que se aprueba la Instrucción Técnica Complementaria AEM 1 "Ascensores" del Reglamento de aparatos de elevación y manutención, aprobado por Real Decreto 2291/1985, de 8 de noviembre.: derogada 20240701; 2 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 85438: BOE-A-2016-4953 (Artículo 2. Definiciones., redacción de 20260530) -/
+/-- Real Decreto 88/2013, de 8 de febrero, por el que se aprueba la Instrucción Técnica Complementaria AEM 1 "Ascensores" del Reglamento de aparatos de elevación y manutención, aprobado por Real Decreto 2291/1985, de 8 de noviembre.: derogada 20240701; 2 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2013-1969».enlaces : fallosDestino «BOE-A-2013-1969».destino = [
-      (85438, .derogadaAntesDeLaRedaccion),
+      (85438, .derogadaDespues),
       (85494, .derogadaDespues)] := by
   decide +kernel
 
@@ -5929,21 +5927,19 @@ def «BOE-A-2013-3904».destino : Destino := ⟨(.derogada 20210603), [
     ⟨6392, 20130531⟩,
     ⟨8072, 20140131⟩,
     ⟨41894, 20180704⟩,
-    ⟨68770, 20240420⟩,
-    ⟨73519, 20220331⟩,
+    ⟨68770, 20141012⟩,
+    ⟨73519, 20150101⟩,
     ⟨84776, 20160214⟩,
     ⟨116534, 20210603⟩]⟩
 
-/-- Real Decreto 235/2013, de 5 de abril, por el que se aprueba el procedimiento básico para la certificación de la eficiencia energética de los edificios.: derogada 20210603; 8 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 68770: BOE-A-2014-10345 (Artículo 27. Revisión del deslinde., redacción de 20240420)
-* enlace 73519: BOE-A-2014-6925 (Artículo 3. Deducción autonómica por determinadas inversiones de mejora de la sostenibilidad de la vivienda habitual., redacción de 20220331) -/
+/-- Real Decreto 235/2013, de 5 de abril, por el que se aprueba el procedimiento básico para la certificación de la eficiencia energética de los edificios.: derogada 20210603; 8 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2013-3904».enlaces : fallosDestino «BOE-A-2013-3904».destino = [
       (6380, .derogadaDespues),
       (6392, .derogadaDespues),
       (8072, .derogadaDespues),
       (41894, .derogadaDespues),
-      (68770, .derogadaAntesDeLaRedaccion),
-      (73519, .derogadaAntesDeLaRedaccion),
+      (68770, .derogadaDespues),
+      (73519, .derogadaDespues),
       (84776, .derogadaDespues),
       (116534, .derogadaDespues)] := by
   decide +kernel
@@ -7128,7 +7124,7 @@ def «BOE-A-2013-6938».bloques : Norma where
     ⟨10650539174474577307412, [], false, true⟩,
     ⟨404720488630043475721352, [], false, true⟩,
     ⟨404720488630049504057844, [], false, true⟩,
-    ⟨61919760983444921512119114559391836, [], true, true⟩]
+    ⟨61919760983444921512119114559391836, [], false, true⟩]
   caducados := []
   citas := [
     ⟨148678, 924, none, true⟩,
@@ -8794,10 +8790,10 @@ def «BOE-A-2014-10345».bloques : Norma where
     ⟨1326282, [], false, true⟩,
     ⟨1326284, [], true, true⟩,
     ⟨1326286, [], false, true⟩,
-    ⟨1326288, [], true, true⟩,
-    ⟨1326290, [], true, true⟩,
-    ⟨1326292, [], true, true⟩,
-    ⟨1326294, [], true, true⟩,
+    ⟨1326288, [], false, true⟩,
+    ⟨1326290, [], false, true⟩,
+    ⟨1326292, [], false, true⟩,
+    ⟨1326294, [], false, true⟩,
     ⟨1326296, [], true, true⟩,
     ⟨1326298, [], false, true⟩,
     ⟨1326356, [], false, true⟩,
@@ -9658,17 +9654,15 @@ theorem «BOE-A-2014-11805».enlaces : bienFormada «BOE-A-2014-11805».bloques 
 
 def «BOE-A-2014-11990».destino : Destino := ⟨(.derogada 20260120), [
     ⟨111178, 20220101⟩,
-    ⟨111181, 20260714⟩,
-    ⟨111182, 20260714⟩,
+    ⟨111181, 20210131⟩,
+    ⟨111182, 20210131⟩,
     ⟨111183, 20210131⟩]⟩
 
-/-- Ley 11/2014, de 10 de octubre, para garantizar los derechos de lesbianas, gays, bisexuales, transgéneros e intersexuales y para erradicar la homofobia, la bifobia y la transfobia.: derogada 20260120; 4 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 111181: BOE-A-2021-1663 (Disposición adicional séptima. Régimen jurídico especial de la ciudad de Barcelona., redacción de 20260714)
-* enlace 111182: BOE-A-2021-1663 (Disposición transitoria segunda. Competencia en procedimientos sancionadores relativos a la Ley 11/2014., redacción de 20260714) -/
+/-- Ley 11/2014, de 10 de octubre, para garantizar los derechos de lesbianas, gays, bisexuales, transgéneros e intersexuales y para erradicar la homofobia, la bifobia y la transfobia.: derogada 20260120; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2014-11990».enlaces : fallosDestino «BOE-A-2014-11990».destino = [
       (111178, .derogadaDespues),
-      (111181, .derogadaAntesDeLaRedaccion),
-      (111182, .derogadaAntesDeLaRedaccion),
+      (111181, .derogadaDespues),
+      (111182, .derogadaDespues),
       (111183, .derogadaDespues)] := by
   decide +kernel
 
@@ -11200,7 +11194,7 @@ def «BOE-A-2014-13256».destino : Destino := ⟨(.derogada 20230101), [
     ⟨121156, 20221228⟩,
     ⟨121441, 20230102⟩,
     ⟨121460, 20230102⟩,
-    ⟨121465, 20240101⟩,
+    ⟨121465, 20230102⟩,
     ⟨121466, 20230102⟩,
     ⟨121840, 20230101⟩,
     ⟨123159, 20220331⟩,
@@ -11210,7 +11204,7 @@ def «BOE-A-2014-13256».destino : Destino := ⟨(.derogada 20230101), [
 /-- Real Decreto 1075/2014, de 19 de diciembre, sobre la aplicación a partir de 2015 de los pagos directos a la agricultura y a la ganadería y otros regímenes de ayuda, así como sobre la gestión y control de los pagos directos y de los pagos al desarrollo rural.: derogada 20230101; 22 enlaces, 6 en redacciones posteriores a la derogación:
 * enlace 121441: BOE-A-2022-23045 (Artículo 1. Objeto y ámbito de aplicación., redacción de 20230102)
 * enlace 121460: BOE-A-2022-23045 (Artículo 13. Conversión de derechos de pago básico en derechos de ayuda básica a la renta para la sostenibilidad., redacción de 20230102)
-* enlace 121465: BOE-A-2022-23045 (Artículo 15. Establecimiento del valor inicial de los derechos de ayuda básica a la renta para la sostenibilidad., redacción de 20240101)
+* enlace 121465: BOE-A-2022-23045 (Artículo 15. Establecimiento del valor inicial de los derechos de ayuda básica a la renta para la sostenibilidad., redacción de 20230102)
 * enlace 121466: BOE-A-2022-23045 (Artículo 16. Establecimiento del valor inicial de los derechos de ayuda básica a la renta procedentes del régimen simplificado de pequeños agricultores., redacción de 20230102)
 * enlace 125305: BOE-A-2023-11187 (Artículo 4. Ayudas directas a sectores ganaderos., redacción de 20230513)
 * enlace 125309: BOE-A-2023-11187 (Artículo 4. Ayudas directas a sectores ganaderos., redacción de 20230513) -/
@@ -11253,16 +11247,14 @@ theorem «BOE-A-2014-13257».enlaces : fallosDestino «BOE-A-2014-13257».destin
 
 def «BOE-A-2014-13258».destino : Destino := ⟨(.derogada 20230101), [
     ⟨99878, 20190423⟩,
-    ⟨122019, 20240829⟩,
-    ⟨122023, 20240829⟩]⟩
+    ⟨122019, 20230101⟩,
+    ⟨122023, 20230101⟩]⟩
 
-/-- Real Decreto 1077/2014, de 19 de diciembre, por el que se regula el sistema de información geográfica de parcelas agrícolas.: derogada 20230101; 3 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 122019: BOE-A-2022-23052 (Artículo 3. Definiciones., redacción de 20240829)
-* enlace 122023: BOE-A-2022-23052 (Artículo 3. Definiciones., redacción de 20240829) -/
+/-- Real Decreto 1077/2014, de 19 de diciembre, por el que se regula el sistema de información geográfica de parcelas agrícolas.: derogada 20230101; 3 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2014-13258».enlaces : fallosDestino «BOE-A-2014-13258».destino = [
       (99878, .derogadaDespues),
-      (122019, .derogadaAntesDeLaRedaccion),
-      (122023, .derogadaAntesDeLaRedaccion)] := by
+      (122019, .derogadaDespues),
+      (122023, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2014-13261».bloques : Norma where
@@ -15336,7 +15328,7 @@ theorem «BOE-A-2014-6276».enlaces : bienFormada «BOE-A-2014-6276».bloques = 
 
 def «BOE-A-2014-6438».destino : Destino := ⟨(.derogada 20180101), [
     ⟨59800, 20170808⟩,
-    ⟨86617, 20201020⟩,
+    ⟨86617, 20070724⟩,
     ⟨86626, 20170801⟩,
     ⟨86638, 20170806⟩,
     ⟨94769, 20180101⟩,
@@ -15344,14 +15336,13 @@ def «BOE-A-2014-6438».destino : Destino := ⟨(.derogada 20180101), [
     ⟨94771, 20180101⟩,
     ⟨94775, 20180101⟩,
     ⟨94781, 20180101⟩,
-    ⟨142136, 20260614⟩]⟩
+    ⟨142136, 20250724⟩]⟩
 
-/-- Ley 2/2014, de 25 de marzo, de ordenación y uso del suelo.: derogada 20180101; 10 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 86617: BOE-A-2017-10493 (Disposición adicional única. Itinerarios y aparcamientos de titularidad pública., redacción de 20201020)
-* enlace 142136: BOE-A-2025-720 (Disposición adicional séptima. Procedimiento de legalización extraordinaria de edificaciones, construcciones, instalaciones y usos existentes en suelo rústico., redacción de 20260614) -/
+/-- Ley 2/2014, de 25 de marzo, de ordenación y uso del suelo.: derogada 20180101; 10 enlaces, 1 en redacciones posteriores a la derogación:
+* enlace 142136: BOE-A-2025-720 (Disposición adicional séptima. Procedimiento de legalización extraordinaria de edificaciones, construcciones, instalaciones y usos existentes en suelo rústico., redacción de 20250724) -/
 theorem «BOE-A-2014-6438».enlaces : fallosDestino «BOE-A-2014-6438».destino = [
       (59800, .derogadaDespues),
-      (86617, .derogadaAntesDeLaRedaccion),
+      (86617, .derogadaDespues),
       (86626, .derogadaDespues),
       (86638, .derogadaDespues),
       (94769, .derogadaDespues),

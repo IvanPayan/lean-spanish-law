@@ -767,7 +767,7 @@ def «BOE-A-2018-1870».bloques : Norma where
     ⟨1918443762, [], false, true⟩,
     ⟨1918443764, [], false, true⟩,
     ⟨1918443766, [], false, true⟩,
-    ⟨1918443768, [], true, true⟩,
+    ⟨1918443768, [], false, true⟩,
     ⟨1918443770, [], false, true⟩,
     ⟨1918443772, [], false, true⟩,
     ⟨1918443774, [], false, true⟩,
@@ -1098,14 +1098,13 @@ theorem «BOE-A-2018-3361».enlaces : bienFormada «BOE-A-2018-3361».bloques = 
   decide +kernel
 
 def «BOE-A-2018-3363».destino : Destino := ⟨(.derogada 20251207), [
-    ⟨140464, 20260614⟩,
+    ⟨140464, 20250724⟩,
     ⟨143540, 20260714⟩]⟩
 
-/-- Decreto-ley 1/2018, de 19 de enero, de medidas urgentes para la mejora y/o la ampliación de la red de equipamientos públicos de usos educativos, sanitarios o sociales de la Comunidad Autónoma de las Islas Baleares.: derogada 20251207; 2 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 140464: BOE-A-2025-22026 (Disposición adicional segunda. Delimitación de la superficie del Distrito de Innovación de Nou Llevant y declaración como inversión de interés autonómico de los equipamientos, proyectos y/o actuaciones que tienen que ejecutarse en dicha superficie., redacción de 20260614)
+/-- Decreto-ley 1/2018, de 19 de enero, de medidas urgentes para la mejora y/o la ampliación de la red de equipamientos públicos de usos educativos, sanitarios o sociales de la Comunidad Autónoma de las Islas Baleares.: derogada 20251207; 2 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 143540: BOE-A-2026-15579 (Disposición adicional sexta. Referencias de la Ley 4/2025, de 18 de julio, de actuaciones urgentes destinadas a la obtención de suelo mediante proyectos residenciales estratégicos en las Illes Balears a inversiones de interés autonómico., redacción de 20260714) -/
 theorem «BOE-A-2018-3363».enlaces : fallosDestino «BOE-A-2018-3363».destino = [
-      (140464, .derogadaAntesDeLaRedaccion),
+      (140464, .derogadaDespues),
       (143540, .derogadaAntesDeLaRedaccion)] := by
   decide +kernel
 
@@ -5118,13 +5117,12 @@ def «BOE-A-2019-18397».destino : Destino := ⟨(.derogada 20250701), [
     ⟨119747, 20221126⟩,
     ⟨119749, 20221126⟩,
     ⟨119750, 20221126⟩,
-    ⟨128854, 20260403⟩,
+    ⟨128854, 20241001⟩,
     ⟨142280, 20250701⟩,
     ⟨142281, 20250701⟩,
     ⟨147173, 20260322⟩]⟩
 
-/-- Circular 8/2019, de 12 de diciembre, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la metodología y condiciones de acceso y asignación de capacidad en el sistema de gas natural.: derogada 20250701; 25 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 128854: BOE-A-2023-2297 (Artículo 5. Empleo de gas natural licuado para el cumplimiento de la obligación de mantenimiento de existencias mínimas operativas del usuario., redacción de 20260403)
+/-- Circular 8/2019, de 12 de diciembre, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la metodología y condiciones de acceso y asignación de capacidad en el sistema de gas natural.: derogada 20250701; 25 enlaces, 1 en redacciones posteriores a la derogación:
 * enlace 147173: BOE-A-2026-6544 (Artículo 8. Asignación extraordinaria de capacidad anual de almacenamiento subterráneo a canon cero., redacción de 20260322) -/
 theorem «BOE-A-2019-18397».enlaces : fallosDestino «BOE-A-2019-18397».destino = [
       (102801, .derogadaDespues),
@@ -5148,14 +5146,14 @@ theorem «BOE-A-2019-18397».enlaces : fallosDestino «BOE-A-2019-18397».destin
       (119747, .derogadaDespues),
       (119749, .derogadaDespues),
       (119750, .derogadaDespues),
-      (128854, .derogadaAntesDeLaRedaccion),
+      (128854, .derogadaDespues),
       (142280, .derogadaDespues),
       (142281, .derogadaDespues),
       (147173, .derogadaAntesDeLaRedaccion)] := by
   decide +kernel
 
 def «BOE-A-2019-18398».destino : Destino := ⟨(.derogada 20260919), [
-    ⟨102780, 20261029⟩,
+    ⟨102780, 20210101⟩,
     ⟨102793, 20210101⟩,
     ⟨102794, 20210101⟩,
     ⟨109137, 20211001⟩,
@@ -5165,10 +5163,9 @@ def «BOE-A-2019-18398».destino : Destino := ⟨(.derogada 20260919), [
     ⟨144274, 20260919⟩,
     ⟨144277, 20260919⟩]⟩
 
-/-- Circular 9/2019, de 12 de diciembre, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la metodología para determinar la retribución de las instalaciones de transporte de gas natural y de las plantas de gas natural licuado.: derogada 20260919; 9 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 102780: BOE-A-2020-17279 (Artículo 16. Conceptos retributivos., redacción de 20261029) -/
+/-- Circular 9/2019, de 12 de diciembre, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la metodología para determinar la retribución de las instalaciones de transporte de gas natural y de las plantas de gas natural licuado.: derogada 20260919; 9 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2019-18398».enlaces : fallosDestino «BOE-A-2019-18398».destino = [
-      (102780, .derogadaAntesDeLaRedaccion),
+      (102780, .derogadaDespues),
       (102793, .derogadaDespues),
       (102794, .derogadaDespues),
       (109137, .derogadaDespues),
@@ -10792,21 +10789,20 @@ def «BOE-A-2020-1246».destino : Destino := ⟨(.derogada 20231207), [
     ⟨100629, 20200903⟩,
     ⟨107078, 20231013⟩,
     ⟨112175, 20220102⟩,
-    ⟨113749, 20241029⟩,
+    ⟨113749, 20220101⟩,
     ⟨113795, 20220406⟩,
     ⟨128999, 20231207⟩,
     ⟨129001, 20231207⟩,
     ⟨130646, 20230222⟩,
-    ⟨132829, 20260724⟩]⟩
+    ⟨132829, 20240523⟩]⟩
 
-/-- Real Decreto 139/2020, de 28 de enero, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20231207; 9 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 113749: BOE-A-2021-21944 (Séptimo. Delegación de competencias en materia de gestión económica y presupuestaria., redacción de 20241029)
-* enlace 132829: BOE-A-2024-10237 (Artículo 2. Secretaría de Estado de la Seguridad Social y Pensiones., redacción de 20260724) -/
+/-- Real Decreto 139/2020, de 28 de enero, por el que se establece la estructura orgánica básica de los departamentos ministeriales.: derogada 20231207; 9 enlaces, 1 en redacciones posteriores a la derogación:
+* enlace 132829: BOE-A-2024-10237 (Artículo 2. Secretaría de Estado de la Seguridad Social y Pensiones., redacción de 20240523) -/
 theorem «BOE-A-2020-1246».enlaces : fallosDestino «BOE-A-2020-1246».destino = [
       (100629, .derogadaDespues),
       (107078, .derogadaDespues),
       (112175, .derogadaDespues),
-      (113749, .derogadaAntesDeLaRedaccion),
+      (113749, .derogadaDespues),
       (113795, .derogadaDespues),
       (128999, .derogadaDespues),
       (129001, .derogadaDespues),
@@ -14755,25 +14751,22 @@ theorem «BOE-A-2020-4156».enlaces : fallosDestino «BOE-A-2020-4156».destino 
 
 def «BOE-A-2020-4166».destino : Destino := ⟨(.derogada 20210413), [
     ⟨100695, 20200920⟩,
-    ⟨104139, 20210711⟩,
-    ⟨104275, 20211013⟩,
+    ⟨104139, 20200409⟩,
+    ⟨104275, 20200402⟩,
     ⟨104438, 20200402⟩,
     ⟨104778, 20200525⟩,
-    ⟨114577, 20211028⟩,
+    ⟨114577, 20210326⟩,
     ⟨149452, 20201013⟩,
     ⟨149468, 20201013⟩]⟩
 
-/-- Real Decreto-ley 10/2020, de 29 de marzo, por el que se regula un permiso retribuido recuperable para las personas trabajadoras por cuenta ajena que no presten servicios esenciales, con el fin de reducir la movilidad de la población en el contexto de la lucha contra el COVID-19.: derogada 20210413; 8 enlaces, 3 en redacciones posteriores a la derogación:
-* enlace 104139: BOE-A-2020-3434 (Artículo quinto. Consideración excepcional como situación asimilada a accidente de trabajo de los periodos de aislamiento, contagio o restricción en las salidas del municipio donde tengan el domicilio o su centro de trabajo las personas trabajadoras como consecuencia del virus COVID-19., redacción de 20210711)
-* enlace 104275: BOE-A-2020-3824 (Artículo 34. Medidas en materia de contratación pública para paliar las consecuencias del COVID-19., redacción de 20211013)
-* enlace 114577: BOE-A-2021-4629 (Artículo 1. Declaración de servicio esencial., redacción de 20211028) -/
+/-- Real Decreto-ley 10/2020, de 29 de marzo, por el que se regula un permiso retribuido recuperable para las personas trabajadoras por cuenta ajena que no presten servicios esenciales, con el fin de reducir la movilidad de la población en el contexto de la lucha contra el COVID-19.: derogada 20210413; 8 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2020-4166».enlaces : fallosDestino «BOE-A-2020-4166».destino = [
       (100695, .derogadaDespues),
-      (104139, .derogadaAntesDeLaRedaccion),
-      (104275, .derogadaAntesDeLaRedaccion),
+      (104139, .derogadaDespues),
+      (104275, .derogadaDespues),
       (104438, .derogadaDespues),
       (104778, .derogadaDespues),
-      (114577, .derogadaAntesDeLaRedaccion),
+      (114577, .derogadaDespues),
       (149452, .derogadaDespues),
       (149468, .derogadaDespues)] := by
   decide +kernel
@@ -14965,10 +14958,10 @@ theorem «BOE-A-2020-4208».enlaces : bienFormada «BOE-A-2020-4208».bloques = 
 
 def «BOE-A-2020-4209».destino : Destino := ⟨(.derogada 20210326), [
     ⟨113936, 20201204⟩,
-    ⟨114633, 20230705⟩]⟩
+    ⟨114633, 20210331⟩]⟩
 
 /-- Real Decreto-ley 12/2020, de 31 de marzo, de medidas urgentes en materia de protección y asistencia a las víctimas de violencia de género.: derogada 20210326; 2 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 114633: BOE-A-2021-4908 (Artículo 10. Servicios sociales., redacción de 20230705) -/
+* enlace 114633: BOE-A-2021-4908 (Artículo 10. Servicios sociales., redacción de 20210331) -/
 theorem «BOE-A-2020-4209».enlaces : fallosDestino «BOE-A-2020-4209».destino = [
       (113936, .derogadaDespues),
       (114633, .derogadaAntesDeLaRedaccion)] := by
@@ -17103,7 +17096,7 @@ theorem «BOE-A-2020-5315».enlaces : bienFormada «BOE-A-2020-5315».bloques = 
 
 def «BOE-A-2020-5493».destino : Destino := ⟨(.derogada 20220101), [
     ⟨1154, 20200930⟩,
-    ⟨76818, 20261112⟩,
+    ⟨76818, 20210127⟩,
     ⟨103209, 20210101⟩,
     ⟨107916, 20210525⟩,
     ⟨107917, 20210525⟩,
@@ -17124,16 +17117,15 @@ def «BOE-A-2020-5493».destino : Destino := ⟨(.derogada 20220101), [
     ⟨113229, 20220101⟩,
     ⟨117384, 20220126⟩,
     ⟨122916, 20220319⟩,
-    ⟨125959, 20260614⟩]⟩
+    ⟨125959, 20230308⟩]⟩
 
-/-- Real Decreto-ley 20/2020, de 29 de mayo, por el que se establece el ingreso mínimo vital.: derogada 20220101; 23 enlaces, 4 en redacciones posteriores a la derogación:
-* enlace 76818: BOE-A-2015-11724 (Artículo 71. Suministro de información a la Administración de la Seguridad Social., redacción de 20261112)
+/-- Real Decreto-ley 20/2020, de 29 de mayo, por el que se establece el ingreso mínimo vital.: derogada 20220101; 23 enlaces, 3 en redacciones posteriores a la derogación:
 * enlace 117384: BOE-A-2022-1189 (Disposición adicional octava. Prestaciones familiares de la Seguridad Social., redacción de 20220126)
 * enlace 122916: BOE-A-2022-4296 (Artículo 1. Obligación de declarar por el Impuesto sobre la Renta de las Personas Físicas., redacción de 20220319)
-* enlace 125959: BOE-A-2023-13761 (Disposición adicional cuarta. Comisión de evaluación de prestaciones de la renta social garantizada., redacción de 20260614) -/
+* enlace 125959: BOE-A-2023-13761 (Disposición adicional cuarta. Comisión de evaluación de prestaciones de la renta social garantizada., redacción de 20230308) -/
 theorem «BOE-A-2020-5493».enlaces : fallosDestino «BOE-A-2020-5493».destino = [
       (1154, .derogadaDespues),
-      (76818, .derogadaAntesDeLaRedaccion),
+      (76818, .derogadaDespues),
       (103209, .derogadaDespues),
       (107916, .derogadaDespues),
       (107917, .derogadaDespues),
