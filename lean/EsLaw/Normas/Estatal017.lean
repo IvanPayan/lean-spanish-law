@@ -389,15 +389,14 @@ def «BOE-A-2014-1937» : Norma where
     ⟨640000000, [1, 2, 3, 4], false, true⟩,
     ⟨768000000, [1, 2, 3], false, true⟩]
   citas := [
-    ⟨3, 384000000, none, false⟩,
-    ⟨4, 384000000, some 1, false⟩,
+    ⟨2, 384000000, none, false⟩,
+    ⟨3, 384000000, some 1, false⟩,
     ⟨0, 512000000, some 2, false⟩,
-    ⟨1, 512000000, some 3, false⟩,
-    ⟨2, 512000000, some 4, false⟩]
+    ⟨1, 512000000, some 4, false⟩]
 
 /-- Orden DEF/244/2014, de 10 de febrero, por la que se delegan facultades en materia de contratos, acuerdos técnicos y otros negocios jurídicos onerosos en el ámbito del Ministerio de Defensa.
 
-5 remisiones internas, 0 no resuelven. -/
+4 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2014-1937».remisiones : bienFormada «BOE-A-2014-1937» = true ∧ fallos «BOE-A-2014-1937» = [] := by
   decide +kernel
 
@@ -565,15 +564,12 @@ def «BOE-A-2014-2360» : Norma where
     ⟨0, 128000000, none, true⟩,
     ⟨3, 1152000000, some 4, true⟩,
     ⟨1, 2304000000, none, true⟩,
-    ⟨2, 2304000000, none, true⟩,
-    ⟨4, 5376000000, none, false⟩]
+    ⟨2, 2304000000, none, true⟩]
 
 /-- Real Decreto 127/2014, de 28 de febrero, por el que se regulan aspectos específicos de la Formación Profesional Básica de las enseñanzas de formación profesional del sistema educativo, se aprueban catorce títulos profesionales básicos, se fijan sus currículos básicos y se modifica el Real Decreto 1850/2009, de 4 de diciembre, sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
-5 remisiones internas, 1 no resuelven:
-* cita 4: Disposición adicional séptima → «artículo 42» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2014-2360».remisiones : bienFormada «BOE-A-2014-2360» = true ∧ fallos «BOE-A-2014-2360» = [
-      ⟨4, .articuloNoExiste⟩] := by
+4 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2014-2360».remisiones : bienFormada «BOE-A-2014-2360» = true ∧ fallos «BOE-A-2014-2360» = [] := by
   decide +kernel
 
 /-- Real Decreto-ley 4/2014, de 7 de marzo, por el que se adoptan medidas urgentes en materia de refinanciación y reestructuración de deuda empresarial. (Real Decreto-ley; texto consolidado actualizado el 19/12/2025) -/
@@ -744,7 +740,7 @@ def «BOE-A-2014-2749» : Norma where
     ⟨6656000000, [1, 2, 3, 4], false, true⟩,
     ⟨6784000000, [1, 2], false, true⟩,
     ⟨6912000000, [1, 2, 3, 4], false, true⟩,
-    ⟨7040000000, [1, 2], false, true⟩,
+    ⟨7040000000, [1], false, true⟩,
     ⟨7168000000, [1, 2, 3], false, true⟩,
     ⟨7296000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨7424000000, [], false, true⟩,
@@ -1323,7 +1319,6 @@ def «BOE-A-2014-3376» : Norma where
     ⟨12, 1280000000, none, false⟩,
     ⟨22, 1280000000, none, false⟩,
     ⟨35, 1280000000, none, false⟩,
-    ⟨44, 1280000000, none, false⟩,
     ⟨13, 1280000064, none, false⟩,
     ⟨14, 1280000064, some 1, false⟩,
     ⟨11, 1408000000, none, true⟩,
@@ -1348,7 +1343,7 @@ def «BOE-A-2014-3376» : Norma where
 
 /-- Real Decreto 216/2014, de 28 de marzo, por el que se establece la metodología de cálculo de los precios voluntarios para el pequeño consumidor de energía eléctrica y su régimen jurídico de contratación.
 
-45 remisiones internas, 5 no resuelven:
+44 remisiones internas, 5 no resuelven:
 * cita 6: Artículo 8 → «artículo 9.4» (implícita): `apartadoNoExiste`
 * cita 18: Artículo 20 → «artículos 13 y 14» (implícita): `sinContenido`
 * cita 37: Disposición transitoria segunda → «artículo 13» (implícita): `sinContenido`
@@ -1763,7 +1758,7 @@ def «BOE-A-2014-4514» : Norma where
     ⟨512000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨640000000, [], false, true⟩,
     ⟨768000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
-    ⟨896000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨896000000, [1, 2, 3, 5], false, true⟩,
     ⟨1024000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1152000000, [1, 2, 3], false, true⟩,
     ⟨1280000000, [1, 2, 3, 4], false, true⟩,
@@ -1946,12 +1941,11 @@ def «BOE-A-2014-4626» : Norma where
     ⟨4864000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩]
   citas := [
     ⟨0, 768000000, none, false⟩,
-    ⟨1, 768000000, none, false⟩,
-    ⟨2, 768000000, none, false⟩]
+    ⟨1, 768000000, none, false⟩]
 
 /-- Orden ECD/686/2014, de 23 de abril, por la que se establece el currículo de la Educación Primaria para el ámbito de gestión del Ministerio de Educación, Cultura y deporte y se regula su implantación, así como la evaluación y determinados aspectos organizativos de la etapa.
 
-3 remisiones internas, 0 no resuelven. -/
+2 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2014-4626».remisiones : bienFormada «BOE-A-2014-4626» = true ∧ fallos «BOE-A-2014-4626» = [] := by
   decide +kernel
 
@@ -2004,7 +1998,7 @@ def «BOE-A-2014-4742» : Norma where
   articulos := [
     ⟨128000000, [], false, false⟩,
     ⟨256000000, [1, 2], false, true⟩,
-    ⟨384000000, [1, 2], false, true⟩,
+    ⟨384000000, [1], false, true⟩,
     ⟨512000000, [1, 2], false, true⟩,
     ⟨640000000, [1, 2, 3], false, true⟩,
     ⟨768000000, [1, 2, 3, 4], false, true⟩,
@@ -2043,7 +2037,7 @@ def «BOE-A-2014-4742» : Norma where
     ⟨4992000000, [1, 2, 3, 4], false, true⟩,
     ⟨5120000000, [1, 2, 3], false, true⟩,
     ⟨5248000000, [1, 2], false, true⟩,
-    ⟨5376000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨5376000000, [1, 3, 4, 5, 6, 7], false, true⟩,
     ⟨5504000000, [1, 2], false, true⟩,
     ⟨5632000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨5760000000, [1, 2, 3], false, true⟩,
@@ -2129,8 +2123,10 @@ def «BOE-A-2014-4742» : Norma where
 
 /-- Real Decreto 304/2014, de 5 de mayo, por el que se aprueba el Reglamento de la Ley 10/2010, de 28 de abril, de prevención del blanqueo de capitales y de la financiación del terrorismo.
 
-48 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-2014-4742».remisiones : bienFormada «BOE-A-2014-4742» = true ∧ fallos «BOE-A-2014-4742» = [] := by
+48 remisiones internas, 1 no resuelven:
+* cita 6: Disposición final segunda → «artículos 3.2, 27.1 g), 45.1» (implícita): `apartadoNoExiste` -/
+theorem «BOE-A-2014-4742».remisiones : bienFormada «BOE-A-2014-4742» = true ∧ fallos «BOE-A-2014-4742» = [
+      ⟨6, .apartadoNoExiste⟩] := by
   decide +kernel
 
 /-- Orden JUS/746/2014, de 7 de mayo, por la que se desarrollan los artículos 14 y 21 del Real Decreto 980/2013, de 13 de diciembre y se crea el fichero de mediadores e instituciones de mediación. (Orden; texto consolidado actualizado el 19/12/2025) -/
@@ -2776,19 +2772,17 @@ def «BOE-A-2014-5947» : Norma where
     ⟨33, 2304000000, none, false⟩,
     ⟨34, 2304000000, some 5, false⟩,
     ⟨2, 2560000000, none, true⟩,
-    ⟨42, 2560000000, none, false⟩,
-    ⟨43, 2560000000, none, false⟩,
     ⟨3, 2816000000, none, true⟩,
-    ⟨44, 3840000000, none, false⟩,
-    ⟨45, 3840000000, some 2, false⟩,
+    ⟨42, 3840000000, none, false⟩,
+    ⟨43, 3840000000, some 2, false⟩,
     ⟨4, 4224000000, none, true⟩,
-    ⟨55, 4224000000, none, false⟩,
+    ⟨53, 4224000000, none, false⟩,
     ⟨5, 4352000000, none, true⟩,
-    ⟨56, 4352000000, none, false⟩,
+    ⟨54, 4352000000, none, false⟩,
     ⟨6, 4480000000, none, true⟩,
     ⟨11, 4480000000, none, true⟩,
     ⟨24, 4480000000, none, true⟩,
-    ⟨48, 4480000000, none, false⟩,
+    ⟨46, 4480000000, none, false⟩,
     ⟨7, 4608000000, none, true⟩,
     ⟨12, 4608000000, none, true⟩,
     ⟨16, 4608000000, none, true⟩,
@@ -2803,7 +2797,7 @@ def «BOE-A-2014-5947» : Norma where
     ⟨26, 4736000000, none, true⟩,
     ⟨30, 4736000000, none, true⟩,
     ⟨36, 4736000000, none, true⟩,
-    ⟨51, 4736000000, none, false⟩,
+    ⟨49, 4736000000, none, false⟩,
     ⟨9, 4864000000, none, true⟩,
     ⟨14, 4864000000, none, true⟩,
     ⟨18, 4864000000, none, true⟩,
@@ -2811,7 +2805,7 @@ def «BOE-A-2014-5947» : Norma where
     ⟨27, 4864000000, none, true⟩,
     ⟨31, 4864000000, none, true⟩,
     ⟨37, 4864000000, none, true⟩,
-    ⟨52, 4864000000, none, false⟩,
+    ⟨50, 4864000000, none, false⟩,
     ⟨10, 4992000000, none, true⟩,
     ⟨15, 4992000000, none, true⟩,
     ⟨19, 4992000000, none, true⟩,
@@ -2819,26 +2813,26 @@ def «BOE-A-2014-5947» : Norma where
     ⟨28, 4992000000, none, true⟩,
     ⟨32, 4992000000, none, true⟩,
     ⟨38, 4992000000, none, true⟩,
-    ⟨53, 4992000000, none, false⟩,
-    ⟨46, 5632000000, none, false⟩,
-    ⟨47, 7040000000, none, false⟩,
-    ⟨49, 7040000000, some 1, false⟩,
-    ⟨50, 7424000000, none, false⟩,
-    ⟨54, 7552000000, none, false⟩,
+    ⟨51, 4992000000, none, false⟩,
+    ⟨44, 5632000000, none, false⟩,
+    ⟨45, 7040000000, none, false⟩,
+    ⟨47, 7040000000, some 1, false⟩,
+    ⟨48, 7424000000, none, false⟩,
+    ⟨52, 7552000000, none, false⟩,
     ⟨1, 8448000000, none, true⟩,
     ⟨40, 9600000000, none, false⟩,
-    ⟨60, 9600000000, none, false⟩,
+    ⟨58, 9600000000, none, false⟩,
     ⟨41, 9728000000, none, false⟩,
-    ⟨61, 9728000000, none, false⟩,
-    ⟨57, 9984000000, none, false⟩,
-    ⟨58, 9984000000, some 2, false⟩,
-    ⟨59, 9984000000, some 3, false⟩,
-    ⟨62, 9984000000, none, false⟩,
-    ⟨63, 10240000000, none, false⟩]
+    ⟨59, 9728000000, none, false⟩,
+    ⟨55, 9984000000, none, false⟩,
+    ⟨56, 9984000000, some 2, false⟩,
+    ⟨57, 9984000000, some 3, false⟩,
+    ⟨60, 9984000000, none, false⟩,
+    ⟨61, 10240000000, none, false⟩]
 
 /-- Instrumento de ratificación del Convenio del Consejo de Europa sobre prevención y lucha contra la violencia contra la mujer y la violencia doméstica, hecho en Estambul el 11 de mayo de 2011.
 
-64 remisiones internas, 0 no resuelven. -/
+62 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2014-5947».remisiones : bienFormada «BOE-A-2014-5947» = true ∧ fallos «BOE-A-2014-5947» = [] := by
   decide +kernel
 
@@ -2955,7 +2949,7 @@ def «BOE-A-2014-6085» : Norma where
     ⟨512000000, [1, 2, 3], false, true⟩,
     ⟨640000000, [1, 2, 3], false, true⟩,
     ⟨768000000, [1, 2], false, true⟩,
-    ⟨896000000, [1, 2, 3], false, true⟩,
+    ⟨896000000, [2, 3], false, true⟩,
     ⟨1024000000, [1, 2], false, true⟩,
     ⟨1152000000, [1, 2, 3, 4], false, true⟩,
     ⟨1280000000, [], false, true⟩]
@@ -3033,136 +3027,131 @@ def «BOE-A-2014-6123» : Norma where
     ⟨6784000000, [1, 2, 3, 4, 5, 6], false, true⟩]
   citas := [
     ⟨1, 256000000, none, false⟩,
-    ⟨11, 256000000, none, false⟩,
+    ⟨10, 256000000, none, false⟩,
+    ⟨23, 256000000, none, false⟩,
     ⟨24, 256000000, none, false⟩,
-    ⟨25, 256000000, none, false⟩,
-    ⟨37, 256000000, none, false⟩,
-    ⟨47, 256000000, none, true⟩,
-    ⟨49, 256000000, none, true⟩,
-    ⟨91, 256000000, none, true⟩,
-    ⟨94, 256000000, none, false⟩,
+    ⟨36, 256000000, none, false⟩,
+    ⟨46, 256000000, none, true⟩,
+    ⟨48, 256000000, none, true⟩,
+    ⟨89, 256000000, none, true⟩,
+    ⟨92, 256000000, none, false⟩,
+    ⟨99, 256000000, some 1, false⟩,
     ⟨101, 256000000, some 1, false⟩,
-    ⟨103, 256000000, some 1, false⟩,
-    ⟨4, 384000000, none, false⟩,
+    ⟨3, 384000000, none, false⟩,
     ⟨0, 512000000, none, false⟩,
+    ⟨25, 512000000, none, false⟩,
     ⟨26, 512000000, none, false⟩,
-    ⟨27, 512000000, none, false⟩,
+    ⟨27, 512000000, some 5, false⟩,
     ⟨28, 512000000, some 5, false⟩,
-    ⟨29, 512000000, some 5, false⟩,
-    ⟨31, 512000000, none, false⟩,
-    ⟨38, 512000000, none, false⟩,
-    ⟨41, 512000000, none, false⟩,
-    ⟨70, 512000000, some 3, false⟩,
-    ⟨79, 512000000, some 3, true⟩,
-    ⟨90, 512000000, some 3, false⟩,
-    ⟨104, 512000000, none, false⟩,
-    ⟨109, 512000000, none, false⟩,
+    ⟨30, 512000000, none, false⟩,
+    ⟨37, 512000000, none, false⟩,
+    ⟨40, 512000000, none, false⟩,
+    ⟨69, 512000000, some 3, false⟩,
+    ⟨78, 512000000, some 3, true⟩,
+    ⟨102, 512000000, none, false⟩,
+    ⟨103, 896000000, none, true⟩,
+    ⟨104, 896000000, none, true⟩,
     ⟨105, 896000000, none, true⟩,
-    ⟨106, 896000000, none, true⟩,
-    ⟨107, 896000000, none, true⟩,
-    ⟨118, 896000000, none, true⟩,
-    ⟨100, 1024000000, none, false⟩,
-    ⟨23, 1280000000, none, false⟩,
-    ⟨117, 1280000000, some 2, true⟩,
-    ⟨22, 1408000000, none, false⟩,
-    ⟨33, 1536000000, none, false⟩,
-    ⟨56, 1536000000, some 4, false⟩,
-    ⟨62, 1536000000, some 4, false⟩,
-    ⟨64, 1536000000, some 4, false⟩,
-    ⟨81, 1536000000, none, false⟩,
-    ⟨92, 1536000000, none, false⟩,
-    ⟨3, 1792000000, some 5, false⟩,
-    ⟨95, 1792000000, none, true⟩,
-    ⟨96, 1792000000, some 2, false⟩,
-    ⟨5, 2048000000, none, false⟩,
-    ⟨7, 2176000000, none, false⟩,
-    ⟨9, 2304000000, none, false⟩,
-    ⟨12, 2432000000, none, true⟩,
-    ⟨15, 2432000000, none, false⟩,
-    ⟨18, 2432000000, none, false⟩,
-    ⟨84, 2432000000, none, false⟩,
-    ⟨13, 2560000000, none, true⟩,
-    ⟨16, 2560000000, some 2, false⟩,
-    ⟨19, 2560000000, some 2, false⟩,
-    ⟨21, 2560000000, none, false⟩,
-    ⟨6, 2688000000, none, false⟩,
-    ⟨36, 2688000000, some 10, false⟩,
-    ⟨40, 2688000000, some 10, false⟩,
-    ⟨108, 2688000000, some 3, true⟩,
-    ⟨10, 3072000000, none, false⟩,
-    ⟨14, 3072000000, none, false⟩,
-    ⟨73, 3072000000, some 1, false⟩,
-    ⟨8, 3200000000, none, false⟩,
-    ⟨93, 3200000000, some 6, false⟩,
-    ⟨102, 3200000000, some 3, false⟩,
-    ⟨82, 3328000000, none, true⟩,
-    ⟨110, 3456000000, none, false⟩,
-    ⟨112, 3456000000, some 1, false⟩,
-    ⟨113, 3456000000, some 2, false⟩,
-    ⟨114, 3456000000, some 5, false⟩,
-    ⟨80, 3584000000, none, false⟩,
-    ⟨74, 4096000000, some 3, false⟩,
-    ⟨111, 4096000000, some 1, false⟩,
-    ⟨115, 4096000000, some 3, false⟩,
-    ⟨30, 4224000000, none, false⟩,
+    ⟨115, 896000000, none, true⟩,
+    ⟨98, 1024000000, none, false⟩,
+    ⟨22, 1280000000, none, false⟩,
+    ⟨114, 1280000000, some 2, true⟩,
+    ⟨21, 1408000000, none, false⟩,
+    ⟨32, 1536000000, none, false⟩,
+    ⟨55, 1536000000, some 4, false⟩,
+    ⟨61, 1536000000, some 4, false⟩,
+    ⟨63, 1536000000, some 4, false⟩,
+    ⟨80, 1536000000, none, false⟩,
+    ⟨90, 1536000000, none, false⟩,
+    ⟨93, 1792000000, none, true⟩,
+    ⟨94, 1792000000, some 2, false⟩,
+    ⟨4, 2048000000, none, false⟩,
+    ⟨6, 2176000000, none, false⟩,
+    ⟨8, 2304000000, none, false⟩,
+    ⟨11, 2432000000, none, true⟩,
+    ⟨14, 2432000000, none, false⟩,
+    ⟨17, 2432000000, none, false⟩,
+    ⟨83, 2432000000, none, false⟩,
+    ⟨12, 2560000000, none, true⟩,
+    ⟨15, 2560000000, some 2, false⟩,
+    ⟨18, 2560000000, some 2, false⟩,
+    ⟨20, 2560000000, none, false⟩,
+    ⟨5, 2688000000, none, false⟩,
+    ⟨35, 2688000000, some 10, false⟩,
+    ⟨39, 2688000000, some 10, false⟩,
+    ⟨106, 2688000000, some 3, true⟩,
+    ⟨9, 3072000000, none, false⟩,
+    ⟨13, 3072000000, none, false⟩,
+    ⟨72, 3072000000, some 1, false⟩,
+    ⟨7, 3200000000, none, false⟩,
+    ⟨91, 3200000000, some 6, false⟩,
+    ⟨100, 3200000000, some 3, false⟩,
+    ⟨81, 3328000000, none, true⟩,
+    ⟨107, 3456000000, none, false⟩,
+    ⟨109, 3456000000, some 1, false⟩,
+    ⟨110, 3456000000, some 2, false⟩,
+    ⟨111, 3456000000, some 5, false⟩,
+    ⟨79, 3584000000, none, false⟩,
+    ⟨73, 4096000000, some 3, false⟩,
+    ⟨108, 4096000000, some 1, false⟩,
+    ⟨112, 4096000000, some 3, false⟩,
+    ⟨29, 4224000000, none, false⟩,
+    ⟨41, 4224000000, none, false⟩,
     ⟨42, 4224000000, none, false⟩,
-    ⟨43, 4224000000, none, false⟩,
-    ⟨44, 4224000000, some 2, false⟩,
-    ⟨45, 4224000000, some 3, false⟩,
-    ⟨46, 4224000000, some 4, false⟩,
-    ⟨75, 4224000000, none, false⟩,
-    ⟨76, 4224000000, some 2, false⟩,
-    ⟨77, 4224000000, some 3, false⟩,
-    ⟨78, 4224000000, some 4, false⟩,
-    ⟨119, 4224000064, none, false⟩,
-    ⟨120, 4224000128, none, false⟩,
-    ⟨121, 4224000192, none, false⟩,
-    ⟨20, 4352000000, none, false⟩,
-    ⟨35, 4352000000, none, false⟩,
-    ⟨39, 4352000000, none, false⟩,
-    ⟨50, 4736000000, none, false⟩,
-    ⟨116, 4736000000, some 3, false⟩,
-    ⟨48, 4992000000, none, true⟩,
+    ⟨43, 4224000000, some 2, false⟩,
+    ⟨44, 4224000000, some 3, false⟩,
+    ⟨45, 4224000000, some 4, false⟩,
+    ⟨74, 4224000000, none, false⟩,
+    ⟨75, 4224000000, some 2, false⟩,
+    ⟨76, 4224000000, some 3, false⟩,
+    ⟨77, 4224000000, some 4, false⟩,
+    ⟨116, 4224000064, none, false⟩,
+    ⟨117, 4224000128, none, false⟩,
+    ⟨118, 4224000192, none, false⟩,
+    ⟨19, 4352000000, none, false⟩,
+    ⟨34, 4352000000, none, false⟩,
+    ⟨38, 4352000000, none, false⟩,
+    ⟨49, 4736000000, none, false⟩,
+    ⟨113, 4736000000, some 3, false⟩,
+    ⟨47, 4992000000, none, true⟩,
+    ⟨87, 5504000000, some 6, true⟩,
     ⟨88, 5504000000, some 6, true⟩,
-    ⟨89, 5504000000, some 6, true⟩,
-    ⟨34, 5632000000, none, false⟩,
-    ⟨54, 5632000000, none, false⟩,
-    ⟨61, 5632000000, some 1, false⟩,
-    ⟨67, 5632000000, none, true⟩,
-    ⟨17, 5888000000, none, false⟩,
+    ⟨33, 5632000000, none, false⟩,
+    ⟨53, 5632000000, none, false⟩,
+    ⟨60, 5632000000, some 1, false⟩,
+    ⟨66, 5632000000, none, true⟩,
+    ⟨16, 5888000000, none, false⟩,
+    ⟨50, 5888000000, none, false⟩,
     ⟨51, 5888000000, none, false⟩,
     ⟨52, 5888000000, none, false⟩,
-    ⟨53, 5888000000, none, false⟩,
-    ⟨55, 5888000000, none, false⟩,
+    ⟨54, 5888000000, none, false⟩,
+    ⟨57, 5888000000, none, false⟩,
     ⟨58, 5888000000, none, false⟩,
     ⟨59, 5888000000, none, false⟩,
-    ⟨60, 5888000000, none, false⟩,
-    ⟨71, 5888000000, none, false⟩,
+    ⟨70, 5888000000, none, false⟩,
+    ⟨84, 5888000000, none, true⟩,
     ⟨85, 5888000000, none, true⟩,
     ⟨86, 5888000000, none, true⟩,
-    ⟨87, 5888000000, none, true⟩,
-    ⟨97, 5888000000, none, true⟩,
-    ⟨57, 6016000000, some 2, false⟩,
+    ⟨95, 5888000000, none, true⟩,
+    ⟨56, 6016000000, some 2, false⟩,
+    ⟨64, 6016000000, some 1, false⟩,
     ⟨65, 6016000000, some 1, false⟩,
-    ⟨66, 6016000000, some 1, false⟩,
-    ⟨68, 6016000000, some 2, false⟩,
-    ⟨98, 6016000000, none, true⟩,
-    ⟨63, 6144000000, none, false⟩,
-    ⟨99, 6144000000, none, true⟩,
+    ⟨67, 6016000000, some 2, false⟩,
+    ⟨96, 6016000000, none, true⟩,
+    ⟨62, 6144000000, none, false⟩,
+    ⟨97, 6144000000, none, true⟩,
     ⟨2, 6528000000, none, false⟩,
-    ⟨32, 6528000000, some 1, false⟩,
-    ⟨72, 6528000000, some 1, false⟩,
-    ⟨83, 6528000000, none, true⟩,
-    ⟨69, 6656000000, some 5, false⟩]
+    ⟨31, 6528000000, some 1, false⟩,
+    ⟨71, 6528000000, some 1, false⟩,
+    ⟨82, 6528000000, none, true⟩,
+    ⟨68, 6656000000, some 5, false⟩]
 
 /-- Real Decreto 413/2014, de 6 de junio, por el que se regula la actividad de producción de energía eléctrica a partir de fuentes de energía renovables, cogeneración y residuos.
 
-122 remisiones internas, 2 no resuelven:
-* cita 3: Artículo 7 → «artículo 14.5» (implícita): `apartadoNoExiste`
-* cita 93: Disposición adicional vigésimasegunda → «artículo 25.6» (implícita): `apartadoNoExiste` -/
+119 remisiones internas, 1 no resuelven:
+* cita 91: Disposición adicional vigésimasegunda → «artículo 25.6» (implícita): `apartadoNoExiste` -/
 theorem «BOE-A-2014-6123».remisiones : bienFormada «BOE-A-2014-6123» = true ∧ fallos «BOE-A-2014-6123» = [
-      ⟨3, .apartadoNoExiste⟩,
-      ⟨93, .apartadoNoExiste⟩] := by
+      ⟨91, .apartadoNoExiste⟩] := by
   decide +kernel
 
 /-- Real Decreto 472/2014, de 13 de junio, por el que se establecen los umbrales de renta y patrimonio familiar y las cuantías de las becas y ayudas al estudio para el curso 2014-2015, y se modifica parcialmente el Real Decreto 1721/2007, de 21 de diciembre, por el que se establece el régimen de las becas y ayudas al estudio personalizadas. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -4423,15 +4412,12 @@ def «BOE-A-2014-7576» : Norma where
     ⟨896000000, [], false, true⟩,
     ⟨1024000000, [], false, true⟩]
   citas := [
-    ⟨1, 128000000, none, false⟩,
-    ⟨0, 3584000000, none, false⟩]
+    ⟨0, 128000000, none, false⟩]
 
 /-- Orden AAA/1260/2014, de 9 de julio, por la que se declaran Zonas de Especial Protección para las Aves en aguas marinas españolas.
 
-2 remisiones internas, 1 no resuelven:
-* cita 0: Artículo 5 → «artículo 28» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2014-7576».remisiones : bienFormada «BOE-A-2014-7576» = true ∧ fallos «BOE-A-2014-7576» = [
-      ⟨0, .articuloNoExiste⟩] := by
+1 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2014-7576».remisiones : bienFormada «BOE-A-2014-7576» = true ∧ fallos «BOE-A-2014-7576» = [] := by
   decide +kernel
 
 /-- Real Decreto 623/2014, de 18 de julio, por el que se regula la investigación de los accidentes e incidentes ferroviarios y la Comisión de Investigación de Accidentes Ferroviarios. (Real Decreto; texto consolidado actualizado el 27/02/2026) -/
@@ -5092,9 +5078,8 @@ def «BOE-A-2014-7877» : Norma where
     ⟨66944000000, [], false, true⟩,
     ⟨67072000000, [], false, true⟩]
   citas := [
-    ⟨51, 384000000, none, false⟩,
-    ⟨77, 384000000, some 3, false⟩,
-    ⟨23, 512000000, some 1, false⟩,
+    ⟨50, 384000000, none, false⟩,
+    ⟨76, 384000000, some 3, false⟩,
     ⟨0, 896000000, none, false⟩,
     ⟨1, 1024000000, none, false⟩,
     ⟨2, 1280000000, none, false⟩,
@@ -5102,78 +5087,78 @@ def «BOE-A-2014-7877» : Norma where
     ⟨11, 1792000000, none, false⟩,
     ⟨3, 2048000000, none, false⟩,
     ⟨4, 2176000000, none, false⟩,
-    ⟨29, 2304000000, none, false⟩,
+    ⟨28, 2304000000, none, false⟩,
     ⟨8, 2688000000, none, true⟩,
     ⟨12, 2816000000, none, false⟩,
     ⟨7, 2944000000, none, false⟩,
     ⟨9, 3840000000, none, false⟩,
-    ⟨56, 6400000000, none, false⟩,
-    ⟨24, 7680000000, none, false⟩,
-    ⟨25, 7680000000, some 5, false⟩,
-    ⟨26, 7936000000, none, false⟩,
-    ⟨27, 7936000000, some 2, false⟩,
+    ⟨55, 6400000000, none, false⟩,
+    ⟨23, 7680000000, none, false⟩,
+    ⟨24, 7680000000, some 5, false⟩,
+    ⟨25, 7936000000, none, false⟩,
+    ⟨26, 7936000000, some 2, false⟩,
     ⟨13, 9344000000, none, false⟩,
     ⟨14, 9344000000, none, false⟩,
     ⟨15, 9344000000, none, false⟩,
     ⟨19, 9344000000, none, false⟩,
     ⟨20, 9344000000, none, false⟩,
     ⟨21, 9344000000, none, false⟩,
-    ⟨30, 11136000000, none, false⟩,
+    ⟨29, 11136000000, none, false⟩,
     ⟨17, 14464000000, none, false⟩,
     ⟨18, 14464000000, some 4, false⟩,
-    ⟨28, 23680000000, none, false⟩,
+    ⟨27, 23680000000, none, false⟩,
     ⟨5, 23808000000, none, false⟩,
     ⟨6, 23936000000, none, false⟩,
-    ⟨64, 23936000000, none, false⟩,
-    ⟨37, 24192000000, none, false⟩,
-    ⟨38, 24320000000, none, false⟩,
-    ⟨31, 24576000000, none, false⟩,
-    ⟨32, 24576000000, some 3, false⟩,
-    ⟨33, 24576000000, none, false⟩,
-    ⟨34, 24576000000, some 2, false⟩,
-    ⟨35, 24576000000, none, false⟩,
-    ⟨36, 24576000000, some 3, false⟩,
-    ⟨39, 25216000000, none, false⟩,
-    ⟨43, 26496000000, none, false⟩,
-    ⟨47, 26880000000, none, false⟩,
-    ⟨42, 27008000000, none, false⟩,
-    ⟨40, 27648000000, some 1, false⟩,
-    ⟨44, 29696000000, none, false⟩,
-    ⟨45, 30208000000, none, false⟩,
-    ⟨41, 30336000000, none, false⟩,
-    ⟨46, 30336000000, none, false⟩,
-    ⟨66, 31744000000, none, false⟩,
-    ⟨67, 32512000000, none, false⟩,
-    ⟨69, 36096000000, none, false⟩,
-    ⟨70, 36224000000, none, false⟩,
-    ⟨71, 38272000000, none, false⟩,
-    ⟨74, 38400000000, none, false⟩,
-    ⟨72, 42752000000, none, false⟩,
-    ⟨54, 45824000000, some 4, false⟩,
-    ⟨55, 45952000000, none, false⟩,
-    ⟨52, 46720000000, none, false⟩,
-    ⟨53, 48768000000, none, false⟩,
-    ⟨75, 49792000000, none, false⟩,
-    ⟨73, 50944000000, none, false⟩,
-    ⟨68, 51072000000, some 2, false⟩,
-    ⟨59, 53632000000, none, false⟩,
-    ⟨57, 53888000000, none, false⟩,
-    ⟨58, 54016000000, none, false⟩,
-    ⟨60, 57472000000, none, false⟩,
+    ⟨63, 23936000000, none, false⟩,
+    ⟨36, 24192000000, none, false⟩,
+    ⟨37, 24320000000, none, false⟩,
+    ⟨30, 24576000000, none, false⟩,
+    ⟨31, 24576000000, some 3, false⟩,
+    ⟨32, 24576000000, none, false⟩,
+    ⟨33, 24576000000, some 2, false⟩,
+    ⟨34, 24576000000, none, false⟩,
+    ⟨35, 24576000000, some 3, false⟩,
+    ⟨38, 25216000000, none, false⟩,
+    ⟨42, 26496000000, none, false⟩,
+    ⟨46, 26880000000, none, false⟩,
+    ⟨41, 27008000000, none, false⟩,
+    ⟨39, 27648000000, some 1, false⟩,
+    ⟨43, 29696000000, none, false⟩,
+    ⟨44, 30208000000, none, false⟩,
+    ⟨40, 30336000000, none, false⟩,
+    ⟨45, 30336000000, none, false⟩,
+    ⟨65, 31744000000, none, false⟩,
+    ⟨66, 32512000000, none, false⟩,
+    ⟨68, 36096000000, none, false⟩,
+    ⟨69, 36224000000, none, false⟩,
+    ⟨70, 38272000000, none, false⟩,
+    ⟨73, 38400000000, none, false⟩,
+    ⟨71, 42752000000, none, false⟩,
+    ⟨53, 45824000000, some 4, false⟩,
+    ⟨54, 45952000000, none, false⟩,
+    ⟨51, 46720000000, none, false⟩,
+    ⟨52, 48768000000, none, false⟩,
+    ⟨74, 49792000000, none, false⟩,
+    ⟨72, 50944000000, none, false⟩,
+    ⟨67, 51072000000, some 2, false⟩,
+    ⟨58, 53632000000, none, false⟩,
+    ⟨56, 53888000000, none, false⟩,
+    ⟨57, 54016000000, none, false⟩,
+    ⟨59, 57472000000, none, false⟩,
+    ⟨61, 57472000000, none, false⟩,
     ⟨62, 57472000000, none, false⟩,
-    ⟨63, 57472000000, none, false⟩,
-    ⟨61, 59008000000, none, false⟩,
-    ⟨48, 59392000000, none, false⟩,
-    ⟨76, 59392000000, none, false⟩,
+    ⟨60, 59008000000, none, false⟩,
+    ⟨47, 59392000000, none, false⟩,
+    ⟨75, 59392000000, none, false⟩,
     ⟨16, 61952000000, none, false⟩,
     ⟨22, 62208000000, none, false⟩,
-    ⟨49, 64768000000, none, false⟩,
-    ⟨65, 65024000000, none, false⟩,
-    ⟨50, 65408000000, none, false⟩]
+    ⟨48, 64768000000, none, false⟩,
+    ⟨64, 65024000000, none, false⟩,
+    ⟨49, 65408000000, none, false⟩]
 
 /-- Ley 14/2014, de 24 de julio, de Navegación Marítima.
 
-78 remisiones internas, 0 no resuelven. -/
+77 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2014-7877».remisiones : bienFormada «BOE-A-2014-7877» = true ∧ fallos «BOE-A-2014-7877» = [] := by
   decide +kernel
 
@@ -5434,7 +5419,7 @@ def «BOE-A-2014-8276» : Norma where
     ⟨1536000000, [], false, true⟩,
     ⟨1664000000, [1, 2], false, true⟩,
     ⟨1792000000, [1, 2, 3], false, true⟩,
-    ⟨1920000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨1920000000, [1, 2, 4, 5], false, true⟩,
     ⟨2048000000, [], false, true⟩,
     ⟨2176000000, [], false, true⟩,
     ⟨2304000000, [], false, true⟩,
@@ -5599,7 +5584,7 @@ def «BOE-A-2014-8495» : Norma where
     ⟨640000000, [], false, true⟩,
     ⟨768000000, [], false, true⟩,
     ⟨896000000, [], true, true⟩,
-    ⟨1024000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨1024000000, [2, 3, 4, 5], false, true⟩,
     ⟨1152000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨1280000000, [1, 2, 3, 4], false, true⟩,
     ⟨1408000000, [1, 2], false, true⟩,
@@ -7076,7 +7061,7 @@ def «BOE-A-2015-10566» : Norma where
     ⟨13184000000, [1, 2, 3], false, true⟩,
     ⟨13312000000, [], false, true⟩,
     ⟨13440000000, [1, 2], false, true⟩,
-    ⟨13568000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨13568000000, [1, 2, 4, 5, 6], false, true⟩,
     ⟨13696000000, [1, 2, 3], false, true⟩,
     ⟨13824000000, [], false, true⟩,
     ⟨13824000064, [1, 2], false, true⟩,
@@ -7344,16 +7329,16 @@ def «BOE-A-2015-10927» : Norma where
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [1, 2], false, true⟩,
     ⟨384000000, [1, 2], false, true⟩,
-    ⟨512000000, [1, 2, 3], false, true⟩,
+    ⟨512000000, [1, 2], false, true⟩,
     ⟨640000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨768000000, [1, 2, 3], false, true⟩,
     ⟨896000000, [1, 2, 3, 4], false, true⟩,
-    ⟨1024000000, [1, 2, 3], false, true⟩,
+    ⟨1024000000, [2, 3], false, true⟩,
     ⟨1152000000, [], false, true⟩,
     ⟨1280000000, [], false, true⟩,
     ⟨1408000000, [1, 2, 3], false, true⟩,
-    ⟨1536000000, [1, 2], false, true⟩,
-    ⟨1664000000, [1, 2], false, true⟩,
+    ⟨1536000000, [1], false, true⟩,
+    ⟨1664000000, [1], false, true⟩,
     ⟨1792000000, [1, 2, 3, 4], false, true⟩,
     ⟨1920000000, [1, 2, 3, 4], false, true⟩,
     ⟨2048000000, [1, 2, 3, 4, 5], false, true⟩,
@@ -7387,9 +7372,17 @@ def «BOE-A-2015-10927» : Norma where
 
 /-- Real Decreto 900/2015, de 9 de octubre, por el que se regulan las condiciones administrativas, técnicas y económicas de las modalidades de suministro de energía eléctrica con autoconsumo y de producción con autoconsumo.
 
-17 remisiones internas, 1 no resuelven:
+17 remisiones internas, 5 no resuelven:
+* cita 0: Artículo 8 → «artículo 13.2.b)» (implícita): `apartadoNoExiste`
+* cita 4: Artículo 16 → «artículo 13.2.a)» (implícita): `apartadoNoExiste`
+* cita 5: Artículo 16 → «artículo 13.2.b)» (implícita): `apartadoNoExiste`
+* cita 6: Artículo 16 → «artículo 13.2.c)» (implícita): `apartadoNoExiste`
 * cita 12: Disposición adicional segunda → «artículo 18» (explícita): `sinContenido` -/
 theorem «BOE-A-2015-10927».remisiones : bienFormada «BOE-A-2015-10927» = true ∧ fallos «BOE-A-2015-10927» = [
+      ⟨0, .apartadoNoExiste⟩,
+      ⟨4, .apartadoNoExiste⟩,
+      ⟨5, .apartadoNoExiste⟩,
+      ⟨6, .apartadoNoExiste⟩,
       ⟨12, .sinContenido⟩] := by
   decide +kernel
 
@@ -8170,7 +8163,7 @@ def «BOE-A-2015-11430» : Norma where
     ⟨1152000000, [1, 2, 3], false, true⟩,
     ⟨1280000000, [1, 2, 3], false, true⟩,
     ⟨1408000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨1536000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨1536000000, [1, 2, 4, 5, 6, 7, 8], false, true⟩,
     ⟨1664000000, [], false, true⟩,
     ⟨1792000000, [1, 2, 3], false, true⟩,
     ⟨1920000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
@@ -8862,13 +8855,13 @@ def «BOE-A-2015-11644» : Norma where
     ⟨0, 256000000, none, true⟩,
     ⟨48, 256000000, none, false⟩,
     ⟨4, 1152000000, none, false⟩,
-    ⟨69, 1152000000, none, false⟩,
+    ⟨68, 1152000000, none, false⟩,
     ⟨2, 1280000000, none, false⟩,
     ⟨6, 1280000000, none, false⟩,
     ⟨7, 1280000000, some 2, false⟩,
     ⟨8, 1280000000, some 4, false⟩,
     ⟨9, 1280000000, some 5, false⟩,
-    ⟨70, 1408000000, none, false⟩,
+    ⟨69, 1408000000, none, false⟩,
     ⟨14, 2432000000, none, false⟩,
     ⟨17, 2432000000, none, false⟩,
     ⟨18, 2432000000, none, false⟩,
@@ -8890,17 +8883,17 @@ def «BOE-A-2015-11644» : Norma where
     ⟨41, 2432000000, none, false⟩,
     ⟨47, 2432000000, none, false⟩,
     ⟨50, 2432000000, none, true⟩,
-    ⟨74, 2432000000, none, false⟩,
-    ⟨80, 2432000000, none, false⟩,
+    ⟨73, 2432000000, none, false⟩,
+    ⟨79, 2432000000, none, false⟩,
     ⟨11, 2560000000, none, false⟩,
-    ⟨73, 2560000000, none, false⟩,
+    ⟨72, 2560000000, none, false⟩,
+    ⟨74, 2560000000, none, false⟩,
     ⟨75, 2560000000, none, false⟩,
     ⟨76, 2560000000, none, false⟩,
     ⟨77, 2560000000, none, false⟩,
     ⟨78, 2560000000, none, false⟩,
-    ⟨79, 2560000000, none, false⟩,
+    ⟨80, 2560000000, none, false⟩,
     ⟨81, 2560000000, none, false⟩,
-    ⟨82, 2560000000, none, false⟩,
     ⟨13, 2944000000, none, false⟩,
     ⟨16, 2944000000, none, false⟩,
     ⟨28, 2944000000, none, true⟩,
@@ -8912,7 +8905,7 @@ def «BOE-A-2015-11644» : Norma where
     ⟨21, 3072000000, none, false⟩,
     ⟨32, 3072000000, none, true⟩,
     ⟨49, 3072000000, none, true⟩,
-    ⟨72, 3072000000, none, false⟩,
+    ⟨71, 3072000000, none, false⟩,
     ⟨12, 3328000000, none, false⟩,
     ⟨15, 3328000000, none, false⟩,
     ⟨38, 4096000000, none, false⟩,
@@ -8927,42 +8920,41 @@ def «BOE-A-2015-11644» : Norma where
     ⟨57, 4992000000, none, false⟩,
     ⟨55, 5120000000, none, false⟩,
     ⟨56, 5248000000, none, false⟩,
-    ⟨87, 5760000000, none, false⟩,
-    ⟨59, 8320000000, none, false⟩,
-    ⟨60, 9472000000, none, false⟩,
+    ⟨86, 5760000000, none, false⟩,
+    ⟨59, 9472000000, none, false⟩,
+    ⟨60, 10368000000, none, true⟩,
     ⟨61, 10368000000, none, true⟩,
-    ⟨62, 10368000000, none, true⟩,
+    ⟨63, 10880000000, none, false⟩,
     ⟨64, 10880000000, none, false⟩,
-    ⟨65, 10880000000, none, false⟩,
-    ⟨66, 11264000000, none, true⟩,
-    ⟨68, 11264000000, none, true⟩,
+    ⟨65, 11264000000, none, true⟩,
+    ⟨67, 11264000000, none, true⟩,
+    ⟨87, 13568000000, none, true⟩,
     ⟨88, 13568000000, none, true⟩,
-    ⟨89, 13568000000, none, true⟩,
-    ⟨63, 14080000000, none, false⟩,
+    ⟨62, 14080000000, none, false⟩,
     ⟨10, 14848000000, some 1, false⟩,
-    ⟨71, 15360000000, none, false⟩,
-    ⟨67, 16000000000, none, false⟩,
-    ⟨86, 23296000000, some 1, false⟩,
-    ⟨83, 23296000064, some 1, false⟩,
-    ⟨84, 23296000064, some 2, false⟩,
-    ⟨85, 23808000000, some 1, false⟩]
+    ⟨70, 15360000000, none, false⟩,
+    ⟨66, 16000000000, none, false⟩,
+    ⟨85, 23296000000, some 1, false⟩,
+    ⟨82, 23296000064, some 1, false⟩,
+    ⟨83, 23296000064, some 2, false⟩,
+    ⟨84, 23808000000, some 1, false⟩]
 
 /-- Ley 48/2015, de 29 de octubre, de Presupuestos Generales del Estado para el año 2016.
 
-90 remisiones internas, 6 no resuelven:
-* cita 71: Artículo 115 → «artículo 120» (implícita): `articuloNoExiste`
-* cita 67: Artículo 91 → «artículo 125» (implícita): `articuloNoExiste`
-* cita 86: Disposición adicional vigésima sexta → «artículo 182.1.c)» (implícita): `articuloNoExiste`
-* cita 83: Disposición adicional vigésima sexta → «artículo 182 bis.1» (implícita): `articuloNoExiste`
-* cita 84: Disposición adicional vigésima sexta → «artículo 182 bis.2» (implícita): `articuloNoExiste`
-* cita 85: Disposición adicional vigésima sexta → «artículo 186.1» (implícita): `articuloNoExiste` -/
+89 remisiones internas, 6 no resuelven:
+* cita 70: Artículo 115 → «artículo 120» (implícita): `articuloNoExiste`
+* cita 66: Artículo 91 → «artículo 125» (implícita): `articuloNoExiste`
+* cita 85: Disposición adicional vigésima sexta → «artículo 182.1.c)» (implícita): `articuloNoExiste`
+* cita 82: Disposición adicional vigésima sexta → «artículo 182 bis.1» (implícita): `articuloNoExiste`
+* cita 83: Disposición adicional vigésima sexta → «artículo 182 bis.2» (implícita): `articuloNoExiste`
+* cita 84: Disposición adicional vigésima sexta → «artículo 186.1» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2015-11644».remisiones : bienFormada «BOE-A-2015-11644» = true ∧ fallos «BOE-A-2015-11644» = [
-      ⟨71, .articuloNoExiste⟩,
-      ⟨67, .articuloNoExiste⟩,
-      ⟨86, .articuloNoExiste⟩,
+      ⟨70, .articuloNoExiste⟩,
+      ⟨66, .articuloNoExiste⟩,
+      ⟨85, .articuloNoExiste⟩,
+      ⟨82, .articuloNoExiste⟩,
       ⟨83, .articuloNoExiste⟩,
-      ⟨84, .articuloNoExiste⟩,
-      ⟨85, .articuloNoExiste⟩] := by
+      ⟨84, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público. (Real Decreto Legislativo; texto consolidado actualizado el 03/12/2026) -/
@@ -9158,7 +9150,7 @@ def «BOE-A-2015-11722» : Norma where
     ⟨2304000000, [], false, true⟩,
     ⟨2432000000, [], false, true⟩,
     ⟨2560000000, [1, 2], false, true⟩,
-    ⟨2688000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨2688000000, [1, 2, 3, 5, 6], false, true⟩,
     ⟨2816000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨2944000000, [1, 2, 3], false, true⟩,
     ⟨3072000000, [1, 2], false, true⟩,
@@ -9315,12 +9307,12 @@ def «BOE-A-2015-11723» : Norma where
     ⟨128000000, [], false, false⟩,
     ⟨256000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨384000000, [1, 2, 3, 4], false, true⟩,
-    ⟨512000000, [1, 2, 3, 4], false, true⟩,
+    ⟨512000000, [1, 2, 3], false, true⟩,
     ⟨640000000, [], false, true⟩,
     ⟨768000000, [], false, true⟩,
     ⟨896000000, [1, 2, 3, 4], false, true⟩,
     ⟨1024000000, [1, 2], false, true⟩,
-    ⟨1152000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨1152000000, [2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨1280000000, [1, 2, 3], false, true⟩,
     ⟨1408000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1536000000, [1, 2], false, true⟩,
@@ -9335,7 +9327,7 @@ def «BOE-A-2015-11723» : Norma where
     ⟨2688000000, [1, 2, 3, 4], false, true⟩,
     ⟨2816000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨2944000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨3072000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨3072000000, [1, 4, 5, 6], false, true⟩,
     ⟨3200000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨3328000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨3456000000, [1, 2, 3, 4, 5], false, true⟩,
@@ -9519,7 +9511,7 @@ def «BOE-A-2015-11724» : Norma where
     ⟨7040000000, [1, 2, 3, 4], false, true⟩,
     ⟨7168000000, [], false, true⟩,
     ⟨7296000000, [], false, true⟩,
-    ⟨7424000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨7424000000, [1, 2, 3, 5], false, true⟩,
     ⟨7552000000, [1, 2, 3, 4], false, true⟩,
     ⟨7680000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨7808000000, [1, 2], false, true⟩,
@@ -9809,7 +9801,7 @@ def «BOE-A-2015-11724» : Norma where
     ⟨42880000000, [1, 2, 3, 4], false, true⟩,
     ⟨43008000000, [], false, true⟩,
     ⟨43136000000, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨43264000000, [1, 2, 3, 4], false, true⟩,
+    ⟨43264000000, [1, 3, 4], false, true⟩,
     ⟨43392000000, [1, 2, 3, 4], false, true⟩,
     ⟨43520000000, [1, 2, 3], false, true⟩,
     ⟨43648000000, [1, 2], false, true⟩,

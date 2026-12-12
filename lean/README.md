@@ -62,7 +62,7 @@ theorem «BOE-A-1995-25444».entrantes_remisiones :
   decide +kernel
 ```
 
-Los artículos son exactamente los de la definición de la norma de destino, así que valen el mismo comprobador y el mismo teorema de equivalencia. `citas_externas_lean.csv.gz` da el origen y el texto de cada número de cita. Son 58.650 citas a 2.293 normas, y 1.254 no resuelven.
+Los artículos son exactamente los de la definición de la norma de destino, así que valen el mismo comprobador y el mismo teorema de equivalencia. `citas_externas_lean.csv.gz` da el origen y el texto de cada número de cita. Son 58.212 citas a 2.280 normas, y 1.265 no resuelven.
 
 ## Enlaces del BOE
 
@@ -108,9 +108,9 @@ todos los de los preceptos vigentes, con un teorema por norma de destino (`tools
 
 Todas están en `results/resumen.json` y en `results/teoremas.csv.gz`.
 
-- Remisiones internas: 8.929 teoremas, uno por norma con artículos, y 124.853 remisiones, de las que 4.249 no resuelven.
-- Remisiones a artículos de otras normas: 2.293 teoremas y 58.650 remisiones, de las que 1.254 no resuelven.
-- Enlaces del BOE: 3.469 teoremas y 125.446 enlaces, de los que 2.714 no resuelven (más 13.607 a normas derogadas después de la redacción que las cita).
+- Remisiones internas: 8.900 teoremas, uno por norma con artículos, y 123.244 remisiones, de las que 4.001 no resuelven.
+- Remisiones a artículos de otras normas: 2.280 teoremas y 58.212 remisiones, de las que 1.265 no resuelven.
+- Enlaces del BOE: 3.454 teoremas y 124.406 enlaces, de los que 2.692 no resuelven (más 13.607 a normas derogadas después de la redacción que las cita).
 - Cada lista coincide, una a una, con la del análisis en Python.
 - Axiomas: los teoremas de las normas y de las remisiones externas solo usan `propext`; los de los enlaces, ninguno; `fallos_eq_fallosSpec` usa `propext`, `Classical.choice` y `Quot.sound`. Ninguno usa `sorry` ni `native_decide`. `tools/auditoria.sh` lo comprueba.
 

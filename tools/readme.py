@@ -1,7 +1,7 @@
 """Escribe README.md a partir de tools/README.plantilla.md y results/resumen.json.
 
 Ninguna cifra del README se escribe a mano: si cambia el análisis, se regenera.
-Uso: python3 -I tools/readme.py RAIZ   (después de tools/resultados.py)
+Uso: python3 -I tools/readme.py RAIZ   (al final: después de resultados, futuro, fallos_unificados, contraste y mutaciones)
 """
 import os, sys, json, string
 
@@ -42,6 +42,16 @@ v = dict(
     dup_total=n(r['duplicados']['total']), dup_distintos=dup.get('dos artículos distintos', 0),
     dup_repetido=dup.get('el mismo artículo repetido', 0), dup_falsos=dup.get('falso positivo', 0),
     compilacion=rm['compilacion']['tiempo'], nucleos=rm['compilacion']['nucleos'], memoria=rm['compilacion']['memoria'])
+J = lambda f: json.load(open(os.path.join(raiz, 'results', f)))
+fu, co, ft, mu = J('futuro.json'), J('contraste.json'), J('fallos_todos.json'), J('mutaciones.json')
+rv = J('revision_muestra.json')['por_familia']
+for f, d in rv.items(): v.update({f'rv_{f}': f"{d['reales']}/{d['muestra']}", f'rvd_{f}': d['deliberadas']})
+fc = lambda c, imp: sum(v for k, v in fu['por_cambio_y_tipo'].items() if k.startswith(c + '|') and k.endswith('implicita') == imp)
+v.update(fut_nace=n(fc('nace_rota', False)), fut_rompe=n(fc('se_rompera', False)), fut_arregla=n(fc('se_arreglara', False)),
+         fut_nace_c=n(fc('nace_rota', True)), fut_rompe_c=n(fc('se_rompera', True)), fut_arregla_c=n(fc('se_arreglara', True)), con_err=co['errores'], con_det=co['errores_detectados'],
+         con_int=co['intencionadas'], con_int_fallo=co['intencionadas_marcadas_como_fallo'], con_int_marca=co['intencionadas_con_marca'],
+         ft_total=n(ft['total']), mut_n=sum(1 for x in mu['pruebas'] if x['debe'] == 'fallar'),
+         mut_resultado='todas rechazadas' if mu['todas_correctas'] else 'ALGUNA NO RECHAZADA: revisar results/mutaciones.json')
 txt = string.Template(open(os.path.join(raiz, 'tools', 'README.plantilla.md'), encoding='utf-8').read()).substitute(v)
 open(os.path.join(raiz, 'README.md'), 'w', encoding='utf-8').write(txt)
 print('README.md:', len(txt), 'caracteres')

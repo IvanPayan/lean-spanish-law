@@ -659,7 +659,7 @@ def «BOE-A-2011-16467» : Norma where
     ⟨16256000000, [1, 2], false, true⟩,
     ⟨16384000000, [1, 2, 3], false, true⟩,
     ⟨16512000000, [1, 2], false, true⟩,
-    ⟨16640000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨16640000000, [1, 2, 3, 4], false, true⟩,
     ⟨16768000000, [], false, true⟩,
     ⟨16896000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], false, true⟩,
     ⟨17024000000, [1, 2], false, true⟩,
@@ -776,7 +776,7 @@ def «BOE-A-2011-16467» : Norma where
     ⟨30976000000, [], false, true⟩,
     ⟨31104000000, [], false, true⟩,
     ⟨31232000000, [], false, true⟩,
-    ⟨31360000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨31360000000, [1, 2, 3, 4, 5, 7], false, true⟩,
     ⟨31488000000, [1, 2], false, true⟩,
     ⟨31616000000, [1, 2, 3], false, true⟩,
     ⟨31744000000, [], false, true⟩,
@@ -1304,36 +1304,32 @@ def «BOE-A-2011-17173» : Norma where
     ⟨3968000000, [1, 2, 3], false, true⟩,
     ⟨4096000000, [], false, true⟩]
   citas := [
-    ⟨10, 256000000, some 1, false⟩,
-    ⟨20, 256000000, some 1, false⟩,
-    ⟨9, 384000000, none, true⟩,
-    ⟨11, 384000000, none, false⟩,
-    ⟨4, 512000000, some 1, false⟩,
-    ⟨5, 512000000, some 7, true⟩,
+    ⟨8, 256000000, some 1, false⟩,
+    ⟨18, 256000000, some 1, false⟩,
+    ⟨7, 384000000, none, true⟩,
+    ⟨9, 384000000, none, false⟩,
+    ⟨2, 512000000, some 1, false⟩,
+    ⟨3, 512000000, some 7, true⟩,
     ⟨1, 640000000, some 1, false⟩,
-    ⟨2, 640000000, some 1, false⟩,
-    ⟨3, 640000000, some 1, false⟩,
-    ⟨6, 640000000, none, false⟩,
-    ⟨22, 640000000, some 1, false⟩,
-    ⟨23, 640000000, some 1, false⟩,
-    ⟨8, 768000000, none, false⟩,
-    ⟨7, 896000000, none, false⟩,
-    ⟨21, 1408000000, some 5, false⟩,
+    ⟨4, 640000000, none, false⟩,
+    ⟨6, 768000000, none, false⟩,
+    ⟨5, 896000000, none, false⟩,
+    ⟨19, 1408000000, some 5, false⟩,
     ⟨0, 1536000000, none, true⟩,
-    ⟨12, 1664000000, some 2, false⟩,
-    ⟨14, 2432000000, some 2, false⟩,
-    ⟨25, 2432000000, none, false⟩,
-    ⟨16, 2688000000, none, false⟩,
-    ⟨13, 2816000000, none, false⟩,
-    ⟨17, 2944000000, none, true⟩,
-    ⟨15, 3072000000, none, false⟩,
-    ⟨18, 3072000000, none, true⟩,
-    ⟨19, 3072000000, none, true⟩,
-    ⟨24, 3200000000, none, true⟩]
+    ⟨10, 1664000000, some 2, false⟩,
+    ⟨12, 2432000000, some 2, false⟩,
+    ⟨21, 2432000000, none, false⟩,
+    ⟨14, 2688000000, none, false⟩,
+    ⟨11, 2816000000, none, false⟩,
+    ⟨15, 2944000000, none, true⟩,
+    ⟨13, 3072000000, none, false⟩,
+    ⟨16, 3072000000, none, true⟩,
+    ⟨17, 3072000000, none, true⟩,
+    ⟨20, 3200000000, none, true⟩]
 
 /-- Real Decreto 1541/2011, de 31 de octubre, por el que se desarrolla la Ley 32/2010, de 5 de agosto, por la que se establece un sistema específico de protección por cese de actividad de los trabajadores autónomos.
 
-26 remisiones internas, 0 no resuelven. -/
+22 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2011-17173».remisiones : bienFormada «BOE-A-2011-17173» = true ∧ fallos «BOE-A-2011-17173» = [] := by
   decide +kernel
 
@@ -1366,21 +1362,18 @@ def «BOE-A-2011-17174» : Norma where
     ⟨2944000000, [], false, true⟩,
     ⟨3072000000, [1, 2], false, true⟩]
   citas := [
-    ⟨7, 256000000, none, true⟩,
+    ⟨6, 256000000, none, true⟩,
     ⟨0, 384000000, none, false⟩,
     ⟨3, 768000000, none, false⟩,
     ⟨4, 896000000, some 1, false⟩,
     ⟨1, 1280000000, none, false⟩,
     ⟨5, 1280000000, none, false⟩,
-    ⟨2, 1408000000, none, false⟩,
-    ⟨6, 7168000000, some 2, false⟩]
+    ⟨2, 1408000000, none, false⟩]
 
 /-- Real Decreto 1363/2011, de 7 de octubre, por el que se desarrolla la reglamentación comunitaria en materia de etiquetado, presentación e identificación de determinados productos vitivinícolas.
 
-8 remisiones internas, 1 no resuelven:
-* cita 6: Artículo 19 bis → «artículo 56.2.b)» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2011-17174».remisiones : bienFormada «BOE-A-2011-17174» = true ∧ fallos «BOE-A-2011-17174» = [
-      ⟨6, .articuloNoExiste⟩] := by
+7 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2011-17174».remisiones : bienFormada «BOE-A-2011-17174» = true ∧ fallos «BOE-A-2011-17174» = [] := by
   decide +kernel
 
 /-- Real Decreto 1364/2011, de 7 de octubre, por el que se establece la composición, estructura y funcionamiento del Consejo del Agua de la demarcación de la parte española de la Demarcación Hidrográfica del Duero. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -1771,7 +1764,6 @@ def «BOE-A-2011-17836» : Norma where
     ⟨4352000000, [], false, true⟩,
     ⟨4480000000, [1, 2, 3], false, true⟩,
     ⟨4608000000, [1, 2, 3, 4], false, true⟩,
-    ⟨4608000064, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨4736000000, [1, 2, 3, 4], false, true⟩,
     ⟨4864000000, [1, 2, 3], false, true⟩,
     ⟨4992000000, [1, 2, 3], false, true⟩,
@@ -1806,38 +1798,35 @@ def «BOE-A-2011-17836» : Norma where
   citas := [
     ⟨0, 384000000, none, true⟩,
     ⟨6, 512000000, none, true⟩,
-    ⟨11, 768000000, none, true⟩,
+    ⟨10, 768000000, none, true⟩,
     ⟨4, 1280000000, none, true⟩,
     ⟨5, 1280000000, none, true⟩,
     ⟨1, 1920000000, none, true⟩,
+    ⟨11, 2176000000, none, true⟩,
     ⟨12, 2176000000, none, true⟩,
     ⟨13, 2176000000, none, true⟩,
-    ⟨14, 2176000000, none, true⟩,
     ⟨7, 2688000000, none, true⟩,
+    ⟨24, 3072000000, none, true⟩,
     ⟨25, 3072000000, none, true⟩,
-    ⟨27, 3072000000, none, true⟩,
     ⟨8, 3456000000, none, true⟩,
-    ⟨10, 4608000000, none, false⟩,
-    ⟨26, 4608000064, none, false⟩,
-    ⟨29, 4608000064, none, false⟩,
     ⟨9, 4864000000, none, true⟩,
     ⟨2, 6272000000, none, true⟩,
     ⟨3, 6272000000, none, true⟩,
-    ⟨28, 6272000000, none, true⟩,
+    ⟨26, 6272000000, none, true⟩,
+    ⟨16, 7296000000, none, true⟩,
     ⟨17, 7296000000, none, true⟩,
     ⟨18, 7296000000, none, true⟩,
-    ⟨19, 7296000000, none, true⟩,
-    ⟨22, 7680000000, none, false⟩,
-    ⟨15, 7936000000, none, false⟩,
-    ⟨16, 7936000000, some 1, false⟩,
+    ⟨21, 7680000000, none, false⟩,
+    ⟨14, 7936000000, none, false⟩,
+    ⟨15, 7936000000, some 1, false⟩,
+    ⟨19, 7936000000, some 1, false⟩,
     ⟨20, 7936000000, some 1, false⟩,
-    ⟨21, 7936000000, some 1, false⟩,
-    ⟨23, 7936000000, some 1, false⟩,
-    ⟨24, 8064000000, none, true⟩]
+    ⟨22, 7936000000, some 1, false⟩,
+    ⟨23, 8064000000, none, true⟩]
 
 /-- Real Decreto 1614/2011, de 14 de noviembre, por el que se desarrolla la Ley 13/2011, de 27 de mayo, de regulación del juego, en lo relativo a licencias, autorizaciones y registros del juego.
 
-30 remisiones internas, 0 no resuelven. -/
+27 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2011-17836».remisiones : bienFormada «BOE-A-2011-17836» = true ∧ fallos «BOE-A-2011-17836» = [] := by
   decide +kernel
 
@@ -2426,26 +2415,23 @@ def «BOE-A-2011-18065» : Norma where
     ⟨1408000000, [1, 2, 3, 4, 5], false, true⟩]
   citas := [
     ⟨0, 512000000, none, false⟩,
-    ⟨3, 512000000, none, true⟩,
-    ⟨5, 640000000, none, false⟩,
-    ⟨6, 768000000, none, false⟩,
-    ⟨2, 1152000000, none, true⟩,
-    ⟨7, 1152000000, none, false⟩,
-    ⟨4, 1280000000, none, true⟩,
-    ⟨8, 1280000000, none, false⟩,
-    ⟨9, 1408000000, none, false⟩,
-    ⟨1, 1536000000, none, false⟩]
+    ⟨2, 512000000, none, true⟩,
+    ⟨4, 640000000, none, false⟩,
+    ⟨5, 768000000, none, false⟩,
+    ⟨1, 1152000000, none, true⟩,
+    ⟨6, 1152000000, none, false⟩,
+    ⟨3, 1280000000, none, true⟩,
+    ⟨7, 1280000000, none, false⟩,
+    ⟨8, 1408000000, none, false⟩]
 
 /-- Orden ITC/3128/2011, de 17 de noviembre, por la que se regulan determinados aspectos relacionados con el acceso de terceros a las instalaciones gasistas y la retribución de las actividades reguladas.
 
-10 remisiones internas, 3 no resuelven:
-* cita 2: Disposición adicional tercera → «artículo 9» (explícita): `sinContenido`
-* cita 7: Disposición final quinta → «artículo 9» (implícita): `sinContenido`
-* cita 1: Artículo 11 → «artículo 12.b)» (implícita): `articuloNoExiste` -/
+9 remisiones internas, 2 no resuelven:
+* cita 1: Disposición adicional tercera → «artículo 9» (explícita): `sinContenido`
+* cita 6: Disposición final quinta → «artículo 9» (implícita): `sinContenido` -/
 theorem «BOE-A-2011-18065».remisiones : bienFormada «BOE-A-2011-18065» = true ∧ fallos «BOE-A-2011-18065» = [
-      ⟨2, .sinContenido⟩,
-      ⟨7, .sinContenido⟩,
-      ⟨1, .articuloNoExiste⟩] := by
+      ⟨1, .sinContenido⟩,
+      ⟨6, .sinContenido⟩] := by
   decide +kernel
 
 /-- Real Decreto-ley 18/2011, de 18 de noviembre, por el que se regulan las bonificaciones de cuotas a la Seguridad Social de los contratos de trabajo celebrados con personas con discapacidad por la Organización Nacional de Ciegos Españoles (ONCE) y se establecen medidas de Seguridad Social para las personas trabajadoras afectadas por la crisis de la bacteria "E.coli". (Real Decreto-ley; texto consolidado actualizado el 19/12/2025) -/
@@ -2789,15 +2775,12 @@ theorem «BOE-A-2011-18721».remisiones : bienFormada «BOE-A-2011-18721» = tru
 def «BOE-A-2011-18782» : Norma where
   articulos := [
     ⟨128000000, [], false, true⟩]
-  citas := [
-    ⟨0, 3200000000, none, false⟩]
+  citas := []
 
 /-- Real Decreto 1676/2011, de 18 de noviembre, por el que se modifica el Real Decreto 1199/1999, de 9 de julio, por el que se desarrolla la Ley 13/1998, de 4 de mayo, de Ordenación del Mercado de Tabacos y Normativa Tributaria, y regula el Estatuto concesional de la red de expendedurías de tabaco y timbre.
 
-1 remisiones internas, 1 no resuelven (norma modificadora):
-* cita 0: Disposición final segunda → «artículo 25» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2011-18782».remisiones : bienFormada «BOE-A-2011-18782» = true ∧ fallos «BOE-A-2011-18782» = [
-      ⟨0, .articuloNoExiste⟩] := by
+0 remisiones internas, 0 no resuelven (norma modificadora). -/
+theorem «BOE-A-2011-18782».remisiones : bienFormada «BOE-A-2011-18782» = true ∧ fallos «BOE-A-2011-18782» = [] := by
   decide +kernel
 
 /-- Real Decreto 1596/2011, de 4 de noviembre, por el que se desarrolla la disposición adicional quincuagésima tercera de la Ley General de la Seguridad Social, texto refundido aprobado por el Real Decreto legislativo 1/1994, de 20 de junio, en relación con la extensión de la acción protectora por contingencias profesionales a los trabajadores incluidos en el Régimen Especial de la Seguridad Social de los Empleados de Hogar. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -3029,7 +3012,7 @@ def «BOE-A-2011-19242» : Norma where
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [1, 2, 3, 4], false, true⟩,
     ⟨384000000, [], false, true⟩,
-    ⟨512000000, [1, 2], false, true⟩,
+    ⟨512000000, [1], false, true⟩,
     ⟨640000000, [], true, true⟩,
     ⟨768000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨896000000, [1, 2, 3], false, true⟩,
@@ -3038,12 +3021,12 @@ def «BOE-A-2011-19242» : Norma where
     ⟨1280000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1408000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1536000000, [1, 2, 3, 4], false, true⟩,
-    ⟨1664000000, [1, 2, 3], false, true⟩,
+    ⟨1664000000, [1, 2], false, true⟩,
     ⟨1792000000, [1, 2, 3, 4], false, true⟩,
     ⟨1920000000, [1, 2, 3], false, true⟩,
     ⟨2048000000, [], false, true⟩,
     ⟨2176000000, [], false, true⟩,
-    ⟨2304000000, [1, 2, 3, 4, 5, 6], false, true⟩]
+    ⟨2304000000, [1, 2, 4, 5, 6], false, true⟩]
   citas := [
     ⟨8, 512000000, none, false⟩,
     ⟨9, 512000000, none, false⟩,
@@ -3250,18 +3233,15 @@ def «BOE-A-2011-19396» : Norma where
     ⟨1408000000, [], false, true⟩,
     ⟨1536000000, [], false, true⟩]
   citas := [
-    ⟨3, 128000000, none, true⟩,
+    ⟨2, 128000000, none, true⟩,
+    ⟨0, 384000000, none, true⟩,
     ⟨1, 384000000, none, true⟩,
-    ⟨2, 384000000, none, true⟩,
-    ⟨4, 640000000, none, true⟩,
-    ⟨0, 3328000000, some 1, false⟩]
+    ⟨3, 640000000, none, true⟩]
 
 /-- Orden EHA/3377/2011, de 1 de diciembre, por la que se aprueba el modelo 193 de resumen anual de retenciones e ingresos a cuenta sobre determinados rendimientos del capital mobiliario del Impuesto sobre la Renta de las Personas Físicas y sobre determinadas rentas del Impuesto sobre Sociedades y del Impuesto sobre la Renta de no Residentes, correspondiente a establecimientos permanentes, así como los diseños físicos y lógicos para la presentación en soporte directamente legible por ordenador, y por la que se modifican los diseños físicos y lógicos del modelo 291, aprobado por Orden EHA/3202/2008, de 31 de octubre y del modelo 196 aprobado por Orden EHA/3300/2008, de 7 de noviembre.
 
-5 remisiones internas, 1 no resuelven:
-* cita 0: Artículo 1 → «artículo 26.1» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2011-19396».remisiones : bienFormada «BOE-A-2011-19396» = true ∧ fallos «BOE-A-2011-19396» = [
-      ⟨0, .articuloNoExiste⟩] := by
+4 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2011-19396».remisiones : bienFormada «BOE-A-2011-19396» = true ∧ fallos «BOE-A-2011-19396» = [] := by
   decide +kernel
 
 /-- Real Decreto 1678/2011, de 18 de noviembre, por el que se regula la información sobre los derechos de tráfico aéreo procedentes de los acuerdos con terceros Estados en los que España sea parte y el régimen de su ejercicio. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -3848,36 +3828,33 @@ def «BOE-A-2011-2705» : Norma where
     ⟨7936000000, [1, 2], false, true⟩,
     ⟨8064000000, [1, 2], false, true⟩]
   citas := [
-    ⟨1, 128000000, none, false⟩,
-    ⟨18, 128000000, none, true⟩,
-    ⟨24, 384000000, some 9, true⟩,
-    ⟨5, 896000000, none, true⟩,
-    ⟨2, 2048000000, some 1, true⟩,
-    ⟨3, 2048000000, some 1, true⟩,
-    ⟨17, 2048000000, none, true⟩,
-    ⟨0, 2432000000, none, false⟩,
-    ⟨7, 2944000000, some 1, false⟩,
-    ⟨8, 2944000000, some 3, false⟩,
-    ⟨10, 2944000000, none, true⟩,
-    ⟨12, 2944000000, some 1, false⟩,
-    ⟨25, 2944000000, some 1, false⟩,
-    ⟨9, 3072000000, none, false⟩,
-    ⟨11, 3072000000, none, true⟩,
-    ⟨4, 3200000000, none, false⟩,
-    ⟨13, 3200000000, none, false⟩,
-    ⟨14, 3200000000, some 4, false⟩,
-    ⟨6, 3456000000, none, true⟩,
-    ⟨23, 3712000000, none, true⟩,
+    ⟨16, 128000000, none, true⟩,
+    ⟨22, 384000000, some 9, true⟩,
+    ⟨3, 896000000, none, true⟩,
+    ⟨0, 2048000000, some 1, true⟩,
+    ⟨1, 2048000000, some 1, true⟩,
+    ⟨15, 2048000000, none, true⟩,
+    ⟨5, 2944000000, some 1, false⟩,
+    ⟨6, 2944000000, some 3, false⟩,
+    ⟨8, 2944000000, none, true⟩,
+    ⟨10, 2944000000, some 1, false⟩,
+    ⟨7, 3072000000, none, false⟩,
+    ⟨9, 3072000000, none, true⟩,
+    ⟨2, 3200000000, none, false⟩,
+    ⟨11, 3200000000, none, false⟩,
+    ⟨12, 3200000000, some 4, false⟩,
+    ⟨4, 3456000000, none, true⟩,
+    ⟨21, 3712000000, none, true⟩,
+    ⟨18, 4224000000, none, false⟩,
     ⟨20, 4224000000, none, false⟩,
-    ⟨22, 4224000000, none, false⟩,
-    ⟨16, 4736000000, some 1, false⟩,
+    ⟨14, 4736000000, some 1, false⟩,
+    ⟨17, 4736000000, some 1, false⟩,
     ⟨19, 4736000000, some 1, false⟩,
-    ⟨21, 4736000000, some 1, false⟩,
-    ⟨15, 6144000000, none, true⟩]
+    ⟨13, 6144000000, none, true⟩]
 
 /-- Real Decreto 170/2011, de 11 de febrero, por el que se aprueba el Reglamento general del registro de variedades comerciales y se modifica el Reglamento general técnico de control y certificación de semillas y plantas de vivero.
 
-26 remisiones internas, 0 no resuelven. -/
+23 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2011-2705».remisiones : bienFormada «BOE-A-2011-2705» = true ∧ fallos «BOE-A-2011-2705» = [] := by
   decide +kernel
 
@@ -4200,19 +4177,16 @@ def «BOE-A-2011-3582» : Norma where
     ⟨3, 768000000, none, false⟩,
     ⟨0, 896000000, none, true⟩,
     ⟨1, 1152000000, none, false⟩,
-    ⟨5, 1152000000, none, true⟩,
-    ⟨7, 1280000000, none, true⟩,
-    ⟨6, 1408000000, none, true⟩,
-    ⟨4, 3584000000, none, false⟩]
+    ⟨4, 1152000000, none, true⟩,
+    ⟨6, 1280000000, none, true⟩,
+    ⟨5, 1408000000, none, true⟩]
 
 /-- Real Decreto 139/2011, de 4 de febrero, para el desarrollo del Listado de Especies Silvestres en Régimen de Protección Especial y del Catálogo Español de Especies Amenazadas.
 
-8 remisiones internas, 2 no resuelven:
-* cita 7: Disposición transitoria única → «artículo 10» (explícita): `sinContenido`
-* cita 4: Disposición adicional primera → «artículo 28» (implícita): `articuloNoExiste` -/
+7 remisiones internas, 1 no resuelven:
+* cita 6: Disposición transitoria única → «artículo 10» (explícita): `sinContenido` -/
 theorem «BOE-A-2011-3582».remisiones : bienFormada «BOE-A-2011-3582» = true ∧ fallos «BOE-A-2011-3582» = [
-      ⟨7, .sinContenido⟩,
-      ⟨4, .articuloNoExiste⟩] := by
+      ⟨6, .sinContenido⟩] := by
   decide +kernel
 
 /-- Real Decreto 1715/2010, de 17 de diciembre, por el que se designa a la Entidad Nacional de Acreditación (ENAC) como organismo nacional de acreditación de acuerdo con lo establecido en el Reglamento (CE) nº 765/2008 del Parlamento Europeo y el Consejo, de 9 de julio de 2008, por el que se establecen los requisitos de acreditación y vigilancia del mercado relativos a la comercialización de los productos y por el que se deroga el Reglamento (CEE) nº 339/93. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -4325,7 +4299,7 @@ def «BOE-A-2011-4117» : Norma where
     ⟨3328000000, [], true, true⟩,
     ⟨3456000000, [], false, true⟩,
     ⟨3584000000, [], false, true⟩,
-    ⟨3712000000, [1, 2], false, true⟩,
+    ⟨3712000000, [1], false, true⟩,
     ⟨3840000000, [], false, true⟩,
     ⟨3968000000, [], false, true⟩,
     ⟨4096000000, [1, 2, 3, 4], false, true⟩,
@@ -4412,82 +4386,81 @@ def «BOE-A-2011-4117» : Norma where
     ⟨14464000000, [1, 2, 3], false, true⟩,
     ⟨14592000000, [1, 2], false, true⟩]
   citas := [
-    ⟨15, 1024000000, none, false⟩,
-    ⟨8, 1408000064, none, false⟩,
+    ⟨14, 1024000000, none, false⟩,
+    ⟨7, 1408000064, none, false⟩,
     ⟨5, 1536000000, none, true⟩,
     ⟨6, 1664000000, some 2, true⟩,
-    ⟨16, 3072000000, none, false⟩,
-    ⟨17, 3456000000, none, false⟩,
-    ⟨10, 5120000000, none, false⟩,
-    ⟨11, 5248000000, none, false⟩,
-    ⟨12, 5376000000, none, false⟩,
-    ⟨30, 5504000000, none, false⟩,
-    ⟨31, 5632000000, none, false⟩,
-    ⟨32, 5760000000, none, false⟩,
-    ⟨33, 5888000000, none, false⟩,
+    ⟨15, 3072000000, none, false⟩,
+    ⟨16, 3456000000, none, false⟩,
+    ⟨9, 5120000000, none, false⟩,
+    ⟨10, 5248000000, none, false⟩,
+    ⟨11, 5376000000, none, false⟩,
+    ⟨29, 5504000000, none, false⟩,
+    ⟨30, 5632000000, none, false⟩,
+    ⟨31, 5760000000, none, false⟩,
+    ⟨32, 5888000000, none, false⟩,
     ⟨1, 7168000000, none, true⟩,
     ⟨0, 7296000000, none, false⟩,
-    ⟨24, 8448000000, none, false⟩,
-    ⟨25, 8576000000, none, false⟩,
-    ⟨26, 8704000000, none, false⟩,
-    ⟨27, 8832000000, none, false⟩,
-    ⟨28, 8960000000, none, false⟩,
-    ⟨29, 9088000000, none, false⟩,
-    ⟨9, 9600000000, none, false⟩,
+    ⟨23, 8448000000, none, false⟩,
+    ⟨24, 8576000000, none, false⟩,
+    ⟨25, 8704000000, none, false⟩,
+    ⟨26, 8832000000, none, false⟩,
+    ⟨27, 8960000000, none, false⟩,
+    ⟨28, 9088000000, none, false⟩,
+    ⟨8, 9600000000, none, false⟩,
     ⟨2, 9856000000, none, false⟩,
-    ⟨36, 10624000000, none, false⟩,
-    ⟨7, 11008000000, none, false⟩,
-    ⟨34, 11136000000, none, false⟩,
-    ⟨35, 11776000000, none, false⟩,
+    ⟨35, 10624000000, none, false⟩,
+    ⟨33, 11136000000, none, false⟩,
+    ⟨34, 11776000000, none, false⟩,
     ⟨3, 11904000000, none, true⟩,
     ⟨4, 12032000000, none, false⟩,
-    ⟨37, 13440000000, none, false⟩,
-    ⟨38, 13568000000, none, false⟩,
-    ⟨19, 14080000000, none, false⟩,
-    ⟨22, 14080000000, some 2, false⟩,
-    ⟨23, 14080000000, some 4, false⟩,
-    ⟨13, 14208000000, none, false⟩,
-    ⟨14, 14208000000, some 5, false⟩,
-    ⟨18, 14208000000, none, false⟩,
-    ⟨20, 14208000000, some 2, false⟩,
-    ⟨21, 14208000000, some 4, false⟩]
+    ⟨36, 13440000000, none, false⟩,
+    ⟨37, 13568000000, none, false⟩,
+    ⟨18, 14080000000, none, false⟩,
+    ⟨21, 14080000000, some 2, false⟩,
+    ⟨22, 14080000000, some 4, false⟩,
+    ⟨12, 14208000000, none, false⟩,
+    ⟨13, 14208000000, some 5, false⟩,
+    ⟨17, 14208000000, none, false⟩,
+    ⟨19, 14208000000, some 2, false⟩,
+    ⟨20, 14208000000, some 4, false⟩]
 
 /-- Ley 2/2011, de 4 de marzo, de Economía Sostenible.
 
-39 remisiones internas, 16 no resuelven (norma modificadora):
-* cita 15: Disposición final primera → «artículos 8 a 24» (implícita): `sinContenido`
-* cita 8: Disposición transitoria sexta → «artículo 11 bis» (implícita): `articuloNoExiste`
+38 remisiones internas, 16 no resuelven (norma modificadora):
+* cita 14: Disposición final primera → «artículos 8 a 24» (implícita): `sinContenido`
+* cita 7: Disposición transitoria sexta → «artículo 11 bis» (implícita): `articuloNoExiste`
 * cita 5: Disposición adicional novena → «artículo 12» (explícita): `sinContenido`
 * cita 6: Disposición adicional novena → «artículo 13.2» (explícita): `sinContenido`
-* cita 16: Disposición final primera → «artículos 8 a 24» (implícita): `sinContenido`
+* cita 15: Disposición final primera → «artículos 8 a 24» (implícita): `sinContenido`
 * cita 1: Artículo 64 → «artículo 56» (explícita): `sinContenido`
+* cita 36: Disposición final quincuagésima novena → «artículos 105 y 106» (implícita): `sinContenido`
 * cita 37: Disposición final quincuagésima novena → «artículos 105 y 106» (implícita): `sinContenido`
-* cita 38: Disposición final quincuagésima novena → «artículos 105 y 106» (implícita): `sinContenido`
-* cita 19: Disposición final primera → «artículo 110» (implícita): `sinContenido`
+* cita 18: Disposición final primera → «artículo 110» (implícita): `sinContenido`
+* cita 21: Disposición final primera → «apartados 2 y 4 del artículo 110» (implícita): `sinContenido`
 * cita 22: Disposición final primera → «apartados 2 y 4 del artículo 110» (implícita): `sinContenido`
-* cita 23: Disposición final primera → «apartados 2 y 4 del artículo 110» (implícita): `sinContenido`
-* cita 13: Disposición final primera → «artículo 111» (implícita): `sinContenido`
-* cita 14: Disposición final primera → «apartado 5 del artículo 111» (implícita): `sinContenido`
-* cita 18: Disposición final primera → «artículo 111» (implícita): `sinContenido`
-* cita 20: Disposición final primera → «apartados 2 y 4 del artículo 111» (implícita): `sinContenido`
-* cita 21: Disposición final primera → «apartados 2 y 4 del artículo 111» (implícita): `sinContenido` -/
+* cita 12: Disposición final primera → «artículo 111» (implícita): `sinContenido`
+* cita 13: Disposición final primera → «apartado 5 del artículo 111» (implícita): `sinContenido`
+* cita 17: Disposición final primera → «artículo 111» (implícita): `sinContenido`
+* cita 19: Disposición final primera → «apartados 2 y 4 del artículo 111» (implícita): `sinContenido`
+* cita 20: Disposición final primera → «apartados 2 y 4 del artículo 111» (implícita): `sinContenido` -/
 theorem «BOE-A-2011-4117».remisiones : bienFormada «BOE-A-2011-4117» = true ∧ fallos «BOE-A-2011-4117» = [
-      ⟨15, .sinContenido⟩,
-      ⟨8, .articuloNoExiste⟩,
+      ⟨14, .sinContenido⟩,
+      ⟨7, .articuloNoExiste⟩,
       ⟨5, .sinContenido⟩,
       ⟨6, .sinContenido⟩,
-      ⟨16, .sinContenido⟩,
+      ⟨15, .sinContenido⟩,
       ⟨1, .sinContenido⟩,
+      ⟨36, .sinContenido⟩,
       ⟨37, .sinContenido⟩,
-      ⟨38, .sinContenido⟩,
-      ⟨19, .sinContenido⟩,
-      ⟨22, .sinContenido⟩,
-      ⟨23, .sinContenido⟩,
-      ⟨13, .sinContenido⟩,
-      ⟨14, .sinContenido⟩,
       ⟨18, .sinContenido⟩,
-      ⟨20, .sinContenido⟩,
-      ⟨21, .sinContenido⟩] := by
+      ⟨21, .sinContenido⟩,
+      ⟨22, .sinContenido⟩,
+      ⟨12, .sinContenido⟩,
+      ⟨13, .sinContenido⟩,
+      ⟨17, .sinContenido⟩,
+      ⟨19, .sinContenido⟩,
+      ⟨20, .sinContenido⟩] := by
   decide +kernel
 
 /-- Real Decreto 301/2011, de 4 de marzo, sobre medidas de mitigación equivalentes a la participación en el régimen de comercio de derechos de emisión a efectos de la exclusión de instalaciones de pequeño tamaño. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -5059,9 +5032,9 @@ def «BOE-A-2011-5714» : Norma where
   articulos := [
     ⟨128000000, [], false, false⟩,
     ⟨256000000, [], false, true⟩,
-    ⟨384000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨384000000, [1, 2, 3], false, true⟩,
     ⟨512000000, [1, 2, 3], false, true⟩,
-    ⟨640000000, [1, 2, 3], false, true⟩,
+    ⟨640000000, [1, 2], false, true⟩,
     ⟨768000000, [1, 2], false, true⟩,
     ⟨896000000, [1, 2], false, true⟩,
     ⟨1024000000, [1, 2, 3], false, true⟩,
@@ -5069,7 +5042,7 @@ def «BOE-A-2011-5714» : Norma where
     ⟨1280000000, [1, 2], false, true⟩,
     ⟨1408000000, [], false, true⟩,
     ⟨1536000000, [], false, true⟩,
-    ⟨1664000000, [1, 2, 3], false, true⟩,
+    ⟨1664000000, [1, 2], false, true⟩,
     ⟨1792000000, [], false, true⟩]
   citas := [
     ⟨0, 512000000, none, true⟩]
@@ -5321,7 +5294,7 @@ def «BOE-A-2011-6099» : Norma where
     ⟨896000000, [], false, true⟩,
     ⟨1024000000, [], false, true⟩,
     ⟨1152000000, [], false, true⟩,
-    ⟨1280000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1280000000, [1, 2, 4], false, true⟩,
     ⟨1408000000, [1, 2], false, true⟩,
     ⟨1536000000, [], false, true⟩,
     ⟨1664000000, [], false, true⟩,
@@ -5448,7 +5421,7 @@ def «BOE-A-2011-6550» : Norma where
     ⟨512000000, [], false, true⟩,
     ⟨640000000, [], false, true⟩,
     ⟨768000000, [], false, true⟩,
-    ⟨896000000, [1, 2], false, true⟩,
+    ⟨896000000, [1], false, true⟩,
     ⟨1024000000, [1, 2], false, true⟩,
     ⟨1152000000, [], false, true⟩]
   citas := [
@@ -6105,38 +6078,35 @@ def «BOE-A-2011-8458» : Norma where
     ⟨1024000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1152000000, [1, 2, 3, 4], false, true⟩]
   citas := [
-    ⟨9, 128000000, none, true⟩,
-    ⟨10, 128000000, some 21, true⟩,
-    ⟨12, 128000000, some 21, true⟩,
+    ⟨8, 128000000, none, true⟩,
+    ⟨9, 128000000, some 21, true⟩,
+    ⟨11, 128000000, some 21, true⟩,
     ⟨2, 512000000, none, true⟩,
     ⟨3, 512000000, none, true⟩,
-    ⟨14, 768000000, some 1, true⟩,
-    ⟨16, 768000000, none, false⟩,
+    ⟨13, 768000000, some 1, true⟩,
+    ⟨15, 768000000, none, false⟩,
+    ⟨16, 768000000, none, true⟩,
     ⟨17, 768000000, none, true⟩,
-    ⟨18, 768000000, none, true⟩,
-    ⟨15, 1024000000, none, true⟩,
+    ⟨14, 1024000000, none, true⟩,
     ⟨4, 1152000000, none, true⟩,
+    ⟨5, 1152000000, none, true⟩,
     ⟨6, 1152000000, none, true⟩,
     ⟨7, 1152000000, none, true⟩,
-    ⟨8, 1152000000, none, true⟩,
-    ⟨11, 1152000000, none, true⟩,
+    ⟨10, 1152000000, none, true⟩,
     ⟨0, 23168000180, none, false⟩,
     ⟨1, 23168000180, none, false⟩,
-    ⟨5, 23552000000, none, false⟩,
-    ⟨13, 75776000180, none, false⟩]
+    ⟨12, 75776000180, none, false⟩]
 
 /-- Orden EHA/1217/2011, de 9 de mayo, por la que se regula el procedimiento de entrada y presentación de mercancías introducidas en el territorio aduanero comunitario y la declaración sumaria de depósito temporal, así como la declaración sumaria de salida y la notificación de reexportación en el marco de los procedimientos de salida de las mercancías de dicho territorio.
 
-19 remisiones internas, 4 no resuelven:
+18 remisiones internas, 3 no resuelven:
 * cita 0: Artículo 1 → «artículos 181 ter y» (implícita): `articuloNoExiste`
 * cita 1: Artículo 1 → «artículos 181 ter y» (implícita): `articuloNoExiste`
-* cita 5: Artículo 3 → «artículo 184» (implícita): `articuloNoExiste`
-* cita 13: Artículo 6 → «artículo 592 ter y» (implícita): `articuloNoExiste` -/
+* cita 12: Artículo 6 → «artículo 592 ter y» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2011-8458».remisiones : bienFormada «BOE-A-2011-8458» = true ∧ fallos «BOE-A-2011-8458» = [
       ⟨0, .articuloNoExiste⟩,
       ⟨1, .articuloNoExiste⟩,
-      ⟨5, .articuloNoExiste⟩,
-      ⟨13, .articuloNoExiste⟩] := by
+      ⟨12, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Real Decreto 599/2011, de 29 de abril, por el que se establecen las bases del plan de vigilancia sanitaria del ganado porcino. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -6330,48 +6300,47 @@ def «BOE-A-2011-9279» : Norma where
     ⟨2944000000, [], false, true⟩,
     ⟨3072000000, [], false, true⟩]
   citas := [
-    ⟨37, 128000000, none, false⟩,
+    ⟨36, 128000000, none, false⟩,
     ⟨4, 256000000, none, true⟩,
-    ⟨10, 256000000, some 1, false⟩,
+    ⟨9, 256000000, some 1, false⟩,
     ⟨0, 384000000, some 1, false⟩,
     ⟨1, 384000000, some 1, false⟩,
     ⟨2, 384000000, some 1, true⟩,
-    ⟨8, 384000000, none, false⟩,
-    ⟨21, 384000000, some 2, false⟩,
-    ⟨27, 384000000, some 2, false⟩,
-    ⟨35, 384000000, some 2, false⟩,
+    ⟨20, 384000000, some 2, false⟩,
+    ⟨26, 384000000, some 2, false⟩,
+    ⟨34, 384000000, some 2, false⟩,
     ⟨5, 512000000, none, true⟩,
     ⟨6, 512000000, some 4, true⟩,
     ⟨7, 512000000, some 5, true⟩,
-    ⟨11, 512000000, some 4, false⟩,
-    ⟨12, 512000000, some 5, true⟩,
-    ⟨13, 512000000, some 5, false⟩,
-    ⟨14, 512000000, some 4, true⟩,
-    ⟨15, 512000000, some 5, false⟩,
-    ⟨16, 512000000, none, false⟩,
-    ⟨18, 512000000, none, false⟩,
-    ⟨20, 512000000, none, false⟩,
-    ⟨17, 640000000, none, false⟩,
-    ⟨19, 640000000, none, false⟩,
+    ⟨10, 512000000, some 4, false⟩,
+    ⟨11, 512000000, some 5, true⟩,
+    ⟨12, 512000000, some 5, false⟩,
+    ⟨13, 512000000, some 4, true⟩,
+    ⟨14, 512000000, some 5, false⟩,
+    ⟨15, 512000000, none, false⟩,
+    ⟨17, 512000000, none, false⟩,
+    ⟨19, 512000000, none, false⟩,
+    ⟨16, 640000000, none, false⟩,
+    ⟨18, 640000000, none, false⟩,
     ⟨3, 896000000, none, false⟩,
-    ⟨34, 1152000000, none, false⟩,
-    ⟨9, 1536000000, none, true⟩,
-    ⟨29, 1792000000, none, true⟩,
-    ⟨30, 1920000000, none, true⟩,
-    ⟨31, 1920000000, some 1, false⟩,
-    ⟨23, 2048000000, none, true⟩,
+    ⟨33, 1152000000, none, false⟩,
+    ⟨8, 1536000000, none, true⟩,
+    ⟨28, 1792000000, none, true⟩,
+    ⟨29, 1920000000, none, true⟩,
+    ⟨30, 1920000000, some 1, false⟩,
+    ⟨22, 2048000000, none, true⟩,
+    ⟨23, 2560000000, none, false⟩,
     ⟨24, 2560000000, none, false⟩,
-    ⟨25, 2560000000, none, false⟩,
-    ⟨22, 2688000000, none, false⟩,
-    ⟨26, 2688000000, none, false⟩,
-    ⟨28, 2688000000, none, false⟩,
+    ⟨21, 2688000000, none, false⟩,
+    ⟨25, 2688000000, none, false⟩,
+    ⟨27, 2688000000, none, false⟩,
+    ⟨31, 2688000000, none, false⟩,
     ⟨32, 2688000000, none, false⟩,
-    ⟨33, 2688000000, none, false⟩,
-    ⟨36, 2816000000, some 1, false⟩]
+    ⟨35, 2816000000, some 1, false⟩]
 
 /-- Ley 12/2011, de 27 de mayo, sobre responsabilidad civil por daños nucleares o producidos por materiales radiactivos.
 
-38 remisiones internas, 0 no resuelven. -/
+37 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2011-9279».remisiones : bienFormada «BOE-A-2011-9279» = true ∧ fallos «BOE-A-2011-9279» = [] := by
   decide +kernel
 
@@ -6412,7 +6381,7 @@ def «BOE-A-2011-9280» : Norma where
     ⟨3968000000, [], true, true⟩,
     ⟨4096000000, [], true, true⟩,
     ⟨4224000000, [], true, true⟩,
-    ⟨4352000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨4352000000, [1, 3, 4, 5], false, true⟩,
     ⟨4480000000, [], false, true⟩,
     ⟨4608000000, [1, 2, 3, 4], false, true⟩,
     ⟨4736000000, [1, 2], false, true⟩,
@@ -6840,7 +6809,7 @@ def «BOE-A-2011-971» : Norma where
     ⟨512000000, [1, 2], false, true⟩,
     ⟨640000000, [1, 2], false, true⟩,
     ⟨768000000, [1, 2], false, true⟩,
-    ⟨896000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨896000000, [1, 2, 3, 4, 5, 6, 8], false, true⟩,
     ⟨1024000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1152000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1280000000, [], false, true⟩,
@@ -7222,15 +7191,12 @@ def «BOE-A-2012-10609» : Norma where
     ⟨0, 640000000, some 3, false⟩,
     ⟨1, 640000000, some 3, false⟩,
     ⟨2, 640000000, some 3, false⟩,
-    ⟨3, 640000000, some 3, false⟩,
-    ⟨4, 9728000320, some 1, false⟩]
+    ⟨3, 640000000, some 3, false⟩]
 
 /-- Orden ECC/1762/2012, de 3 de agosto, por la que se desarrolla el artículo 5 del Real Decreto-ley 2/2012, de 3 de febrero, de saneamiento del sector financiero, en materia de remuneraciones en las entidades que reciban apoyo financiero público para su saneamiento o reestructuración.
 
-5 remisiones internas, 1 no resuelven:
-* cita 4: Artículo 6 → «artículo 76 quinquies.1.h)» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2012-10609».remisiones : bienFormada «BOE-A-2012-10609» = true ∧ fallos «BOE-A-2012-10609» = [
-      ⟨4, .articuloNoExiste⟩] := by
+4 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2012-10609».remisiones : bienFormada «BOE-A-2012-10609» = true ∧ fallos «BOE-A-2012-10609» = [] := by
   decide +kernel
 
 /-- Real Decreto 1070/2012, de 13 de julio, por el que se aprueba el Plan estatal de protección civil ante el riesgo químico. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -7934,15 +7900,12 @@ def «BOE-A-2012-1310» : Norma where
     ⟨512000000, [1, 2, 3, 4], false, true⟩]
   citas := [
     ⟨0, 256000000, some 1, false⟩,
-    ⟨1, 512000000, some 3, false⟩,
-    ⟨2, 512000000, some 3, false⟩,
-    ⟨3, 512000000, none, false⟩,
-    ⟨4, 512000000, none, false⟩,
-    ⟨5, 512000000, some 4, false⟩]
+    ⟨1, 512000000, none, false⟩,
+    ⟨2, 512000000, some 4, false⟩]
 
 /-- Real Decreto-ley 1/2012, de 27 de enero, por el que se procede a la suspensión de los procedimientos de preasignación de retribución y a la supresión de los incentivos económicos para nuevas instalaciones de producción de energía eléctrica a partir de cogeneración, fuentes de energía renovables y residuos.
 
-6 remisiones internas, 0 no resuelven (norma modificadora). -/
+3 remisiones internas, 0 no resuelven (norma modificadora). -/
 theorem «BOE-A-2012-1310».remisiones : bienFormada «BOE-A-2012-1310» = true ∧ fallos «BOE-A-2012-1310» = [] := by
   decide +kernel
 
@@ -8356,7 +8319,7 @@ def «BOE-A-2012-13846» : Norma where
     ⟨1664000000, [], false, true⟩,
     ⟨1792000000, [1, 2, 3], false, true⟩,
     ⟨1920000000, [1, 2], false, true⟩,
-    ⟨2048000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
+    ⟨2048000000, [1, 2, 3, 4, 5, 6, 7, 9], false, true⟩,
     ⟨2176000000, [1, 2], false, true⟩,
     ⟨2304000000, [1, 2, 3, 4], false, true⟩,
     ⟨2432000000, [1, 2], false, true⟩,
@@ -8715,32 +8678,30 @@ def «BOE-A-2012-14165» : Norma where
     ⟨3328000000, [], false, true⟩]
   citas := [
     ⟨8, 512000000, none, false⟩,
-    ⟨19, 512000000, none, true⟩,
+    ⟨17, 512000000, none, true⟩,
     ⟨0, 640000000, none, true⟩,
-    ⟨1, 896000000, some 2, false⟩,
+    ⟨1, 896000000, some 2, true⟩,
     ⟨2, 896000000, some 3, true⟩,
-    ⟨22, 896000000, some 2, true⟩,
+    ⟨20, 896000000, some 2, true⟩,
     ⟨3, 1024000000, some 3, true⟩,
-    ⟨11, 1024000000, some 2, false⟩,
-    ⟨12, 1024000000, none, false⟩,
+    ⟨9, 1024000000, some 2, false⟩,
+    ⟨10, 1024000000, none, false⟩,
     ⟨4, 1152000000, some 2, true⟩,
-    ⟨13, 1152000000, none, false⟩,
-    ⟨9, 1664000000, none, false⟩,
-    ⟨10, 1664000000, none, false⟩,
+    ⟨11, 1152000000, none, false⟩,
     ⟨5, 1920000000, none, false⟩,
     ⟨6, 2048000000, none, false⟩,
-    ⟨14, 2432000000, some 2, false⟩,
-    ⟨16, 2432000000, none, true⟩,
-    ⟨17, 2560000000, none, true⟩,
-    ⟨20, 2560000000, none, true⟩,
-    ⟨15, 2944000000, some 2, false⟩,
+    ⟨12, 2432000000, some 2, false⟩,
+    ⟨14, 2432000000, none, true⟩,
+    ⟨15, 2560000000, none, true⟩,
+    ⟨18, 2560000000, none, true⟩,
+    ⟨13, 2944000000, some 2, true⟩,
     ⟨7, 3072000000, none, true⟩,
-    ⟨18, 3072000000, none, false⟩,
-    ⟨21, 3072000000, some 2, false⟩]
+    ⟨16, 3072000000, none, false⟩,
+    ⟨19, 3072000000, some 2, false⟩]
 
 /-- Real Decreto 1528/2012, de 8 de noviembre, por el que se establecen las normas aplicables a los subproductos animales y los productos derivados no destinados al consumo humano.
 
-23 remisiones internas, 0 no resuelven. -/
+21 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2012-14165».remisiones : bienFormada «BOE-A-2012-14165» = true ∧ fallos «BOE-A-2012-14165» = [] := by
   decide +kernel
 
@@ -9120,35 +9081,29 @@ def «BOE-A-2012-15595» : Norma where
     ⟨3840000000, [], false, true⟩,
     ⟨3968000000, [1, 2, 3], false, true⟩]
   citas := [
-    ⟨10, 512000000, some 3, false⟩,
-    ⟨14, 512000000, none, true⟩,
-    ⟨9, 640000000, none, true⟩,
-    ⟨2, 1024000000, none, true⟩,
+    ⟨8, 512000000, some 3, false⟩,
+    ⟨12, 512000000, none, true⟩,
+    ⟨7, 640000000, none, true⟩,
+    ⟨0, 1024000000, none, true⟩,
+    ⟨2, 1024000000, some 1, false⟩,
+    ⟨3, 1024000000, some 1, false⟩,
     ⟨4, 1024000000, some 1, false⟩,
-    ⟨5, 1024000000, some 1, false⟩,
-    ⟨6, 1024000000, some 1, false⟩,
-    ⟨7, 1024000000, none, false⟩,
-    ⟨8, 1024000000, none, false⟩,
-    ⟨3, 1408000000, some 1, true⟩,
-    ⟨17, 2560000000, none, false⟩,
-    ⟨12, 2688000000, none, true⟩,
-    ⟨18, 2688000000, none, false⟩,
-    ⟨19, 2816000000, none, false⟩,
-    ⟨11, 3072000000, none, false⟩,
-    ⟨15, 3456000000, none, false⟩,
-    ⟨13, 3712000000, none, false⟩,
-    ⟨16, 3712000000, none, false⟩,
-    ⟨0, 9088000000, none, false⟩,
-    ⟨1, 9088000000, none, false⟩]
+    ⟨5, 1024000000, none, false⟩,
+    ⟨6, 1024000000, none, false⟩,
+    ⟨1, 1408000000, some 1, true⟩,
+    ⟨15, 2560000000, none, false⟩,
+    ⟨10, 2688000000, none, true⟩,
+    ⟨16, 2688000000, none, false⟩,
+    ⟨17, 2816000000, none, false⟩,
+    ⟨9, 3072000000, none, false⟩,
+    ⟨13, 3456000000, none, false⟩,
+    ⟨11, 3712000000, none, false⟩,
+    ⟨14, 3712000000, none, false⟩]
 
 /-- Ley 12/2012, de 26 de diciembre, de medidas urgentes de liberalización del comercio y de determinados servicios.
 
-20 remisiones internas, 2 no resuelven:
-* cita 0: Artículo 4 → «artículo 71» (implícita): `articuloNoExiste`
-* cita 1: Artículo 5 → «artículo 71» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2012-15595».remisiones : bienFormada «BOE-A-2012-15595» = true ∧ fallos «BOE-A-2012-15595» = [
-      ⟨0, .articuloNoExiste⟩,
-      ⟨1, .articuloNoExiste⟩] := by
+18 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2012-15595».remisiones : bienFormada «BOE-A-2012-15595» = true ∧ fallos «BOE-A-2012-15595» = [] := by
   decide +kernel
 
 /-- Ley 13/2012, de 26 de diciembre, de lucha contra el empleo irregular y el fraude a la Seguridad Social. (Ley; texto consolidado actualizado el 19/12/2025) -/
@@ -9209,7 +9164,7 @@ def «BOE-A-2012-15649» : Norma where
     ⟨896000000, [1, 2], false, true⟩,
     ⟨1024000000, [], false, true⟩,
     ⟨1152000000, [], false, true⟩,
-    ⟨1280000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨1280000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1408000000, [], false, true⟩,
     ⟨1536000000, [], false, true⟩,
     ⟨1664000000, [1, 2], false, true⟩,
@@ -9424,17 +9379,16 @@ def «BOE-A-2012-15651» : Norma where
     ⟨58, 128000000, none, false⟩,
     ⟨0, 256000000, none, true⟩,
     ⟨45, 256000000, none, false⟩,
-    ⟨84, 256000000, some 1, false⟩,
     ⟨57, 1152000000, none, false⟩,
-    ⟨68, 1152000000, none, false⟩,
+    ⟨67, 1152000000, none, false⟩,
     ⟨1, 1280000000, none, false⟩,
     ⟨2, 1280000000, none, false⟩,
     ⟨4, 1408000000, none, false⟩,
     ⟨5, 1408000000, some 2, false⟩,
     ⟨6, 1408000000, some 4, false⟩,
     ⟨7, 1408000000, some 5, false⟩,
-    ⟨69, 1408000000, none, false⟩,
-    ⟨71, 1408000000, some 2, false⟩,
+    ⟨68, 1408000000, none, false⟩,
+    ⟨70, 1408000000, some 2, false⟩,
     ⟨14, 2816000000, none, false⟩,
     ⟨15, 2816000000, none, false⟩,
     ⟨16, 2816000000, none, false⟩,
@@ -9454,15 +9408,15 @@ def «BOE-A-2012-15651» : Norma where
     ⟨34, 2816000000, none, false⟩,
     ⟨35, 2816000000, none, false⟩,
     ⟨44, 2816000000, none, false⟩,
-    ⟨74, 2816000000, none, false⟩,
+    ⟨73, 2816000000, none, false⟩,
+    ⟨76, 2816000000, none, false⟩,
     ⟨77, 2816000000, none, false⟩,
-    ⟨78, 2816000000, none, false⟩,
-    ⟨79, 2816000000, none, true⟩,
-    ⟨73, 2944000000, none, false⟩,
+    ⟨78, 2816000000, none, true⟩,
+    ⟨72, 2944000000, none, false⟩,
+    ⟨74, 2944000000, none, false⟩,
     ⟨75, 2944000000, none, false⟩,
-    ⟨76, 2944000000, none, false⟩,
     ⟨18, 3072000000, none, false⟩,
-    ⟨88, 3200000000, some 3, false⟩,
+    ⟨86, 3200000000, some 3, false⟩,
     ⟨10, 3328000000, none, false⟩,
     ⟨11, 3328000000, none, false⟩,
     ⟨12, 3328000000, none, false⟩,
@@ -9476,12 +9430,12 @@ def «BOE-A-2012-15651» : Norma where
     ⟨43, 3328000000, none, false⟩,
     ⟨59, 3328000000, none, false⟩,
     ⟨46, 3456000000, none, true⟩,
-    ⟨72, 3456000000, none, true⟩,
+    ⟨71, 3456000000, none, true⟩,
     ⟨36, 4096000000, none, false⟩,
     ⟨37, 4096000000, none, false⟩,
     ⟨38, 4096000000, none, false⟩,
     ⟨17, 4224000000, none, false⟩,
-    ⟨86, 4480000000, none, false⟩,
+    ⟨84, 4480000000, none, false⟩,
     ⟨48, 4992000000, none, true⟩,
     ⟨47, 5120000000, none, false⟩,
     ⟨49, 5248000000, none, false⟩,
@@ -9495,39 +9449,38 @@ def «BOE-A-2012-15651» : Norma where
     ⟨56, 8192000000, none, true⟩,
     ⟨60, 9344000000, none, false⟩,
     ⟨61, 9344000000, none, false⟩,
-    ⟨62, 9344000000, none, false⟩,
-    ⟨87, 9856000000, none, false⟩,
-    ⟨67, 10496000000, none, true⟩,
+    ⟨85, 9856000000, none, false⟩,
+    ⟨66, 10496000000, none, true⟩,
+    ⟨63, 10624000000, none, false⟩,
     ⟨64, 10624000000, none, false⟩,
-    ⟨65, 10624000000, none, false⟩,
-    ⟨63, 13824000000, none, false⟩,
-    ⟨85, 14464000000, none, false⟩,
+    ⟨62, 13824000000, none, false⟩,
+    ⟨83, 14464000000, none, false⟩,
     ⟨9, 14848000000, some 1, false⟩,
-    ⟨70, 15360000000, none, false⟩,
-    ⟨66, 16000000000, none, false⟩,
-    ⟨83, 23296000000, some 1, false⟩,
-    ⟨80, 23296000064, some 1, false⟩,
-    ⟨81, 23296000064, some 2, false⟩,
-    ⟨82, 23808000000, some 1, false⟩]
+    ⟨69, 15360000000, none, false⟩,
+    ⟨65, 16000000000, none, false⟩,
+    ⟨82, 23296000000, some 1, false⟩,
+    ⟨79, 23296000064, some 1, false⟩,
+    ⟨80, 23296000064, some 2, false⟩,
+    ⟨81, 23808000000, some 1, false⟩]
 
 /-- Ley 17/2012, de 27 de diciembre, de Presupuestos Generales del Estado para el año 2013.
 
-89 remisiones internas, 7 no resuelven:
+87 remisiones internas, 7 no resuelven:
 * cita 9: Artículo 17 → «artículo 116.1» (implícita): `articuloNoExiste`
-* cita 70: Artículo 113 → «artículo 120» (implícita): `articuloNoExiste`
-* cita 66: Artículo 89 → «artículo 125» (implícita): `articuloNoExiste`
-* cita 83: Disposición adicional vigésima octava → «artículo 182.1.c)» (implícita): `articuloNoExiste`
-* cita 80: Disposición adicional vigésima octava → «artículo 182 bis.1» (implícita): `articuloNoExiste`
-* cita 81: Disposición adicional vigésima octava → «artículo 182 bis.2» (implícita): `articuloNoExiste`
-* cita 82: Disposición adicional vigésima octava → «artículo 186.1» (implícita): `articuloNoExiste` -/
+* cita 69: Artículo 113 → «artículo 120» (implícita): `articuloNoExiste`
+* cita 65: Artículo 89 → «artículo 125» (implícita): `articuloNoExiste`
+* cita 82: Disposición adicional vigésima octava → «artículo 182.1.c)» (implícita): `articuloNoExiste`
+* cita 79: Disposición adicional vigésima octava → «artículo 182 bis.1» (implícita): `articuloNoExiste`
+* cita 80: Disposición adicional vigésima octava → «artículo 182 bis.2» (implícita): `articuloNoExiste`
+* cita 81: Disposición adicional vigésima octava → «artículo 186.1» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2012-15651».remisiones : bienFormada «BOE-A-2012-15651» = true ∧ fallos «BOE-A-2012-15651» = [
       ⟨9, .articuloNoExiste⟩,
-      ⟨70, .articuloNoExiste⟩,
-      ⟨66, .articuloNoExiste⟩,
-      ⟨83, .articuloNoExiste⟩,
+      ⟨69, .articuloNoExiste⟩,
+      ⟨65, .articuloNoExiste⟩,
+      ⟨82, .articuloNoExiste⟩,
+      ⟨79, .articuloNoExiste⟩,
       ⟨80, .articuloNoExiste⟩,
-      ⟨81, .articuloNoExiste⟩,
-      ⟨82, .articuloNoExiste⟩] := by
+      ⟨81, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Real Decreto 1676/2012, de 14 de diciembre, por el que se aprueba la norma de calidad para el café. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -9595,40 +9548,37 @@ def «BOE-A-2012-15711» : Norma where
     ⟨2560000000, [1, 2, 3, 4], false, true⟩,
     ⟨2688000000, [1, 2, 3, 4, 5], false, true⟩]
   citas := [
-    ⟨4, 256000000, some 6, false⟩,
     ⟨0, 512000000, none, false⟩,
-    ⟨5, 512000000, none, false⟩,
-    ⟨12, 512000000, none, false⟩,
+    ⟨4, 512000000, none, false⟩,
+    ⟨11, 512000000, none, false⟩,
     ⟨1, 640000000, none, false⟩,
     ⟨2, 640000000, some 3, false⟩,
-    ⟨6, 640000000, none, false⟩,
+    ⟨5, 640000000, none, false⟩,
     ⟨3, 768000000, none, false⟩,
-    ⟨7, 768000000, none, false⟩,
-    ⟨9, 768000000, some 1, false⟩,
-    ⟨20, 768000000, some 1, false⟩,
-    ⟨10, 896000000, some 3, false⟩,
-    ⟨23, 1152000000, none, false⟩,
-    ⟨11, 1408000000, none, false⟩,
-    ⟨13, 1408000000, none, false⟩,
-    ⟨8, 1792000000, none, false⟩,
-    ⟨24, 1920000000, none, false⟩,
-    ⟨14, 2176000000, none, false⟩,
-    ⟨15, 2176000000, some 4, false⟩,
-    ⟨16, 2176000000, none, false⟩,
-    ⟨17, 2176000000, some 5, false⟩,
-    ⟨18, 2176000000, some 6, false⟩,
-    ⟨19, 2176000000, some 7, false⟩,
-    ⟨25, 2176000000, none, false⟩,
-    ⟨26, 2304000000, none, false⟩,
-    ⟨21, 2688000000, some 2, false⟩,
-    ⟨22, 2688000000, none, false⟩]
+    ⟨6, 768000000, none, false⟩,
+    ⟨8, 768000000, some 1, false⟩,
+    ⟨19, 768000000, some 1, false⟩,
+    ⟨9, 896000000, some 3, false⟩,
+    ⟨22, 1152000000, none, false⟩,
+    ⟨10, 1408000000, none, false⟩,
+    ⟨12, 1408000000, none, false⟩,
+    ⟨7, 1792000000, none, false⟩,
+    ⟨23, 1920000000, none, false⟩,
+    ⟨13, 2176000000, none, false⟩,
+    ⟨14, 2176000000, some 4, false⟩,
+    ⟨15, 2176000000, none, false⟩,
+    ⟨16, 2176000000, some 5, false⟩,
+    ⟨17, 2176000000, some 6, false⟩,
+    ⟨18, 2176000000, some 7, false⟩,
+    ⟨24, 2176000000, none, false⟩,
+    ⟨25, 2304000000, none, false⟩,
+    ⟨20, 2688000000, some 2, false⟩,
+    ⟨21, 2688000000, none, false⟩]
 
 /-- Real Decreto 1675/2012, de 14 de diciembre, por el que se regulan las recetas oficiales y los requisitos especiales de prescripción y dispensación de estupefacientes para uso humano y veterinario.
 
-27 remisiones internas, 1 no resuelven:
-* cita 4: Artículo 9 → «artículo 2.6» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2012-15711».remisiones : bienFormada «BOE-A-2012-15711» = true ∧ fallos «BOE-A-2012-15711» = [
-      ⟨4, .apartadoNoExiste⟩] := by
+26 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2012-15711».remisiones : bienFormada «BOE-A-2012-15711» = true ∧ fallos «BOE-A-2012-15711» = [] := by
   decide +kernel
 
 /-- Real Decreto 1723/2012, de 28 de diciembre, por el que se regulan las actividades de obtención, utilización clínica y coordinación territorial de los órganos humanos destinados al trasplante y se establecen requisitos de calidad y seguridad. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -9711,7 +9661,7 @@ def «BOE-A-2012-15764» : Norma where
     ⟨384000000, [], false, true⟩,
     ⟨512000000, [], false, true⟩,
     ⟨640000000, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨768000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
+    ⟨768000000, [1, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
     ⟨896000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1024000000, [1, 2, 3], false, true⟩,
     ⟨1152000000, [], false, true⟩]
@@ -9762,7 +9712,7 @@ def «BOE-A-2012-15767» : Norma where
     ⟨128000000, [1, 2], false, true⟩,
     ⟨256000000, [1, 2], false, true⟩,
     ⟨384000000, [1, 2], false, true⟩,
-    ⟨512000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨512000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨640000000, [1, 2], false, true⟩,
     ⟨768000000, [], false, true⟩,
     ⟨896000000, [], false, true⟩,
@@ -9794,7 +9744,7 @@ theorem «BOE-A-2012-15767».remisiones : bienFormada «BOE-A-2012-15767» = tru
 /-- Real Decreto-ley 2/2012, de 3 de febrero, de saneamiento del sector financiero. (Real Decreto-ley; texto consolidado actualizado el 19/12/2025) -/
 def «BOE-A-2012-1674» : Norma where
   articulos := [
-    ⟨128000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨128000000, [1, 2, 4, 5, 6, 7], false, true⟩,
     ⟨256000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨384000000, [], false, true⟩,
     ⟨512000000, [], false, true⟩,
@@ -10608,7 +10558,7 @@ def «BOE-A-2012-5529» : Norma where
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [], false, true⟩,
     ⟨384000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], false, true⟩,
-    ⟨512000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
+    ⟨512000000, [3, 4, 6, 7, 9], false, true⟩,
     ⟨640000000, [1, 2, 3], false, true⟩,
     ⟨768000000, [], false, true⟩,
     ⟨896000000, [1, 2, 3], false, true⟩,
@@ -11512,7 +11462,6 @@ def «BOE-A-2012-8745» : Norma where
     ⟨76, 2816000000, none, false⟩,
     ⟨77, 2816000000, none, false⟩,
     ⟨16, 3072000000, none, false⟩,
-    ⟨78, 3200000000, some 3, false⟩,
     ⟨9, 3328000000, none, false⟩,
     ⟨10, 3328000000, none, false⟩,
     ⟨11, 3328000000, none, false⟩,
@@ -11559,7 +11508,7 @@ def «BOE-A-2012-8745» : Norma where
 
 /-- Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para el año 2012.
 
-79 remisiones internas, 5 no resuelven:
+78 remisiones internas, 5 no resuelven:
 * cita 66: Artículo 92 → «artículo 125» (implícita): `articuloNoExiste`
 * cita 73: Disposición adicional primera → «artículo 182.1.c)» (implícita): `articuloNoExiste`
 * cita 70: Disposición adicional primera → «artículo 182 bis.1» (implícita): `articuloNoExiste`
@@ -11796,7 +11745,7 @@ def «BOE-A-2012-9364» : Norma where
     ⟨1280000000, [], true, true⟩,
     ⟨1408000000, [], true, true⟩,
     ⟨1536000000, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨1664000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨1664000000, [2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨1792000000, [1, 2, 3, 4], false, true⟩,
     ⟨1920000000, [], false, true⟩,
     ⟨2048000000, [], true, true⟩,
@@ -12090,7 +12039,7 @@ def «BOE-A-2012-9716» : Norma where
     ⟨11, 512000000, some 10, false⟩,
     ⟨12, 512000000, some 3, false⟩,
     ⟨96, 512000000, some 10, false⟩,
-    ⟨231, 512000000, some 3, false⟩,
+    ⟨230, 512000000, some 3, false⟩,
     ⟨8, 640000000, none, false⟩,
     ⟨13, 640000000, some 13, false⟩,
     ⟨120, 640000000, none, false⟩,
@@ -12101,7 +12050,7 @@ def «BOE-A-2012-9716» : Norma where
     ⟨140, 640000000, some 3, true⟩,
     ⟨146, 640000000, some 11, false⟩,
     ⟨153, 768000000, none, true⟩,
-    ⟨225, 896000000, none, false⟩,
+    ⟨224, 896000000, none, false⟩,
     ⟨18, 1024000000, some 1, false⟩,
     ⟨124, 1664000000, none, false⟩,
     ⟨2, 1792000000, none, true⟩,
@@ -12109,14 +12058,14 @@ def «BOE-A-2012-9716» : Norma where
     ⟨147, 1792000000, some 2, false⟩,
     ⟨172, 1792000000, some 2, true⟩,
     ⟨205, 1792000000, none, true⟩,
-    ⟨223, 1792000000, none, true⟩,
+    ⟨222, 1792000000, none, true⟩,
     ⟨85, 1920000000, none, false⟩,
     ⟨148, 2048000000, some 1, false⟩,
     ⟨157, 2048000000, some 1, false⟩,
-    ⟨226, 2816000000, none, true⟩,
+    ⟨225, 2816000000, none, true⟩,
     ⟨142, 2944000000, none, true⟩,
-    ⟨230, 2944000000, some 1, true⟩,
-    ⟨227, 2944000064, none, true⟩,
+    ⟨229, 2944000000, some 1, true⟩,
+    ⟨226, 2944000064, none, true⟩,
     ⟨21, 3328000000, none, false⟩,
     ⟨24, 3328000000, none, false⟩,
     ⟨138, 3328000000, some 1, true⟩,
@@ -12127,7 +12076,7 @@ def «BOE-A-2012-9716» : Norma where
     ⟨170, 4480000000, none, false⟩,
     ⟨204, 4480000000, none, false⟩,
     ⟨206, 4480000000, none, true⟩,
-    ⟨222, 4480000000, none, false⟩,
+    ⟨221, 4480000000, none, false⟩,
     ⟨32, 4608000000, some 1, false⟩,
     ⟨46, 4608000000, some 1, false⟩,
     ⟨54, 4608000000, some 1, false⟩,
@@ -12163,7 +12112,7 @@ def «BOE-A-2012-9716» : Norma where
     ⟨103, 5632000000, none, false⟩,
     ⟨36, 5760000000, some 1, false⟩,
     ⟨52, 5760000000, none, false⟩,
-    ⟨213, 5760000000, none, false⟩,
+    ⟨212, 5760000000, none, false⟩,
     ⟨203, 5888000000, none, false⟩,
     ⟨200, 5888000064, none, false⟩,
     ⟨201, 5888000064, none, false⟩,
@@ -12220,8 +12169,7 @@ def «BOE-A-2012-9716» : Norma where
     ⟨108, 6912000000, some 2, false⟩,
     ⟨118, 6912000000, none, false⟩,
     ⟨119, 6912000000, none, false⟩,
-    ⟨210, 6912000000, some 5, false⟩,
-    ⟨211, 6912000000, some 2, false⟩,
+    ⟨210, 6912000000, some 2, false⟩,
     ⟨99, 7040000000, some 2, false⟩,
     ⟨115, 7040000000, some 2, false⟩,
     ⟨87, 7168000000, some 1, false⟩,
@@ -12267,7 +12215,7 @@ def «BOE-A-2012-9716» : Norma where
     ⟨154, 10496000000, none, false⟩,
     ⟨162, 10496000000, some 3, false⟩,
     ⟨155, 10624000000, none, true⟩,
-    ⟨217, 10624000000, none, false⟩,
+    ⟨216, 10624000000, none, false⟩,
     ⟨156, 10752000000, none, true⟩,
     ⟨164, 11008000000, none, false⟩,
     ⟨166, 11008000000, some 1, false⟩,
@@ -12300,36 +12248,34 @@ def «BOE-A-2012-9716» : Norma where
     ⟨209, 13184000000, none, false⟩,
     ⟨22, 13568000128, some 4, false⟩,
     ⟨23, 13568000192, some 2, false⟩,
-    ⟨212, 13824000000, none, false⟩,
-    ⟨214, 13824000000, none, true⟩,
-    ⟨229, 13824000000, none, false⟩,
-    ⟨228, 16000000000, none, true⟩,
-    ⟨219, 16256000000, some 3, false⟩,
-    ⟨216, 16512000000, none, false⟩,
-    ⟨220, 16512000000, none, false⟩,
-    ⟨221, 16640000000, none, false⟩,
-    ⟨215, 16768000000, none, false⟩,
-    ⟨218, 17024000000, none, false⟩,
-    ⟨232, 17152000000, none, false⟩,
-    ⟨233, 17408000000, none, false⟩,
-    ⟨224, 17664000000, some 1, false⟩,
-    ⟨234, 17664000000, none, false⟩,
+    ⟨211, 13824000000, none, false⟩,
+    ⟨213, 13824000000, none, true⟩,
+    ⟨228, 13824000000, none, false⟩,
+    ⟨227, 16000000000, none, true⟩,
+    ⟨218, 16256000000, some 3, false⟩,
+    ⟨215, 16512000000, none, false⟩,
+    ⟨219, 16512000000, none, false⟩,
+    ⟨220, 16640000000, none, false⟩,
+    ⟨214, 16768000000, none, false⟩,
+    ⟨217, 17024000000, none, false⟩,
+    ⟨231, 17152000000, none, false⟩,
+    ⟨232, 17408000000, none, false⟩,
+    ⟨223, 17664000000, some 1, false⟩,
+    ⟨233, 17664000000, none, false⟩,
     ⟨171, 17792000000, none, true⟩,
     ⟨192, 18176000000, none, false⟩]
 
 /-- Real Decreto 1082/2012, de 13 de julio, por el que se aprueba el Reglamento de desarrollo de la Ley 35/2003, de 4 de noviembre, de instituciones de inversión colectiva.
 
-235 remisiones internas, 5 no resuelven:
+234 remisiones internas, 4 no resuelven:
 * cita 200: Artículo 115 → «artículo 46 bis» (implícita): `articuloNoExiste`
 * cita 201: Artículo 115 → «artículo 46 bis» (implícita): `articuloNoExiste`
 * cita 202: Artículo 115 → «artículo 46 bis» (implícita): `articuloNoExiste`
-* cita 210: Artículo 121 → «artículo 54.5» (implícita): `apartadoNoExiste`
 * cita 22: Artículo 25 bis → «artículo 106 ter.4.b)» (implícita): `apartadoNoExiste` -/
 theorem «BOE-A-2012-9716».remisiones : bienFormada «BOE-A-2012-9716» = true ∧ fallos «BOE-A-2012-9716» = [
       ⟨200, .articuloNoExiste⟩,
       ⟨201, .articuloNoExiste⟩,
       ⟨202, .articuloNoExiste⟩,
-      ⟨210, .apartadoNoExiste⟩,
       ⟨22, .apartadoNoExiste⟩] := by
   decide +kernel
 
@@ -12547,6 +12493,121 @@ def «BOE-A-2013-10268» : Norma where
 
 0 remisiones internas, 0 no resuelven (norma modificadora). -/
 theorem «BOE-A-2013-10268».remisiones : bienFormada «BOE-A-2013-10268» = true ∧ fallos «BOE-A-2013-10268» = [] := by
+  decide +kernel
+
+/-- Orden HAP/1782/2013, de 20 de septiembre, por la que se aprueba la Instrucción del modelo simplificado de contabilidad local y se modifica la Instrucción del modelo básico de contabilidad local, aprobada por Orden EHA/ 4040/2004, de 23 de noviembre. (Orden; texto consolidado actualizado el 19/12/2025) -/
+def «BOE-A-2013-10269» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [], false, true⟩]
+  citas := []
+
+/-- Orden HAP/1782/2013, de 20 de septiembre, por la que se aprueba la Instrucción del modelo simplificado de contabilidad local y se modifica la Instrucción del modelo básico de contabilidad local, aprobada por Orden EHA/ 4040/2004, de 23 de noviembre.
+
+0 remisiones internas, 0 no resuelven (norma modificadora). -/
+theorem «BOE-A-2013-10269».remisiones : bienFormada «BOE-A-2013-10269» = true ∧ fallos «BOE-A-2013-10269» = [] := by
+  decide +kernel
+
+/-- Real Decreto 697/2013, de 20 de septiembre, por el que se regula la organización y funcionamiento de los Comités de Coordinación Aeroportuaria. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
+def «BOE-A-2013-10369» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [1, 2, 3], false, true⟩,
+    ⟨384000000, [], false, true⟩,
+    ⟨512000000, [], false, true⟩,
+    ⟨640000000, [1, 2], false, true⟩,
+    ⟨768000000, [1, 2], false, true⟩,
+    ⟨896000000, [1, 2, 3], false, true⟩,
+    ⟨1024000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1152000000, [], false, true⟩,
+    ⟨1280000000, [], false, true⟩,
+    ⟨1408000000, [1, 2], false, true⟩]
+  citas := []
+
+/-- Real Decreto 697/2013, de 20 de septiembre, por el que se regula la organización y funcionamiento de los Comités de Coordinación Aeroportuaria.
+
+0 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2013-10369».remisiones : bienFormada «BOE-A-2013-10369» = true ∧ fallos «BOE-A-2013-10369» = [] := by
+  decide +kernel
+
+/-- Real Decreto 741/2013, de 27 de septiembre, por el que se regulan las retribuciones de los funcionarios en prácticas del Cuerpo Nacional de Policía. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
+def «BOE-A-2013-10494» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [1, 2], false, true⟩,
+    ⟨384000000, [], false, true⟩,
+    ⟨512000000, [], false, true⟩,
+    ⟨640000000, [], false, true⟩]
+  citas := [
+    ⟨0, 256000000, some 1, false⟩,
+    ⟨1, 384000000, none, true⟩]
+
+/-- Real Decreto 741/2013, de 27 de septiembre, por el que se regulan las retribuciones de los funcionarios en prácticas del Cuerpo Nacional de Policía.
+
+2 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2013-10494».remisiones : bienFormada «BOE-A-2013-10494» = true ∧ fallos «BOE-A-2013-10494» = [] := by
+  decide +kernel
+
+/-- Real Decreto 742/2013, de 27 de septiembre, por el que se establecen los criterios técnico-sanitarios de las piscinas. (Real Decreto; texto consolidado actualizado el 06/11/2026) -/
+def «BOE-A-2013-10580» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], false, true⟩,
+    ⟨384000000, [1, 2, 3, 4], false, true⟩,
+    ⟨512000000, [1, 2, 3, 4], false, true⟩,
+    ⟨640000000, [1, 2], false, true⟩,
+    ⟨768000000, [1, 2, 3], false, true⟩,
+    ⟨896000000, [1, 2, 3], false, true⟩,
+    ⟨1024000000, [], false, true⟩,
+    ⟨1152000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1280000000, [1, 2], false, true⟩,
+    ⟨1408000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨1536000000, [1, 2, 3], false, true⟩,
+    ⟨1664000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1792000000, [], false, true⟩,
+    ⟨1920000000, [1, 2], false, true⟩,
+    ⟨2048000000, [], false, true⟩]
+  citas := [
+    ⟨8, 256000000, none, false⟩,
+    ⟨9, 256000000, none, false⟩,
+    ⟨0, 640000000, none, false⟩,
+    ⟨1, 768000000, none, false⟩,
+    ⟨7, 768000000, some 3, false⟩,
+    ⟨2, 896000000, none, false⟩,
+    ⟨10, 1024000000, none, false⟩,
+    ⟨3, 1280000000, none, false⟩,
+    ⟨4, 1664000000, none, false⟩,
+    ⟨6, 1664000000, none, false⟩,
+    ⟨5, 1792000000, none, false⟩]
+
+/-- Real Decreto 742/2013, de 27 de septiembre, por el que se establecen los criterios técnico-sanitarios de las piscinas.
+
+11 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2013-10580».remisiones : bienFormada «BOE-A-2013-10580» = true ∧ fallos «BOE-A-2013-10580» = [] := by
+  decide +kernel
+
+/-- Orden SSI/1833/2013, de 2 de octubre, por la que se crea y regula el Consejo de la Red Española de Agencias de Evaluación de Tecnologías Sanitarias y Prestaciones del Sistema Nacional de Salud. (Orden; texto consolidado actualizado el 19/12/2025) -/
+def «BOE-A-2013-10581» : Norma where
+  articulos := [
+    ⟨128000000, [1, 2], false, true⟩,
+    ⟨256000000, [], false, true⟩,
+    ⟨384000000, [], false, true⟩,
+    ⟨512000000, [1, 2, 3], false, true⟩,
+    ⟨640000000, [1, 2], false, true⟩,
+    ⟨768000000, [1, 2], false, true⟩,
+    ⟨896000000, [1, 2, 3], false, true⟩,
+    ⟨1024000000, [1, 2, 3], false, true⟩,
+    ⟨1152000000, [1, 2, 3], false, true⟩,
+    ⟨1280000000, [1, 2], false, true⟩]
+  citas := [
+    ⟨0, 512000000, none, false⟩,
+    ⟨1, 512000000, none, false⟩,
+    ⟨2, 1280000000, none, false⟩]
+
+/-- Orden SSI/1833/2013, de 2 de octubre, por la que se crea y regula el Consejo de la Red Española de Agencias de Evaluación de Tecnologías Sanitarias y Prestaciones del Sistema Nacional de Salud.
+
+3 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2013-10581».remisiones : bienFormada «BOE-A-2013-10581» = true ∧ fallos «BOE-A-2013-10581» = [] := by
   decide +kernel
 
 end EsLaw.Normas

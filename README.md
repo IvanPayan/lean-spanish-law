@@ -21,9 +21,9 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
 
 > **English summary.** Every in-force consolidated Spanish norm published by the BOE (6.865 state
 > and 3.180 regional, snapshot of 11/12/2026) as Lean 4 data. The Lean kernel checks
-> 14.691 theorems (`decide +kernel`, no `sorry`, no `native_decide`): every tagged BOE link to
-> another norm (125.446), every article-level reference between norms (58.650)
-> and every internal reference found by pattern (124.853). The fast checker is proven
+> 14.634 theorems (`decide +kernel`, no `sorry`, no `native_decide`): every tagged BOE link to
+> another norm (124.406), every article-level reference between norms (58.212)
+> and every internal reference found by pattern (123.244). The fast checker is proven
 > equivalent to a linear-search specification. Because the BOE keeps every historical version of
 > every provision, each broken reference is also traced to the amendment that broke it.
 > Findings are hand-checked; see [`results/informe.md`](results/informe.md) (Spanish).
@@ -31,15 +31,24 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
 ## En un minuto
 
 - **10.045 normas** vigentes y consolidadas: 6.865 estatales y 3.180 autonómicas, a 11/12/2026.
-- **14.691 teoremas** comprobados por el kernel de Lean, en tres capas:
-  - **125.446 enlaces del BOE** a otra norma (la remisión etiquetada en el dato oficial):
-    **2.714 no resuelven**. De ellos, 1.224 están en redacciones que entraron en vigor
-    *después* de que la norma enlazada quedara derogada, y 1.082 apuntan a un bloque vacío o caducado.
-  - **58.650 remisiones a un artículo concreto de otra norma**: 1.254 no resuelven.
-  - **124.853 remisiones internas** («el artículo 12», «el apartado 3 del artículo 5 de esta Ley»):
-    4.249 no resuelven, 448 de ellas en remisiones explícitas.
-- **1.149 remisiones rotas por una reforma posterior**, con la reforma identificada, y
-  409 que ya estaban mal cuando se escribieron.
+- **14.634 teoremas** comprobados por el kernel de Lean, en tres capas:
+  - **124.406 enlaces del BOE** a otra norma (la remisión etiquetada en el dato oficial):
+    **2.692 no resuelven**. De ellos, 1.206 están en redacciones que entraron en vigor
+    *después* de que la norma enlazada quedara derogada, y 1.078 apuntan a un bloque vacío o caducado.
+  - **58.212 remisiones a un artículo concreto de otra norma**: 1.265 no resuelven.
+  - **123.244 remisiones internas** («el artículo 12», «el apartado 3 del artículo 5 de esta Ley»):
+    4.001 no resuelven, 466 de ellas en remisiones explícitas.
+- **1.166 remisiones rotas por una reforma posterior**, con la reforma identificada, y
+  415 que ya estaban mal cuando se escribieron.
+- **Reformas ya publicadas que aún no están en vigor**, comprobadas en enlaces y remisiones
+  explícitas: nacerán rotas 1 y se romperán 3; hay además 10 y 12
+  candidatas implícitas, entre ellas el art. 222-13.3 del Código civil de Cataluña. Se pueden corregir
+  antes de que se apliquen ([`results/futuro.md`](results/futuro.md)).
+- **Exhaustividad medida contra una revisión a mano independiente:** de los 8 errores que
+  [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola) encontró leyendo 18 normas, este
+  proyecto encuentra 7 ([`results/contraste.md`](results/contraste.md)).
+- **Todos los fallos en un solo fichero** (20.024), en CSV, JSON Lines y SQLite, con un explorador
+  para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),
   [`results/fallos_externos.md`](results/fallos_externos.md), [`results/fallos_externos_vacios.md`](results/fallos_externos_vacios.md),
   [`results/enlaces_rotos.md`](results/enlaces_rotos.md) y [`results/enlaces_derogadas.md`](results/enlaces_derogadas.md).
@@ -87,16 +96,16 @@ remiten a la norma modificada tal como estaba entonces.
 
 | Clase | Enlaces |
 |---|---:|
-| Comprobados | **125.446** |
+| Comprobados | **124.406** |
 | A un ancla que no existe en la versión vigente del destino | **0** |
-| A un bloque vacío, derogado o suprimido | **1.032** |
+| A un bloque vacío, derogado o suprimido | **1.028** |
 | A un bloque caducado | **50** |
-| A una norma derogada, en una redacción posterior a la derogación | **1.224** (en 574 normas) |
+| A una norma derogada, en una redacción posterior a la derogación | **1.206** (en 569 normas) |
 | A una norma anulada | **14** |
 | A una norma con la vigencia agotada | **394** |
-| **No resuelven en total** | **2.714** |
+| **No resuelven en total** | **2.692** |
 | A una norma derogada después de la redacción que la cita (aparte: no es fallo) | 13.607 |
-| A la publicación original en el diario (`doc.php`, siempre existe; no se comprueba) | 27.566 |
+| A la publicación original en el diario (`doc.php`, siempre existe; no se comprueba) | 27.253 |
 
 Que ningún ancla apunte a un bloque inexistente es un resultado: el BOE mantiene las anclas cuando
 reforma una norma. Lo que se rompe es el contenido del bloque enlazado.
@@ -108,12 +117,12 @@ artículo y ese apartado en la norma de destino (`EsLaw.Externas`, mismo comprob
 
 | Estado | Remisiones |
 |---|---:|
-| Comprobadas | **58.650** (a 2.293 normas) |
-| A un artículo vacío | 1.005 |
-| A un apartado que no existe | 146 |
+| Comprobadas | **58.212** (a 2.280 normas) |
+| A un artículo vacío | 1.001 |
+| A un apartado que no existe | 161 |
 | A un artículo que no existe | 80 |
 | A un artículo caducado | 23 |
-| **No resuelven** | **1.254** |
+| **No resuelven** | **1.265** |
 
 Precisión en una muestra aleatoria de 40 candidatos revisados a mano: **38/40**.
 
@@ -124,9 +133,9 @@ El BOE no etiqueta las remisiones dentro de una misma norma, así que se detecta
 
 | | Remisiones | No resuelven |
 |---|---:|---:|
-| Explícitas («…de esta Ley», «…del presente Reglamento») | 36.829 | 448 |
-| Implícitas («el artículo 12», sin decir de qué norma) | 88.024 | 3.801 |
-| **Total** | **124.853** | **4.249** |
+| Explícitas («…de esta Ley», «…del presente Reglamento») | 36.970 | 466 |
+| Implícitas («el artículo 12», sin decir de qué norma) | 86.274 | 3.535 |
+| **Total** | **123.244** | **4.001** |
 
 Las implícitas pueden ser citas a otra norma mencionada antes en la frase, así que sus fallos son
 candidatos, no hallazgos. En las explícitas a un artículo o apartado inexistente, la revisión a mano dio
@@ -135,15 +144,15 @@ de 38 en las autonómicas (~68 %).
 
 ### Qué reforma rompió cada remisión
 
-Para los 1.929 fallos con un precepto de destino localizable, `tools/reformas.py` compara la fecha
+Para los 1.955 fallos con un precepto de destino localizable, `tools/reformas.py` compara la fecha
 de la redacción que cita con las versiones del precepto citado:
 
 | Origen | Remisiones |
 |---|---:|
-| La rompió una reforma posterior (identificada) | **1.149** |
-| Ya estaba mal al redactarse | 409 |
+| La rompió una reforma posterior (identificada) | **1.166** |
+| Ya estaba mal al redactarse | 415 |
 | Se escribió antes de que existiera la norma de destino | 66 |
-| El precepto citado no deja rastro en el XML | 305 |
+| El precepto citado no deja rastro en el XML | 308 |
 
 Las reformas que más remisiones rompieron:
 
@@ -161,6 +170,60 @@ Las reformas que más remisiones rompieron:
 | [Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-11613) | 18 | 14 |
 
 Esto es código, no demostración: la atribución es por fechas y a nivel de precepto.
+
+### Lo que cambiará: reformas publicadas y aún no en vigor
+
+El XML del BOE trae también las redacciones ya publicadas que entran en vigor más adelante. El análisis
+se hace dos veces: con la versión vigente a 11/12/2026 (todas las cifras de arriba) y con la última
+publicada. `tools/futuro.py` compara las dos, remisión a remisión:
+
+| Cambio | Enlaces y remisiones explícitas | Candidatas implícitas |
+|---|---:|---:|
+| Una reforma ya publicada introduce una remisión que no resuelve | **1** | 10 |
+| Hoy resuelve y la romperá una reforma ya publicada | **3** | 12 |
+| Hoy no resuelve y una reforma ya publicada la arreglará o la eliminará | 0 | 9 |
+
+Las implícitas («el artículo 32», sin decir de qué norma) pueden ser citas a otra norma, y algunas
+«romperán» solo porque la reforma deroga el reglamento entero; hay que leerlas una a una.
+
+La lista, con la fecha en que entra en vigor cada cambio, está en [`results/futuro.md`](results/futuro.md).
+Es el equivalente de lo que el proyecto canadiense hace con los proyectos de ley y el suizo con las
+consolidaciones programadas: avisar antes de que el error se aplique.
+
+### Exhaustividad: contraste con una revisión a mano
+
+Medir la precisión (cuántos de los fallos señalados son reales) es fácil; medir la exhaustividad
+(cuántos fallos reales se escapan) exige una lista hecha por otros. La de
+[lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola/blob/main/redaccion/INFORME.md),
+que revisó a mano 18 normas, sirve: **de sus 8 errores, este proyecto encuentra 7**. El que
+falta es una remisión a otra norma sin enlace del BOE («del artículo 20.3 de la Ley del Impuesto»), que
+el proyecto todavía no comprueba ([`ROADMAP.md`](ROADMAP.md)). Tres de los ocho no se encontraban antes
+de este contraste: el detector no leía los números en letras («los artículos cuarenta y dos y cuarenta y
+cinco»), las llamadas «(\*)» del BOE ni los apartados «(Suprimido)»; ahora sí.
+
+De las 11 remisiones a preceptos vacíos que esa revisión juzgó **intencionadas** (una disposición
+transitoria que cita «el artículo 20 en su redacción vigente a 31 de diciembre de 2014»), este proyecto
+señala 4 como fallo y marca 3 de ellas como disposición transitoria o fórmula
+deliberada. Es la razón de la columna `formula_deliberada`: no descarta el fallo, avisa de que puede ser
+querido. Detalle en [`results/contraste.md`](results/contraste.md).
+
+### Precisión: muestra aleatoria nueva
+
+Diez fallos de cada familia, sacados al azar con semilla fija (`tools/muestra.py`) de
+[`results/fallos_todos.csv.gz`](results/fallos_todos.csv.gz) y revisados uno a uno contra el XML del BOE
+sin ver ningún veredicto anterior ([`results/revision_muestra.json`](results/revision_muestra.json)):
+
+| Familia | Reales | De ellos, al parecer deliberados |
+|---|---:|---:|
+| Enlaces del BOE (vacío, derogada, caducado…) | **10/10** | 2 |
+| Remisiones a un artículo de otra norma | **8/10** | 2 |
+| Remisiones internas explícitas | **8/10** | 1 |
+| Remisiones internas implícitas | **0/10** | 0 |
+
+Las implícitas son candidatas y nada más: en la muestra, todas resultaron citas a otra norma, textos
+que modifican otra norma o correcciones de errores. Los falsos positivos de las demás vienen de
+disposiciones modificadoras («la presente Ley» es la ley modificada) y de un enlace del BOE a la norma
+que sustituyó a la citada. Es una muestra pequeña: da el orden de magnitud, no una cifra precisa.
 
 ### Numeración duplicada
 
@@ -194,6 +257,12 @@ está en [`results/informe.md`](results/informe.md).
 
 | Fichero | Contiene |
 |---|---|
+| [`results/fallos_todos.sqlite`](results/fallos_todos.sqlite), [`.csv.gz`](results/fallos_todos.csv.gz), [`.jsonl.gz`](results/fallos_todos.jsonl.gz) | todos los fallos, con una taxonomía común (familia, tipo, cómo se sabe, reforma, fórmula deliberada); columnas en [`results/SCHEMA.md`](results/SCHEMA.md) |
+| [`results/explorador.html`](results/explorador.html) | página para buscar y filtrar los fallos sin instalar nada (descárgala y ábrela en el navegador) |
+| [`results/futuro.md`](results/futuro.md), [`results/futuro.csv`](results/futuro.csv) | remisiones que romperán o arreglarán reformas ya publicadas, con la fecha |
+| [`results/contraste.md`](results/contraste.md) | exhaustividad frente a la revisión a mano de lean-ley-espanola |
+| [`results/mutaciones.json`](results/mutaciones.json) | pruebas de mutación: teoremas y datos alterados que Lean debe rechazar |
+| [`SHA256SUMS`](SHA256SUMS), [`data/SHA256_corpus.txt`](data/SHA256_corpus.txt), [`results/build.json`](results/build.json) | huellas de cada fichero publicado y de cada texto descargado del BOE, y datos de la compilación |
 | [`results/fallos.md`](results/fallos.md) | remisiones internas explícitas que no resuelven, con la reforma que las rompió, y numeración duplicada |
 | [`results/fallos_externos.md`](results/fallos_externos.md), [`results/fallos_externos_vacios.md`](results/fallos_externos_vacios.md) | remisiones a artículos de otras normas que no existen o están vacíos, con la reforma que las rompió |
 | [`results/enlaces_rotos.md`](results/enlaces_rotos.md), [`results/enlaces_derogadas.md`](results/enlaces_derogadas.md) | enlaces del BOE que no resuelven |
@@ -216,22 +285,72 @@ está en [`results/informe.md`](results/informe.md).
    y cada remisión como datos de Lean, con un teorema que fija la lista exacta de fallos. La lista
    esperada sale del análisis en Python; el kernel comprueba que coincide con lo que calcula el
    comprobador de `lean/EsLaw/Nucleo.lean`.
-4. **Resultados.** `tools/reformas.py`, `tools/duplicados.py`, `tools/resultados.py` y `tools/readme.py`.
+4. **Resultados.** `tools/reformas.py`, `tools/duplicados.py`, `tools/futuro.py`, `tools/resultados.py`,
+   `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/sumas.py` y `tools/readme.py`.
+5. **Controles.** `tools/auditoria.sh` comprueba que no hay `sorry`, `native_decide` ni axiomas propios.
+   `tools/mutaciones.py` altera teoremas y datos de Lean (calla un fallo, inventa otro, cambia su
+   estado, vacía un artículo citado) y comprueba que Lean rechaza los 10 cambios
+   (todas rechazadas).
 
 Compilar todo lleva unos 100 s en 10 núcleos, con un máximo de 1,5 GB de memoria por proceso. Detalles en
 [`lean/README.md`](lean/README.md), y cómo regenerarlo todo en [`REPRODUCE.md`](REPRODUCE.md).
 
+## Límites
+
+- **Solo remisiones.** El proyecto no comprueba contradicciones, lagunas, importes ni plazos, ni
+  compara el contenido de las normas. Una remisión que resuelve puede apuntar al precepto equivocado.
+- **El detector decide qué es una cita.** Lean comprueba los datos que se le dan; si el detector no ve
+  una cita, o ve una que no lo es, Lean no lo sabe. Por eso hay precisión medida a mano, contraste de
+  exhaustividad y la lista de falsos positivos conocidos en [`results/informe.md`](results/informe.md).
+- **Remisiones internas a artículos y apartados.** No se comprueban todavía las que van a una
+  disposición, un anexo o un capítulo, ni las citas a otra norma sin enlace del BOE.
+- **La fuente es la consolidación del BOE**, que es informativa. Un fallo puede estar solo en la
+  consolidación y no en el diario oficial; en las normas autonómicas, la fuente oficial es el diario de
+  cada comunidad.
+- **Las fechas son por precepto.** La reforma que rompió una remisión se atribuye por la fecha de la
+  versión del artículo que cita, no de la frase.
+- **Revisión.** El código y las revisiones los ha hecho un asistente de IA (Claude) con supervisión
+  humana, no un jurista. Nada de esto es asesoramiento jurídico.
+
+## Preguntas frecuentes
+
+**¿Esto «formaliza el derecho»?** No. Formaliza una propiedad muy concreta, verificable sin interpretar
+nada: que cada remisión apunta a un precepto que existe y tiene contenido en la versión vigente. Es poco,
+pero se puede comprobar en todo el corpus, y los fallos que encuentra son reales y corregibles.
+
+**¿No es solo comparar cadenas?** En el fondo, la comprobación es una búsqueda: ¿existe el artículo 59,
+tiene apartado 3? Lo que añade el proyecto es (1) que esa comprobación la hace el kernel de Lean sobre
+datos públicos, con un comprobador demostrado equivalente a su especificación, y que rechaza listas
+alteradas (pruebas de mutación); (2) el historial de versiones del BOE, que dice cuándo y por qué se
+rompió cada remisión, y qué reformas ya publicadas la romperán; y (3) la medida de precisión y
+exhaustividad, que es lo que distingue un hallazgo de un candidato.
+
+**¿Por qué tantos enlaces a normas derogadas no cuentan como fallo?** Si la norma citada se derogó
+*después* de escribirse la cita, la remisión era correcta cuando se escribió y puede seguir siéndolo
+(por ejemplo, para hechos anteriores). Solo cuentan como fallo los enlaces a una norma que ya estaba
+derogada cuando entró en vigor la redacción que la cita.
+
+**¿Un fallo en una disposición transitoria es un error?** A menudo no: las transitorias citan a propósito
+preceptos ya derogados. Por eso se marcan (`en_transitoria`, `formula_deliberada`) en vez de descartarse.
+
+**¿Qué hago si encuentro un falso positivo?** Abre un *issue* con el identificador de la norma y el
+precepto ([`CONTRIBUTING.md`](CONTRIBUTING.md)). Las correcciones de cifras publicadas quedan en
+[`CORRECTIONS.md`](CORRECTIONS.md).
+
 ## Comparación con los otros países
 
-| | [Países Bajos](https://github.com/degrootruben/lean-dutch-law) | [Canadá](https://github.com/richardsondx/lean-canadian-law) | [EE. UU.](https://github.com/lexifina/lean-us-law) | **España** |
-|---|---|---|---|---|
-| Corpus | normativa nacional | leyes y reglamentos federales | Código, CFR, sentencias y más | estatal **y autonómica** |
-| Referencias etiquetadas, demostradas en Lean | sí | sí | sí | sí (enlaces del BOE) |
-| Citas en texto libre | heurística, fuera de Lean | heurística, fuera de Lean | sí | sí, en Lean, con precisión medida |
-| Comprobador demostrado equivalente a una especificación | — | — | — | sí |
-| Qué reforma rompió cada remisión | — | — | — | sí |
-| Numeración duplicada | — | sí | sí | sí |
-| Fallos de redacción y lógicos, leídos a mano | — | — | sí | — |
+| | [Países Bajos](https://github.com/degrootruben/lean-dutch-law) | [Canadá](https://github.com/richardsondx/lean-canadian-law) | [EE. UU.](https://github.com/lexifina/lean-us-law) | [Suiza](https://github.com/swissspidy/lean-ch-law) | [Brasil](https://github.com/renoirvieir4/lean-brazilian-civil-code) | **España** |
+|---|---|---|---|---|---|---|
+| Corpus | normativa nacional | leyes y reglamentos federales | Código, CFR, sentencias y más | leyes federales, en tres lenguas | Código Civil | estatal **y autonómica** |
+| Referencias comprobadas en Lean | sí | sí | sí | sí | sí | sí |
+| Comprobador demostrado equivalente a una especificación | — | — | — | — | — | sí |
+| Qué reforma introdujo cada fallo | — | — | — | — | sí | sí, con fechas |
+| Cambios ya aprobados o en tramitación | — | proyectos de ley | — | consolidaciones programadas | proyecto de reforma | reformas publicadas aún no vigentes |
+| Pruebas de mutación | — | — | sí | sí | — | sí |
+| Exhaustividad medida contra una revisión ajena | — | — | — | — | — | sí |
+| Segunda revisión a ciegas | — | — | — | sí | — | — |
+| Numeración duplicada | — | sí | sí | — | sí | sí |
+| Fallos de redacción y lógicos, leídos a mano | — | — | sí | divergencias entre lenguas | sí | — |
 
 «—»: no consta en su README a 12/12/2026.
 

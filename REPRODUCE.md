@@ -10,6 +10,8 @@ Los datos de Lean están en el repositorio, así que no hace falta descargar nad
 ```bash
 cd lean && lake build      # unos 2 minutos en 10 núcleos
 cd .. && tools/auditoria.sh
+python3 -I tools/mutaciones.py .   # Lean rechaza teoremas y datos alterados
+shasum -a 256 -c SHA256SUMS        # los ficheros publicados no han cambiado
 ```
 
 ## Rehacer el análisis completo
@@ -29,13 +31,22 @@ Paso a paso:
 | Corpus (opcional) | `python3 -I tools/catalogo.py .` | `data/*_vigente.json` |
 | XML consolidado | `python3 -I tools/descargar.py .` y con `LISTA=autonomico_vigente.json LOG=descarga_auton.log` | `data/xml/` |
 | Remisiones internas | `python3 -I tools/corpus.py .` y con `LISTA=autonomico_vigente.json PREF=auton_` | `results/{,auton_}citas.csv.gz`, `candidatos.csv` |
+| Reformas aún no vigentes | lo mismo con `FECHA=99999999 PREF=futuro_` (y `futuro_auton_`, `futuro_ext_` para `externas.py`); después `python3 -I tools/futuro.py .` | `results/futuro_*`, `futuro.md`, `futuro.csv` |
 | HTML consolidado | `python3 -I tools/descargar_html.py .` | `data/html/` |
 | Enlaces a otras normas | `python3 -I tools/externas.py .` | `results/ext_*` |
 | Lean | `a_lean.py`, `a_lean_ext.py`, `a_lean_enlaces.py` | `lean/EsLaw/{Normas,Externas,Enlaces}/` y los CSV de `lean/` |
 | Origen de los fallos | `python3 -I tools/reformas.py .` | `results/reformas.*` |
 | Numeración duplicada | `python3 -I tools/duplicados.py .` | `results/duplicados.csv` |
-| Resultados y README | `python3 -I tools/resultados.py .` y `python3 -I tools/readme.py .` | `results/resumen.json`, `fallos.md`, `enlaces_rotos.md`, `teoremas.csv.gz`, `README.md` |
+| Mutaciones | `python3 -I tools/mutaciones.py .` (tras `lake build`) | `results/mutaciones.json` |
+| Resultados | `python3 -I tools/resultados.py .` | `results/resumen.json`, `fallos.md`, `enlaces_rotos.md`, `teoremas.csv.gz` |
+| Fichero único y explorador | `python3 -I tools/fallos_unificados.py .` | `results/fallos_todos.*`, `explorador.html` |
+| Contraste de exhaustividad | `python3 -I tools/contraste.py .` | `results/contraste.*` |
+| Huellas | `python3 -I tools/sumas.py .` | `SHA256SUMS`, `data/SHA256_corpus.txt`, `results/build.json` |
+| README | `python3 -I tools/readme.py .` | `README.md` |
 
-`data/*_vigente.json` fija el corpus (11/12/2026). Si ejecutas `tools/catalogo.py`, tomarás el de hoy y
+`data/*_vigente.json` fija el corpus (11/12/2026) y `CORTE` en `tools/corpus.py` la fecha en que se toma
+la versión vigente de cada precepto. `data/SHA256_corpus.txt` tiene la huella de cada texto descargado:
+si rehaces la descarga, `shasum -a 256 -c` sobre `data/xml` y `data/html` descomprimidos dice qué
+textos ha cambiado el BOE desde entonces. Si ejecutas `tools/catalogo.py`, tomarás el de hoy y
 las cifras cambiarán, porque el BOE actualiza la consolidación a diario. `REVISION` en
 `tools/duplicados.py` y `results/revision_manual.json` son revisiones a mano y no se regeneran.

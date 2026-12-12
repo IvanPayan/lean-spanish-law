@@ -5,82 +5,82 @@
   "autonomico": 3180
  },
  "lean": {
-  "teoremas": 14691,
+  "teoremas": 14634,
   "por_capa": {
-   "Enlaces": 3469,
-   "Externas": 2293,
-   "Normas": 8929
+   "Enlaces": 3454,
+   "Externas": 2280,
+   "Normas": 8900
   },
-  "teoremas_con_fallos": 2713
+  "teoremas_con_fallos": 2614
  },
  "internas": {
-  "total": 124853,
+  "total": 123244,
   "por_estado": {
-   "ok": 120604,
-   "articuloNoExiste": 2770,
-   "apartadoNoExiste": 547,
-   "sinContenido": 916,
-   "caducado": 16
+   "ok": 119243,
+   "articuloNoExiste": 2493,
+   "apartadoNoExiste": 587,
+   "sinContenido": 902,
+   "caducado": 19
   },
-  "explicitas": 36829,
+  "explicitas": 36970,
   "explicitas_por_estado": {
-   "ok": 36381,
-   "sinContenido": 329,
-   "apartadoNoExiste": 58,
-   "articuloNoExiste": 54,
-   "caducado": 7
+   "ok": 36504,
+   "sinContenido": 331,
+   "apartadoNoExiste": 70,
+   "articuloNoExiste": 55,
+   "caducado": 10
   },
-  "fallos": 4249
+  "fallos": 4001
  },
  "externas_articulo": {
-  "total": 58650,
-  "destinos": 2293,
+  "total": 58212,
+  "destinos": 2280,
   "por_estado": {
-   "ok": 57396,
-   "sinContenido": 1005,
+   "ok": 56947,
+   "sinContenido": 1001,
    "articuloNoExiste": 80,
-   "apartadoNoExiste": 146,
+   "apartadoNoExiste": 161,
    "caducado": 23
   },
-  "fallos": 1254,
-  "candidatos": 1514,
-  "normas_con_candidatos": 745,
+  "fallos": 1265,
+  "candidatos": 1523,
+  "normas_con_candidatos": 750,
   "por_relacion": {
-   "redactada_tras": 332,
-   "rota_por_cambio": 1034,
+   "redactada_tras": 336,
+   "rota_por_cambio": 1039,
    "anterior": 99,
    "sin_fecha": 49
   }
  },
  "enlaces": {
-  "total": 153012,
-  "a_publicacion_original": 27566,
-  "comprobados": 125446,
-  "destinos": 4932,
+  "total": 151659,
+  "a_publicacion_original": 27253,
+  "comprobados": 124406,
+  "destinos": 4906,
   "por_estado": {
-   "ok": 109125,
+   "ok": 108107,
    "derogadaDespues": 13607,
    "caducado": 50,
-   "derogadaAntesDeLaRedaccion": 1224,
+   "derogadaAntesDeLaRedaccion": 1206,
    "vigenciaAgotada": 394,
-   "sinContenido": 1032,
+   "sinContenido": 1028,
    "anulada": 14
   },
-  "fallos": 2714,
-  "normas_con_enlaces_tras_derogacion": 574,
-  "enlace_boe_a_otro_articulo": 343
+  "fallos": 2692,
+  "normas_con_enlaces_tras_derogacion": 569,
+  "enlace_boe_a_otro_articulo": 342
  },
  "reformas": {
-  "total": 1929,
+  "total": 1955,
   "por_origen": {
    "externa/cita_anterior_al_destino": 63,
-   "externa/reforma_posterior": 926,
+   "externa/reforma_posterior": 931,
    "externa/sin_rastro": 198,
-   "externa/ya_mal_al_redactar": 327,
+   "externa/ya_mal_al_redactar": 331,
    "interna/cita_anterior_al_destino": 3,
-   "interna/reforma_posterior": 223,
-   "interna/sin_rastro": 107,
-   "interna/ya_mal_al_redactar": 82
+   "interna/reforma_posterior": 235,
+   "interna/sin_rastro": 110,
+   "interna/ya_mal_al_redactar": 84
   },
   "principales": [
    {

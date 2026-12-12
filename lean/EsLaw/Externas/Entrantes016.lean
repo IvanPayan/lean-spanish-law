@@ -53,1609 +53,1609 @@ set_option maxHeartbeats 0
 namespace EsLaw.Externas
 open EsLaw EsLaw.Normas
 
-def «BOE-A-2010-14660».entrantes : Norma := { «BOE-A-2010-14660» with citas := [
-    ⟨17056, 640000000, none, true⟩,
-    ⟨17057, 640000000, none, true⟩,
-    ⟨17059, 768000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-14660 desde otras normas: 3, 0 no resuelven. -/
-theorem «BOE-A-2010-14660».entrantes_remisiones : bienFormada «BOE-A-2010-14660».entrantes = true ∧ fallos «BOE-A-2010-14660».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-14848».entrantes : Norma := { «BOE-A-2010-14848» with citas := [
-    ⟨383, 1024000000, some 2, true⟩,
-    ⟨384, 9856000000, some 2, true⟩,
-    ⟨389, 9856000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-14848 desde otras normas: 3, 0 no resuelven. -/
-theorem «BOE-A-2010-14848».entrantes_remisiones : bienFormada «BOE-A-2010-14848».entrantes = true ∧ fallos «BOE-A-2010-14848».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-14849».entrantes : Norma := { «BOE-A-2010-14849» with citas := [
-    ⟨24911, 640000000, none, true⟩,
-    ⟨24912, 640000000, none, true⟩,
-    ⟨24913, 640000000, none, true⟩,
-    ⟨24914, 640000000, none, true⟩,
-    ⟨24919, 5760000000, none, true⟩,
-    ⟨24922, 6784000000, none, true⟩,
-    ⟨24915, 8064000000, none, true⟩,
-    ⟨24916, 8064000000, none, true⟩,
-    ⟨24917, 8576000000, none, true⟩,
-    ⟨24918, 8576000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-14849 desde otras normas: 10, 0 no resuelven. -/
-theorem «BOE-A-2010-14849».entrantes_remisiones : bienFormada «BOE-A-2010-14849».entrantes = true ∧ fallos «BOE-A-2010-14849».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-15622».entrantes : Norma := { «BOE-A-2010-15622» with citas := [
-    ⟨43512, 2560000000, none, true⟩,
-    ⟨43513, 2560000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-15622 desde otras normas: 2, 0 no resuelven. -/
-theorem «BOE-A-2010-15622».entrantes_remisiones : bienFormada «BOE-A-2010-15622».entrantes = true ∧ fallos «BOE-A-2010-15622».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-15624».entrantes : Norma := { «BOE-A-2010-15624» with citas := [
-    ⟨20141, 512000000, none, true⟩,
-    ⟨20142, 640000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-15624 desde otras normas: 2, 0 no resuelven. -/
-theorem «BOE-A-2010-15624».entrantes_remisiones : bienFormada «BOE-A-2010-15624».entrantes = true ∧ fallos «BOE-A-2010-15624».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-16131».entrantes : Norma := { «BOE-A-2010-16131» with citas := [
-    ⟨17221, 256000000, none, true⟩,
-    ⟨20743, 256000000, none, true⟩,
-    ⟨21462, 256000000, none, true⟩,
-    ⟨22408, 256000000, none, true⟩,
-    ⟨24263, 256000000, none, true⟩,
-    ⟨26239, 256000000, none, true⟩,
-    ⟨31584, 256000000, none, true⟩,
-    ⟨33539, 256000000, none, true⟩,
-    ⟨36812, 256000000, none, true⟩,
-    ⟨41374, 256000000, none, true⟩,
-    ⟨44697, 256000000, none, true⟩,
-    ⟨17222, 1664000000, some 2, true⟩,
-    ⟨21463, 1664000000, some 2, true⟩,
-    ⟨36813, 1664000000, some 3, true⟩,
-    ⟨41375, 1664000000, some 3, true⟩,
-    ⟨44698, 1664000000, some 3, true⟩,
-    ⟨26240, 1792000000, none, true⟩,
-    ⟨31585, 1792000000, none, true⟩,
-    ⟨33540, 1792000000, none, true⟩,
-    ⟨36814, 1792000000, none, true⟩,
-    ⟨41376, 1792000000, none, true⟩,
-    ⟨44699, 1792000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-16131 desde otras normas: 22, 0 no resuelven. -/
-theorem «BOE-A-2010-16131».entrantes_remisiones : bienFormada «BOE-A-2010-16131».entrantes = true ∧ fallos «BOE-A-2010-16131».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-17038».entrantes : Norma := { «BOE-A-2010-17038» with citas := [
-    ⟨31042, 256000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-17038 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-17038».entrantes_remisiones : bienFormada «BOE-A-2010-17038».entrantes = true ∧ fallos «BOE-A-2010-17038».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-1708».entrantes : Norma := { «BOE-A-2010-1708» with citas := [
-    ⟨53090, 1408000064, none, true⟩,
-    ⟨53091, 1792000000, none, true⟩,
-    ⟨53094, 1792000000, none, true⟩,
-    ⟨53092, 1920000000, none, true⟩,
-    ⟨53095, 1920000000, none, true⟩,
-    ⟨53093, 2048000000, none, true⟩,
-    ⟨53096, 2048000000, none, true⟩,
-    ⟨53088, 4352000000, some 2, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-1708 desde otras normas: 8, 2 no resuelven:
-* cita 53093: BOE-A-2025-2145 (Disposición final tercera. Entrada en vigor.) → «artículos 11 bis, 14, 15 y 16 de la Ley 8/2009, de 22 de diciembre»: `sinContenido`
-* cita 53096: BOE-A-2025-2145 (Disposición final tercera. Entrada en vigor.) → «artículos 14, 15 y 16 de la Ley 8/2009, de 22 de diciembre»: `sinContenido` -/
-theorem «BOE-A-2010-1708».entrantes_remisiones : bienFormada «BOE-A-2010-1708».entrantes = true ∧ fallos «BOE-A-2010-1708».entrantes = [
-      ⟨53093, .sinContenido⟩,
-      ⟨53096, .sinContenido⟩] := by
-  decide +kernel
-
-def «BOE-A-2010-17236».entrantes : Norma := { «BOE-A-2010-17236» with citas := [
-    ⟨57071, 2688000000, some 2, true⟩,
-    ⟨57072, 2816000000, none, true⟩,
-    ⟨57073, 3968000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-17236 desde otras normas: 3, 0 no resuelven. -/
-theorem «BOE-A-2010-17236».entrantes_remisiones : bienFormada «BOE-A-2010-17236».entrantes = true ∧ fallos «BOE-A-2010-17236».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-17575».entrantes : Norma := { «BOE-A-2010-17575» with citas := [
-    ⟨25911, 512000000, some 1, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-17575 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-17575».entrantes_remisiones : bienFormada «BOE-A-2010-17575».entrantes = true ∧ fallos «BOE-A-2010-17575».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-17861».entrantes : Norma := { «BOE-A-2010-17861» with citas := [
-    ⟨51229, 1920000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-17861 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-17861».entrantes_remisiones : bienFormada «BOE-A-2010-17861».entrantes = true ∧ fallos «BOE-A-2010-17861».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-17980».entrantes : Norma := { «BOE-A-2010-17980» with citas := [
-    ⟨385, 2816000000, none, true⟩,
-    ⟨386, 8192000000, some 2, true⟩,
-    ⟨390, 8192000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-17980 desde otras normas: 3, 0 no resuelven. -/
-theorem «BOE-A-2010-17980».entrantes_remisiones : bienFormada «BOE-A-2010-17980».entrantes = true ∧ fallos «BOE-A-2010-17980».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-18559».entrantes : Norma := { «BOE-A-2010-18559» with citas := [
-    ⟨44307, 256000000, none, true⟩,
-    ⟨49209, 512000000, some 1, true⟩,
-    ⟨44310, 3328000000, some 2, true⟩,
-    ⟨44316, 3456000000, some 6, true⟩,
-    ⟨44318, 3456000000, some 6, true⟩,
-    ⟨44320, 3456000000, some 6, true⟩,
-    ⟨44317, 4224000000, none, true⟩,
-    ⟨44319, 4224000000, none, true⟩,
-    ⟨44321, 4224000000, none, true⟩,
-    ⟨49219, 6016000000, none, true⟩,
-    ⟨44322, 8064000000, none, true⟩,
-    ⟨44323, 9088000000, none, true⟩,
-    ⟨44324, 9472000000, none, true⟩,
-    ⟨49216, 11008000000, none, true⟩,
-    ⟨49217, 11008000000, none, true⟩,
-    ⟨49218, 11008000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-18559 desde otras normas: 16, 0 no resuelven. -/
-theorem «BOE-A-2010-18559».entrantes_remisiones : bienFormada «BOE-A-2010-18559».entrantes = true ∧ fallos «BOE-A-2010-18559».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-18651».entrantes : Norma := { «BOE-A-2010-18651» with citas := [
-    ⟨18308, 640000000, none, true⟩,
-    ⟨18582, 640000000, none, true⟩,
-    ⟨23771, 896000000, none, true⟩,
-    ⟨25386, 896000000, none, true⟩,
-    ⟨49102, 896000000, none, true⟩,
-    ⟨22079, 1664000000, none, true⟩,
-    ⟨22081, 1664000000, none, true⟩,
-    ⟨6502, 2560000000, none, true⟩,
-    ⟨18458, 2560000000, none, true⟩,
-    ⟨18473, 2560000000, none, true⟩,
-    ⟨19749, 2560000000, none, true⟩,
-    ⟨26393, 2560000000, none, true⟩,
-    ⟨27497, 2560000000, none, true⟩,
-    ⟨33770, 2560000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-18651 desde otras normas: 14, 7 no resuelven:
-* cita 6502: BOE-A-2000-12140 (Artículo 2. Mecanismos de cobertura.) → «artículo 20 del Real Decreto-ley 13/2010, de 3 de diciembre»: `sinContenido`
-* cita 18458: BOE-A-2011-13384 (Artículo 2. Mecanismos de cobertura del Régimen especial de la Seguridad Social del personal al servicio de la Administración de Justicia.) → «artículo 20.Uno del Real Decreto-Ley 13/2010, de 3 de Diciembre»: `sinContenido`
-* cita 18473: BOE-A-2011-13384 (Artículo 94. Incapacidad permanente.) → «artículo 20 del Real Decreto-ley 13/2010»: `sinContenido`
-* cita 19749: BOE-A-2011-5296 (Artículo 44. Derechos de carácter laboral y de seguridad social.) → «artículo 20 del Real Decreto-ley 13/2010, de 3 de diciembre»: `sinContenido`
-* cita 26393: BOE-A-2015-11644 (Disposición adicional trigésima tercera. Financiación de las pensiones extraordinarias para el personal de las Fuerzas Armadas y Fuerzas y Cuerpos de Seguridad del Estado al que le es de aplicación el artículo 20 del Real Decreto-ley 13/2010, de 3 de diciembre, de actuaciones en el ámbito fiscal, laboral y liberalizadoras para fomentar la inversión y la creación de empleo.) → «artículo 20 del Real Decreto-ley 13/2010, de 3 de diciembre»: `sinContenido`
-* cita 27497: BOE-A-2015-13436 (Disposición transitoria segunda. Régimen transitorio de determinadas referencias normativas.) → «artículo 20 del Real Decreto-ley 13/2010, de 3 de diciembre»: `sinContenido`
-* cita 33770: BOE-A-2018-9268 (Disposición adicional centésima quincuagésima octava. Jubilación de los Cuerpos Docentes de la Comunidad Foral de Navarra.) → «artículo 20 del Real Decreto-Ley 13/2010»: `sinContenido` -/
-theorem «BOE-A-2010-18651».entrantes_remisiones : bienFormada «BOE-A-2010-18651».entrantes = true ∧ fallos «BOE-A-2010-18651».entrantes = [
-      ⟨6502, .sinContenido⟩,
-      ⟨18458, .sinContenido⟩,
-      ⟨18473, .sinContenido⟩,
-      ⟨19749, .sinContenido⟩,
-      ⟨26393, .sinContenido⟩,
-      ⟨27497, .sinContenido⟩,
-      ⟨33770, .sinContenido⟩] := by
-  decide +kernel
-
-def «BOE-A-2010-18688».entrantes : Norma := { «BOE-A-2010-18688» with citas := [
-    ⟨40785, 384000000, none, true⟩,
-    ⟨46187, 384000000, none, true⟩,
-    ⟨56399, 384000000, none, true⟩,
-    ⟨40786, 512000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-18688 desde otras normas: 4, 0 no resuelven. -/
-theorem «BOE-A-2010-18688».entrantes_remisiones : bienFormada «BOE-A-2010-18688».entrantes = true ∧ fallos «BOE-A-2010-18688».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-19049».entrantes : Norma := { «BOE-A-2010-19049» with citas := [
-    ⟨35535, 640000000, some 2, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-19049 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-19049».entrantes_remisiones : bienFormada «BOE-A-2010-19049».entrantes = true ∧ fallos «BOE-A-2010-19049».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-19486».entrantes : Norma := { «BOE-A-2010-19486» with citas := [
-    ⟨54393, 1792000000, none, true⟩,
-    ⟨54942, 1792000000, none, true⟩,
-    ⟨56662, 1792000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-19486 desde otras normas: 3, 0 no resuelven. -/
-theorem «BOE-A-2010-19486».entrantes_remisiones : bienFormada «BOE-A-2010-19486».entrantes = true ∧ fallos «BOE-A-2010-19486».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-19703».entrantes : Norma := { «BOE-A-2010-19703» with citas := [
-    ⟨19428, 3072000000, none, true⟩,
-    ⟨20707, 6272000000, none, true⟩,
-    ⟨21428, 6272000000, none, true⟩,
-    ⟨22369, 6272000000, none, true⟩,
-    ⟨24218, 6272000000, none, true⟩,
-    ⟨24259, 6272000000, none, true⟩,
-    ⟨26195, 6272000000, none, true⟩,
-    ⟨26235, 6272000000, none, true⟩,
-    ⟨31535, 6272000000, none, true⟩,
-    ⟨31580, 6272000000, none, true⟩,
-    ⟨33487, 6272000000, none, true⟩,
-    ⟨14196, 7424000000, none, true⟩,
-    ⟨14197, 7424000000, none, true⟩,
-    ⟨14199, 7424000000, none, true⟩,
-    ⟨14201, 7424000000, none, true⟩,
-    ⟨14202, 7424000000, none, true⟩,
-    ⟨14203, 7424000000, none, true⟩,
-    ⟨21472, 10624000000, none, true⟩,
-    ⟨21474, 10624000000, none, true⟩,
-    ⟨21476, 11008000000, none, true⟩,
-    ⟨21692, 12672000000, none, true⟩,
-    ⟨20768, 12800000000, none, true⟩,
-    ⟨20769, 13184000000, none, true⟩,
-    ⟨20770, 13440000000, none, true⟩,
-    ⟨20771, 13568000000, none, true⟩,
-    ⟨20772, 13824000000, none, true⟩,
-    ⟨20773, 14208000000, none, true⟩,
-    ⟨20774, 14464000000, none, true⟩,
-    ⟨20775, 14720000000, none, true⟩,
-    ⟨20776, 15104000000, none, true⟩,
-    ⟨21551, 15232000000, none, true⟩,
-    ⟨19438, 15872000000, none, true⟩,
-    ⟨21094, 16000000000, none, true⟩,
-    ⟨21574, 16512000000, none, true⟩,
-    ⟨21577, 16512000000, none, true⟩,
-    ⟨19440, 16768000000, none, true⟩,
-    ⟨19442, 16896000000, none, true⟩,
-    ⟨19443, 16896000000, none, true⟩,
-    ⟨19444, 16896000000, none, true⟩,
-    ⟨19445, 16896000000, none, true⟩,
-    ⟨19446, 16896000000, none, true⟩,
-    ⟨19448, 16896000000, none, true⟩,
-    ⟨20837, 16896000000, none, true⟩,
-    ⟨21585, 16896000000, none, true⟩,
-    ⟨22497, 16896000000, none, true⟩,
-    ⟨24344, 16896000000, none, true⟩,
-    ⟨26350, 16896000000, none, true⟩,
-    ⟨31677, 16896000000, none, true⟩,
-    ⟨33625, 16896000000, none, true⟩,
-    ⟨36930, 16896000000, none, true⟩,
-    ⟨41475, 16896000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-19703 desde otras normas: 51, 0 no resuelven. -/
-theorem «BOE-A-2010-19703».entrantes_remisiones : bienFormada «BOE-A-2010-19703».entrantes = true ∧ fallos «BOE-A-2010-19703».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-19707».entrantes : Norma := { «BOE-A-2010-19707» with citas := [
-    ⟨40440, 1664000000, none, true⟩,
-    ⟨40446, 1792000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-19707 desde otras normas: 2, 0 no resuelven. -/
-theorem «BOE-A-2010-19707».entrantes_remisiones : bienFormada «BOE-A-2010-19707».entrantes = true ∧ fallos «BOE-A-2010-19707».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-19851».entrantes : Norma := { «BOE-A-2010-19851» with citas := [
-    ⟨21804, 7552000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-19851 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-19851».entrantes_remisiones : bienFormada «BOE-A-2010-19851».entrantes = true ∧ fallos «BOE-A-2010-19851».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-19960».entrantes : Norma := { «BOE-A-2010-19960» with citas := [
-    ⟨19920, 3328000000, none, true⟩,
-    ⟨19925, 3328000000, some 6, true⟩,
-    ⟨19917, 5376000000, none, true⟩,
-    ⟨19918, 5504000000, none, true⟩,
-    ⟨31960, 6144000000, none, true⟩,
-    ⟨19919, 6272000000, none, true⟩,
-    ⟨31961, 6528000000, none, true⟩,
-    ⟨19921, 6784000000, none, true⟩,
-    ⟨19914, 6912000000, none, true⟩,
-    ⟨19926, 6912000000, some 3, true⟩,
-    ⟨19924, 8448000000, none, true⟩,
-    ⟨19922, 9728000000, some 2, true⟩,
-    ⟨19923, 9728000000, some 4, true⟩,
-    ⟨19927, 10880000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-19960 desde otras normas: 14, 0 no resuelven. -/
-theorem «BOE-A-2010-19960».entrantes_remisiones : bienFormada «BOE-A-2010-19960».entrantes = true ∧ fallos «BOE-A-2010-19960».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-20002».entrantes : Norma := { «BOE-A-2010-20002» with citas := [
-    ⟨19801, 640000000, some 2, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-20002 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-20002».entrantes_remisiones : bienFormada «BOE-A-2010-20002».entrantes = true ∧ fallos «BOE-A-2010-20002».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-20014».entrantes : Norma := { «BOE-A-2010-20014» with citas := [
-    ⟨20628, 1152000000, none, true⟩,
-    ⟨20634, 1152000000, none, true⟩,
-    ⟨21756, 1152000000, none, true⟩,
-    ⟨20630, 1280000000, none, true⟩,
-    ⟨20632, 1280000000, none, true⟩,
-    ⟨21757, 1280000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-20014 desde otras normas: 6, 0 no resuelven. -/
-theorem «BOE-A-2010-20014».entrantes_remisiones : bienFormada «BOE-A-2010-20014».entrantes = true ∧ fallos «BOE-A-2010-20014».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-20049».entrantes : Norma := { «BOE-A-2010-20049» with citas := [
-    ⟨33247, 512000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-20049 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-20049».entrantes_remisiones : bienFormada «BOE-A-2010-20049».entrantes = true ∧ fallos «BOE-A-2010-20049».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-20050».entrantes : Norma := { «BOE-A-2010-20050» with citas := [
-    ⟨34563, 256000000, some 3, true⟩,
-    ⟨34565, 256000000, some 4, true⟩,
-    ⟨45343, 256000000, some 4, true⟩,
-    ⟨31216, 512000000, some 2, true⟩,
-    ⟨31220, 512000000, some 3, true⟩,
-    ⟨38545, 512000000, some 2, true⟩,
-    ⟨45887, 512000000, some 2, true⟩,
-    ⟨31217, 768000000, some 1, true⟩,
-    ⟨31219, 768000000, some 2, true⟩,
-    ⟨34562, 768000000, some 2, true⟩,
-    ⟨49051, 768000000, some 2, true⟩,
-    ⟨52426, 768000000, some 2, true⟩,
-    ⟨49050, 896000000, some 2, true⟩,
-    ⟨52437, 896000000, none, true⟩,
-    ⟨29325, 1024000000, some 4, true⟩,
-    ⟨52428, 1024000000, none, true⟩,
-    ⟨52434, 1024000000, none, true⟩,
-    ⟨52429, 1152000000, none, true⟩,
-    ⟨52430, 1280000000, none, true⟩,
-    ⟨29326, 1408000000, some 2, true⟩,
-    ⟨52431, 1408000000, none, true⟩,
-    ⟨19361, 1536000000, none, true⟩,
-    ⟨52432, 1664000000, none, true⟩,
-    ⟨52425, 1920000000, none, true⟩,
-    ⟨52427, 1920000000, none, true⟩,
-    ⟨52433, 2560000000, none, true⟩,
-    ⟨52435, 2560000000, none, true⟩,
-    ⟨52438, 2560000000, some 3, true⟩,
-    ⟨52440, 2560000000, none, true⟩,
-    ⟨52439, 2688000000, none, true⟩,
-    ⟨19359, 3328000000, none, true⟩,
-    ⟨45341, 3328000000, none, true⟩,
-    ⟨45342, 3328000000, none, true⟩,
-    ⟨49256, 3328000000, some 1, true⟩,
-    ⟨33477, 3456000000, some 1, true⟩,
-    ⟨19636, 3584000000, none, true⟩,
-    ⟨25517, 3584000000, none, true⟩,
-    ⟨45340, 3584000000, none, true⟩,
-    ⟨13398, 3712000000, none, true⟩,
-    ⟨39596, 3840000000, none, true⟩,
-    ⟨56565, 4096000000, none, true⟩,
-    ⟨22280, 4480000000, none, true⟩,
-    ⟨34566, 4608000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-20050 desde otras normas: 43, 0 no resuelven. -/
-theorem «BOE-A-2010-20050».entrantes_remisiones : bienFormada «BOE-A-2010-20050».entrantes = true ∧ fallos «BOE-A-2010-20050».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-20055».entrantes : Norma := { «BOE-A-2010-20055» with citas := [
-    ⟨19970, 1152000000, some 1, true⟩,
-    ⟨19971, 1152000000, some 2, true⟩,
-    ⟨19972, 1152000000, none, true⟩,
-    ⟨19973, 1152000000, none, true⟩,
-    ⟨18228, 1536000000, none, true⟩,
-    ⟨49339, 2048000000, none, true⟩,
-    ⟨45393, 2560000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-20055 desde otras normas: 7, 0 no resuelven. -/
-theorem «BOE-A-2010-20055».entrantes_remisiones : bienFormada «BOE-A-2010-20055».entrantes = true ∧ fallos «BOE-A-2010-20055».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-20072».entrantes : Norma := { «BOE-A-2010-20072» with citas := [
-    ⟨359, 256000000, none, true⟩,
-    ⟨360, 896000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-20072 desde otras normas: 2, 0 no resuelven. -/
-theorem «BOE-A-2010-20072».entrantes_remisiones : bienFormada «BOE-A-2010-20072».entrantes = true ∧ fallos «BOE-A-2010-20072».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-20139».entrantes : Norma := { «BOE-A-2010-20139» with citas := [
-    ⟨49665, 384000000, some 2, true⟩,
-    ⟨49666, 384000000, none, true⟩,
-    ⟨49680, 384000000, some 1, true⟩,
-    ⟨49681, 384000000, some 7, true⟩,
-    ⟨49684, 384000000, some 2, true⟩,
-    ⟨49685, 384000000, some 2, true⟩,
-    ⟨23091, 1152000000, some 2, true⟩,
-    ⟨49674, 1152000000, none, true⟩,
-    ⟨49675, 1152000000, some 2, true⟩,
-    ⟨49678, 1152000000, none, true⟩,
-    ⟨49676, 1280000000, none, true⟩,
-    ⟨49677, 1280000000, none, true⟩,
-    ⟨49679, 1280000000, none, true⟩,
-    ⟨49691, 1664000000, none, true⟩,
-    ⟨34642, 2688000000, some 2, true⟩,
-    ⟨42440, 2688000000, some 2, true⟩,
-    ⟨45603, 2688000000, some 2, true⟩,
-    ⟨49546, 2688000000, some 2, true⟩,
-    ⟨49670, 2688000000, none, true⟩,
-    ⟨51944, 2688000000, some 2, true⟩,
-    ⟨18516, 2816000000, some 3, true⟩,
-    ⟨34620, 2816000000, none, true⟩,
-    ⟨34643, 2816000000, none, true⟩,
-    ⟨42414, 2816000000, some 5, true⟩,
-    ⟨42425, 2816000000, some 5, true⟩,
-    ⟨42429, 2816000000, some 5, true⟩,
-    ⟨42441, 2816000000, some 5, true⟩,
-    ⟨45575, 2816000000, some 5, true⟩,
-    ⟨45587, 2816000000, some 5, true⟩,
-    ⟨45592, 2816000000, some 5, true⟩,
-    ⟨45604, 2816000000, some 5, true⟩,
-    ⟨49517, 2816000000, none, true⟩,
-    ⟨49528, 2816000000, some 5, true⟩,
-    ⟨49533, 2816000000, some 5, true⟩,
-    ⟨49547, 2816000000, none, true⟩,
-    ⟨49672, 2816000000, some 5, true⟩,
-    ⟨50877, 2816000000, some 5, true⟩,
-    ⟨50878, 2816000000, some 5, true⟩,
-    ⟨51914, 2816000000, none, true⟩,
-    ⟨51926, 2816000000, some 5, true⟩,
-    ⟨51931, 2816000000, some 5, true⟩,
-    ⟨51945, 2816000000, none, true⟩,
-    ⟨49689, 3072000000, none, true⟩,
-    ⟨18517, 3328000000, some 5, true⟩,
-    ⟨49667, 5120000000, some 2, true⟩,
-    ⟨49671, 5504000000, none, true⟩,
-    ⟨23079, 5760000000, some 3, true⟩,
-    ⟨23078, 6144000000, none, true⟩,
-    ⟨23080, 6272000000, none, true⟩,
-    ⟨49669, 6400000000, none, true⟩,
-    ⟨18515, 6528000000, none, true⟩,
-    ⟨49693, 6784000000, none, true⟩,
-    ⟨49682, 7552000000, none, true⟩,
-    ⟨49683, 7680000000, none, true⟩,
-    ⟨49662, 7936000000, some 1, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-20139 desde otras normas: 55, 0 no resuelven. -/
-theorem «BOE-A-2010-20139».entrantes_remisiones : bienFormada «BOE-A-2010-20139».entrantes = true ∧ fallos «BOE-A-2010-20139».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-20151».entrantes : Norma := { «BOE-A-2010-20151» with citas := [
-    ⟨35032, 768000000, some 3, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-20151 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-20151».entrantes_remisiones : bienFormada «BOE-A-2010-20151».entrantes = true ∧ fallos «BOE-A-2010-20151».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-3098».entrantes : Norma := { «BOE-A-2010-3098» with citas := [
-    ⟨19168, 256000000, some 7, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-3098 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-3098».entrantes_remisiones : bienFormada «BOE-A-2010-3098».entrantes = true ∧ fallos «BOE-A-2010-3098».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-3514».entrantes : Norma := { «BOE-A-2010-3514» with citas := [
-    ⟨55706, 384000000, none, true⟩,
-    ⟨48918, 640000128, none, true⟩,
-    ⟨48921, 640000384, none, true⟩,
-    ⟨48919, 896000064, none, true⟩,
-    ⟨48920, 896000064, none, true⟩,
-    ⟨48917, 896000320, none, true⟩,
-    ⟨55715, 1664000064, none, true⟩,
-    ⟨16508, 1920000000, none, true⟩,
-    ⟨55712, 1920000000, none, true⟩,
-    ⟨55720, 1920000000, none, true⟩,
-    ⟨55724, 1920000000, none, true⟩,
-    ⟨55726, 1920000000, none, true⟩,
-    ⟨55721, 2048000000, none, true⟩,
-    ⟨55722, 2048000000, some 1, true⟩,
-    ⟨55725, 2048000000, none, true⟩,
-    ⟨55707, 2176000000, some 1, true⟩,
-    ⟨55708, 2176000000, some 1, true⟩,
-    ⟨55711, 2176000000, some 2, true⟩,
-    ⟨17432, 2432000000, some 2, true⟩,
-    ⟨55723, 2432000128, none, true⟩,
-    ⟨55727, 2560000000, none, true⟩,
-    ⟨55719, 2688000000, none, true⟩,
-    ⟨55728, 2688000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-3514 desde otras normas: 23, 0 no resuelven. -/
-theorem «BOE-A-2010-3514».entrantes_remisiones : bienFormada «BOE-A-2010-3514».entrantes = true ∧ fallos «BOE-A-2010-3514».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-4130».entrantes : Norma := { «BOE-A-2010-4130» with citas := [
-    ⟨16762, 256000000, some 2, true⟩,
-    ⟨16761, 512000000, some 1, true⟩,
-    ⟨16763, 896000000, none, true⟩,
-    ⟨30099, 896000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-4130 desde otras normas: 4, 0 no resuelven. -/
-theorem «BOE-A-2010-4130».entrantes_remisiones : bienFormada «BOE-A-2010-4130».entrantes = true ∧ fallos «BOE-A-2010-4130».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-4132».entrantes : Norma := { «BOE-A-2010-4132» with citas := [
-    ⟨57247, 2048000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-4132 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-4132».entrantes_remisiones : bienFormada «BOE-A-2010-4132».entrantes = true ∧ fallos «BOE-A-2010-4132».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-4219».entrantes : Norma := { «BOE-A-2010-4219» with citas := [
-    ⟨24906, 256000000, some 2, true⟩,
-    ⟨30864, 3840000000, some 1, true⟩,
-    ⟨34550, 3840000000, none, true⟩,
-    ⟨34551, 3968000000, none, true⟩,
-    ⟨34552, 4096000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-4219 desde otras normas: 5, 0 no resuelven. -/
-theorem «BOE-A-2010-4219».entrantes_remisiones : bienFormada «BOE-A-2010-4219».entrantes = true ∧ fallos «BOE-A-2010-4219».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2010-4518».entrantes : Norma := { «BOE-A-2010-4518» with citas := [
-    ⟨39294, 768000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2010-4518 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2010-4518».entrantes_remisiones : bienFormada «BOE-A-2010-4518».entrantes = true ∧ fallos «BOE-A-2010-4518».entrantes = [] := by
-  decide +kernel
-
 def «BOE-A-2010-5293».entrantes : Norma := { «BOE-A-2010-5293» with citas := [
-    ⟨4112, 384000000, none, true⟩,
-    ⟨42170, 768000000, some 3, true⟩] }
+    ⟨4093, 384000000, none, true⟩,
+    ⟨42095, 768000000, some 3, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-5293 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-5293».entrantes_remisiones : bienFormada «BOE-A-2010-5293».entrantes = true ∧ fallos «BOE-A-2010-5293».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-5303».entrantes : Norma := { «BOE-A-2010-5303» with citas := [
-    ⟨25482, 512000000, none, true⟩,
-    ⟨20397, 640000000, none, true⟩,
-    ⟨57235, 640000000, some 3, true⟩,
-    ⟨16598, 1664000000, none, true⟩,
-    ⟨57885, 2688000000, some 3, true⟩,
-    ⟨8323, 4352000000, none, true⟩,
-    ⟨8324, 4480000000, none, true⟩,
-    ⟨57829, 5248000000, none, true⟩,
-    ⟨57655, 5888000000, some 3, true⟩,
-    ⟨57681, 11520000000, some 6, true⟩,
-    ⟨57561, 14720000000, some 2, true⟩,
-    ⟨57543, 14848000000, some 2, true⟩,
-    ⟨57511, 15104000000, some 1, true⟩,
-    ⟨57926, 15232000000, some 2, true⟩,
-    ⟨34256, 15360000000, some 1, true⟩,
-    ⟨57650, 15360000000, none, true⟩,
-    ⟨57682, 15360000064, none, true⟩,
-    ⟨57678, 15872000000, some 4, true⟩,
-    ⟨57679, 15872000000, some 2, true⟩,
-    ⟨57476, 15872000064, none, true⟩,
-    ⟨58063, 15872000192, some 3, true⟩,
-    ⟨51269, 16512000000, some 1, true⟩,
-    ⟨57717, 16512000000, none, true⟩] }
+    ⟨25421, 512000000, none, true⟩,
+    ⟨20338, 640000000, none, true⟩,
+    ⟨56811, 640000000, some 3, true⟩,
+    ⟨16545, 1664000000, none, true⟩,
+    ⟨57447, 2688000000, some 3, true⟩,
+    ⟨8291, 4352000000, none, true⟩,
+    ⟨8292, 4480000000, none, true⟩,
+    ⟨57391, 5248000000, none, true⟩,
+    ⟨57217, 5888000000, some 3, true⟩,
+    ⟨57243, 11520000000, some 6, true⟩,
+    ⟨57123, 14720000000, some 2, true⟩,
+    ⟨57105, 14848000000, some 2, true⟩,
+    ⟨57073, 15104000000, some 1, true⟩,
+    ⟨57488, 15232000000, some 2, true⟩,
+    ⟨34182, 15360000000, some 1, true⟩,
+    ⟨57212, 15360000000, none, true⟩,
+    ⟨57244, 15360000064, none, true⟩,
+    ⟨57240, 15872000000, some 4, true⟩,
+    ⟨57241, 15872000000, some 2, true⟩,
+    ⟨57038, 15872000064, none, true⟩,
+    ⟨57625, 15872000192, some 3, true⟩,
+    ⟨51185, 16512000000, some 1, true⟩,
+    ⟨57279, 16512000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-5303 desde otras normas: 23, 0 no resuelven. -/
 theorem «BOE-A-2010-5303».entrantes_remisiones : bienFormada «BOE-A-2010-5303».entrantes = true ∧ fallos «BOE-A-2010-5303».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-5493».entrantes : Norma := { «BOE-A-2010-5493» with citas := [
-    ⟨55365, 6016000000, none, true⟩,
-    ⟨43645, 6784000000, some 2, true⟩] }
+    ⟨55167, 6016000000, none, true⟩,
+    ⟨43570, 6784000000, some 2, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-5493 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-5493».entrantes_remisiones : bienFormada «BOE-A-2010-5493».entrantes = true ∧ fallos «BOE-A-2010-5493».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-563».entrantes : Norma := { «BOE-A-2010-563» with citas := [
-    ⟨58447, 2432000000, none, true⟩,
-    ⟨24731, 8576000000, none, true⟩] }
+    ⟨58009, 2432000000, none, true⟩,
+    ⟨24672, 8576000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-563 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-563».entrantes_remisiones : bienFormada «BOE-A-2010-563».entrantes = true ∧ fallos «BOE-A-2010-563».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-5662».entrantes : Norma := { «BOE-A-2010-5662» with citas := [
-    ⟨20471, 1664000000, none, true⟩] }
+    ⟨20412, 1664000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-5662 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2010-5662».entrantes_remisiones : bienFormada «BOE-A-2010-5662».entrantes = true ∧ fallos «BOE-A-2010-5662».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-5788».entrantes : Norma := { «BOE-A-2010-5788» with citas := [
-    ⟨19426, 896000000, none, true⟩] }
+    ⟨19370, 896000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-5788 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2010-5788».entrantes_remisiones : bienFormada «BOE-A-2010-5788».entrantes = true ∧ fallos «BOE-A-2010-5788».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-5879».entrantes : Norma := { «BOE-A-2010-5879» with citas := [
-    ⟨29675, 2432000000, none, true⟩,
-    ⟨17445, 2688000000, none, true⟩,
-    ⟨21189, 2688000000, none, true⟩,
-    ⟨17437, 2816000000, none, true⟩] }
+    ⟨29601, 2432000000, none, true⟩,
+    ⟨17392, 2688000000, none, true⟩,
+    ⟨21130, 2688000000, none, true⟩,
+    ⟨17384, 2816000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-5879 desde otras normas: 4, 0 no resuelven. -/
 theorem «BOE-A-2010-5879».entrantes_remisiones : bienFormada «BOE-A-2010-5879».entrantes = true ∧ fallos «BOE-A-2010-5879».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-5882».entrantes : Norma := { «BOE-A-2010-5882» with citas := [
-    ⟨40631, 2944000000, none, true⟩,
-    ⟨40632, 3072000000, none, true⟩] }
+    ⟨40556, 2944000000, none, true⟩,
+    ⟨40557, 3072000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-5882 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-5882».entrantes_remisiones : bienFormada «BOE-A-2010-5882».entrantes = true ∧ fallos «BOE-A-2010-5882».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-5983».entrantes : Norma := { «BOE-A-2010-5983» with citas := [
-    ⟨37960, 128000000, none, true⟩,
-    ⟨16896, 256000000, none, true⟩] }
+    ⟨37885, 128000000, none, true⟩,
+    ⟨16843, 256000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-5983 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-5983».entrantes_remisiones : bienFormada «BOE-A-2010-5983».entrantes = true ∧ fallos «BOE-A-2010-5983».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-6044».entrantes : Norma := { «BOE-A-2010-6044» with citas := [
-    ⟨27429, 512000000, none, true⟩,
-    ⟨27430, 640000000, none, true⟩] }
+    ⟨27368, 512000000, none, true⟩,
+    ⟨27369, 640000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-6044 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-6044».entrantes_remisiones : bienFormada «BOE-A-2010-6044».entrantes = true ∧ fallos «BOE-A-2010-6044».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-6291».entrantes : Norma := { «BOE-A-2010-6291» with citas := [
-    ⟨21824, 256000000, some 2, true⟩,
-    ⟨16655, 1024000000, some 2, true⟩,
-    ⟨16654, 1408000000, some 2, true⟩,
-    ⟨16652, 2304000000, none, true⟩,
-    ⟨16653, 2304000000, none, true⟩,
-    ⟨16656, 2304000000, none, true⟩] }
+    ⟨21765, 256000000, some 2, true⟩,
+    ⟨16602, 1024000000, some 2, true⟩,
+    ⟨16601, 1408000000, some 2, true⟩,
+    ⟨16599, 2304000000, none, true⟩,
+    ⟨16600, 2304000000, none, true⟩,
+    ⟨16603, 2304000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-6291 desde otras normas: 6, 0 no resuelven. -/
 theorem «BOE-A-2010-6291».entrantes_remisiones : bienFormada «BOE-A-2010-6291».entrantes = true ∧ fallos «BOE-A-2010-6291».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-6562».entrantes : Norma := { «BOE-A-2010-6562» with citas := [
-    ⟨7120, 5376000000, none, true⟩,
-    ⟨23240, 5376000000, some 3, true⟩] }
+    ⟨7099, 5376000000, none, true⟩,
+    ⟨23181, 5376000000, some 3, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-6562 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-6562».entrantes_remisiones : bienFormada «BOE-A-2010-6562».entrantes = true ∧ fallos «BOE-A-2010-6562».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-658».entrantes : Norma := { «BOE-A-2010-658» with citas := [
-    ⟨28115, 3840000000, none, true⟩] }
+    ⟨28054, 3840000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-658 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2010-658».entrantes_remisiones : bienFormada «BOE-A-2010-658».entrantes = true ∧ fallos «BOE-A-2010-658».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-6737».entrantes : Norma := { «BOE-A-2010-6737» with citas := [
-    ⟨12808, 128000000, some 5, true⟩,
-    ⟨42606, 128000000, none, true⟩,
-    ⟨43566, 128000000, some 2, true⟩,
-    ⟨47889, 128000000, none, true⟩,
-    ⟨20582, 256000000, some 1, true⟩,
-    ⟨20584, 256000000, some 1, true⟩,
-    ⟨24977, 256000000, none, true⟩,
-    ⟨25000, 256000000, some 1, true⟩,
-    ⟨25002, 256000000, some 1, true⟩,
-    ⟨25009, 256000000, some 1, true⟩,
-    ⟨25010, 256000000, some 1, true⟩,
-    ⟨25011, 256000000, some 1, true⟩,
-    ⟨25014, 256000000, some 1, true⟩,
-    ⟨25017, 256000000, some 1, true⟩,
-    ⟨25029, 256000000, none, true⟩,
-    ⟨25032, 256000000, none, true⟩,
-    ⟨25036, 256000000, some 1, true⟩,
-    ⟨28493, 256000000, some 1, true⟩,
-    ⟨28494, 256000000, none, true⟩,
-    ⟨28496, 256000000, none, true⟩,
-    ⟨34410, 256000000, some 1, true⟩,
-    ⟨34412, 256000000, some 1, true⟩,
-    ⟨44467, 256000000, some 1, true⟩,
-    ⟨47291, 256000000, none, true⟩,
-    ⟨47294, 256000000, none, true⟩,
-    ⟨55091, 256000000, some 1, true⟩,
-    ⟨55092, 256000000, some 1, true⟩,
-    ⟨55093, 256000000, some 1, true⟩,
-    ⟨25023, 384000000, none, true⟩,
-    ⟨7434, 512000000, some 2, true⟩,
-    ⟨7443, 512000000, some 2, true⟩,
-    ⟨8697, 512000000, none, true⟩,
-    ⟨8712, 512000000, none, true⟩,
-    ⟨12732, 512000000, none, true⟩,
-    ⟨12789, 512000000, none, true⟩,
-    ⟨12802, 512000000, none, true⟩,
-    ⟨12804, 512000000, none, true⟩,
-    ⟨12805, 512000000, none, true⟩,
-    ⟨12807, 512000000, none, true⟩,
-    ⟨12812, 512000000, none, true⟩,
-    ⟨12907, 512000000, none, true⟩,
-    ⟨23409, 512000000, none, true⟩,
-    ⟨23413, 512000000, none, true⟩,
-    ⟨23414, 512000000, none, true⟩,
-    ⟨23415, 512000000, none, true⟩,
-    ⟨25003, 512000000, some 4, true⟩,
-    ⟨25024, 512000000, none, true⟩,
-    ⟨47285, 512000000, none, true⟩,
-    ⟨47288, 512000000, none, true⟩,
-    ⟨47286, 512000064, none, true⟩,
-    ⟨47289, 512000064, none, true⟩,
-    ⟨47290, 512000064, none, true⟩,
-    ⟨47287, 512000128, none, true⟩,
-    ⟨24992, 896000000, some 3, true⟩,
-    ⟨24995, 1024000000, none, true⟩,
-    ⟨24981, 1536000000, none, true⟩,
-    ⟨25005, 1536000000, none, true⟩,
-    ⟨28072, 1792000000, none, true⟩,
-    ⟨24982, 2176000000, none, true⟩,
-    ⟨24984, 2176000000, none, true⟩,
-    ⟨24986, 2176000000, none, true⟩,
-    ⟨24988, 2176000000, none, true⟩,
-    ⟨24990, 2176000000, none, true⟩,
-    ⟨24994, 2176000000, none, true⟩,
-    ⟨25018, 2176000000, none, true⟩,
-    ⟨27092, 2176000000, none, true⟩,
-    ⟨24987, 2304000000, none, true⟩,
-    ⟨24989, 2304000000, none, true⟩,
-    ⟨24991, 2304000000, none, true⟩,
-    ⟨24993, 2304000000, none, true⟩,
-    ⟨25006, 2304000000, some 2, true⟩,
-    ⟨25037, 2304000000, none, true⟩,
-    ⟨27093, 2304000000, some 2, true⟩,
-    ⟨44468, 2560000000, none, true⟩,
-    ⟨25028, 2688000000, none, true⟩,
-    ⟨25013, 3200000000, none, true⟩,
-    ⟨25025, 3200000000, none, true⟩,
-    ⟨25021, 3456000000, none, true⟩,
-    ⟨27090, 3456000000, none, true⟩,
-    ⟨27091, 3456000000, none, true⟩,
-    ⟨25019, 3584000000, none, true⟩,
-    ⟨25022, 3840000000, some 2, true⟩,
-    ⟨25015, 3968000000, some 1, true⟩,
-    ⟨25020, 3968000000, none, true⟩,
-    ⟨24610, 4096000000, some 3, true⟩,
-    ⟨25039, 4096000000, some 2, true⟩,
-    ⟨25040, 4096000000, some 3, true⟩,
-    ⟨43571, 4096000000, none, true⟩,
-    ⟨55090, 4096000128, none, true⟩,
-    ⟨25046, 4224000000, some 1, true⟩,
-    ⟨25047, 4224000000, some 2, true⟩,
-    ⟨25048, 4224000000, some 5, true⟩,
-    ⟨20402, 4352000000, some 2, true⟩,
-    ⟨24999, 4352000000, some 2, true⟩,
-    ⟨25008, 4352000000, none, true⟩,
-    ⟨25033, 4352000000, none, true⟩,
-    ⟨25034, 4352000000, none, true⟩,
-    ⟨25044, 4352000000, none, true⟩,
-    ⟨25051, 4352000000, none, true⟩,
-    ⟨25052, 4352000000, none, true⟩,
-    ⟨44456, 4352000000, none, true⟩,
-    ⟨44457, 4352000000, some 1, true⟩,
-    ⟨44458, 4352000000, some 2, true⟩,
-    ⟨44459, 4352000000, some 1, true⟩,
-    ⟨44460, 4352000000, some 2, true⟩,
-    ⟨44461, 4352000000, some 1, true⟩,
-    ⟨44463, 4352000000, some 3, true⟩,
-    ⟨44465, 4352000000, some 3, true⟩,
-    ⟨44466, 4352000000, some 3, true⟩,
-    ⟨49690, 4352000000, some 2, true⟩,
-    ⟨44462, 4480000000, some 2, true⟩,
-    ⟨44464, 4480000000, some 4, true⟩,
-    ⟨25026, 4992000000, none, true⟩,
-    ⟨25027, 4992000000, none, true⟩,
-    ⟨25030, 4992000000, none, true⟩,
-    ⟨25031, 4992000000, none, true⟩,
-    ⟨25004, 5376000000, some 2, true⟩,
-    ⟨25035, 5376000000, some 1, true⟩,
-    ⟨25054, 5376000000, none, true⟩,
-    ⟨27094, 5376000000, none, true⟩,
-    ⟨24609, 5504000000, none, true⟩,
-    ⟨25042, 5504000000, some 4, true⟩,
-    ⟨25043, 5504000000, none, true⟩,
-    ⟨43567, 5504000000, some 3, true⟩,
-    ⟨25049, 5632000000, some 2, true⟩,
-    ⟨25050, 5632000000, some 2, true⟩,
-    ⟨25053, 5632000000, some 2, true⟩,
-    ⟨25055, 5632000000, some 2, true⟩,
-    ⟨25057, 5632000000, none, true⟩,
-    ⟨25060, 5632000000, some 2, true⟩,
-    ⟨25061, 5632000000, some 2, true⟩,
-    ⟨8580, 5760000000, some 4, true⟩,
-    ⟨11372, 5760000000, some 4, true⟩,
-    ⟨20029, 5760000000, some 4, true⟩,
-    ⟨20032, 5760000000, some 4, true⟩,
-    ⟨25064, 5760000000, none, true⟩,
-    ⟨47802, 5760000000, some 4, true⟩,
-    ⟨25038, 5888000000, none, true⟩,
-    ⟨25062, 5888000000, none, true⟩,
-    ⟨25065, 5888000000, none, true⟩,
-    ⟨43568, 5888000000, some 1, true⟩,
-    ⟨43569, 5888000000, none, true⟩,
-    ⟨18983, 6016000000, none, true⟩,
-    ⟨25012, 6016000000, none, true⟩,
-    ⟨25056, 6016000000, some 3, true⟩,
-    ⟨18984, 6144000000, some 1, true⟩,
-    ⟨25058, 6528000000, some 1, true⟩,
-    ⟨25059, 6656000000, some 1, true⟩,
-    ⟨25045, 7808000000, some 2, true⟩] }
+    ⟨12781, 128000000, some 5, true⟩,
+    ⟨42531, 128000000, none, true⟩,
+    ⟨43491, 128000000, some 2, true⟩,
+    ⟨47805, 128000000, none, true⟩,
+    ⟨20523, 256000000, some 1, true⟩,
+    ⟨20525, 256000000, some 1, true⟩,
+    ⟨24918, 256000000, none, true⟩,
+    ⟨24941, 256000000, some 1, true⟩,
+    ⟨24943, 256000000, some 1, true⟩,
+    ⟨24950, 256000000, some 1, true⟩,
+    ⟨24951, 256000000, some 1, true⟩,
+    ⟨24952, 256000000, some 1, true⟩,
+    ⟨24955, 256000000, some 1, true⟩,
+    ⟨24958, 256000000, some 1, true⟩,
+    ⟨24970, 256000000, none, true⟩,
+    ⟨24973, 256000000, none, true⟩,
+    ⟨24977, 256000000, some 1, true⟩,
+    ⟨28419, 256000000, some 1, true⟩,
+    ⟨28420, 256000000, none, true⟩,
+    ⟨28422, 256000000, none, true⟩,
+    ⟨34336, 256000000, some 1, true⟩,
+    ⟨34338, 256000000, some 1, true⟩,
+    ⟨44389, 256000000, some 1, true⟩,
+    ⟨47211, 256000000, none, true⟩,
+    ⟨47214, 256000000, none, true⟩,
+    ⟨54947, 256000000, some 1, true⟩,
+    ⟨54948, 256000000, some 1, true⟩,
+    ⟨54949, 256000000, some 1, true⟩,
+    ⟨24964, 384000000, none, true⟩,
+    ⟨7413, 512000000, some 2, true⟩,
+    ⟨7422, 512000000, some 2, true⟩,
+    ⟨8665, 512000000, none, true⟩,
+    ⟨8680, 512000000, none, true⟩,
+    ⟨12705, 512000000, none, true⟩,
+    ⟨12762, 512000000, none, true⟩,
+    ⟨12775, 512000000, none, true⟩,
+    ⟨12777, 512000000, none, true⟩,
+    ⟨12778, 512000000, none, true⟩,
+    ⟨12780, 512000000, none, true⟩,
+    ⟨12785, 512000000, none, true⟩,
+    ⟨12880, 512000000, none, true⟩,
+    ⟨23350, 512000000, none, true⟩,
+    ⟨23354, 512000000, none, true⟩,
+    ⟨23355, 512000000, none, true⟩,
+    ⟨23356, 512000000, none, true⟩,
+    ⟨24944, 512000000, some 4, true⟩,
+    ⟨24965, 512000000, none, true⟩,
+    ⟨47205, 512000000, none, true⟩,
+    ⟨47208, 512000000, none, true⟩,
+    ⟨47206, 512000064, none, true⟩,
+    ⟨47209, 512000064, none, true⟩,
+    ⟨47210, 512000064, none, true⟩,
+    ⟨47207, 512000128, none, true⟩,
+    ⟨24933, 896000000, some 3, true⟩,
+    ⟨24936, 1024000000, none, true⟩,
+    ⟨24922, 1536000000, none, true⟩,
+    ⟨24946, 1536000000, none, true⟩,
+    ⟨28011, 1792000000, none, true⟩,
+    ⟨24923, 2176000000, none, true⟩,
+    ⟨24925, 2176000000, none, true⟩,
+    ⟨24927, 2176000000, none, true⟩,
+    ⟨24929, 2176000000, none, true⟩,
+    ⟨24931, 2176000000, none, true⟩,
+    ⟨24935, 2176000000, none, true⟩,
+    ⟨24959, 2176000000, none, true⟩,
+    ⟨27031, 2176000000, none, true⟩,
+    ⟨24928, 2304000000, none, true⟩,
+    ⟨24930, 2304000000, none, true⟩,
+    ⟨24932, 2304000000, none, true⟩,
+    ⟨24934, 2304000000, none, true⟩,
+    ⟨24947, 2304000000, some 2, true⟩,
+    ⟨24978, 2304000000, none, true⟩,
+    ⟨27032, 2304000000, some 2, true⟩,
+    ⟨44390, 2560000000, none, true⟩,
+    ⟨24969, 2688000000, none, true⟩,
+    ⟨24954, 3200000000, none, true⟩,
+    ⟨24966, 3200000000, none, true⟩,
+    ⟨24962, 3456000000, none, true⟩,
+    ⟨27029, 3456000000, none, true⟩,
+    ⟨27030, 3456000000, none, true⟩,
+    ⟨24960, 3584000000, none, true⟩,
+    ⟨24963, 3840000000, some 2, true⟩,
+    ⟨24956, 3968000000, some 1, true⟩,
+    ⟨24961, 3968000000, none, true⟩,
+    ⟨24551, 4096000000, some 3, true⟩,
+    ⟨24980, 4096000000, some 2, true⟩,
+    ⟨24981, 4096000000, some 3, true⟩,
+    ⟨43496, 4096000000, none, true⟩,
+    ⟨54946, 4096000128, none, true⟩,
+    ⟨24987, 4224000000, some 1, true⟩,
+    ⟨24988, 4224000000, some 2, true⟩,
+    ⟨24989, 4224000000, some 5, true⟩,
+    ⟨20343, 4352000000, some 2, true⟩,
+    ⟨24940, 4352000000, some 2, true⟩,
+    ⟨24949, 4352000000, none, true⟩,
+    ⟨24974, 4352000000, none, true⟩,
+    ⟨24975, 4352000000, none, true⟩,
+    ⟨24985, 4352000000, none, true⟩,
+    ⟨24992, 4352000000, none, true⟩,
+    ⟨24993, 4352000000, none, true⟩,
+    ⟨44378, 4352000000, none, true⟩,
+    ⟨44379, 4352000000, some 1, true⟩,
+    ⟨44380, 4352000000, some 2, true⟩,
+    ⟨44381, 4352000000, some 1, true⟩,
+    ⟨44382, 4352000000, some 2, true⟩,
+    ⟨44383, 4352000000, some 1, true⟩,
+    ⟨44385, 4352000000, some 3, true⟩,
+    ⟨44387, 4352000000, some 3, true⟩,
+    ⟨44388, 4352000000, some 3, true⟩,
+    ⟨49606, 4352000000, some 2, true⟩,
+    ⟨44384, 4480000000, some 2, true⟩,
+    ⟨44386, 4480000000, some 4, true⟩,
+    ⟨24967, 4992000000, none, true⟩,
+    ⟨24968, 4992000000, none, true⟩,
+    ⟨24971, 4992000000, none, true⟩,
+    ⟨24972, 4992000000, none, true⟩,
+    ⟨24945, 5376000000, some 2, true⟩,
+    ⟨24976, 5376000000, some 1, true⟩,
+    ⟨24995, 5376000000, none, true⟩,
+    ⟨27033, 5376000000, none, true⟩,
+    ⟨24550, 5504000000, none, true⟩,
+    ⟨24983, 5504000000, some 4, true⟩,
+    ⟨24984, 5504000000, none, true⟩,
+    ⟨43492, 5504000000, some 3, true⟩,
+    ⟨24990, 5632000000, some 2, true⟩,
+    ⟨24991, 5632000000, some 2, true⟩,
+    ⟨24994, 5632000000, some 2, true⟩,
+    ⟨24996, 5632000000, some 2, true⟩,
+    ⟨24998, 5632000000, none, true⟩,
+    ⟨25001, 5632000000, some 2, true⟩,
+    ⟨25002, 5632000000, some 2, true⟩,
+    ⟨8548, 5760000000, some 4, true⟩,
+    ⟨11335, 5760000000, some 4, true⟩,
+    ⟨19970, 5760000000, some 4, true⟩,
+    ⟨19973, 5760000000, some 4, true⟩,
+    ⟨25005, 5760000000, none, true⟩,
+    ⟨47718, 5760000000, some 4, true⟩,
+    ⟨24979, 5888000000, none, true⟩,
+    ⟨25003, 5888000000, none, true⟩,
+    ⟨25006, 5888000000, none, true⟩,
+    ⟨43493, 5888000000, some 1, true⟩,
+    ⟨43494, 5888000000, none, true⟩,
+    ⟨18928, 6016000000, none, true⟩,
+    ⟨24953, 6016000000, none, true⟩,
+    ⟨24997, 6016000000, some 3, true⟩,
+    ⟨18929, 6144000000, some 1, true⟩,
+    ⟨24999, 6528000000, some 1, true⟩,
+    ⟨25000, 6656000000, some 1, true⟩,
+    ⟨24986, 7808000000, some 2, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-6737 desde otras normas: 149, 0 no resuelven. -/
 theorem «BOE-A-2010-6737».entrantes_remisiones : bienFormada «BOE-A-2010-6737».entrantes = true ∧ fallos «BOE-A-2010-6737».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-6960».entrantes : Norma := { «BOE-A-2010-6960» with citas := [
-    ⟨41216, 1024000000, none, true⟩] }
+    ⟨41141, 1024000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-6960 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2010-6960».entrantes_remisiones : bienFormada «BOE-A-2010-6960».entrantes = true ∧ fallos «BOE-A-2010-6960».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-7333».entrantes : Norma := { «BOE-A-2010-7333» with citas := [
-    ⟨16716, 3200000000, none, true⟩,
-    ⟨16717, 3712000000, none, true⟩,
-    ⟨16718, 8832000000, none, true⟩,
-    ⟨16719, 8960000000, none, true⟩,
-    ⟨16720, 9088000000, none, true⟩] }
+    ⟨16663, 3200000000, none, true⟩,
+    ⟨16664, 3712000000, none, true⟩,
+    ⟨16665, 8832000000, none, true⟩,
+    ⟨16666, 8960000000, none, true⟩,
+    ⟨16667, 9088000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-7333 desde otras normas: 5, 0 no resuelven. -/
 theorem «BOE-A-2010-7333».entrantes_remisiones : bienFormada «BOE-A-2010-7333».entrantes = true ∧ fallos «BOE-A-2010-7333».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-735».entrantes : Norma := { «BOE-A-2010-735» with citas := [
-    ⟨16853, 4608000000, none, true⟩,
-    ⟨21159, 11136000000, none, true⟩] }
+    ⟨16800, 4608000000, none, true⟩,
+    ⟨21100, 11136000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-735 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-735».entrantes_remisiones : bienFormada «BOE-A-2010-735».entrantes = true ∧ fallos «BOE-A-2010-735».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-738».entrantes : Norma := { «BOE-A-2010-738» with citas := [
-    ⟨42156, 640000000, none, true⟩,
-    ⟨24734, 1152000000, none, true⟩] }
+    ⟨42081, 640000000, none, true⟩,
+    ⟨24675, 1152000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-738 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-738».entrantes_remisiones : bienFormada «BOE-A-2010-738».entrantes = true ∧ fallos «BOE-A-2010-738».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-8115».entrantes : Norma := { «BOE-A-2010-8115» with citas := [
-    ⟨48591, 896000000, none, true⟩,
-    ⟨48592, 1024000000, none, true⟩,
-    ⟨52055, 4224000000, none, true⟩,
-    ⟨20041, 6400000000, none, true⟩] }
+    ⟨48507, 896000000, none, true⟩,
+    ⟨48508, 1024000000, none, true⟩,
+    ⟨51971, 4224000000, none, true⟩,
+    ⟨19982, 6400000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-8115 desde otras normas: 4, 0 no resuelven. -/
 theorem «BOE-A-2010-8115».entrantes_remisiones : bienFormada «BOE-A-2010-8115».entrantes = true ∧ fallos «BOE-A-2010-8115».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-8122».entrantes : Norma := { «BOE-A-2010-8122» with citas := [
-    ⟨19700, 1664000000, none, true⟩,
-    ⟨19701, 1664000000, none, true⟩,
-    ⟨18329, 1792000000, none, true⟩,
-    ⟨16645, 1920000000, none, true⟩,
-    ⟨17447, 1920000000, none, true⟩] }
+    ⟨19644, 1664000000, none, true⟩,
+    ⟨19645, 1664000000, none, true⟩,
+    ⟨18274, 1792000000, none, true⟩,
+    ⟨16592, 1920000000, none, true⟩,
+    ⟨17394, 1920000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-8122 desde otras normas: 5, 0 no resuelven. -/
 theorem «BOE-A-2010-8122».entrantes_remisiones : bienFormada «BOE-A-2010-8122».entrantes = true ∧ fallos «BOE-A-2010-8122».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-8189».entrantes : Norma := { «BOE-A-2010-8189» with citas := [
-    ⟨5975, 512000000, some 1, true⟩] }
+    ⟨5956, 512000000, some 1, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-8189 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2010-8189».entrantes_remisiones : bienFormada «BOE-A-2010-8189».entrantes = true ∧ fallos «BOE-A-2010-8189».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-8191».entrantes : Norma := { «BOE-A-2010-8191» with citas := [
-    ⟨19647, 896000000, none, true⟩] }
+    ⟨19591, 896000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-8191 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2010-8191».entrantes_remisiones : bienFormada «BOE-A-2010-8191».entrantes = true ∧ fallos «BOE-A-2010-8191».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-8228».entrantes : Norma := { «BOE-A-2010-8228» with citas := [
-    ⟨17218, 512000000, none, true⟩,
-    ⟨11298, 1024000000, none, true⟩,
-    ⟨18487, 1024000000, some 1, true⟩,
-    ⟨24796, 1024000000, none, true⟩,
-    ⟨24803, 1024000000, none, true⟩,
-    ⟨29067, 1024000000, none, true⟩,
-    ⟨11299, 1152000000, none, true⟩,
-    ⟨24797, 1152000000, none, true⟩,
-    ⟨24804, 1152000000, none, true⟩,
-    ⟨29068, 1152000000, none, true⟩,
-    ⟨11300, 1280000000, none, true⟩,
-    ⟨18488, 1280000000, none, true⟩,
-    ⟨24795, 1280000000, none, true⟩,
-    ⟨24805, 1280000000, none, true⟩,
-    ⟨29069, 1280000000, none, true⟩,
-    ⟨20915, 1792000000, none, true⟩,
-    ⟨17508, 2176000000, none, true⟩] }
+    ⟨17165, 512000000, none, true⟩,
+    ⟨11261, 1024000000, none, true⟩,
+    ⟨18432, 1024000000, some 1, true⟩,
+    ⟨24737, 1024000000, none, true⟩,
+    ⟨24744, 1024000000, none, true⟩,
+    ⟨28993, 1024000000, none, true⟩,
+    ⟨11262, 1152000000, none, true⟩,
+    ⟨24738, 1152000000, none, true⟩,
+    ⟨24745, 1152000000, none, true⟩,
+    ⟨28994, 1152000000, none, true⟩,
+    ⟨11263, 1280000000, none, true⟩,
+    ⟨18433, 1280000000, none, true⟩,
+    ⟨24736, 1280000000, none, true⟩,
+    ⟨24746, 1280000000, none, true⟩,
+    ⟨28995, 1280000000, none, true⟩,
+    ⟨20856, 1792000000, none, true⟩,
+    ⟨17455, 2176000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-8228 desde otras normas: 17, 0 no resuelven. -/
 theorem «BOE-A-2010-8228».entrantes_remisiones : bienFormada «BOE-A-2010-8228».entrantes = true ∧ fallos «BOE-A-2010-8228».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-8618».entrantes : Norma := { «BOE-A-2010-8618» with citas := [
-    ⟨4155, 896000000, some 3, true⟩,
-    ⟨39877, 1280000000, some 1, true⟩,
-    ⟨39878, 1280000000, some 1, true⟩,
-    ⟨44302, 1280000000, some 1, true⟩,
-    ⟨44303, 1280000000, some 1, true⟩,
-    ⟨31020, 1664000000, none, true⟩,
-    ⟨31029, 1664000000, none, true⟩,
-    ⟨58189, 1664000000, none, true⟩,
-    ⟨58256, 1664000000, none, true⟩,
-    ⟨54610, 5120000000, none, true⟩,
-    ⟨58191, 11520000000, none, true⟩] }
+    ⟨4136, 896000000, some 3, true⟩,
+    ⟨39802, 1280000000, some 1, true⟩,
+    ⟨39803, 1280000000, some 1, true⟩,
+    ⟨44226, 1280000000, some 1, true⟩,
+    ⟨44227, 1280000000, some 1, true⟩,
+    ⟨30946, 1664000000, none, true⟩,
+    ⟨30955, 1664000000, none, true⟩,
+    ⟨57751, 1664000000, none, true⟩,
+    ⟨57818, 1664000000, none, true⟩,
+    ⟨54503, 5120000000, none, true⟩,
+    ⟨57753, 11520000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-8618 desde otras normas: 11, 0 no resuelven. -/
 theorem «BOE-A-2010-8618».entrantes_remisiones : bienFormada «BOE-A-2010-8618».entrantes = true ∧ fallos «BOE-A-2010-8618».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-884».entrantes : Norma := { «BOE-A-2010-884» with citas := [
-    ⟨16072, 512000000, some 3, true⟩] }
+    ⟨16032, 512000000, some 3, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-884 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2010-884».entrantes_remisiones : bienFormada «BOE-A-2010-884».entrantes = true ∧ fallos «BOE-A-2010-884».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-8954».entrantes : Norma := { «BOE-A-2010-8954» with citas := [
-    ⟨43443, 1152000000, some 4, true⟩] }
+    ⟨43368, 1152000000, some 4, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-8954 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2010-8954».entrantes_remisiones : bienFormada «BOE-A-2010-8954».entrantes = true ∧ fallos «BOE-A-2010-8954».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-8955».entrantes : Norma := { «BOE-A-2010-8955» with citas := [
-    ⟨23125, 768000000, some 3, true⟩,
-    ⟨23127, 768000000, some 3, true⟩,
-    ⟨20079, 1024000000, none, true⟩] }
+    ⟨23066, 768000000, some 3, true⟩,
+    ⟨23068, 768000000, some 3, true⟩,
+    ⟨20020, 1024000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-8955 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2010-8955».entrantes_remisiones : bienFormada «BOE-A-2010-8955».entrantes = true ∧ fallos «BOE-A-2010-8955».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-8956».entrantes : Norma := { «BOE-A-2010-8956» with citas := [
-    ⟨23126, 768000000, some 3, true⟩,
-    ⟨23128, 768000000, some 3, true⟩] }
+    ⟨23067, 768000000, some 3, true⟩,
+    ⟨23069, 768000000, some 3, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-8956 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-8956».entrantes_remisiones : bienFormada «BOE-A-2010-8956».entrantes = true ∧ fallos «BOE-A-2010-8956».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2010-9417».entrantes : Norma := { «BOE-A-2010-9417» with citas := [
-    ⟨29186, 256000000, some 4, true⟩] }
+    ⟨29112, 256000000, some 4, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-9417 desde otras normas: 1, 1 no resuelven:
-* cita 29186: BOE-A-2015-8646 (Disposición transitoria tercera. Determinación del precio de combustible hasta la entrada en vigor de la orden definida en el artículo 40.5.) → «artículo 2.4 de la Orden ITC/1559/2010, de 11 de junio»: `sinContenido` -/
+* cita 29112: BOE-A-2015-8646 (Disposición transitoria tercera. Determinación del precio de combustible hasta la entrada en vigor de la orden definida en el artículo 40.5.) → «artículo 2.4 de la Orden ITC/1559/2010, de 11 de junio»: `sinContenido` -/
 theorem «BOE-A-2010-9417».entrantes_remisiones : bienFormada «BOE-A-2010-9417».entrantes = true ∧ fallos «BOE-A-2010-9417».entrantes = [
-      ⟨29186, .sinContenido⟩] := by
+      ⟨29112, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2010-9994».entrantes : Norma := { «BOE-A-2010-9994» with citas := [
-    ⟨30921, 1152000000, none, true⟩,
-    ⟨30530, 1536000000, none, true⟩] }
+    ⟨30847, 1152000000, none, true⟩,
+    ⟨30456, 1536000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2010-9994 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2010-9994».entrantes_remisiones : bienFormada «BOE-A-2010-9994».entrantes = true ∧ fallos «BOE-A-2010-9994».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-1013».entrantes : Norma := { «BOE-A-2011-1013» with citas := [
-    ⟨27583, 128000000, none, true⟩,
-    ⟨35680, 128000000, none, true⟩,
-    ⟨20933, 384000000, none, true⟩,
-    ⟨13169, 896000000, none, true⟩,
-    ⟨13170, 1408000000, none, true⟩,
-    ⟨24802, 2176000000, some 6, true⟩] }
+    ⟨27522, 128000000, none, true⟩,
+    ⟨35605, 128000000, none, true⟩,
+    ⟨20874, 384000000, none, true⟩,
+    ⟨13142, 896000000, none, true⟩,
+    ⟨13143, 1408000000, none, true⟩,
+    ⟨24743, 2176000000, some 6, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-1013 desde otras normas: 6, 0 no resuelven. -/
 theorem «BOE-A-2011-1013».entrantes_remisiones : bienFormada «BOE-A-2011-1013».entrantes = true ∧ fallos «BOE-A-2011-1013».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-10133».entrantes : Norma := { «BOE-A-2011-10133» with citas := [
-    ⟨56426, 1152000000, none, true⟩] }
+    ⟨56002, 1152000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-10133 desde otras normas: 1, 1 no resuelven:
-* cita 56426: BOE-A-2026-4518 (Disposición transitoria primera. Ejercicio transitorio de las funciones atribuidas a la Autoridad.) → «artículo 9 del Real Decreto 800/2011, de 10 de junio»: `sinContenido` -/
+* cita 56002: BOE-A-2026-4518 (Disposición transitoria primera. Ejercicio transitorio de las funciones atribuidas a la Autoridad.) → «artículo 9 del Real Decreto 800/2011, de 10 de junio»: `sinContenido` -/
 theorem «BOE-A-2011-10133».entrantes_remisiones : bienFormada «BOE-A-2011-10133».entrantes = true ∧ fallos «BOE-A-2011-10133».entrantes = [
-      ⟨56426, .sinContenido⟩] := by
+      ⟨56002, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2011-10541».entrantes : Norma := { «BOE-A-2011-10541» with citas := [
-    ⟨22784, 4352000000, none, true⟩,
-    ⟨22781, 4480000000, none, true⟩,
-    ⟨22783, 5120000000, none, true⟩] }
+    ⟨22725, 4352000000, none, true⟩,
+    ⟨22722, 4480000000, none, true⟩,
+    ⟨22724, 5120000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-10541 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2011-10541».entrantes_remisiones : bienFormada «BOE-A-2011-10541».entrantes = true ∧ fallos «BOE-A-2011-10541».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-10542».entrantes : Norma := { «BOE-A-2011-10542» with citas := [
-    ⟨41250, 1280000000, some 4, true⟩,
-    ⟨41251, 1280000000, some 1, true⟩] }
+    ⟨41175, 1280000000, some 4, true⟩,
+    ⟨41176, 1280000000, some 1, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-10542 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2011-10542».entrantes_remisiones : bienFormada «BOE-A-2011-10542».entrantes = true ∧ fallos «BOE-A-2011-10542».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-10970».entrantes : Norma := { «BOE-A-2011-10970» with citas := [
-    ⟨28270, 256000000, some 1, true⟩,
-    ⟨38170, 896000000, none, true⟩,
-    ⟨18869, 1408000000, none, true⟩,
-    ⟨38171, 1536000000, none, true⟩,
-    ⟨34830, 1792000000, none, true⟩,
-    ⟨38172, 1792000000, none, true⟩,
-    ⟨49289, 1792000000, none, true⟩,
-    ⟨34831, 1920000000, none, true⟩,
-    ⟨18852, 2560000000, none, true⟩,
-    ⟨18870, 3584000000, none, true⟩,
-    ⟨13298, 3712000000, none, true⟩] }
+    ⟨28207, 256000000, some 1, true⟩,
+    ⟨38095, 896000000, none, true⟩,
+    ⟨18814, 1408000000, none, true⟩,
+    ⟨38096, 1536000000, none, true⟩,
+    ⟨34755, 1792000000, none, true⟩,
+    ⟨38097, 1792000000, none, true⟩,
+    ⟨49205, 1792000000, none, true⟩,
+    ⟨34756, 1920000000, none, true⟩,
+    ⟨18797, 2560000000, none, true⟩,
+    ⟨18815, 3584000000, none, true⟩,
+    ⟨13271, 3712000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-10970 desde otras normas: 11, 0 no resuelven. -/
 theorem «BOE-A-2011-10970».entrantes_remisiones : bienFormada «BOE-A-2011-10970».entrantes = true ∧ fallos «BOE-A-2011-10970».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-1141».entrantes : Norma := { «BOE-A-2011-1141» with citas := [
-    ⟨14051, 10624000000, none, true⟩,
-    ⟨14052, 10752000000, none, true⟩] }
+    ⟨14026, 10624000000, none, true⟩,
+    ⟨14027, 10752000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-1141 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2011-1141».entrantes_remisiones : bienFormada «BOE-A-2011-1141».entrantes = true ∧ fallos «BOE-A-2011-1141».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-1142».entrantes : Norma := { «BOE-A-2011-1142» with citas := [
-    ⟨29828, 6400000000, some 4, true⟩,
-    ⟨29829, 6656000000, some 2, true⟩,
-    ⟨29830, 6656000000, some 5, true⟩] }
+    ⟨29754, 6400000000, some 4, true⟩,
+    ⟨29755, 6656000000, some 2, true⟩,
+    ⟨29756, 6656000000, some 5, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-1142 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2011-1142».entrantes_remisiones : bienFormada «BOE-A-2011-1142».entrantes = true ∧ fallos «BOE-A-2011-1142».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-11428».entrantes : Norma := { «BOE-A-2011-11428» with citas := [
-    ⟨17539, 1152000000, none, true⟩] }
+    ⟨17486, 1152000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-11428 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2011-11428».entrantes_remisiones : bienFormada «BOE-A-2011-11428».entrantes = true ∧ fallos «BOE-A-2011-11428».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-11604».entrantes : Norma := { «BOE-A-2011-11604» with citas := [
-    ⟨43727, 4224000000, none, true⟩,
-    ⟨43728, 4224000000, none, true⟩,
-    ⟨52416, 4480000000, none, true⟩,
-    ⟨53920, 5120000000, none, true⟩,
-    ⟨53924, 5120000000, some 6, true⟩,
-    ⟨53921, 5248000000, none, true⟩,
-    ⟨46983, 5632000000, none, true⟩,
-    ⟨53925, 6400000000, some 2, true⟩,
-    ⟨55240, 6400000000, some 2, true⟩,
-    ⟨34148, 6528000000, none, true⟩] }
+    ⟨43652, 4224000000, none, true⟩,
+    ⟨43653, 4224000000, none, true⟩,
+    ⟨52332, 4480000000, none, true⟩,
+    ⟨53836, 5120000000, none, true⟩,
+    ⟨53838, 5120000000, some 6, true⟩,
+    ⟨53837, 5248000000, none, true⟩,
+    ⟨46903, 5632000000, none, true⟩,
+    ⟨53839, 6400000000, some 2, true⟩,
+    ⟨34074, 6528000000, none, true⟩] }
 
-/-- Citas entrantes a BOE-A-2011-11604 desde otras normas: 10, 0 no resuelven. -/
+/-- Citas entrantes a BOE-A-2011-11604 desde otras normas: 9, 0 no resuelven. -/
 theorem «BOE-A-2011-11604».entrantes_remisiones : bienFormada «BOE-A-2011-11604».entrantes = true ∧ fallos «BOE-A-2011-11604».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-11641».entrantes : Norma := { «BOE-A-2011-11641» with citas := [
-    ⟨23833, 3328000000, none, true⟩] }
+    ⟨23774, 3328000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-11641 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2011-11641».entrantes_remisiones : bienFormada «BOE-A-2011-11641».entrantes = true ∧ fallos «BOE-A-2011-11641».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-12628».entrantes : Norma := { «BOE-A-2011-12628» with citas := [
-    ⟨6026, 256000000, none, true⟩,
-    ⟨11900, 256000000, none, true⟩,
-    ⟨2553, 384000000, none, true⟩,
-    ⟨12006, 1536000000, none, true⟩,
-    ⟨11989, 2048000000, none, true⟩,
-    ⟨11990, 2048000000, none, true⟩,
-    ⟨11993, 2048000000, none, true⟩,
-    ⟨11994, 2048000000, none, true⟩,
-    ⟨11995, 2048000000, none, true⟩,
-    ⟨11996, 2048000000, none, true⟩,
-    ⟨11997, 2048000000, none, true⟩,
-    ⟨11998, 2048000000, some 4, true⟩,
-    ⟨11999, 2048000000, none, true⟩,
-    ⟨12000, 2048000000, none, true⟩,
-    ⟨12001, 2048000000, none, true⟩,
-    ⟨12002, 2048000000, none, true⟩,
-    ⟨12007, 2048000000, none, true⟩,
-    ⟨12009, 2048000000, none, true⟩,
-    ⟨12010, 2048000000, none, true⟩,
-    ⟨12013, 2048000000, none, true⟩,
-    ⟨12017, 2048000000, none, true⟩,
-    ⟨12018, 2048000000, none, true⟩,
-    ⟨12019, 2048000000, some 5, true⟩,
-    ⟨12020, 2048000000, none, true⟩,
-    ⟨14018, 2048000000, none, true⟩,
-    ⟨12003, 2304000000, none, true⟩,
-    ⟨12008, 2304000000, none, true⟩,
-    ⟨12011, 2304000000, none, true⟩,
-    ⟨12310, 2304000000, none, true⟩,
-    ⟨12004, 2560000000, none, true⟩,
-    ⟨12005, 2560000000, none, true⟩,
-    ⟨12012, 2560000000, none, true⟩,
-    ⟨12309, 2944000000, none, true⟩,
-    ⟨12313, 2944000000, none, true⟩,
-    ⟨14231, 2944000000, none, true⟩,
-    ⟨54615, 3072000000, some 1, true⟩,
-    ⟨11992, 3456000000, none, true⟩,
-    ⟨14019, 3456000000, none, true⟩,
-    ⟨54616, 3456000000, none, true⟩,
-    ⟨2552, 4864000000, none, true⟩,
-    ⟨12410, 4864384000, none, true⟩,
-    ⟨12311, 4992000000, none, true⟩,
-    ⟨39383, 5376000000, none, true⟩,
-    ⟨12197, 5632000000, none, true⟩,
-    ⟨12198, 5632000000, none, true⟩,
-    ⟨28866, 5632000000, some 9, true⟩,
-    ⟨11991, 5888000000, none, true⟩,
-    ⟨12312, 5888000000, none, true⟩,
-    ⟨26014, 5888000000, none, true⟩,
-    ⟨28867, 5888000000, none, true⟩,
-    ⟨46878, 6528000000, none, true⟩,
-    ⟨5769, 6912000000, none, true⟩,
-    ⟨5838, 6912000000, none, true⟩,
-    ⟨17637, 7040000000, none, true⟩,
-    ⟨12409, 7296000000, none, true⟩,
-    ⟨12411, 7296000000, none, true⟩,
-    ⟨17638, 7296000000, none, true⟩,
+    ⟨6006, 256000000, none, true⟩,
+    ⟨11868, 256000000, none, true⟩,
+    ⟨2554, 384000000, none, true⟩,
+    ⟨11974, 1536000000, none, true⟩,
+    ⟨11957, 2048000000, none, true⟩,
+    ⟨11958, 2048000000, none, true⟩,
+    ⟨11961, 2048000000, none, true⟩,
+    ⟨11962, 2048000000, none, true⟩,
+    ⟨11963, 2048000000, none, true⟩,
+    ⟨11964, 2048000000, none, true⟩,
+    ⟨11965, 2048000000, none, true⟩,
+    ⟨11966, 2048000000, some 4, true⟩,
+    ⟨11967, 2048000000, none, true⟩,
+    ⟨11968, 2048000000, none, true⟩,
+    ⟨11969, 2048000000, none, true⟩,
+    ⟨11970, 2048000000, none, true⟩,
+    ⟨11975, 2048000000, none, true⟩,
+    ⟨11977, 2048000000, none, true⟩,
+    ⟨11978, 2048000000, none, true⟩,
+    ⟨11981, 2048000000, none, true⟩,
+    ⟨11985, 2048000000, none, true⟩,
+    ⟨11986, 2048000000, none, true⟩,
+    ⟨11987, 2048000000, some 5, true⟩,
+    ⟨11988, 2048000000, none, true⟩,
+    ⟨13993, 2048000000, none, true⟩,
+    ⟨11971, 2304000000, none, true⟩,
+    ⟨11976, 2304000000, none, true⟩,
+    ⟨11979, 2304000000, none, true⟩,
+    ⟨12283, 2304000000, none, true⟩,
+    ⟨11972, 2560000000, none, true⟩,
+    ⟨11973, 2560000000, none, true⟩,
+    ⟨11980, 2560000000, none, true⟩,
+    ⟨12282, 2944000000, none, true⟩,
+    ⟨12286, 2944000000, none, true⟩,
+    ⟨14206, 2944000000, none, true⟩,
+    ⟨54508, 3072000000, some 1, true⟩,
+    ⟨11960, 3456000000, none, true⟩,
+    ⟨13994, 3456000000, none, true⟩,
+    ⟨54509, 3456000000, none, true⟩,
+    ⟨2553, 4864000000, none, true⟩,
+    ⟨12383, 4864384000, none, true⟩,
+    ⟨12284, 4992000000, none, true⟩,
+    ⟨39308, 5376000000, none, true⟩,
+    ⟨12170, 5632000000, none, true⟩,
+    ⟨12171, 5632000000, none, true⟩,
+    ⟨28792, 5632000000, some 9, true⟩,
+    ⟨11959, 5888000000, none, true⟩,
+    ⟨12285, 5888000000, none, true⟩,
+    ⟨25953, 5888000000, none, true⟩,
+    ⟨28793, 5888000000, none, true⟩,
+    ⟨46798, 6528000000, none, true⟩,
+    ⟨5750, 6912000000, none, true⟩,
+    ⟨5819, 6912000000, none, true⟩,
+    ⟨17584, 7040000000, none, true⟩,
+    ⟨12382, 7296000000, none, true⟩,
+    ⟨12384, 7296000000, none, true⟩,
+    ⟨17585, 7296000000, none, true⟩,
     ⟨507, 7424000000, none, true⟩,
-    ⟨43070, 7424000000, none, true⟩,
-    ⟨43071, 7424000000, some 5, true⟩,
-    ⟨43074, 7424000000, some 7, true⟩,
-    ⟨28868, 8192000000, none, true⟩,
-    ⟨1242, 8576000000, none, true⟩,
-    ⟨4430, 9600000000, none, true⟩,
-    ⟨28066, 10240000000, none, true⟩,
-    ⟨773, 10880000000, none, true⟩,
-    ⟨46875, 10880000000, none, true⟩,
-    ⟨39384, 11392000000, none, true⟩,
-    ⟨14022, 11776000000, none, true⟩,
-    ⟨43073, 11776000000, none, true⟩,
-    ⟨1010, 11904000000, none, true⟩,
-    ⟨29134, 12032000000, none, true⟩,
-    ⟨54613, 12032000000, none, true⟩,
-    ⟨43069, 12160000000, none, true⟩,
-    ⟨54617, 12160000000, none, true⟩,
-    ⟨1720, 12288000000, none, true⟩,
-    ⟨3193, 12288256000, none, true⟩,
+    ⟨42995, 7424000000, none, true⟩,
+    ⟨42996, 7424000000, some 5, true⟩,
+    ⟨42999, 7424000000, some 7, true⟩,
+    ⟨28794, 8192000000, none, true⟩,
+    ⟨1243, 8576000000, none, true⟩,
+    ⟨4411, 9600000000, none, true⟩,
+    ⟨28005, 10240000000, none, true⟩,
+    ⟨774, 10880000000, none, true⟩,
+    ⟨46795, 10880000000, none, true⟩,
+    ⟨39309, 11392000000, none, true⟩,
+    ⟨13997, 11776000000, none, true⟩,
+    ⟨42998, 11776000000, none, true⟩,
+    ⟨1011, 11904000000, none, true⟩,
+    ⟨29060, 12032000000, none, true⟩,
+    ⟨54506, 12032000000, none, true⟩,
+    ⟨42994, 12160000000, none, true⟩,
+    ⟨54510, 12160000000, none, true⟩,
+    ⟨1721, 12288000000, none, true⟩,
     ⟨3194, 12288256000, none, true⟩,
-    ⟨1721, 12416000000, none, true⟩,
-    ⟨54614, 12672000000, none, true⟩,
-    ⟨29135, 12800000000, none, true⟩] }
+    ⟨3195, 12288256000, none, true⟩,
+    ⟨1722, 12416000000, none, true⟩,
+    ⟨54507, 12672000000, none, true⟩,
+    ⟨29061, 12800000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-12628 desde otras normas: 81, 6 no resuelven:
-* cita 11998: BOE-A-2006-5284 (Cuarta. Reglas especiales respecto de las inscripciones de adquisición de la nacionalidad española.) → «artículo 16.4 de la Ley del Registro Civil»: `apartadoNoExiste`
-* cita 12019: BOE-A-2006-5284 (Undécima. Duplicado del Central a los Consulares.) → «art. 16.5 de la Ley del Registro Civil»: `apartadoNoExiste`
-* cita 12410: BOE-A-2007-12948 (Segunda. Determinación de los apellidos de los españoles plurinacionales. El caso de los ciudadanos comunitarios.) → «artículo 38-3.º Ley del Registro Civil»: `articuloNoExiste`
-* cita 28866: BOE-A-2015-7851 (Disposición adicional tercera. Actualización del Libro de Familia.) → «artículo 44.9 de la Ley 20/2011, de 21 de julio»: `apartadoNoExiste`
-* cita 3193: BOE-A-1991-7646 (Tercera.) → «artículo 96-2.º Ley del Registro Civil»: `articuloNoExiste`
-* cita 3194: BOE-A-1991-7646 (Octava.) → «artículo 96-2.º Ley del Registro Civil»: `articuloNoExiste` -/
+* cita 11966: BOE-A-2006-5284 (Cuarta. Reglas especiales respecto de las inscripciones de adquisición de la nacionalidad española.) → «artículo 16.4 de la Ley del Registro Civil»: `apartadoNoExiste`
+* cita 11987: BOE-A-2006-5284 (Undécima. Duplicado del Central a los Consulares.) → «art. 16.5 de la Ley del Registro Civil»: `apartadoNoExiste`
+* cita 12383: BOE-A-2007-12948 (Segunda. Determinación de los apellidos de los españoles plurinacionales. El caso de los ciudadanos comunitarios.) → «artículo 38-3.º Ley del Registro Civil»: `articuloNoExiste`
+* cita 28792: BOE-A-2015-7851 (Disposición adicional tercera. Actualización del Libro de Familia.) → «artículo 44.9 de la Ley 20/2011, de 21 de julio»: `apartadoNoExiste`
+* cita 3194: BOE-A-1991-7646 (Tercera.) → «artículo 96-2.º Ley del Registro Civil»: `articuloNoExiste`
+* cita 3195: BOE-A-1991-7646 (Octava.) → «artículo 96-2.º Ley del Registro Civil»: `articuloNoExiste` -/
 theorem «BOE-A-2011-12628».entrantes_remisiones : bienFormada «BOE-A-2011-12628».entrantes = true ∧ fallos «BOE-A-2011-12628».entrantes = [
-      ⟨11998, .apartadoNoExiste⟩,
-      ⟨12019, .apartadoNoExiste⟩,
-      ⟨12410, .articuloNoExiste⟩,
-      ⟨28866, .apartadoNoExiste⟩,
-      ⟨3193, .articuloNoExiste⟩,
-      ⟨3194, .articuloNoExiste⟩] := by
+      ⟨11966, .apartadoNoExiste⟩,
+      ⟨11987, .apartadoNoExiste⟩,
+      ⟨12383, .articuloNoExiste⟩,
+      ⟨28792, .apartadoNoExiste⟩,
+      ⟨3194, .articuloNoExiste⟩,
+      ⟨3195, .articuloNoExiste⟩] := by
   decide +kernel
 
 def «BOE-A-2011-12909».entrantes : Norma := { «BOE-A-2011-12909» with citas := [
-    ⟨21253, 128000000, some 3, true⟩,
-    ⟨21292, 128000000, some 3, true⟩,
-    ⟨21295, 128000000, some 3, true⟩,
-    ⟨23770, 128000000, some 2, true⟩,
-    ⟨28052, 128000000, some 2, true⟩,
-    ⟨28266, 128000000, some 2, true⟩,
-    ⟨32584, 128000000, some 2, true⟩,
-    ⟨32573, 256000000, some 1, true⟩,
-    ⟨36281, 384000000, some 1, true⟩,
-    ⟨50381, 384000000, none, true⟩,
-    ⟨21240, 512000000, some 1, true⟩,
-    ⟨21241, 512000000, some 3, true⟩,
-    ⟨21247, 512000000, some 2, true⟩,
-    ⟨21252, 512000000, some 2, true⟩,
-    ⟨21262, 512000000, some 2, true⟩,
-    ⟨21304, 512000000, some 2, true⟩,
-    ⟨21308, 512000000, some 2, true⟩,
-    ⟨32588, 512000000, none, true⟩,
-    ⟨32589, 512000000, none, true⟩,
-    ⟨32590, 512000000, none, true⟩,
-    ⟨50385, 512000000, none, true⟩,
-    ⟨21254, 640000000, none, true⟩,
-    ⟨21291, 640000000, some 3, true⟩,
-    ⟨37319, 640000000, none, true⟩,
-    ⟨37323, 640000000, none, true⟩,
-    ⟨21244, 768000000, none, true⟩,
-    ⟨21281, 768000000, none, true⟩,
-    ⟨21286, 896000000, some 2, true⟩,
-    ⟨21243, 1024000000, none, true⟩,
-    ⟨21255, 1024000000, none, true⟩,
-    ⟨21282, 1024000000, some 1, true⟩,
-    ⟨21285, 1024000000, some 1, true⟩,
-    ⟨21290, 1024000000, some 1, true⟩,
-    ⟨34358, 1024000000, some 1, true⟩,
-    ⟨34386, 1024000000, some 1, true⟩,
-    ⟨34478, 1024000000, some 1, true⟩,
-    ⟨55159, 1024000000, some 1, true⟩,
-    ⟨55618, 1024000000, some 1, true⟩,
-    ⟨21245, 1152000000, none, true⟩,
-    ⟨21269, 1152000000, some 3, true⟩,
-    ⟨21289, 1280000000, none, true⟩,
-    ⟨34476, 1280000000, none, true⟩,
-    ⟨21311, 1408000000, none, true⟩,
-    ⟨21260, 1536000000, none, true⟩,
-    ⟨21312, 1536000000, none, true⟩,
-    ⟨21273, 2048000064, none, true⟩,
-    ⟨21287, 2560000000, none, true⟩,
-    ⟨21310, 2560000000, some 6, true⟩,
-    ⟨21313, 2560000000, none, true⟩,
-    ⟨21302, 2688000000, none, true⟩,
-    ⟨21303, 2688000000, none, true⟩,
-    ⟨21288, 2816000000, none, true⟩,
-    ⟨21314, 2816000000, none, true⟩,
-    ⟨21306, 2944000000, some 2, true⟩,
-    ⟨21307, 2944000000, some 2, true⟩] }
+    ⟨21194, 128000000, some 3, true⟩,
+    ⟨21233, 128000000, some 3, true⟩,
+    ⟨21236, 128000000, some 3, true⟩,
+    ⟨23711, 128000000, some 2, true⟩,
+    ⟨27991, 128000000, some 2, true⟩,
+    ⟨32510, 128000000, some 2, true⟩,
+    ⟨32499, 256000000, some 1, true⟩,
+    ⟨36206, 384000000, some 1, true⟩,
+    ⟨50297, 384000000, none, true⟩,
+    ⟨21181, 512000000, some 1, true⟩,
+    ⟨21182, 512000000, some 3, true⟩,
+    ⟨21188, 512000000, some 2, true⟩,
+    ⟨21193, 512000000, some 2, true⟩,
+    ⟨21203, 512000000, some 2, true⟩,
+    ⟨21245, 512000000, some 2, true⟩,
+    ⟨21249, 512000000, some 2, true⟩,
+    ⟨32514, 512000000, none, true⟩,
+    ⟨32515, 512000000, none, true⟩,
+    ⟨32516, 512000000, none, true⟩,
+    ⟨50301, 512000000, none, true⟩,
+    ⟨21195, 640000000, none, true⟩,
+    ⟨21232, 640000000, some 3, true⟩,
+    ⟨37244, 640000000, none, true⟩,
+    ⟨37248, 640000000, none, true⟩,
+    ⟨21185, 768000000, none, true⟩,
+    ⟨21222, 768000000, none, true⟩,
+    ⟨21227, 896000000, some 2, true⟩,
+    ⟨21184, 1024000000, none, true⟩,
+    ⟨21196, 1024000000, none, true⟩,
+    ⟨21223, 1024000000, some 1, true⟩,
+    ⟨21226, 1024000000, some 1, true⟩,
+    ⟨21231, 1024000000, some 1, true⟩,
+    ⟨34284, 1024000000, some 1, true⟩,
+    ⟨34312, 1024000000, some 1, true⟩,
+    ⟨34404, 1024000000, some 1, true⟩,
+    ⟨55015, 1024000000, some 1, true⟩,
+    ⟨21186, 1152000000, none, true⟩,
+    ⟨21210, 1152000000, some 3, true⟩,
+    ⟨21230, 1280000000, none, true⟩,
+    ⟨34402, 1280000000, none, true⟩,
+    ⟨21252, 1408000000, none, true⟩,
+    ⟨21201, 1536000000, none, true⟩,
+    ⟨21253, 1536000000, none, true⟩,
+    ⟨21214, 2048000064, none, true⟩,
+    ⟨21228, 2560000000, none, true⟩,
+    ⟨21251, 2560000000, some 6, true⟩,
+    ⟨21254, 2560000000, none, true⟩,
+    ⟨21243, 2688000000, none, true⟩,
+    ⟨21244, 2688000000, none, true⟩,
+    ⟨21229, 2816000000, none, true⟩,
+    ⟨21255, 2816000000, none, true⟩,
+    ⟨21247, 2944000000, some 2, true⟩,
+    ⟨21248, 2944000000, some 2, true⟩] }
 
-/-- Citas entrantes a BOE-A-2011-12909 desde otras normas: 55, 0 no resuelven. -/
+/-- Citas entrantes a BOE-A-2011-12909 desde otras normas: 53, 0 no resuelven. -/
 theorem «BOE-A-2011-12909».entrantes_remisiones : bienFormada «BOE-A-2011-12909».entrantes = true ∧ fallos «BOE-A-2011-12909».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-12961».entrantes : Norma := { «BOE-A-2011-12961» with citas := [
-    ⟨24080, 768000000, none, true⟩,
-    ⟨30867, 768000000, none, true⟩,
-    ⟨45537, 768000000, none, true⟩,
-    ⟨30865, 896000000, none, true⟩,
-    ⟨1257, 1664000000, none, true⟩,
-    ⟨18436, 1664000000, some 1, true⟩,
-    ⟨40926, 1664000000, some 1, true⟩,
-    ⟨27833, 2816000000, some 3, true⟩,
-    ⟨33219, 2944000000, none, true⟩,
-    ⟨53201, 3072000000, none, true⟩,
-    ⟨24905, 3584000000, none, true⟩,
-    ⟨24909, 3584000000, some 2, true⟩,
-    ⟨19284, 4224000000, none, true⟩,
-    ⟨19299, 4224000000, none, true⟩,
-    ⟨19294, 4352000000, some 3, true⟩,
-    ⟨19296, 4352000000, some 3, true⟩,
-    ⟨19285, 4608000000, some 4, true⟩,
-    ⟨19287, 4608000000, some 7, true⟩,
-    ⟨19297, 4608000000, some 7, true⟩,
-    ⟨21353, 4608000000, some 7, true⟩,
-    ⟨19290, 4736000000, none, true⟩,
-    ⟨21346, 5120000000, some 1, true⟩,
-    ⟨21347, 5120000000, some 2, true⟩,
-    ⟨21348, 5120000000, some 2, true⟩,
-    ⟨19291, 5504000000, none, true⟩,
-    ⟨21354, 5632000000, some 1, true⟩,
-    ⟨21357, 5888000000, some 2, true⟩,
-    ⟨19295, 6144000000, some 2, true⟩,
-    ⟨19298, 6144000000, some 1, true⟩,
-    ⟨21350, 6144000000, some 2, true⟩,
-    ⟨21351, 6144000000, some 2, true⟩,
-    ⟨21352, 6144000000, some 2, true⟩,
-    ⟨21356, 6144000000, some 2, true⟩,
-    ⟨21361, 6144000000, some 2, true⟩,
-    ⟨21355, 6400000000, some 7, true⟩,
-    ⟨21359, 6400000000, some 6, true⟩,
-    ⟨21360, 6400000000, some 7, true⟩,
-    ⟨21358, 6912000000, some 2, true⟩] }
+    ⟨24021, 768000000, none, true⟩,
+    ⟨30793, 768000000, none, true⟩,
+    ⟨45457, 768000000, none, true⟩,
+    ⟨30791, 896000000, none, true⟩,
+    ⟨1258, 1664000000, none, true⟩,
+    ⟨18381, 1664000000, some 1, true⟩,
+    ⟨40851, 1664000000, some 1, true⟩,
+    ⟨27772, 2816000000, some 3, true⟩,
+    ⟨33145, 2944000000, none, true⟩,
+    ⟨53117, 3072000000, none, true⟩,
+    ⟨24846, 3584000000, none, true⟩,
+    ⟨24850, 3584000000, some 2, true⟩,
+    ⟨19228, 4224000000, none, true⟩,
+    ⟨19243, 4224000000, none, true⟩,
+    ⟨19238, 4352000000, some 3, true⟩,
+    ⟨19240, 4352000000, some 3, true⟩,
+    ⟨19229, 4608000000, some 4, true⟩,
+    ⟨19231, 4608000000, some 7, true⟩,
+    ⟨19241, 4608000000, some 7, true⟩,
+    ⟨21294, 4608000000, some 7, true⟩,
+    ⟨19234, 4736000000, none, true⟩,
+    ⟨21287, 5120000000, some 1, true⟩,
+    ⟨21288, 5120000000, some 2, true⟩,
+    ⟨21289, 5120000000, some 2, true⟩,
+    ⟨19235, 5504000000, none, true⟩,
+    ⟨21295, 5632000000, some 1, true⟩,
+    ⟨21298, 5888000000, some 2, true⟩,
+    ⟨19239, 6144000000, some 2, true⟩,
+    ⟨19242, 6144000000, some 1, true⟩,
+    ⟨21291, 6144000000, some 2, true⟩,
+    ⟨21292, 6144000000, some 2, true⟩,
+    ⟨21293, 6144000000, some 2, true⟩,
+    ⟨21297, 6144000000, some 2, true⟩,
+    ⟨21302, 6144000000, some 2, true⟩,
+    ⟨21296, 6400000000, some 7, true⟩,
+    ⟨21300, 6400000000, some 6, true⟩,
+    ⟨21301, 6400000000, some 7, true⟩,
+    ⟨21299, 6912000000, some 2, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-12961 desde otras normas: 38, 0 no resuelven. -/
 theorem «BOE-A-2011-12961».entrantes_remisiones : bienFormada «BOE-A-2011-12961».entrantes = true ∧ fallos «BOE-A-2011-12961».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-13114».entrantes : Norma := { «BOE-A-2011-13114» with citas := [
-    ⟨29059, 640000000, none, true⟩,
-    ⟨29060, 1152000000, some 2, true⟩,
-    ⟨28011, 1280000000, none, true⟩,
-    ⟨29061, 1792000000, some 6, true⟩] }
+    ⟨28985, 640000000, none, true⟩,
+    ⟨28986, 1152000000, some 2, true⟩,
+    ⟨27950, 1280000000, none, true⟩,
+    ⟨28987, 1792000000, some 6, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-13114 desde otras normas: 4, 1 no resuelven:
-* cita 29061: BOE-A-2015-8338 (Artículo 6. Gestión del depósito legal de las publicaciones en línea.) → «artículo 14.6 de la Ley 23/2011, de 29 de julio»: `apartadoNoExiste` -/
+* cita 28987: BOE-A-2015-8338 (Artículo 6. Gestión del depósito legal de las publicaciones en línea.) → «artículo 14.6 de la Ley 23/2011, de 29 de julio»: `apartadoNoExiste` -/
 theorem «BOE-A-2011-13114».entrantes_remisiones : bienFormada «BOE-A-2011-13114».entrantes = true ∧ fallos «BOE-A-2011-13114».entrantes = [
-      ⟨29061, .apartadoNoExiste⟩] := by
+      ⟨28987, .apartadoNoExiste⟩] := by
   decide +kernel
 
 def «BOE-A-2011-13119».entrantes : Norma := { «BOE-A-2011-13119» with citas := [
-    ⟨41631, 896000000, none, true⟩] }
+    ⟨41556, 896000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-13119 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2011-13119».entrantes_remisiones : bienFormada «BOE-A-2011-13119».entrantes = true ∧ fallos «BOE-A-2011-13119».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-13120».entrantes : Norma := { «BOE-A-2011-13120» with citas := [
-    ⟨19238, 1664000000, none, true⟩,
-    ⟨19240, 1664000000, none, true⟩,
-    ⟨42297, 1664000000, none, true⟩] }
+    ⟨19182, 1664000000, none, true⟩,
+    ⟨19184, 1664000000, none, true⟩,
+    ⟨42222, 1664000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-13120 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2011-13120».entrantes_remisiones : bienFormada «BOE-A-2011-13120».entrantes = true ∧ fallos «BOE-A-2011-13120».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-13238».entrantes : Norma := { «BOE-A-2011-13238» with citas := [
-    ⟨40925, 128000000, none, true⟩] }
+    ⟨40850, 128000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-13238 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2011-13238».entrantes_remisiones : bienFormada «BOE-A-2011-13238».entrantes = true ∧ fallos «BOE-A-2011-13238».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-13239».entrantes : Norma := { «BOE-A-2011-13239» with citas := [
-    ⟨22659, 256000000, none, true⟩,
-    ⟨22662, 896000000, some 1, true⟩,
-    ⟨22663, 896000000, some 1, true⟩,
-    ⟨24654, 896000000, none, true⟩,
-    ⟨24651, 1152000000, none, true⟩,
-    ⟨30832, 1152000000, none, true⟩] }
+    ⟨22600, 256000000, none, true⟩,
+    ⟨22603, 896000000, some 1, true⟩,
+    ⟨22604, 896000000, some 1, true⟩,
+    ⟨24595, 896000000, none, true⟩,
+    ⟨24592, 1152000000, none, true⟩,
+    ⟨30758, 1152000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-13239 desde otras normas: 6, 0 no resuelven. -/
 theorem «BOE-A-2011-13239».entrantes_remisiones : bienFormada «BOE-A-2011-13239».entrantes = true ∧ fallos «BOE-A-2011-13239».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-13241».entrantes : Norma := { «BOE-A-2011-13241» with citas := [
-    ⟨36578, 128000000, some 2, true⟩] }
+    ⟨36503, 128000000, some 2, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-13241 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2011-13241».entrantes_remisiones : bienFormada «BOE-A-2011-13241».entrantes = true ∧ fallos «BOE-A-2011-13241».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-13242».entrantes : Norma := { «BOE-A-2011-13242» with citas := [
-    ⟨20925, 896000000, none, true⟩,
-    ⟨22586, 896000000, none, true⟩] }
+    ⟨20866, 896000000, none, true⟩,
+    ⟨22527, 896000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-13242 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2011-13242».entrantes_remisiones : bienFormada «BOE-A-2011-13242».entrantes = true ∧ fallos «BOE-A-2011-13242».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-13317».entrantes : Norma := { «BOE-A-2011-13317» with citas := [
-    ⟨31378, 640000000, none, true⟩,
-    ⟨46104, 640000000, some 2, true⟩,
-    ⟨31375, 896000000, none, true⟩,
-    ⟨31377, 896000000, none, true⟩] }
+    ⟨31304, 640000000, none, true⟩,
+    ⟨46024, 640000000, some 2, true⟩,
+    ⟨31301, 896000000, none, true⟩,
+    ⟨31303, 896000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-13317 desde otras normas: 4, 0 no resuelven. -/
 theorem «BOE-A-2011-13317».entrantes_remisiones : bienFormada «BOE-A-2011-13317».entrantes = true ∧ fallos «BOE-A-2011-13317».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-13384».entrantes : Norma := { «BOE-A-2011-13384» with citas := [
-    ⟨39109, 384000000, none, true⟩,
-    ⟨54029, 2688000000, some 2, true⟩,
-    ⟨56242, 6656000000, none, true⟩,
-    ⟨56240, 9856000000, none, true⟩,
-    ⟨34672, 11136000000, none, true⟩,
-    ⟨44293, 12928000000, none, true⟩,
-    ⟨44289, 17152000000, none, true⟩,
-    ⟨44292, 17152000000, none, true⟩,
-    ⟨44296, 17152000000, none, true⟩] }
+    ⟨39034, 384000000, none, true⟩,
+    ⟨53943, 2688000000, some 2, true⟩,
+    ⟨55818, 6656000000, none, true⟩,
+    ⟨55816, 9856000000, none, true⟩,
+    ⟨34598, 11136000000, none, true⟩,
+    ⟨44217, 12928000000, none, true⟩,
+    ⟨44213, 17152000000, none, true⟩,
+    ⟨44216, 17152000000, none, true⟩,
+    ⟨44220, 17152000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-13384 desde otras normas: 9, 3 no resuelven:
-* cita 44289: BOE-A-2022-18104 (Artículo 7. Instrucción y terminación del procedimiento.) → «artículo 134 del Reglamento del Mutualismo Judicial aprobado por Real Decreto 1026/2011, de 15 de julio»: `sinContenido`
-* cita 44292: BOE-A-2022-18104 (Artículo 9. Instrucción y terminación del procedimiento.) → «artículo 134 del Reglamento del Mutualismo Judicial aprobado por Real Decreto 1026/2011, de 15 de julio»: `sinContenido`
-* cita 44296: BOE-A-2022-18104 (Artículo 12. Instrucción y terminación del procedimiento.) → «artículo 134 del Reglamento del Mutualismo Judicial aprobado por Real Decreto 1026/2011, de 15 de julio»: `sinContenido` -/
+* cita 44213: BOE-A-2022-18104 (Artículo 7. Instrucción y terminación del procedimiento.) → «artículo 134 del Reglamento del Mutualismo Judicial aprobado por Real Decreto 1026/2011, de 15 de julio»: `sinContenido`
+* cita 44216: BOE-A-2022-18104 (Artículo 9. Instrucción y terminación del procedimiento.) → «artículo 134 del Reglamento del Mutualismo Judicial aprobado por Real Decreto 1026/2011, de 15 de julio»: `sinContenido`
+* cita 44220: BOE-A-2022-18104 (Artículo 12. Instrucción y terminación del procedimiento.) → «artículo 134 del Reglamento del Mutualismo Judicial aprobado por Real Decreto 1026/2011, de 15 de julio»: `sinContenido` -/
 theorem «BOE-A-2011-13384».entrantes_remisiones : bienFormada «BOE-A-2011-13384».entrantes = true ∧ fallos «BOE-A-2011-13384».entrantes = [
-      ⟨44289, .sinContenido⟩,
-      ⟨44292, .sinContenido⟩,
-      ⟨44296, .sinContenido⟩] := by
+      ⟨44213, .sinContenido⟩,
+      ⟨44216, .sinContenido⟩,
+      ⟨44220, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2011-13896».entrantes : Norma := { «BOE-A-2011-13896» with citas := [
-    ⟨21155, 6656000000, none, true⟩,
-    ⟨46411, 8576000000, none, true⟩,
-    ⟨21158, 8704000000, none, true⟩,
-    ⟨46410, 8704000000, none, true⟩] }
+    ⟨21096, 6656000000, none, true⟩,
+    ⟨46331, 8576000000, none, true⟩,
+    ⟨21099, 8704000000, none, true⟩,
+    ⟨46330, 8704000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-13896 desde otras normas: 4, 1 no resuelven:
-* cita 46411: BOE-A-2022-952 (Disposición adicional tercera. Régimen aplicable a la Institución Catalana de Investigación y Estudios Avanzados y a los centros Cerca.) → «artículo 67 de la Ley 7/2011, de 27 de julio»: `sinContenido` -/
+* cita 46331: BOE-A-2022-952 (Disposición adicional tercera. Régimen aplicable a la Institución Catalana de Investigación y Estudios Avanzados y a los centros Cerca.) → «artículo 67 de la Ley 7/2011, de 27 de julio»: `sinContenido` -/
 theorem «BOE-A-2011-13896».entrantes_remisiones : bienFormada «BOE-A-2011-13896».entrantes = true ∧ fallos «BOE-A-2011-13896».entrantes = [
-      ⟨46411, .sinContenido⟩] := by
+      ⟨46331, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2011-14021».entrantes : Norma := { «BOE-A-2011-14021» with citas := [
-    ⟨19434, 1152000000, none, true⟩,
-    ⟨20752, 1152000000, none, true⟩,
-    ⟨21470, 1152000000, none, true⟩,
-    ⟨22418, 1152000000, none, true⟩] }
+    ⟨19378, 1152000000, none, true⟩,
+    ⟨20693, 1152000000, none, true⟩,
+    ⟨21411, 1152000000, none, true⟩,
+    ⟨22359, 1152000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-14021 desde otras normas: 4, 0 no resuelven. -/
 theorem «BOE-A-2011-14021».entrantes_remisiones : bienFormada «BOE-A-2011-14021».entrantes = true ∧ fallos «BOE-A-2011-14021».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-14220».entrantes : Norma := { «BOE-A-2011-14220» with citas := [
-    ⟨19459, 768000000, none, true⟩,
-    ⟨19461, 768000000, none, true⟩] }
+    ⟨19403, 768000000, none, true⟩,
+    ⟨19405, 768000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-14220 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2011-14220».entrantes_remisiones : bienFormada «BOE-A-2011-14220».entrantes = true ∧ fallos «BOE-A-2011-14220».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-14348».entrantes : Norma := { «BOE-A-2011-14348» with citas := [
-    ⟨48812, 3072000000, none, true⟩,
-    ⟨48814, 3072000000, none, true⟩,
-    ⟨48822, 3072000000, none, true⟩] }
+    ⟨48728, 3072000000, none, true⟩,
+    ⟨48730, 3072000000, none, true⟩,
+    ⟨48738, 3072000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-14348 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2011-14348».entrantes_remisiones : bienFormada «BOE-A-2011-14348».entrantes = true ∧ fallos «BOE-A-2011-14348».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-14910».entrantes : Norma := { «BOE-A-2011-14910» with citas := [
-    ⟨29097, 512000000, none, true⟩] }
+    ⟨29023, 512000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-14910 desde otras normas: 1, 1 no resuelven:
-* cita 29097: BOE-A-2015-8468 (Disposición transitoria cuarta. Régimen transitorio de permanencia en el servicio activo de los miembros de la Policía Nacional acogidos a la opción del artículo 4 del Real Decreto-ley 14/2011.) → «artículo 4 del Real Decreto-ley 14/2011, de 16 de septiembre»: `sinContenido` -/
+* cita 29023: BOE-A-2015-8468 (Disposición transitoria cuarta. Régimen transitorio de permanencia en el servicio activo de los miembros de la Policía Nacional acogidos a la opción del artículo 4 del Real Decreto-ley 14/2011.) → «artículo 4 del Real Decreto-ley 14/2011, de 16 de septiembre»: `sinContenido` -/
 theorem «BOE-A-2011-14910».entrantes_remisiones : bienFormada «BOE-A-2011-14910».entrantes = true ∧ fallos «BOE-A-2011-14910».entrantes = [
-      ⟨29097, .sinContenido⟩] := by
+      ⟨29023, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2011-15038».entrantes : Norma := { «BOE-A-2011-15038» with citas := [
-    ⟨19447, 512000000, some 4, true⟩] }
+    ⟨19391, 512000000, some 4, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-15038 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2011-15038».entrantes_remisiones : bienFormada «BOE-A-2011-15038».entrantes = true ∧ fallos «BOE-A-2011-15038».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-15039».entrantes : Norma := { «BOE-A-2011-15039» with citas := [
-    ⟨23432, 384000000, none, true⟩,
-    ⟨32628, 384000064, none, true⟩,
-    ⟨32637, 384000064, none, true⟩,
-    ⟨19831, 512000000, none, true⟩,
-    ⟨33863, 512000000, some 1, true⟩,
-    ⟨33864, 512000000, some 1, true⟩,
-    ⟨33865, 512000000, some 1, true⟩,
-    ⟨19832, 640000000, none, true⟩,
-    ⟨23433, 640000000, none, true⟩,
-    ⟨23434, 640000000, none, true⟩,
-    ⟨23435, 640000000, none, true⟩,
-    ⟨26130, 640000000, none, true⟩,
-    ⟨26511, 640000000, none, true⟩,
-    ⟨26514, 640000000, none, true⟩,
-    ⟨26516, 640000000, none, true⟩,
-    ⟨27841, 640000000, none, true⟩,
-    ⟨28413, 640000000, none, true⟩,
-    ⟨28414, 640000000, none, true⟩,
-    ⟨28424, 640000000, none, true⟩,
-    ⟨32634, 640000000, none, true⟩,
-    ⟨46858, 640000000, none, true⟩,
-    ⟨53313, 640000000, none, true⟩,
-    ⟨53314, 640000000, none, true⟩,
-    ⟨49660, 2176000000, none, true⟩,
-    ⟨49661, 2176000000, none, true⟩,
-    ⟨32629, 2944000000, some 3, true⟩,
-    ⟨23436, 4224000000, none, true⟩,
-    ⟨26131, 4224000000, none, true⟩,
-    ⟨23438, 4352000000, none, true⟩,
-    ⟨26142, 4352000000, none, true⟩,
-    ⟨49122, 4352000000, none, true⟩,
-    ⟨23437, 4480000000, none, true⟩,
-    ⟨26513, 4480000000, none, true⟩,
-    ⟨33866, 4480000000, some 2, true⟩,
-    ⟨32630, 4992000000, some 2, true⟩,
-    ⟨32631, 4992000000, some 2, true⟩,
-    ⟨27620, 6528000000, none, true⟩,
-    ⟨24132, 7296000000, none, true⟩] }
+    ⟨23373, 384000000, none, true⟩,
+    ⟨32554, 384000064, none, true⟩,
+    ⟨32563, 384000064, none, true⟩,
+    ⟨19772, 512000000, none, true⟩,
+    ⟨33789, 512000000, some 1, true⟩,
+    ⟨33790, 512000000, some 1, true⟩,
+    ⟨33791, 512000000, some 1, true⟩,
+    ⟨19773, 640000000, none, true⟩,
+    ⟨23374, 640000000, none, true⟩,
+    ⟨23375, 640000000, none, true⟩,
+    ⟨23376, 640000000, none, true⟩,
+    ⟨26069, 640000000, none, true⟩,
+    ⟨26450, 640000000, none, true⟩,
+    ⟨26453, 640000000, none, true⟩,
+    ⟨26455, 640000000, none, true⟩,
+    ⟨27780, 640000000, none, true⟩,
+    ⟨28339, 640000000, none, true⟩,
+    ⟨28340, 640000000, none, true⟩,
+    ⟨28350, 640000000, none, true⟩,
+    ⟨32560, 640000000, none, true⟩,
+    ⟨46778, 640000000, none, true⟩,
+    ⟨53229, 640000000, none, true⟩,
+    ⟨53230, 640000000, none, true⟩,
+    ⟨49576, 2176000000, none, true⟩,
+    ⟨49577, 2176000000, none, true⟩,
+    ⟨32555, 2944000000, some 3, true⟩,
+    ⟨23377, 4224000000, none, true⟩,
+    ⟨26070, 4224000000, none, true⟩,
+    ⟨23379, 4352000000, none, true⟩,
+    ⟨26081, 4352000000, none, true⟩,
+    ⟨49038, 4352000000, none, true⟩,
+    ⟨23378, 4480000000, none, true⟩,
+    ⟨26452, 4480000000, none, true⟩,
+    ⟨33792, 4480000000, some 2, true⟩,
+    ⟨32556, 4992000000, some 2, true⟩,
+    ⟨32557, 4992000000, some 2, true⟩,
+    ⟨27559, 6528000000, none, true⟩,
+    ⟨24073, 7296000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-15039 desde otras normas: 38, 0 no resuelven. -/
 theorem «BOE-A-2011-15039».entrantes_remisiones : bienFormada «BOE-A-2011-15039».entrantes = true ∧ fallos «BOE-A-2011-15039».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-15623».entrantes : Norma := { «BOE-A-2011-15623» with citas := [
-    ⟨49911, 384000000, none, true⟩,
-    ⟨55469, 384000000, none, true⟩,
-    ⟨55468, 512000000, none, true⟩,
-    ⟨49920, 1152000000, none, true⟩,
-    ⟨52588, 1280000000, none, true⟩,
-    ⟨55467, 1280000000, none, true⟩,
-    ⟨55485, 1408000000, none, true⟩,
-    ⟨49910, 1664000000, some 3, true⟩,
-    ⟨49913, 1664000000, some 2, true⟩,
-    ⟨49919, 1664000000, some 3, true⟩,
-    ⟨49916, 1792000000, none, true⟩,
-    ⟨52586, 1792000000, none, true⟩,
-    ⟨14401, 2944000000, none, true⟩,
-    ⟨35649, 2944000000, some 1, true⟩,
-    ⟨32320, 4224000000, some 2, true⟩,
-    ⟨50176, 4992000000, none, true⟩,
-    ⟨52587, 4992000000, none, true⟩,
-    ⟨52592, 5504000000, some 2, true⟩,
-    ⟨19879, 6912000000, none, true⟩,
-    ⟨31446, 6912000000, none, true⟩,
-    ⟨35650, 6912000000, some 2, true⟩,
-    ⟨35651, 6912000000, some 3, true⟩,
-    ⟨41866, 6912000000, some 3, true⟩,
-    ⟨43146, 6912000000, some 3, true⟩,
-    ⟨57693, 7168000000, some 2, true⟩,
-    ⟨57694, 7168000000, some 3, true⟩,
-    ⟨14395, 7296000000, some 1, true⟩,
-    ⟨24093, 7296000000, some 2, true⟩,
-    ⟨42182, 7296000000, none, true⟩,
-    ⟨43163, 7296000000, some 2, true⟩,
-    ⟨43167, 7296000000, some 2, true⟩,
-    ⟨43170, 7296000000, some 2, true⟩,
-    ⟨43173, 7296000000, some 2, true⟩,
-    ⟨43174, 7296000000, some 2, true⟩,
-    ⟨49196, 7296000000, some 2, true⟩,
-    ⟨49197, 7296000000, some 2, true⟩,
-    ⟨49199, 7296000000, some 2, true⟩,
-    ⟨55247, 7296000000, some 2, true⟩,
-    ⟨55252, 7296000000, some 2, true⟩,
-    ⟨20950, 7424000000, none, true⟩,
-    ⟨43175, 7424000000, none, true⟩,
-    ⟨49200, 7424000000, none, true⟩,
-    ⟨19877, 7552000000, none, true⟩,
-    ⟨20949, 7680000000, none, true⟩,
-    ⟨43176, 7808000000, none, true⟩] }
+    ⟨49827, 384000000, none, true⟩,
+    ⟨55246, 384000000, none, true⟩,
+    ⟨55245, 512000000, none, true⟩,
+    ⟨49836, 1152000000, none, true⟩,
+    ⟨52504, 1280000000, none, true⟩,
+    ⟨55244, 1280000000, none, true⟩,
+    ⟨55262, 1408000000, none, true⟩,
+    ⟨49826, 1664000000, some 3, true⟩,
+    ⟨49829, 1664000000, some 2, true⟩,
+    ⟨49835, 1664000000, some 3, true⟩,
+    ⟨49832, 1792000000, none, true⟩,
+    ⟨52502, 1792000000, none, true⟩,
+    ⟨14376, 2944000000, none, true⟩,
+    ⟨35574, 2944000000, some 1, true⟩,
+    ⟨32246, 4224000000, some 2, true⟩,
+    ⟨50092, 4992000000, none, true⟩,
+    ⟨52503, 4992000000, none, true⟩,
+    ⟨52508, 5504000000, some 2, true⟩,
+    ⟨19820, 6912000000, none, true⟩,
+    ⟨31372, 6912000000, none, true⟩,
+    ⟨35575, 6912000000, some 2, true⟩,
+    ⟨35576, 6912000000, some 3, true⟩,
+    ⟨41791, 6912000000, some 3, true⟩,
+    ⟨43071, 6912000000, some 3, true⟩,
+    ⟨57255, 7168000000, some 2, true⟩,
+    ⟨57256, 7168000000, some 3, true⟩,
+    ⟨14370, 7296000000, some 1, true⟩,
+    ⟨24034, 7296000000, some 2, true⟩,
+    ⟨42107, 7296000000, none, true⟩,
+    ⟨43088, 7296000000, some 2, true⟩,
+    ⟨43092, 7296000000, some 2, true⟩,
+    ⟨43095, 7296000000, some 2, true⟩,
+    ⟨43098, 7296000000, some 2, true⟩,
+    ⟨43099, 7296000000, some 2, true⟩,
+    ⟨49112, 7296000000, some 2, true⟩,
+    ⟨49113, 7296000000, some 2, true⟩,
+    ⟨49115, 7296000000, some 2, true⟩,
+    ⟨20891, 7424000000, none, true⟩,
+    ⟨43100, 7424000000, none, true⟩,
+    ⟨49116, 7424000000, none, true⟩,
+    ⟨19818, 7552000000, none, true⟩,
+    ⟨20890, 7680000000, none, true⟩,
+    ⟨43101, 7808000000, none, true⟩] }
 
-/-- Citas entrantes a BOE-A-2011-15623 desde otras normas: 45, 0 no resuelven. -/
+/-- Citas entrantes a BOE-A-2011-15623 desde otras normas: 43, 0 no resuelven. -/
 theorem «BOE-A-2011-15623».entrantes_remisiones : bienFormada «BOE-A-2011-15623».entrantes = true ∧ fallos «BOE-A-2011-15623».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-15624».entrantes : Norma := { «BOE-A-2011-15624» with citas := [
-    ⟨22957, 128000000, none, true⟩,
-    ⟨30584, 2304000000, some 2, true⟩] }
+    ⟨22898, 128000000, none, true⟩,
+    ⟨30510, 2304000000, some 2, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-15624 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2011-15624».entrantes_remisiones : bienFormada «BOE-A-2011-15624».entrantes = true ∧ fallos «BOE-A-2011-15624».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-15625».entrantes : Norma := { «BOE-A-2011-15625» with citas := [
-    ⟨36258, 256000000, some 1, true⟩,
-    ⟨51265, 256000000, some 1, true⟩,
-    ⟨57348, 256000000, some 2, true⟩,
-    ⟨57356, 256000000, some 2, true⟩,
-    ⟨36259, 384000000, none, true⟩,
-    ⟨24896, 640000000, none, true⟩,
-    ⟨24897, 768000000, none, true⟩,
-    ⟨45237, 768000000, none, true⟩,
-    ⟨21417, 896000000, none, true⟩,
-    ⟨40320, 896000000, none, true⟩,
-    ⟨42982, 896000000, none, true⟩,
-    ⟨30663, 1408000000, none, true⟩,
-    ⟨30664, 1408000000, none, true⟩,
-    ⟨30665, 1408000000, none, true⟩,
-    ⟨40340, 1408000000, none, true⟩,
-    ⟨40348, 1408000000, none, true⟩,
-    ⟨24146, 1536000000, none, true⟩,
-    ⟨57349, 1664000000, none, true⟩,
-    ⟨57357, 1664000000, none, true⟩] }
+    ⟨36183, 256000000, some 1, true⟩,
+    ⟨51181, 256000000, some 1, true⟩,
+    ⟨56910, 256000000, some 2, true⟩,
+    ⟨56918, 256000000, some 2, true⟩,
+    ⟨36184, 384000000, none, true⟩,
+    ⟨24837, 640000000, none, true⟩,
+    ⟨24838, 768000000, none, true⟩,
+    ⟨45158, 768000000, none, true⟩,
+    ⟨21358, 896000000, none, true⟩,
+    ⟨40245, 896000000, none, true⟩,
+    ⟨42907, 896000000, none, true⟩,
+    ⟨30589, 1408000000, none, true⟩,
+    ⟨30590, 1408000000, none, true⟩,
+    ⟨30591, 1408000000, none, true⟩,
+    ⟨40265, 1408000000, none, true⟩,
+    ⟨40273, 1408000000, none, true⟩,
+    ⟨24087, 1536000000, none, true⟩,
+    ⟨56911, 1664000000, none, true⟩,
+    ⟨56919, 1664000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-15625 desde otras normas: 19, 0 no resuelven. -/
 theorem «BOE-A-2011-15625».entrantes_remisiones : bienFormada «BOE-A-2011-15625».entrantes = true ∧ fallos «BOE-A-2011-15625».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-15723».entrantes : Norma := { «BOE-A-2011-15723» with citas := [
-    ⟨51200, 256000000, none, true⟩,
-    ⟨51212, 640000000, some 1, true⟩,
-    ⟨51230, 640000000, none, true⟩] }
+    ⟨51116, 256000000, none, true⟩,
+    ⟨51128, 640000000, some 1, true⟩,
+    ⟨51146, 640000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-15723 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2011-15723».entrantes_remisiones : bienFormada «BOE-A-2011-15723».entrantes = true ∧ fallos «BOE-A-2011-15723».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-15726».entrantes : Norma := { «BOE-A-2011-15726» with citas := [
-    ⟨29756, 3456000000, none, true⟩,
-    ⟨51758, 5120000000, some 3, true⟩,
-    ⟨51759, 5248000000, some 3, true⟩,
-    ⟨51760, 5248000000, some 3, true⟩,
-    ⟨51761, 5376000000, some 4, true⟩,
-    ⟨51762, 5376000000, some 4, true⟩,
-    ⟨30062, 5888000000, none, true⟩,
-    ⟨51699, 5888000000, none, true⟩,
-    ⟨51740, 6528000000, none, true⟩] }
+    ⟨29682, 3456000000, none, true⟩,
+    ⟨51674, 5120000000, some 3, true⟩,
+    ⟨51675, 5248000000, some 3, true⟩,
+    ⟨51676, 5248000000, some 3, true⟩,
+    ⟨51677, 5376000000, some 4, true⟩,
+    ⟨51678, 5376000000, some 4, true⟩,
+    ⟨29988, 5888000000, none, true⟩,
+    ⟨51615, 5888000000, none, true⟩,
+    ⟨51656, 6528000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-15726 desde otras normas: 9, 0 no resuelven. -/
 theorem «BOE-A-2011-15726».entrantes_remisiones : bienFormada «BOE-A-2011-15726».entrantes = true ∧ fallos «BOE-A-2011-15726».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-15727».entrantes : Norma := { «BOE-A-2011-15727» with citas := [
-    ⟨51700, 768000000, none, true⟩] }
+    ⟨51616, 768000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-15727 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2011-15727».entrantes_remisiones : bienFormada «BOE-A-2011-15727».entrantes = true ∧ fallos «BOE-A-2011-15727».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2011-15731».entrantes : Norma := { «BOE-A-2011-15731» with citas := [
-    ⟨32207, 8960000000, none, true⟩,
-    ⟨32210, 8960000000, none, true⟩] }
+    ⟨32133, 8960000000, none, true⟩,
+    ⟨32136, 8960000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2011-15731 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2011-15731».entrantes_remisiones : bienFormada «BOE-A-2011-15731».entrantes = true ∧ fallos «BOE-A-2011-15731».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-15936».entrantes : Norma := { «BOE-A-2011-15936» with citas := [
+    ⟨6090, 256000000, none, true⟩,
+    ⟨6091, 256000000, none, true⟩,
+    ⟨19096, 256000000, none, true⟩,
+    ⟨22189, 256000000, none, true⟩,
+    ⟨46836, 256000000, none, true⟩,
+    ⟨47520, 256000000, none, true⟩,
+    ⟨26600, 384000000, none, true⟩,
+    ⟨47521, 768000000, some 1, true⟩,
+    ⟨47522, 1280000000, some 1, true⟩,
+    ⟨54483, 2176000000, some 5, true⟩,
+    ⟨53825, 6400000000, none, true⟩,
+    ⟨11477, 8064000000, none, true⟩,
+    ⟨20954, 8064000000, none, true⟩,
+    ⟨57736, 8064000000, none, true⟩,
+    ⟨20992, 8320000000, some 4, true⟩,
+    ⟨20981, 8576000000, none, true⟩,
+    ⟨20983, 8576000000, none, true⟩,
+    ⟨20982, 8704000000, none, true⟩,
+    ⟨20991, 8704000000, none, true⟩,
+    ⟨1763, 9088000000, none, true⟩,
+    ⟨15679, 9088000000, none, true⟩,
+    ⟨16417, 9088000000, some 2, true⟩,
+    ⟨16418, 9088000000, some 5, true⟩,
+    ⟨18342, 9088000000, none, true⟩,
+    ⟨24085, 9088000000, none, true⟩,
+    ⟨26500, 9088000000, none, true⟩,
+    ⟨26513, 9088000000, none, true⟩,
+    ⟨26601, 9088000000, none, true⟩,
+    ⟨26624, 9088000000, none, true⟩,
+    ⟨27433, 9088000000, none, true⟩,
+    ⟨31297, 9088000000, none, true⟩,
+    ⟨39239, 9088000000, none, true⟩,
+    ⟨41087, 9088000000, none, true⟩,
+    ⟨41093, 9088000000, none, true⟩,
+    ⟨41095, 9088000000, none, true⟩,
+    ⟨41096, 9088000000, none, true⟩,
+    ⟨44072, 9088000000, none, true⟩,
+    ⟨49635, 9088000000, none, true⟩,
+    ⟨14961, 12160000000, none, true⟩,
+    ⟨26068, 12160000000, some 3, true⟩,
+    ⟨49519, 12160000000, none, true⟩,
+    ⟨54466, 12160000000, some 3, true⟩,
+    ⟨54487, 12160000000, some 3, true⟩,
+    ⟨26555, 14208000000, some 1, true⟩,
+    ⟨25147, 14848000000, none, true⟩,
+    ⟨25148, 15232000000, none, true⟩,
+    ⟨25149, 15232000000, none, true⟩,
+    ⟨20941, 15872000000, none, true⟩,
+    ⟨21716, 15872000000, none, true⟩,
+    ⟨26059, 17792000000, none, true⟩,
+    ⟨26060, 17792000000, none, true⟩,
+    ⟨26071, 17792000000, none, true⟩,
+    ⟨37346, 17792000000, none, true⟩,
+    ⟨50724, 17792000000, none, true⟩,
+    ⟨26514, 17920000000, none, true⟩,
+    ⟨41075, 18688000000, none, true⟩,
+    ⟨26560, 18816000000, none, true⟩,
+    ⟨48868, 18944000000, none, true⟩,
+    ⟨20952, 19584000000, none, true⟩,
+    ⟨35717, 19712000000, none, true⟩,
+    ⟨20955, 19968000000, none, true⟩,
+    ⟨20966, 19968000000, some 1, true⟩,
+    ⟨20993, 20864000000, some 1, true⟩,
+    ⟨28564, 21376000000, none, true⟩,
+    ⟨47089, 28800000064, none, true⟩,
+    ⟨22147, 35328000000, none, true⟩,
+    ⟨22149, 35328000000, none, true⟩,
+    ⟨26565, 35712000000, none, true⟩,
+    ⟨26578, 35968000000, some 2, true⟩,
+    ⟨26577, 36352000000, none, true⟩,
+    ⟨26579, 36608000000, some 1, true⟩,
+    ⟨26587, 38016000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-15936 desde otras normas: 72, 0 no resuelven. -/
+theorem «BOE-A-2011-15936».entrantes_remisiones : bienFormada «BOE-A-2011-15936».entrantes = true ∧ fallos «BOE-A-2011-15936».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-16173».entrantes : Norma := { «BOE-A-2011-16173» with citas := [
+    ⟨4723, 768000000, none, true⟩,
+    ⟨4724, 768000000, some 6, true⟩,
+    ⟨4725, 768000000, some 4, true⟩,
+    ⟨4727, 768000000, some 2, true⟩,
+    ⟨4732, 768000000, some 4, true⟩,
+    ⟨4733, 768000000, some 4, true⟩,
+    ⟨27004, 768000000, some 3, true⟩,
+    ⟨29765, 768000000, none, true⟩,
+    ⟨29766, 768000000, some 3, true⟩,
+    ⟨29767, 768000000, some 3, true⟩,
+    ⟨29772, 768000000, some 3, true⟩,
+    ⟨31451, 768000000, some 3, true⟩,
+    ⟨27551, 1024000000, some 1, true⟩,
+    ⟨4728, 1280000000, some 1, true⟩,
+    ⟨4729, 1280000000, some 1, true⟩,
+    ⟨4726, 1408000000, none, true⟩,
+    ⟨4731, 1408000000, some 5, true⟩,
+    ⟨28533, 1408000000, none, true⟩,
+    ⟨4730, 1536000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-16173 desde otras normas: 19, 0 no resuelven. -/
+theorem «BOE-A-2011-16173».entrantes_remisiones : bienFormada «BOE-A-2011-16173».entrantes = true ∧ fallos «BOE-A-2011-16173».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-1638».entrantes : Norma := { «BOE-A-2011-1638» with citas := [
+    ⟨28135, 640000000, none, true⟩,
+    ⟨15561, 896000000, some 1, true⟩,
+    ⟨35475, 1152000000, some 1, true⟩,
+    ⟨39350, 1152000000, some 1, true⟩,
+    ⟨28084, 1280000000, some 2, true⟩,
+    ⟨12272, 1920000000, none, true⟩,
+    ⟨25443, 1920000000, some 2, true⟩,
+    ⟨53016, 3328000000, some 3, true⟩,
+    ⟨2483, 4352000000, none, true⟩,
+    ⟨14254, 6784000000, none, true⟩,
+    ⟨34414, 7040000000, none, true⟩,
+    ⟨34421, 7040000000, none, true⟩,
+    ⟨34413, 7168000000, none, true⟩,
+    ⟨14602, 7424000000, none, true⟩,
+    ⟨30016, 7552000000, some 3, true⟩,
+    ⟨7113, 7680000000, none, true⟩,
+    ⟨8114, 7680000000, none, true⟩,
+    ⟨8115, 7680000000, none, true⟩,
+    ⟨34418, 7680000000, some 2, true⟩,
+    ⟨12273, 9600000000, none, true⟩,
+    ⟨45857, 10368000000, some 2, true⟩,
+    ⟨45858, 11136000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-1638 desde otras normas: 22, 0 no resuelven. -/
+theorem «BOE-A-2011-1638».entrantes_remisiones : bienFormada «BOE-A-2011-1638».entrantes = true ∧ fallos «BOE-A-2011-1638».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-1643».entrantes : Norma := { «BOE-A-2011-1643» with citas := [
+    ⟨56591, 1024000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-1643 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-1643».entrantes_remisiones : bienFormada «BOE-A-2011-1643».entrantes = true ∧ fallos «BOE-A-2011-1643».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-16467».entrantes : Norma := { «BOE-A-2011-16467» with citas := [
+    ⟨32640, 384000000, some 6, true⟩,
+    ⟨4915, 768000000, some 1, true⟩,
+    ⟨4918, 768000000, some 1, true⟩,
+    ⟨54433, 1024000000, some 2, true⟩,
+    ⟨40119, 4480000000, some 1, true⟩,
+    ⟨4914, 4864000000, none, true⟩,
+    ⟨53249, 5888000000, none, true⟩,
+    ⟨53255, 6912000000, none, true⟩,
+    ⟨34499, 8192000000, some 2, true⟩,
+    ⟨49174, 8192000000, none, true⟩,
+    ⟨4910, 8448000000, some 1, true⟩,
+    ⟨4911, 8448000000, some 4, true⟩,
+    ⟨50304, 8832000000, some 2, true⟩,
+    ⟨4913, 8960000000, none, true⟩,
+    ⟨4917, 9088000000, none, true⟩,
+    ⟨4912, 9216000000, none, true⟩,
+    ⟨4930, 9216000000, some 1, true⟩,
+    ⟨4916, 11264000000, some 3, true⟩,
+    ⟨4919, 11264000000, some 3, true⟩,
+    ⟨6699, 11264000000, none, true⟩,
+    ⟨7551, 11264000000, some 3, true⟩,
+    ⟨4928, 11392000000, none, true⟩,
+    ⟨4927, 13056000000, some 8, true⟩,
+    ⟨7550, 13056000000, some 8, true⟩,
+    ⟨4929, 13184000000, none, true⟩,
+    ⟨7552, 14336000000, none, true⟩,
+    ⟨6700, 14464000000, some 2, true⟩,
+    ⟨6701, 14592000000, some 4, true⟩,
+    ⟨6702, 14592000000, some 4, true⟩,
+    ⟨6703, 14720000000, some 1, true⟩,
+    ⟨6704, 14720000000, some 3, true⟩,
+    ⟨6705, 14720000000, some 3, true⟩,
+    ⟨6706, 14720000000, some 3, true⟩,
+    ⟨6707, 14848000000, some 3, true⟩,
+    ⟨6708, 14848000000, some 3, true⟩,
+    ⟨4922, 15104000000, none, true⟩,
+    ⟨4923, 15104000000, some 2, true⟩,
+    ⟨4924, 15104000000, some 2, true⟩,
+    ⟨4925, 15104000000, some 2, true⟩,
+    ⟨6711, 15104000000, none, true⟩,
+    ⟨6709, 15232000000, none, true⟩,
+    ⟨4926, 15616000000, none, true⟩,
+    ⟨3677, 16640000000, none, true⟩,
+    ⟨26013, 16640000000, none, true⟩,
+    ⟨33475, 16896000000, some 8, true⟩,
+    ⟨36757, 16896000000, some 8, true⟩,
+    ⟨41317, 16896000000, some 8, true⟩,
+    ⟨44634, 16896000000, some 8, true⟩,
+    ⟨20701, 21248000000, none, true⟩,
+    ⟨21418, 21248000000, none, true⟩,
+    ⟨22372, 21248000000, none, true⟩,
+    ⟨24214, 21248000000, none, true⟩,
+    ⟨26190, 21248000000, none, true⟩,
+    ⟨31521, 21248000000, none, true⟩,
+    ⟨33474, 21248000000, none, true⟩,
+    ⟨36756, 21248000000, none, true⟩,
+    ⟨41316, 21248000000, none, true⟩,
+    ⟨44633, 21248000000, none, true⟩,
+    ⟨20702, 23296000000, none, true⟩,
+    ⟨21419, 23296000000, none, true⟩,
+    ⟨22370, 23296000000, none, true⟩,
+    ⟨24212, 23296000000, none, true⟩,
+    ⟨26188, 23296000000, none, true⟩,
+    ⟨31519, 23296000000, none, true⟩,
+    ⟨33472, 23296000000, none, true⟩,
+    ⟨36754, 23296000000, none, true⟩,
+    ⟨41314, 23296000000, none, true⟩,
+    ⟨44631, 23296000000, none, true⟩,
+    ⟨20703, 31360000000, none, true⟩,
+    ⟨21420, 31360000000, none, true⟩,
+    ⟨22371, 31360000000, none, true⟩,
+    ⟨24213, 31360000000, none, true⟩,
+    ⟨26189, 31360000000, none, true⟩,
+    ⟨31520, 31360000000, none, true⟩,
+    ⟨33473, 31360000000, none, true⟩,
+    ⟨36755, 31360000000, none, true⟩,
+    ⟨41315, 31360000000, none, true⟩,
+    ⟨44632, 31360000000, none, true⟩,
+    ⟨45670, 31360000000, none, true⟩,
+    ⟨24587, 32384000000, some 2, true⟩,
+    ⟨13236, 32896000000, none, true⟩,
+    ⟨22957, 33792000000, none, true⟩,
+    ⟨22958, 33792000000, none, true⟩,
+    ⟨23399, 33792000000, none, true⟩,
+    ⟨22972, 39296000000, none, true⟩,
+    ⟨49259, 39296000000, some 2, true⟩,
+    ⟨49260, 39296000000, some 2, true⟩,
+    ⟨49261, 39296000000, some 2, true⟩,
+    ⟨49262, 39296000000, some 3, true⟩,
+    ⟨49263, 39296000000, some 3, true⟩,
+    ⟨49264, 39296000000, some 3, true⟩,
+    ⟨49265, 39296000000, some 3, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-16467 desde otras normas: 92, 6 no resuelven:
+* cita 4911: BOE-A-1996-6171 (Artículo 5. Gestión del servicio portuario de practicaje en los puertos que dependan de la Administración General del Estado.) → «artículo 66.4 Ley de Puertos del Estado»: `apartadoNoExiste`
+* cita 4916: BOE-A-1996-6171 (Artículo 7. Límites geográficos de prestación del servicio portuario de practicaje.) → «artículos 6.1.d) y 88.3.e) Ley de Puertos del Estado»: `apartadoNoExiste`
+* cita 4919: BOE-A-1996-6171 (Artículo 22. Disponibilidad de los servicios portuarios de practicaje y remolque por razones de seguridad marítima.) → «artículo 6.1.d) y 88.3.e) Ley de Puertos del Estado»: `apartadoNoExiste`
+* cita 7551: BOE-A-2002-12891 (Artículo 10. Suspensión de la exención.) → «artículos 88.3.g) y 112 Ley de Puertos del Estado»: `apartadoNoExiste`
+* cita 6701: BOE-A-2000-2108 (Artículo 40. Infracciones leves.) → «artículo 114.4.a) Ley de Puertos del Estado»: `apartadoNoExiste`
+* cita 6702: BOE-A-2000-2108 (Artículo 40. Infracciones leves.) → «artículo 114.4.f) Ley de Puertos del Estado»: `apartadoNoExiste` -/
+theorem «BOE-A-2011-16467».entrantes_remisiones : bienFormada «BOE-A-2011-16467».entrantes = true ∧ fallos «BOE-A-2011-16467».entrantes = [
+      ⟨4911, .apartadoNoExiste⟩,
+      ⟨4916, .apartadoNoExiste⟩,
+      ⟨4919, .apartadoNoExiste⟩,
+      ⟨7551, .apartadoNoExiste⟩,
+      ⟨6701, .apartadoNoExiste⟩,
+      ⟨6702, .apartadoNoExiste⟩] := by
+  decide +kernel
+
+def «BOE-A-2011-1649».entrantes : Norma := { «BOE-A-2011-1649» with citas := [
+    ⟨42226, 2944000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-1649 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-1649».entrantes_remisiones : bienFormada «BOE-A-2011-1649».entrantes = true ∧ fallos «BOE-A-2011-1649».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-16752».entrantes : Norma := { «BOE-A-2011-16752» with citas := [
+    ⟨46800, 512000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-16752 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-16752».entrantes_remisiones : bienFormada «BOE-A-2011-16752».entrantes = true ∧ fallos «BOE-A-2011-16752».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-16819».entrantes : Norma := { «BOE-A-2011-16819» with citas := [
+    ⟨35417, 384000000, none, true⟩,
+    ⟨35418, 384000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-16819 desde otras normas: 2, 0 no resuelven. -/
+theorem «BOE-A-2011-16819».entrantes_remisiones : bienFormada «BOE-A-2011-16819».entrantes = true ∧ fallos «BOE-A-2011-16819».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17015».entrantes : Norma := { «BOE-A-2011-17015» with citas := [
+    ⟨34377, 384000000, some 2, true⟩,
+    ⟨34379, 512000000, some 3, true⟩,
+    ⟨26696, 768000000, none, true⟩,
+    ⟨35139, 768000000, none, true⟩,
+    ⟨35140, 896000000, none, true⟩,
+    ⟨34378, 1024000000, some 4, true⟩,
+    ⟨34397, 1024000000, some 4, true⟩,
+    ⟨34578, 1024000000, some 4, true⟩,
+    ⟨35141, 1024000000, none, true⟩,
+    ⟨22976, 2560000000, none, true⟩,
+    ⟨16464, 4224000064, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17015 desde otras normas: 11, 0 no resuelven. -/
+theorem «BOE-A-2011-17015».entrantes_remisiones : bienFormada «BOE-A-2011-17015».entrantes = true ∧ fallos «BOE-A-2011-17015».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17170».entrantes : Norma := { «BOE-A-2011-17170» with citas := [
+    ⟨21074, 256000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17170 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-17170».entrantes_remisiones : bienFormada «BOE-A-2011-17170».entrantes = true ∧ fallos «BOE-A-2011-17170».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17173».entrantes : Norma := { «BOE-A-2011-17173» with citas := [
+    ⟨12498, 3968000000, none, true⟩,
+    ⟨19734, 3968000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17173 desde otras normas: 2, 0 no resuelven. -/
+theorem «BOE-A-2011-17173».entrantes_remisiones : bienFormada «BOE-A-2011-17173».entrantes = true ∧ fallos «BOE-A-2011-17173».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17399».entrantes : Norma := { «BOE-A-2011-17399» with citas := [
+    ⟨48593, 4096000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17399 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-17399».entrantes_remisiones : bienFormada «BOE-A-2011-17399».entrantes = true ∧ fallos «BOE-A-2011-17399».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17400».entrantes : Norma := { «BOE-A-2011-17400» with citas := [
+    ⟨19810, 3712000000, some 1, true⟩,
+    ⟨33779, 6784000000, some 2, true⟩,
+    ⟨54199, 10240000000, none, true⟩,
+    ⟨31234, 11520000000, none, true⟩,
+    ⟨54198, 18560000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17400 desde otras normas: 5, 0 no resuelven. -/
+theorem «BOE-A-2011-17400».entrantes_remisiones : bienFormada «BOE-A-2011-17400».entrantes = true ∧ fallos «BOE-A-2011-17400».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17560».entrantes : Norma := { «BOE-A-2011-17560» with citas := [
+    ⟨28630, 768000000, some 1, true⟩,
+    ⟨52534, 768000000, some 1, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17560 desde otras normas: 2, 0 no resuelven. -/
+theorem «BOE-A-2011-17560».entrantes_remisiones : bienFormada «BOE-A-2011-17560».entrantes = true ∧ fallos «BOE-A-2011-17560».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17629».entrantes : Norma := { «BOE-A-2011-17629» with citas := [
+    ⟨33241, 640000000, some 3, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17629 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-17629».entrantes_remisiones : bienFormada «BOE-A-2011-17629».entrantes = true ∧ fallos «BOE-A-2011-17629».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17717».entrantes : Norma := { «BOE-A-2011-17717» with citas := [
+    ⟨48118, 7552000064, none, true⟩,
+    ⟨34846, 9856000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17717 desde otras normas: 2, 0 no resuelven. -/
+theorem «BOE-A-2011-17717».entrantes_remisiones : bienFormada «BOE-A-2011-17717».entrantes = true ∧ fallos «BOE-A-2011-17717».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17835».entrantes : Norma := { «BOE-A-2011-17835» with citas := [
+    ⟨18940, 1024000000, none, true⟩,
+    ⟨18941, 1024000000, none, true⟩,
+    ⟨18943, 1024000000, none, true⟩,
+    ⟨23427, 1024000000, some 5, true⟩,
+    ⟨33001, 1024000000, none, true⟩,
+    ⟨18946, 1408000000, none, true⟩,
+    ⟨30678, 1408000000, none, true⟩,
+    ⟨23428, 3072000000, none, true⟩,
+    ⟨18954, 3328000000, none, true⟩,
+    ⟨18955, 3328000000, none, true⟩,
+    ⟨21819, 3328000000, none, true⟩,
+    ⟨21821, 3328000000, none, true⟩,
+    ⟨21823, 3328000000, none, true⟩,
+    ⟨21825, 3328000000, none, true⟩,
+    ⟨23417, 3328000000, none, true⟩,
+    ⟨23419, 3328000000, none, true⟩,
+    ⟨23421, 3328000000, some 3, true⟩,
+    ⟨23422, 3328000000, some 2, true⟩,
+    ⟨49841, 3328000000, none, true⟩,
+    ⟨49843, 3328000000, none, true⟩,
+    ⟨21820, 3456000000, none, true⟩,
+    ⟨21822, 3456000000, none, true⟩,
+    ⟨23418, 3456000000, none, true⟩,
+    ⟨23420, 3456000000, none, true⟩,
+    ⟨49842, 3456000000, none, true⟩,
+    ⟨49844, 3456000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17835 desde otras normas: 26, 1 no resuelven:
+* cita 23427: BOE-A-2014-10302 (4. Seguridad de los sistemas de información.) → «artículo 8.5 del Real Decreto 1613/2011, de 14 de noviembre»: `apartadoNoExiste` -/
+theorem «BOE-A-2011-17835».entrantes_remisiones : bienFormada «BOE-A-2011-17835».entrantes = true ∧ fallos «BOE-A-2011-17835».entrantes = [
+      ⟨23427, .apartadoNoExiste⟩] := by
+  decide +kernel
+
+def «BOE-A-2011-17836».entrantes : Norma := { «BOE-A-2011-17836» with citas := [
+    ⟨30658, 2176000000, none, true⟩,
+    ⟨30676, 2176000000, none, true⟩,
+    ⟨23426, 4480000000, some 2, true⟩,
+    ⟨36005, 4608000000, none, true⟩,
+    ⟨23424, 4992000000, none, true⟩,
+    ⟨23425, 4992000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17836 desde otras normas: 6, 0 no resuelven. -/
+theorem «BOE-A-2011-17836».entrantes_remisiones : bienFormada «BOE-A-2011-17836».entrantes = true ∧ fallos «BOE-A-2011-17836».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17837».entrantes : Norma := { «BOE-A-2011-17837» with citas := [
+    ⟨44318, 768000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17837 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-17837».entrantes_remisiones : bienFormada «BOE-A-2011-17837».entrantes = true ∧ fallos «BOE-A-2011-17837».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-17975».entrantes : Norma := { «BOE-A-2011-17975» with citas := [
+    ⟨55911, 1024000000, some 5, true⟩,
+    ⟨1732, 1408000000, some 2, true⟩,
+    ⟨26057, 1408000000, some 2, true⟩,
+    ⟨26058, 1408000000, some 2, true⟩,
+    ⟨26561, 1408000000, some 2, true⟩,
+    ⟨37476, 1408000000, some 3, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-17975 desde otras normas: 6, 0 no resuelven. -/
+theorem «BOE-A-2011-17975».entrantes_remisiones : bienFormada «BOE-A-2011-17975».entrantes = true ∧ fallos «BOE-A-2011-17975».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-18065».entrantes : Norma := { «BOE-A-2011-18065» with citas := [
+    ⟨37097, 1408000000, none, true⟩,
+    ⟨43832, 1408000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-18065 desde otras normas: 2, 0 no resuelven. -/
+theorem «BOE-A-2011-18065».entrantes_remisiones : bienFormada «BOE-A-2011-18065».entrantes = true ∧ fallos «BOE-A-2011-18065».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-18132».entrantes : Norma := { «BOE-A-2011-18132» with citas := [
+    ⟨49080, 128000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-18132 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-18132».entrantes_remisiones : bienFormada «BOE-A-2011-18132».entrantes = true ∧ fallos «BOE-A-2011-18132».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-18152».entrantes : Norma := { «BOE-A-2011-18152» with citas := [
+    ⟨52176, 11520000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-18152 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-18152».entrantes_remisiones : bienFormada «BOE-A-2011-18152».entrantes = true ∧ fallos «BOE-A-2011-18152».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-18161».entrantes : Norma := { «BOE-A-2011-18161» with citas := [
+    ⟨55806, 640000000, none, true⟩,
+    ⟨55809, 640000000, none, true⟩,
+    ⟨55810, 640000000, none, true⟩,
+    ⟨55811, 640000000, none, true⟩,
+    ⟨55812, 640000000, none, true⟩,
+    ⟨27902, 3840000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-18161 desde otras normas: 6, 0 no resuelven. -/
+theorem «BOE-A-2011-18161».entrantes_remisiones : bienFormada «BOE-A-2011-18161».entrantes = true ∧ fallos «BOE-A-2011-18161».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-18541».entrantes : Norma := { «BOE-A-2011-18541» with citas := [
+    ⟨52317, 256000000, some 2, true⟩,
+    ⟨47094, 384000000, some 2, true⟩,
+    ⟨52315, 1280000000, none, true⟩,
+    ⟨21337, 1664000000, none, true⟩,
+    ⟨41733, 1664000000, none, true⟩,
+    ⟨41785, 1664000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-18541 desde otras normas: 6, 0 no resuelven. -/
+theorem «BOE-A-2011-18541».entrantes_remisiones : bienFormada «BOE-A-2011-18541».entrantes = true ∧ fallos «BOE-A-2011-18541».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-18545».entrantes : Norma := { «BOE-A-2011-18545» with citas := [
+    ⟨28967, 640000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-18545 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-18545».entrantes_remisiones : bienFormada «BOE-A-2011-18545».entrantes = true ∧ fallos «BOE-A-2011-18545».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-18654».entrantes : Norma := { «BOE-A-2011-18654» with citas := [
+    ⟨46036, 1664000000, none, true⟩,
+    ⟨46037, 5504000000, some 3, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-18654 desde otras normas: 2, 0 no resuelven. -/
+theorem «BOE-A-2011-18654».entrantes_remisiones : bienFormada «BOE-A-2011-18654».entrantes = true ∧ fallos «BOE-A-2011-18654».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-18914».entrantes : Norma := { «BOE-A-2011-18914» with citas := [
+    ⟨50280, 384000000, some 2, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-18914 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-18914».entrantes_remisiones : bienFormada «BOE-A-2011-18914».entrantes = true ∧ fallos «BOE-A-2011-18914».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-18919».entrantes : Norma := { «BOE-A-2011-18919» with citas := [
+    ⟨27538, 384000000, some 2, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-18919 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-18919».entrantes_remisiones : bienFormada «BOE-A-2011-18919».entrantes = true ∧ fallos «BOE-A-2011-18919».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-19206».entrantes : Norma := { «BOE-A-2011-19206» with citas := [
+    ⟨27577, 384000000, none, true⟩,
+    ⟨33129, 384000000, none, true⟩,
+    ⟨42634, 384000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-19206 desde otras normas: 3, 0 no resuelven. -/
+theorem «BOE-A-2011-19206».entrantes_remisiones : bienFormada «BOE-A-2011-19206».entrantes = true ∧ fallos «BOE-A-2011-19206».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-19242».entrantes : Norma := { «BOE-A-2011-19242» with citas := [
+    ⟨25935, 768000000, none, true⟩,
+    ⟨36605, 768000000, none, true⟩,
+    ⟨36606, 768000000, none, true⟩,
+    ⟨42882, 768000000, none, true⟩,
+    ⟨42883, 768000000, none, true⟩,
+    ⟨42888, 896000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-19242 desde otras normas: 6, 0 no resuelven. -/
+theorem «BOE-A-2011-19242».entrantes_remisiones : bienFormada «BOE-A-2011-19242».entrantes = true ∧ fallos «BOE-A-2011-19242».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-20638».entrantes : Norma := { «BOE-A-2011-20638» with citas := [
+    ⟨21537, 640000000, none, true⟩,
+    ⟨21416, 1152000000, none, true⟩,
+    ⟨21567, 1280000000, none, true⟩,
+    ⟨21568, 1280000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-20638 desde otras normas: 4, 0 no resuelven. -/
+theorem «BOE-A-2011-20638».entrantes_remisiones : bienFormada «BOE-A-2011-20638».entrantes = true ∧ fallos «BOE-A-2011-20638».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-2106».entrantes : Norma := { «BOE-A-2011-2106» with citas := [
+    ⟨282, 512000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-2106 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-2106».entrantes_remisiones : bienFormada «BOE-A-2011-2106».entrantes = true ∧ fallos «BOE-A-2011-2106».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-2108».entrantes : Norma := { «BOE-A-2011-2108» with citas := [
+    ⟨32247, 768000000, some 2, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-2108 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2011-2108».entrantes_remisiones : bienFormada «BOE-A-2011-2108».entrantes = true ∧ fallos «BOE-A-2011-2108».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2011-2541».entrantes : Norma := { «BOE-A-2011-2541» with citas := [
+    ⟨40307, 384000000, none, true⟩,
+    ⟨42115, 384000000, none, true⟩,
+    ⟨40308, 512000000, none, true⟩,
+    ⟨16676, 1024000000, some 2, true⟩,
+    ⟨16677, 1024000000, some 2, true⟩,
+    ⟨16678, 1024000000, some 2, true⟩,
+    ⟨16679, 1024000000, some 2, true⟩,
+    ⟨16683, 1024000000, some 2, true⟩,
+    ⟨16684, 1024000000, some 2, true⟩,
+    ⟨16685, 1024000000, some 2, true⟩,
+    ⟨56320, 1152000000, some 2, true⟩,
+    ⟨56321, 1152000000, some 6, true⟩,
+    ⟨16680, 1920000000, none, true⟩,
+    ⟨16682, 1920000000, some 2, true⟩,
+    ⟨16681, 1920000064, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2011-2541 desde otras normas: 15, 0 no resuelven. -/
+theorem «BOE-A-2011-2541».entrantes_remisiones : bienFormada «BOE-A-2011-2541».entrantes = true ∧ fallos «BOE-A-2011-2541».entrantes = [] := by
   decide +kernel
 
 end EsLaw.Externas

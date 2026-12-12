@@ -14,3 +14,6 @@ lean/.lake/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Pasada con las versiones aún no vigentes (intermedia; se regenera con FECHA=99999999, véase REPRODUCE.md)
+results/futuro_*

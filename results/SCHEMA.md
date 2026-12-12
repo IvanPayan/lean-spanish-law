@@ -1,0 +1,43 @@
+# Esquema de `fallos_todos`
+
+`tools/fallos_unificados.py` junta en un solo sitio todos los fallos que encuentra el proyecto, con las
+mismas columnas en los tres formatos:
+
+- [`fallos_todos.csv.gz`](fallos_todos.csv.gz): CSV en UTF-8, una fila por remisión (si la misma cita
+  se repite en el mismo precepto, aparece repetida);
+- [`fallos_todos.jsonl.gz`](fallos_todos.jsonl.gz): las mismas filas, un objeto JSON por línea;
+- [`fallos_todos.sqlite`](fallos_todos.sqlite): tabla `fallos`, sin repeticiones (clave `id`), con
+  índices por `familia`, `tipo`, `norma`, `destino` y `reforma`;
+- [`explorador.html`](explorador.html): página sin dependencias para buscar y filtrar (todo salvo
+  `derogadaDespues`). Hay que descargarla y abrirla en el navegador: GitHub no ejecuta su JavaScript.
+
+Ejemplo:
+
+```sh
+sqlite3 results/fallos_todos.sqlite \
+  "select reforma, count(*) from fallos where origen_del_fallo='reforma_posterior' group by 1 order by 2 desc limit 5"
+```
+
+## Columnas
+
+| Columna | Contenido |
+|---|---|
+| `id` | 12 caracteres hexadecimales, estable entre ejecuciones: SHA-1 de familia, tipo, norma, desde, cita, destino y ancla |
+| `familia` | `interna` (remisión dentro de la misma norma), `externa_articulo` (a un artículo de otra norma, comprobada en Lean), `enlace` (enlace del BOE a otra norma, comprobado en Lean), `numeracion` (dos preceptos con el mismo número), `futuro` (cambio que traerá una reforma publicada y aún no en vigor) |
+| `tipo` | estado del fallo. En Lean: `articuloNoExiste`, `apartadoNoExiste` (incluye los apartados «(Suprimido)»), `sinContenido`, `caducado`, `derogadaAntesDeLaRedaccion`, `derogadaDespues`, `anulada`, `vigenciaAgotada`. En las internas se añade `\|explicita` («…de esta Ley») o `\|implicita` (sin decir de qué norma; pueden ser citas a otra norma). En `numeracion`, `numero_duplicado:` y el resultado de la revisión a mano. En `futuro`, `nace_rota:`, `se_rompera:` o `se_arreglara:` y el estado futuro |
+| `como_se_sabe` | `demostrado_en_lean`: el kernel de Lean comprueba el estado a partir de los datos extraídos (lo que no comprueba es la extracción: véase el README); `mecanico`: comprobación ejecutable fuera de Lean; `+revisado_a_mano` si además se revisó cada caso |
+| `norma`, `titulo_norma` | identificador BOE de la norma que cita y su título |
+| `ambito` | `estatal` o `autonomico` |
+| `desde` | precepto que contiene la remisión, con el título que le da el BOE |
+| `cita` | texto de la remisión o del enlace |
+| `destino`, `ancla`, `titulo_destino` | norma citada y ancla del BOE (vacío si es la misma norma). En `interna`, `ancla` es el artículo y apartado citados |
+| `origen_del_fallo` | `reforma_posterior`, `ya_mal_al_redactar`, `cita_anterior_al_destino` o `sin_rastro` (`tools/reformas.py`, por fechas) |
+| `reforma`, `vigencia_reforma` | norma que rompió la remisión y fecha en que entró en vigor |
+| `formula_deliberada` | frase del contexto que sugiere que remitir a lo derogado es intencionado («en su redacción anterior», «régimen transitorio», «seguirá siendo de aplicación»…). Es una marca, no un descarte |
+| `en_transitoria` | `si` si la remisión está en una disposición transitoria |
+| `fecha` | en `enlace`, fecha de vigencia de la redacción que contiene el enlace; en `futuro`, fecha en que entra en vigor el cambio |
+| `url`, `url_destino` | texto consolidado en www.boe.es |
+| `contexto` | texto alrededor de la remisión |
+
+Los textos consolidados del BOE tienen carácter meramente informativo. Basado en datos de la Agencia
+Estatal Boletín Oficial del Estado.

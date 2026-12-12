@@ -160,36 +160,35 @@ def «BOE-A-1996-21311» : Norma where
     ⟨7040000000, [], false, true⟩,
     ⟨7168000000, [], false, true⟩]
   citas := [
-    ⟨10, 128000000, none, false⟩,
     ⟨0, 512000000, none, true⟩,
-    ⟨20, 512000000, none, false⟩,
+    ⟨19, 512000000, none, false⟩,
     ⟨1, 640000000, none, false⟩,
     ⟨2, 640000000, none, true⟩,
-    ⟨19, 640000000, none, true⟩,
-    ⟨21, 640000000, none, false⟩,
-    ⟨14, 768000000, none, false⟩,
-    ⟨22, 768000000, none, false⟩,
-    ⟨18, 1024000000, none, true⟩,
+    ⟨18, 640000000, none, true⟩,
+    ⟨20, 640000000, none, false⟩,
+    ⟨13, 768000000, none, false⟩,
+    ⟨21, 768000000, none, false⟩,
+    ⟨17, 1024000000, none, true⟩,
     ⟨8, 1152000000, none, true⟩,
     ⟨6, 1408000000, none, true⟩,
     ⟨4, 1536000000, none, true⟩,
-    ⟨17, 1536000000, some 2, true⟩,
+    ⟨16, 1536000000, some 2, true⟩,
     ⟨3, 2304000000, none, true⟩,
     ⟨7, 3584000000, none, false⟩,
     ⟨9, 3584000000, none, true⟩,
-    ⟨23, 4096000000, none, true⟩,
-    ⟨13, 4608000000, none, false⟩,
+    ⟨22, 4096000000, none, true⟩,
+    ⟨12, 4608000000, none, false⟩,
     ⟨5, 5376000000, none, true⟩,
-    ⟨11, 5888000000, none, true⟩,
-    ⟨12, 6016000000, none, true⟩,
-    ⟨24, 6272000000, none, true⟩,
-    ⟨25, 6272000000, some 3, true⟩,
-    ⟨15, 6656000000, some 2, true⟩,
-    ⟨16, 6656000000, none, true⟩]
+    ⟨10, 5888000000, none, true⟩,
+    ⟨11, 6016000000, none, true⟩,
+    ⟨23, 6272000000, none, true⟩,
+    ⟨24, 6272000000, some 3, true⟩,
+    ⟨14, 6656000000, some 2, true⟩,
+    ⟨15, 6656000000, none, true⟩]
 
 /-- Real Decreto 2066/1996, de 13 de septiembre, por el que se aprueba el Reglamento Técnico y de Prestación del Servicio de Telecomunicaciones por Cable.
 
-26 remisiones internas, 0 no resuelven. -/
+25 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1996-21311».remisiones : bienFormada «BOE-A-1996-21311» = true ∧ fallos «BOE-A-1996-21311» = [] := by
   decide +kernel
 
@@ -400,7 +399,7 @@ theorem «BOE-A-1996-28432».remisiones : bienFormada «BOE-A-1996-28432» = tru
 def «BOE-A-1996-28535» : Norma where
   articulos := [
     ⟨128000000, [], true, true⟩,
-    ⟨256000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨256000000, [1, 2, 3, 4, 5, 7], false, true⟩,
     ⟨384000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨384000064, [], false, true⟩,
     ⟨512000000, [1, 2, 3, 4, 5, 6], false, true⟩,
@@ -480,7 +479,7 @@ def «BOE-A-1996-28539» : Norma where
     ⟨2432000000, [], false, true⟩,
     ⟨2560000000, [], false, true⟩,
     ⟨2688000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2816000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨2816000000, [1, 2, 3, 4, 5, 7], false, true⟩,
     ⟨2944000000, [1, 2], false, true⟩,
     ⟨3072000000, [], false, true⟩,
     ⟨3200000000, [], false, true⟩,
@@ -693,12 +692,11 @@ def «BOE-A-1996-29116» : Norma where
     ⟨11520000000, [1, 2], false, true⟩]
   citas := [
     ⟨0, 256000000, none, true⟩,
-    ⟨25, 256000000, none, false⟩,
-    ⟨51, 640000000, none, false⟩,
+    ⟨48, 640000000, none, false⟩,
     ⟨2, 1152000000, none, false⟩,
     ⟨3, 1152000000, none, false⟩,
     ⟨1, 1280000000, none, true⟩,
-    ⟨54, 2176000000, none, true⟩,
+    ⟨51, 2176000000, none, true⟩,
     ⟨8, 2304000000, none, false⟩,
     ⟨9, 2304000000, none, false⟩,
     ⟨10, 2304000000, none, false⟩,
@@ -713,51 +711,47 @@ def «BOE-A-1996-29116» : Norma where
     ⟨19, 2304000000, none, false⟩,
     ⟨20, 2304000000, none, false⟩,
     ⟨24, 2304000000, none, false⟩,
-    ⟨26, 2304000000, none, false⟩,
+    ⟨25, 2304000000, none, false⟩,
+    ⟨26, 2432000000, none, true⟩,
     ⟨27, 2432000000, none, true⟩,
-    ⟨28, 2432000000, none, true⟩,
-    ⟨49, 2432000000, none, false⟩,
+    ⟨46, 2432000000, none, false⟩,
     ⟨6, 2688000000, none, false⟩,
     ⟨7, 2688000000, none, false⟩,
     ⟨21, 2688000000, none, true⟩,
     ⟨22, 2688000000, none, false⟩,
     ⟨23, 2688000000, none, false⟩,
-    ⟨29, 4096000000, none, false⟩,
-    ⟨30, 4224000000, none, false⟩,
-    ⟨31, 4352000000, none, true⟩,
-    ⟨32, 4480000000, none, false⟩,
-    ⟨34, 4608000000, none, false⟩,
-    ⟨35, 4736000000, none, false⟩,
-    ⟨33, 5248000000, none, true⟩,
-    ⟨36, 6144000000, none, true⟩,
-    ⟨37, 6528000000, none, true⟩,
-    ⟨40, 8960000000, none, false⟩,
-    ⟨41, 9088000000, none, true⟩,
-    ⟨42, 9088000000, none, true⟩,
-    ⟨48, 9216000000, none, true⟩,
-    ⟨43, 9728000000, none, false⟩,
-    ⟨44, 9728000000, none, true⟩,
-    ⟨52, 9728000000, none, true⟩,
-    ⟨53, 9728000000, none, true⟩,
-    ⟨47, 10496000000, none, false⟩,
-    ⟨45, 10624000000, none, false⟩,
-    ⟨46, 10752000000, none, false⟩,
-    ⟨38, 11264000000, none, false⟩,
-    ⟨50, 11392000000, none, false⟩,
-    ⟨39, 11648000000, none, false⟩,
+    ⟨28, 4096000000, none, false⟩,
+    ⟨29, 4224000000, none, false⟩,
+    ⟨30, 4352000000, none, true⟩,
+    ⟨31, 4480000000, none, false⟩,
+    ⟨33, 4608000000, none, false⟩,
+    ⟨34, 4736000000, none, false⟩,
+    ⟨32, 5248000000, none, true⟩,
+    ⟨35, 6144000000, none, true⟩,
+    ⟨36, 6528000000, none, true⟩,
+    ⟨37, 8960000000, none, false⟩,
+    ⟨38, 9088000000, none, true⟩,
+    ⟨39, 9088000000, none, true⟩,
+    ⟨45, 9216000000, none, true⟩,
+    ⟨40, 9728000000, none, false⟩,
+    ⟨41, 9728000000, none, true⟩,
+    ⟨49, 9728000000, none, true⟩,
+    ⟨50, 9728000000, none, true⟩,
+    ⟨44, 10496000000, none, false⟩,
+    ⟨42, 10624000000, none, false⟩,
+    ⟨43, 10752000000, none, false⟩,
+    ⟨47, 11392000000, none, false⟩,
     ⟨4, 16128000000, some 1, false⟩,
     ⟨5, 16128000000, some 4, false⟩]
 
 /-- Ley 12/1996, de 30 de diciembre, de Presupuestos Generales del Estado para 1997.
 
-55 remisiones internas, 4 no resuelven:
-* cita 37: Artículo 50 → «artículo 51» (explícita): `sinContenido`
-* cita 39: Artículo 73 → «artículo 91» (implícita): `articuloNoExiste`
+52 remisiones internas, 3 no resuelven:
+* cita 36: Artículo 50 → «artículo 51» (explícita): `sinContenido`
 * cita 4: Artículo 17 → «artículos 126.1 y 4» (implícita): `articuloNoExiste`
 * cita 5: Artículo 17 → «artículos 126.1 y 4» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-1996-29116».remisiones : bienFormada «BOE-A-1996-29116» = true ∧ fallos «BOE-A-1996-29116» = [
-      ⟨37, .sinContenido⟩,
-      ⟨39, .articuloNoExiste⟩,
+      ⟨36, .sinContenido⟩,
       ⟨4, .articuloNoExiste⟩,
       ⟨5, .articuloNoExiste⟩] := by
   decide +kernel
@@ -776,7 +770,7 @@ def «BOE-A-1996-29117» : Norma where
     ⟨1152000000, [], false, true⟩,
     ⟨1280000000, [1, 2], false, true⟩,
     ⟨1408000000, [], false, true⟩,
-    ⟨1536000000, [1, 2, 3], false, true⟩,
+    ⟨1536000000, [1, 3], false, true⟩,
     ⟨1664000000, [], false, true⟩,
     ⟨1792000000, [], false, true⟩,
     ⟨1920000000, [], false, true⟩,
@@ -1005,14 +999,13 @@ def «BOE-A-1996-29118» : Norma where
     ⟨4352000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨4480000000, [], false, true⟩]
   citas := [
-    ⟨1, 768000000, none, true⟩,
-    ⟨0, 1536000000, none, false⟩,
-    ⟨3, 2304000000, none, false⟩,
-    ⟨2, 2688000000, none, true⟩]
+    ⟨0, 768000000, none, true⟩,
+    ⟨2, 2304000000, none, false⟩,
+    ⟨1, 2688000000, none, true⟩]
 
 /-- Ley 14/1996, de 30 de diciembre, de cesión de tributos del Estado a las Comunidades Autónomas y de medidas fiscales complementarias.
 
-4 remisiones internas, 0 no resuelven. -/
+3 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1996-29118».remisiones : bienFormada «BOE-A-1996-29118» = true ∧ fallos «BOE-A-1996-29118» = [] := by
   decide +kernel
 
@@ -1854,7 +1847,7 @@ def «BOE-A-1996-4447» : Norma where
     ⟨7936000000, [], false, true⟩,
     ⟨8064000000, [1, 2], false, true⟩]
   citas := [
-    ⟨106, 128000000, none, true⟩,
+    ⟨105, 128000000, none, true⟩,
     ⟨61, 512000000, none, true⟩,
     ⟨6, 640000000, none, true⟩,
     ⟨7, 640000000, some 3, true⟩,
@@ -1879,14 +1872,14 @@ def «BOE-A-1996-4447» : Norma where
     ⟨16, 1792000000, some 4, true⟩,
     ⟨38, 1792000000, some 1, false⟩,
     ⟨72, 1792000000, none, true⟩,
-    ⟨112, 1792000000, none, false⟩,
+    ⟨111, 1792000000, none, false⟩,
     ⟨10, 1920000000, none, true⟩,
     ⟨11, 1920000000, some 1, true⟩,
-    ⟨107, 2688000000, none, false⟩,
-    ⟨111, 2688000000, some 1, true⟩,
+    ⟨106, 2688000000, none, false⟩,
+    ⟨110, 2688000000, some 1, true⟩,
     ⟨52, 2816000000, none, true⟩,
-    ⟨108, 2816000000, none, false⟩,
-    ⟨109, 2816000000, none, true⟩,
+    ⟨107, 2816000000, none, false⟩,
+    ⟨108, 2816000000, none, true⟩,
     ⟨2, 2944000000, none, false⟩,
     ⟨35, 2944000000, none, true⟩,
     ⟨70, 2944000000, none, false⟩,
@@ -1896,7 +1889,7 @@ def «BOE-A-1996-4447» : Norma where
     ⟨78, 3328000000, none, true⟩,
     ⟨43, 3456000000, none, false⟩,
     ⟨75, 3456000000, some 2, true⟩,
-    ⟨113, 3456000000, some 2, true⟩,
+    ⟨112, 3456000000, some 2, true⟩,
     ⟨46, 3584000000, none, true⟩,
     ⟨60, 3584000000, none, true⟩,
     ⟨81, 3584000000, none, true⟩,
@@ -1922,8 +1915,8 @@ def «BOE-A-1996-4447» : Norma where
     ⟨77, 4096000000, some 3, true⟩,
     ⟨85, 4096000000, none, true⟩,
     ⟨86, 4096000000, none, true⟩,
-    ⟨99, 4096000000, none, true⟩,
-    ⟨114, 4096000000, some 3, true⟩,
+    ⟨98, 4096000000, none, true⟩,
+    ⟨113, 4096000000, some 3, true⟩,
     ⟨28, 4224000000, none, true⟩,
     ⟨29, 4224000000, some 1, true⟩,
     ⟨37, 4224000000, none, true⟩,
@@ -1932,7 +1925,7 @@ def «BOE-A-1996-4447» : Norma where
     ⟨22, 4480000000, some 2, true⟩,
     ⟨71, 4480000000, some 5, true⟩,
     ⟨87, 4480000000, some 2, true⟩,
-    ⟨116, 4480000000, none, true⟩,
+    ⟨115, 4480000000, none, true⟩,
     ⟨82, 4736000000, none, true⟩,
     ⟨84, 4736000000, none, true⟩,
     ⟨33, 4864000000, none, true⟩,
@@ -1947,27 +1940,26 @@ def «BOE-A-1996-4447» : Norma where
     ⟨68, 5888000000, some 3, true⟩,
     ⟨91, 5888000000, some 2, false⟩,
     ⟨92, 5888000000, some 2, true⟩,
-    ⟨96, 5888000000, none, false⟩,
+    ⟨95, 5888000000, none, false⟩,
+    ⟨93, 6016000000, some 3, true⟩,
     ⟨94, 6016000000, some 3, true⟩,
-    ⟨95, 6016000000, some 3, true⟩,
-    ⟨97, 6016000000, some 1, false⟩,
-    ⟨98, 6016000000, some 3, false⟩,
-    ⟨115, 6016000000, none, true⟩,
-    ⟨117, 6016000000, none, true⟩,
+    ⟨96, 6016000000, some 1, false⟩,
+    ⟨97, 6016000000, some 3, false⟩,
+    ⟨114, 6016000000, none, true⟩,
+    ⟨116, 6016000000, none, true⟩,
     ⟨74, 6144000000, none, false⟩,
     ⟨88, 6144000000, none, false⟩,
     ⟨89, 6144000000, some 4, false⟩,
     ⟨90, 6144000000, some 5, false⟩,
-    ⟨118, 6272000000, none, true⟩,
-    ⟨110, 6656000000, none, true⟩,
+    ⟨117, 6272000000, none, true⟩,
+    ⟨109, 6656000000, none, true⟩,
     ⟨23, 6784000000, none, true⟩,
-    ⟨93, 7168000000, some 1, false⟩,
-    ⟨100, 7296000000, none, true⟩,
-    ⟨101, 7296000000, some 2, true⟩,
-    ⟨102, 7296000000, none, true⟩,
-    ⟨103, 7296000000, some 2, true⟩,
-    ⟨104, 7296000000, none, true⟩,
-    ⟨105, 7296000000, some 2, true⟩,
+    ⟨99, 7296000000, none, true⟩,
+    ⟨100, 7296000000, some 2, true⟩,
+    ⟨101, 7296000000, none, true⟩,
+    ⟨102, 7296000000, some 2, true⟩,
+    ⟨103, 7296000000, none, true⟩,
+    ⟨104, 7296000000, some 2, true⟩,
     ⟨4, 7552000000, none, true⟩,
     ⟨5, 7680000000, none, true⟩,
     ⟨58, 7680000000, none, true⟩,
@@ -1976,7 +1968,7 @@ def «BOE-A-1996-4447» : Norma where
 
 /-- Real Decreto 84/1996, de 26 de enero, por el que se aprueba el Reglamento General sobre inscripción de empresas y afiliación, altas, bajas y variaciones de datos de trabajadores en la Seguridad Social.
 
-119 remisiones internas, 2 no resuelven:
+118 remisiones internas, 2 no resuelven:
 * cita 63: Artículo 39 → «artículos 4, 12.1.1.º, 27.1.1.º, 32.2 y 33.1» (explícita): `apartadoNoExiste`
 * cita 64: Artículo 39 → «artículos 4, 12.1.1.º, 27.1.1.º, 32.2 y 33.1» (explícita): `apartadoNoExiste` -/
 theorem «BOE-A-1996-4447».remisiones : bienFormada «BOE-A-1996-4447» = true ∧ fallos «BOE-A-1996-4447» = [
@@ -2013,7 +2005,7 @@ def «BOE-A-1996-4581» : Norma where
     ⟨3072000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨3200000000, [], false, true⟩,
     ⟨3328000000, [1, 2], false, true⟩,
-    ⟨3456000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨3456000000, [1, 2], false, true⟩,
     ⟨3584000000, [1, 2, 3], false, true⟩,
     ⟨3712000000, [1, 2, 3], false, true⟩,
     ⟨3840000000, [], false, true⟩,
@@ -4284,7 +4276,7 @@ def «BOE-A-1997-12854» : Norma where
   articulos := [
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [1, 2, 3], false, true⟩,
-    ⟨384000000, [1, 2, 3], false, true⟩,
+    ⟨384000000, [1], false, true⟩,
     ⟨512000000, [1, 2, 3, 4], false, true⟩,
     ⟨640000000, [1, 2], false, true⟩,
     ⟨768000000, [], false, true⟩,
@@ -4546,19 +4538,16 @@ def «BOE-A-1997-16372» : Norma where
     ⟨2304000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
     ⟨2432000000, [], false, true⟩]
   citas := [
-    ⟨3, 128000000, some 3, false⟩,
-    ⟨4, 384000000, none, true⟩,
-    ⟨5, 640000000, none, true⟩,
-    ⟨2, 768000000, none, false⟩,
-    ⟨1, 1024000000, none, true⟩,
-    ⟨0, 10752000000, some 1, false⟩]
+    ⟨2, 128000000, some 3, false⟩,
+    ⟨3, 384000000, none, true⟩,
+    ⟨4, 640000000, none, true⟩,
+    ⟨1, 768000000, none, false⟩,
+    ⟨0, 1024000000, none, true⟩]
 
 /-- Real Decreto 1214/1997, de 18 de julio, sobre organización del Centro de Investigaciones Sociológicas.
 
-6 remisiones internas, 1 no resuelven:
-* cita 0: Artículo 1 → «artículo 84.1.a)» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-1997-16372».remisiones : bienFormada «BOE-A-1997-16372» = true ∧ fallos «BOE-A-1997-16372» = [
-      ⟨0, .articuloNoExiste⟩] := by
+5 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-1997-16372».remisiones : bienFormada «BOE-A-1997-16372» = true ∧ fallos «BOE-A-1997-16372» = [] := by
   decide +kernel
 
 /-- Real Decreto 1093/1997, de 4 de julio, por el que se aprueban las normas complementarias al Reglamento para la ejecución de la Ley Hipotecaria sobre Inscripción en el Registro de la Propiedad de Actos de Naturaleza Urbanística. (Real Decreto; texto consolidado actualizado el 18/12/2025) -/
@@ -4670,7 +4659,6 @@ def «BOE-A-1997-16469» : Norma where
     ⟨7, 2816000000, none, false⟩,
     ⟨8, 2816000000, none, false⟩,
     ⟨9, 2816000000, none, false⟩,
-    ⟨26, 3328000000, some 2, false⟩,
     ⟨11, 4864000000, none, true⟩,
     ⟨13, 5376000000, none, true⟩,
     ⟨15, 6144000000, some 2, false⟩,
@@ -4683,12 +4671,12 @@ def «BOE-A-1997-16469» : Norma where
     ⟨25, 9344000000, none, false⟩,
     ⟨23, 9600000000, none, false⟩,
     ⟨24, 10240000000, none, false⟩,
-    ⟨27, 10624000000, none, false⟩,
-    ⟨28, 11264000000, none, false⟩]
+    ⟨26, 10624000000, none, false⟩,
+    ⟨27, 11264000000, none, false⟩]
 
 /-- Real Decreto 1093/1997, de 4 de julio, por el que se aprueban las normas complementarias al Reglamento para la ejecución de la Ley Hipotecaria sobre Inscripción en el Registro de la Propiedad de Actos de Naturaleza Urbanística.
 
-29 remisiones internas, 0 no resuelven. -/
+28 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1997-16469».remisiones : bienFormada «BOE-A-1997-16469» = true ∧ fallos «BOE-A-1997-16469» = [] := by
   decide +kernel
 
@@ -4747,7 +4735,7 @@ def «BOE-A-1997-17133» : Norma where
     ⟨768000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨896000000, [1, 2], false, true⟩,
     ⟨1024000000, [], false, true⟩,
-    ⟨1152000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨1152000000, [1, 2, 3, 4], false, true⟩,
     ⟨1280000000, [], false, true⟩,
     ⟨1408000000, [1, 2], false, true⟩,
     ⟨1536000000, [1, 2, 3], false, true⟩,
@@ -5523,8 +5511,8 @@ def «BOE-A-1997-24163» : Norma where
   articulos := [
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [1, 2], false, true⟩,
-    ⟨384000000, [1, 2], false, true⟩,
-    ⟨512000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨384000000, [1], false, true⟩,
+    ⟨512000000, [2, 3, 4, 5], false, true⟩,
     ⟨640000000, [], true, true⟩,
     ⟨768000000, [], true, true⟩,
     ⟨896000000, [1, 2, 3], false, true⟩,
@@ -5710,7 +5698,7 @@ def «BOE-A-1997-25340» : Norma where
   articulos := [
     ⟨128000000, [1, 2, 3], false, true⟩,
     ⟨256000000, [1, 2], false, true⟩,
-    ⟨384000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨384000000, [1, 2, 4, 5], false, true⟩,
     ⟨512000000, [1, 2, 3, 4], false, true⟩,
     ⟨640000000, [1, 2], false, true⟩,
     ⟨768000000, [], true, true⟩,
@@ -5720,7 +5708,7 @@ def «BOE-A-1997-25340» : Norma where
     ⟨1280000000, [1, 2, 3], false, true⟩,
     ⟨1408000000, [1, 2, 3, 4], false, true⟩,
     ⟨1536000000, [1, 2, 3], false, true⟩,
-    ⟨1664000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨1664000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1792000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1920000000, [1, 2, 3], false, true⟩,
     ⟨2048000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], false, true⟩,
@@ -5732,7 +5720,7 @@ def «BOE-A-1997-25340» : Norma where
     ⟨2816000000, [1, 2, 3], false, true⟩,
     ⟨2944000000, [1, 2, 3], false, true⟩,
     ⟨3072000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨3200000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨3200000000, [1, 2, 4, 5, 6, 7, 8], false, true⟩,
     ⟨3328000000, [1, 2], false, true⟩,
     ⟨3456000000, [1, 2], false, true⟩,
     ⟨3584000000, [1, 2, 3], false, true⟩,
@@ -6070,7 +6058,6 @@ def «BOE-A-1997-27817» : Norma where
     ⟨13, 896000000, none, false⟩,
     ⟨14, 896000000, some 1, false⟩,
     ⟨15, 896000000, none, true⟩,
-    ⟨19, 1024000000, some 1, false⟩,
     ⟨11, 1152000000, none, false⟩,
     ⟨12, 1152000000, some 1, false⟩,
     ⟨17, 1152000000, none, false⟩,
@@ -6083,7 +6070,7 @@ def «BOE-A-1997-27817» : Norma where
 
 /-- Real Decreto 2019/1997, de 26 de diciembre, por el que se organiza y regula el mercado de producción de energía eléctrica.
 
-20 remisiones internas, 0 no resuelven. -/
+19 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1997-27817».remisiones : bienFormada «BOE-A-1997-27817» = true ∧ fallos «BOE-A-1997-27817» = [] := by
   decide +kernel
 
@@ -6249,15 +6236,15 @@ def «BOE-A-1997-28052» : Norma where
     ⟨11520000000, [1, 2], false, true⟩]
   citas := [
     ⟨0, 256000000, none, true⟩,
-    ⟨26, 256000000, none, false⟩,
+    ⟨25, 256000000, none, false⟩,
     ⟨1, 1152000000, none, true⟩,
     ⟨2, 1152000000, some 4, true⟩,
     ⟨4, 1152000000, none, false⟩,
     ⟨5, 1152000000, none, false⟩,
     ⟨3, 1280000000, none, true⟩,
-    ⟨6, 2176000000, none, false⟩,
+    ⟨7, 2560000000, none, true⟩,
     ⟨8, 2560000000, none, true⟩,
-    ⟨9, 2560000000, none, true⟩,
+    ⟨9, 2560000000, none, false⟩,
     ⟨10, 2560000000, none, false⟩,
     ⟨11, 2560000000, none, false⟩,
     ⟨12, 2560000000, none, false⟩,
@@ -6269,40 +6256,36 @@ def «BOE-A-1997-28052» : Norma where
     ⟨18, 2560000000, none, false⟩,
     ⟨19, 2560000000, none, false⟩,
     ⟨20, 2560000000, none, false⟩,
-    ⟨21, 2560000000, none, false⟩,
-    ⟨22, 2560000000, none, true⟩,
-    ⟨25, 2560000000, none, false⟩,
-    ⟨27, 2560000000, none, false⟩,
+    ⟨21, 2560000000, none, true⟩,
+    ⟨24, 2560000000, none, false⟩,
+    ⟨26, 2560000000, none, false⟩,
+    ⟨27, 2688000000, none, true⟩,
     ⟨28, 2688000000, none, true⟩,
-    ⟨29, 2688000000, none, true⟩,
-    ⟨7, 2944000000, none, false⟩,
+    ⟨6, 2944000000, none, false⟩,
+    ⟨22, 2944000000, none, false⟩,
     ⟨23, 2944000000, none, false⟩,
-    ⟨24, 2944000000, none, false⟩,
-    ⟨30, 4352000000, none, false⟩,
-    ⟨36, 4352000000, none, true⟩,
-    ⟨31, 4480000000, none, false⟩,
-    ⟨32, 4608000000, none, true⟩,
-    ⟨34, 4864000000, none, false⟩,
-    ⟨35, 4992000000, none, false⟩,
-    ⟨33, 5504000000, none, true⟩,
-    ⟨37, 6528000000, none, true⟩,
-    ⟨38, 6912000000, none, true⟩,
-    ⟨39, 9472000000, none, false⟩,
+    ⟨29, 4352000000, none, false⟩,
+    ⟨35, 4352000000, none, true⟩,
+    ⟨30, 4480000000, none, false⟩,
+    ⟨31, 4608000000, none, true⟩,
+    ⟨33, 4864000000, none, false⟩,
+    ⟨34, 4992000000, none, false⟩,
+    ⟨32, 5504000000, none, true⟩,
+    ⟨36, 6528000000, none, true⟩,
+    ⟨37, 6912000000, none, true⟩,
+    ⟨38, 9472000000, none, false⟩,
+    ⟨39, 9472000000, none, true⟩,
     ⟨40, 9472000000, none, true⟩,
-    ⟨41, 9472000000, none, true⟩,
-    ⟨42, 9856000000, none, false⟩,
-    ⟨43, 9856000000, none, true⟩,
-    ⟨44, 11136000000, none, false⟩,
-    ⟨45, 11648000064, none, false⟩]
+    ⟨41, 9856000000, none, false⟩,
+    ⟨42, 9856000000, none, true⟩,
+    ⟨43, 11136000000, none, false⟩]
 
 /-- Ley 65/1997, de 30 de diciembre, de Presupuestos Generales del Estado para 1998.
 
-46 remisiones internas, 2 no resuelven:
-* cita 38: Artículo 53 → «artículo 54» (explícita): `sinContenido`
-* cita 45: Disposición adicional vigésima tercera → «artículo 91 bis» (implícita): `articuloNoExiste` -/
+44 remisiones internas, 1 no resuelven:
+* cita 37: Artículo 53 → «artículo 54» (explícita): `sinContenido` -/
 theorem «BOE-A-1997-28052».remisiones : bienFormada «BOE-A-1997-28052» = true ∧ fallos «BOE-A-1997-28052» = [
-      ⟨38, .sinContenido⟩,
-      ⟨45, .articuloNoExiste⟩] := by
+      ⟨37, .sinContenido⟩] := by
   decide +kernel
 
 /-- Ley 66/1997, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social. (Ley; texto consolidado actualizado el 18/12/2025) -/
@@ -6431,31 +6414,28 @@ def «BOE-A-1997-28053» : Norma where
     ⟨15488000000, [1, 2], false, true⟩,
     ⟨15616000000, [], false, true⟩]
   citas := [
-    ⟨12, 128000000, none, true⟩,
+    ⟨9, 128000000, none, true⟩,
     ⟨0, 384000000, none, false⟩,
-    ⟨2, 1792000000, none, true⟩,
-    ⟨10, 7168000000, none, false⟩,
-    ⟨11, 7168000000, none, false⟩,
-    ⟨8, 8448000000, none, false⟩,
-    ⟨1, 9088000000, none, false⟩,
-    ⟨6, 11264000000, none, false⟩,
-    ⟨3, 11520000000, none, true⟩,
-    ⟨13, 13312000000, none, false⟩,
-    ⟨7, 13952000000, none, false⟩,
-    ⟨9, 13952000000, none, true⟩,
-    ⟨14, 14336000000, none, true⟩,
+    ⟨1, 1792000000, none, true⟩,
+    ⟨7, 8448000000, none, false⟩,
+    ⟨5, 11264000000, none, false⟩,
+    ⟨2, 11520000000, none, true⟩,
+    ⟨10, 13312000000, none, false⟩,
+    ⟨6, 13952000000, none, false⟩,
+    ⟨8, 13952000000, none, true⟩,
+    ⟨11, 14336000000, none, true⟩,
+    ⟨3, 14848000000, none, true⟩,
     ⟨4, 14848000000, none, true⟩,
-    ⟨5, 14848000000, none, true⟩,
-    ⟨15, 14976000000, none, true⟩]
+    ⟨12, 14976000000, none, true⟩]
 
 /-- Ley 66/1997, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social.
 
-16 remisiones internas, 2 no resuelven (norma modificadora):
-* cita 6: Disposición adicional decimosexta → «artículo 88» (implícita): `sinContenido`
-* cita 13: Disposición transitoria vigésima segunda → «artículo 104» (implícita): `sinContenido` -/
+13 remisiones internas, 2 no resuelven (norma modificadora):
+* cita 5: Disposición adicional decimosexta → «artículo 88» (implícita): `sinContenido`
+* cita 10: Disposición transitoria vigésima segunda → «artículo 104» (implícita): `sinContenido` -/
 theorem «BOE-A-1997-28053».remisiones : bienFormada «BOE-A-1997-28053» = true ∧ fallos «BOE-A-1997-28053» = [
-      ⟨6, .sinContenido⟩,
-      ⟨13, .sinContenido⟩] := by
+      ⟨5, .sinContenido⟩,
+      ⟨10, .sinContenido⟩] := by
   decide +kernel
 
 /-- Instrumento de ratificación del Tratado sobre Extradición entre el Reino de España y la República del Ecuador, hecho en Madrid el 28 de junio de 1989. (Acuerdo Internacional; texto consolidado actualizado el 18/12/2025) -/
@@ -7346,39 +7326,38 @@ def «BOE-A-1998-12816» : Norma where
     ⟨6016000000, [1, 2, 3], false, true⟩,
     ⟨6144000000, [], false, true⟩]
   citas := [
-    ⟨50, 512000000, none, false⟩,
-    ⟨63, 640000000, none, true⟩,
+    ⟨49, 512000000, none, false⟩,
+    ⟨62, 640000000, none, true⟩,
     ⟨29, 768000000, none, true⟩,
-    ⟨44, 1536000000, some 2, true⟩,
-    ⟨45, 1536000000, some 3, true⟩,
-    ⟨47, 1536000000, none, false⟩,
-    ⟨55, 1536000000, none, true⟩,
+    ⟨43, 1536000000, some 2, true⟩,
+    ⟨44, 1536000000, some 3, true⟩,
+    ⟨46, 1536000000, none, false⟩,
+    ⟨54, 1536000000, none, true⟩,
     ⟨38, 1792000000, none, false⟩,
     ⟨39, 1792000000, none, false⟩,
-    ⟨48, 1792000000, some 2, false⟩,
-    ⟨51, 1792000000, some 6, false⟩,
-    ⟨65, 1792000000, none, false⟩,
-    ⟨66, 1792000000, some 1, false⟩,
-    ⟨67, 1792000000, none, false⟩,
-    ⟨70, 1792000000, none, false⟩,
-    ⟨71, 1792000000, some 1, false⟩,
-    ⟨72, 1792000000, some 6, false⟩,
-    ⟨43, 1920000000, none, false⟩,
+    ⟨47, 1792000000, some 2, false⟩,
+    ⟨50, 1792000000, some 6, false⟩,
+    ⟨64, 1792000000, none, false⟩,
+    ⟨65, 1792000000, some 1, false⟩,
+    ⟨66, 1792000000, none, false⟩,
+    ⟨69, 1792000000, none, false⟩,
+    ⟨70, 1792000000, some 1, false⟩,
+    ⟨71, 1792000000, some 6, false⟩,
     ⟨28, 2048000000, none, true⟩,
     ⟨34, 2048000000, none, false⟩,
     ⟨33, 2176000000, none, false⟩,
     ⟨36, 2304000000, none, false⟩,
     ⟨40, 2304000000, none, false⟩,
-    ⟨69, 2304000000, none, false⟩,
+    ⟨68, 2304000000, none, false⟩,
     ⟨37, 2304000064, none, false⟩,
     ⟨41, 2304000064, none, false⟩,
+    ⟨51, 2304000064, some 7, false⟩,
     ⟨52, 2304000064, some 7, false⟩,
-    ⟨53, 2304000064, some 7, false⟩,
-    ⟨56, 2304000064, none, false⟩,
-    ⟨58, 2304000064, some 1, false⟩,
-    ⟨73, 2304000064, none, false⟩,
-    ⟨46, 2560000000, some 3, true⟩,
-    ⟨57, 2560000000, some 3, false⟩,
+    ⟨55, 2304000064, none, false⟩,
+    ⟨57, 2304000064, some 1, false⟩,
+    ⟨72, 2304000064, none, false⟩,
+    ⟨45, 2560000000, some 3, true⟩,
+    ⟨56, 2560000000, some 3, false⟩,
     ⟨0, 2688000000, none, false⟩,
     ⟨3, 2688000000, some 1, false⟩,
     ⟨4, 2688000000, some 2, false⟩,
@@ -7390,7 +7369,7 @@ def «BOE-A-1998-12816» : Norma where
     ⟨12, 2688000000, some 6, false⟩,
     ⟨17, 2688000000, none, false⟩,
     ⟨20, 2688000000, some 4, false⟩,
-    ⟨64, 2688000000, none, true⟩,
+    ⟨63, 2688000000, none, true⟩,
     ⟨1, 2816000000, none, false⟩,
     ⟨9, 2816000000, none, false⟩,
     ⟨13, 2816000000, some 4, false⟩,
@@ -7410,20 +7389,20 @@ def «BOE-A-1998-12816» : Norma where
     ⟨19, 2944000000, some 1, false⟩,
     ⟨27, 2944000000, some 1, false⟩,
     ⟨30, 2944000000, none, false⟩,
-    ⟨49, 3200000000, some 2, false⟩,
-    ⟨54, 3968000000, none, true⟩,
-    ⟨59, 4224000000, some 1, false⟩,
-    ⟨60, 4224000000, some 3, false⟩,
+    ⟨48, 3200000000, some 2, false⟩,
+    ⟨53, 3968000000, none, true⟩,
+    ⟨58, 4224000000, some 1, false⟩,
+    ⟨59, 4224000000, some 3, false⟩,
     ⟨35, 4352000000, some 2, false⟩,
     ⟨42, 4352000000, none, true⟩,
+    ⟨60, 4608000000, none, true⟩,
     ⟨61, 4608000000, none, true⟩,
-    ⟨62, 4608000000, none, true⟩,
-    ⟨68, 5120000000, none, false⟩,
+    ⟨67, 5120000000, none, false⟩,
     ⟨32, 13952000000, none, false⟩]
 
 /-- Real Decreto 928/1998, de 14 de mayo, por el que se aprueba el Reglamento general sobre procedimientos para la imposición de sanciones por infracciones de orden social y para los expedientes liquidatorios de cuotas de la Seguridad Social.
 
-74 remisiones internas, 1 no resuelven:
+73 remisiones internas, 1 no resuelven:
 * cita 32: Artículo 12 → «artículo 109» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-1998-12816».remisiones : bienFormada «BOE-A-1998-12816» = true ∧ fallos «BOE-A-1998-12816» = [
       ⟨32, .articuloNoExiste⟩] := by
@@ -7454,7 +7433,7 @@ def «BOE-A-1998-13070» : Norma where
     ⟨2560000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨2688000000, [], false, true⟩,
     ⟨2816000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2944000000, [1, 2, 3, 4, 5, 6], false, true⟩]
+    ⟨2944000000, [1, 2, 4, 5, 6], false, true⟩]
   citas := [
     ⟨0, 256000000, none, false⟩,
     ⟨1, 1024000000, none, false⟩]
@@ -7968,7 +7947,7 @@ def «BOE-A-1998-16718» : Norma where
     ⟨896000000, [1, 2, 3], false, true⟩,
     ⟨1024000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1152000000, [1, 2, 3], false, true⟩,
-    ⟨1280000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨1280000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨1408000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1536000000, [1, 2, 3, 4], false, true⟩,
     ⟨1664000000, [], false, true⟩,
@@ -8254,12 +8233,16 @@ def «BOE-A-1998-16718» : Norma where
 
 /-- Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
 
-142 remisiones internas, 4 no resuelven:
+142 remisiones internas, 6 no resuelven:
+* cita 73: Artículo 87 → «artículo 10.8» (implícita): `apartadoNoExiste`
+* cita 76: Artículo 87 ter → «artículo 10.8» (implícita): `apartadoNoExiste`
 * cita 12: Artículo 15 → «artículo 96.6» (implícita): `sinContenido`
 * cita 5: Artículo 10 → «artículo 99» (implícita): `sinContenido`
 * cita 98: Artículo 110 → «artículo 99» (implícita): `sinContenido`
 * cita 6: Artículo 10 → «artículo 101» (implícita): `sinContenido` -/
 theorem «BOE-A-1998-16718».remisiones : bienFormada «BOE-A-1998-16718» = true ∧ fallos «BOE-A-1998-16718» = [
+      ⟨73, .apartadoNoExiste⟩,
+      ⟨76, .apartadoNoExiste⟩,
       ⟨12, .sinContenido⟩,
       ⟨5, .sinContenido⟩,
       ⟨98, .sinContenido⟩,
@@ -8386,27 +8369,20 @@ def «BOE-A-1998-18559» : Norma where
     ⟨2176000000, [1, 2, 3], false, true⟩,
     ⟨2304000000, [1, 2], false, true⟩]
   citas := [
-    ⟨3, 512000000, none, false⟩,
-    ⟨1, 1536000000, none, false⟩,
-    ⟨4, 2048000000, none, false⟩,
-    ⟨5, 2048000000, none, false⟩,
-    ⟨0, 13184000000, none, false⟩,
-    ⟨2, 13184000000, none, false⟩]
+    ⟨0, 512000000, none, false⟩,
+    ⟨1, 2048000000, none, false⟩,
+    ⟨2, 2048000000, none, false⟩]
 
 /-- Real Decreto 1733/1998, de 31 de julio, sobre procedimientos de actuación de la Inspección de los Servicios del Ministerio de Economía y Hacienda.
 
-6 remisiones internas, 2 no resuelven:
-* cita 0: Artículo 3 → «artículo 103» (implícita): `articuloNoExiste`
-* cita 2: Artículo 3 → «Artículo 103» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-1998-18559».remisiones : bienFormada «BOE-A-1998-18559» = true ∧ fallos «BOE-A-1998-18559» = [
-      ⟨0, .articuloNoExiste⟩,
-      ⟨2, .articuloNoExiste⟩] := by
+3 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-1998-18559».remisiones : bienFormada «BOE-A-1998-18559» = true ∧ fallos «BOE-A-1998-18559» = [] := by
   decide +kernel
 
 /-- Real Decreto 1664/1998, de 24 de julio, por el que se aprueban los Planes Hidrológicos de cuenca. (Real Decreto; texto consolidado actualizado el 18/12/2025) -/
 def «BOE-A-1998-19358» : Norma where
   articulos := [
-    ⟨128000000, [1, 2, 3], false, true⟩,
+    ⟨128000000, [], false, true⟩,
     ⟨256000000, [], false, true⟩,
     ⟨384000000, [], false, true⟩,
     ⟨512000000, [], false, true⟩]
@@ -8592,66 +8568,62 @@ def «BOE-A-1998-21017» : Norma where
     ⟨4608000000, [1, 2, 3], false, true⟩,
     ⟨4736000000, [1, 2, 3, 4], false, true⟩]
   citas := [
-    ⟨2, 256000000, none, true⟩,
-    ⟨9, 256000000, some 1, false⟩,
-    ⟨34, 256000000, some 1, false⟩,
-    ⟨50, 256000000, some 1, false⟩,
-    ⟨5, 640000000, some 2, false⟩,
-    ⟨18, 640000000, some 2, false⟩,
-    ⟨3, 768000000, some 1, false⟩,
+    ⟨0, 256000000, none, true⟩,
+    ⟨7, 256000000, some 1, false⟩,
+    ⟨32, 256000000, some 1, false⟩,
+    ⟨48, 256000000, some 1, false⟩,
+    ⟨3, 640000000, some 2, false⟩,
+    ⟨16, 640000000, some 2, false⟩,
+    ⟨1, 768000000, some 1, false⟩,
+    ⟨2, 768000000, some 1, false⟩,
     ⟨4, 768000000, some 1, false⟩,
     ⟨6, 768000000, some 1, false⟩,
     ⟨8, 768000000, some 1, false⟩,
-    ⟨10, 768000000, some 1, false⟩,
+    ⟨9, 768000000, some 1, false⟩,
     ⟨11, 768000000, some 1, false⟩,
-    ⟨13, 768000000, some 1, false⟩,
-    ⟨16, 768000000, some 1, false⟩,
-    ⟨44, 768000000, none, true⟩,
-    ⟨7, 1024000000, some 2, false⟩,
-    ⟨12, 1024000000, some 2, false⟩,
+    ⟨14, 768000000, some 1, false⟩,
+    ⟨42, 768000000, none, true⟩,
+    ⟨5, 1024000000, some 2, false⟩,
+    ⟨10, 1024000000, some 2, false⟩,
+    ⟨13, 1024000000, some 2, false⟩,
     ⟨15, 1024000000, some 2, false⟩,
-    ⟨17, 1024000000, some 2, false⟩,
-    ⟨0, 1536000000, none, false⟩,
-    ⟨1, 1536000000, some 3, false⟩,
-    ⟨14, 1536000000, none, false⟩,
-    ⟨19, 1792000000, none, true⟩,
-    ⟨26, 1792000000, none, true⟩,
-    ⟨39, 1920000000, none, false⟩,
-    ⟨25, 2048000000, none, true⟩,
-    ⟨45, 2176000000, none, true⟩,
-    ⟨35, 2304000000, none, true⟩,
-    ⟨22, 2560000000, none, false⟩,
-    ⟨23, 2560000000, some 2, false⟩,
-    ⟨24, 2560000000, some 2, false⟩,
-    ⟨28, 2560000000, none, false⟩,
-    ⟨29, 2560000000, some 2, false⟩,
-    ⟨20, 2816000000, none, false⟩,
-    ⟨21, 2816000000, some 2, false⟩,
-    ⟨27, 2944000000, none, false⟩,
-    ⟨37, 3200000000, none, false⟩,
-    ⟨38, 3200000000, some 2, false⟩,
-    ⟨36, 3584000000, none, true⟩,
+    ⟨12, 1536000000, none, false⟩,
+    ⟨17, 1792000000, none, true⟩,
+    ⟨24, 1792000000, none, true⟩,
+    ⟨37, 1920000000, none, false⟩,
+    ⟨23, 2048000000, none, true⟩,
+    ⟨43, 2176000000, none, true⟩,
+    ⟨33, 2304000000, none, true⟩,
+    ⟨20, 2560000000, none, false⟩,
+    ⟨21, 2560000000, some 2, false⟩,
+    ⟨22, 2560000000, some 2, false⟩,
+    ⟨26, 2560000000, none, false⟩,
+    ⟨27, 2560000000, some 2, false⟩,
+    ⟨18, 2816000000, none, false⟩,
+    ⟨19, 2816000000, some 2, false⟩,
+    ⟨25, 2944000000, none, false⟩,
+    ⟨35, 3200000000, none, false⟩,
+    ⟨36, 3200000000, some 2, false⟩,
+    ⟨34, 3584000000, none, true⟩,
+    ⟨44, 3584000000, none, true⟩,
+    ⟨45, 3584000000, some 4, true⟩,
     ⟨46, 3584000000, none, true⟩,
-    ⟨47, 3584000000, some 4, true⟩,
-    ⟨48, 3584000000, none, true⟩,
-    ⟨49, 3584000000, some 3, true⟩,
-    ⟨51, 3584000000, none, true⟩,
-    ⟨52, 3584000000, some 7, true⟩,
-    ⟨30, 3712000000, none, true⟩,
-    ⟨32, 3840000000, none, false⟩,
-    ⟨41, 3840000000, none, true⟩,
-    ⟨40, 3968000000, none, false⟩,
-    ⟨42, 3968000000, none, true⟩,
-    ⟨43, 4096000000, none, true⟩,
-    ⟨31, 4352000000, none, true⟩,
-    ⟨33, 4352000000, some 1, true⟩]
+    ⟨47, 3584000000, some 3, true⟩,
+    ⟨49, 3584000000, none, true⟩,
+    ⟨50, 3584000000, some 7, true⟩,
+    ⟨28, 3712000000, none, true⟩,
+    ⟨30, 3840000000, none, false⟩,
+    ⟨39, 3840000000, none, true⟩,
+    ⟨38, 3968000000, none, false⟩,
+    ⟨40, 3968000000, none, true⟩,
+    ⟨41, 4096000000, none, true⟩,
+    ⟨29, 4352000000, none, true⟩,
+    ⟨31, 4352000000, some 1, true⟩]
 
 /-- Real Decreto 1649/1998, de 24 de julio, por la que se desarrolla el Título II de la Ley Orgánica 12/1995, de 12 de diciembre, de represión del contrabando, relativo a las infracciones administrativas de contrabando.
 
-53 remisiones internas, 1 no resuelven:
-* cita 1: Artículo 1 → «apartado 3 del artículo 12» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-1998-21017».remisiones : bienFormada «BOE-A-1998-21017» = true ∧ fallos «BOE-A-1998-21017» = [
-      ⟨1, .apartadoNoExiste⟩] := by
+51 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-1998-21017».remisiones : bienFormada «BOE-A-1998-21017» = true ∧ fallos «BOE-A-1998-21017» = [] := by
   decide +kernel
 
 /-- Orden de 4 de septiembre de 1998 para la aplicación del Real Decreto 204/1996, de 9 de febrero, sobre mejoras estructurales y modernización de las explotaciones agrarias. (Orden; texto consolidado actualizado el 18/12/2025) -/
@@ -8814,7 +8786,7 @@ def «BOE-A-1998-23284» : Norma where
   articulos := [
     ⟨128000000, [1, 2, 3], false, true⟩,
     ⟨256000000, [1, 2], false, true⟩,
-    ⟨384000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨384000000, [1, 2, 3, 5], false, true⟩,
     ⟨512000000, [1, 2, 3, 4], false, true⟩,
     ⟨640000000, [1, 2, 3], false, true⟩,
     ⟨768000000, [1, 2, 3], false, true⟩,
@@ -8864,7 +8836,7 @@ def «BOE-A-1998-23284» : Norma where
     ⟨5760000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨5888000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨5888000064, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
-    ⟨6016000000, [1, 2, 3, 4], false, true⟩,
+    ⟨6016000000, [1, 2, 4], false, true⟩,
     ⟨6144000000, [], true, true⟩,
     ⟨6272000000, [1, 2], false, true⟩,
     ⟨6400000000, [1, 2, 3, 4, 5], false, true⟩,
@@ -8960,15 +8932,16 @@ def «BOE-A-1998-23284» : Norma where
     ⟨3, 3200000000, none, false⟩,
     ⟨8, 3200000000, some 3, true⟩,
     ⟨9, 4480000064, none, false⟩,
-    ⟨91, 4864000000, none, true⟩,
+    ⟨92, 4864000000, none, true⟩,
     ⟨73, 5248000000, none, true⟩,
     ⟨10, 5376000000, none, true⟩,
     ⟨19, 5376000000, none, true⟩,
     ⟨71, 5504000000, some 1, false⟩,
     ⟨84, 5504000000, none, true⟩,
-    ⟨94, 5504000000, some 2, true⟩,
+    ⟨85, 5504000000, none, true⟩,
+    ⟨95, 5504000000, some 2, true⟩,
     ⟨72, 5504000064, some 1, false⟩,
-    ⟨92, 5632000000, none, true⟩,
+    ⟨93, 5632000000, none, true⟩,
     ⟨20, 5760000000, none, true⟩,
     ⟨18, 6272000000, none, true⟩,
     ⟨12, 6400000000, none, true⟩,
@@ -8994,11 +8967,11 @@ def «BOE-A-1998-23284» : Norma where
     ⟨38, 8064000000, some 3, false⟩,
     ⟨39, 8064000000, some 3, false⟩,
     ⟨41, 8064000000, none, false⟩,
-    ⟨86, 8064000000, none, true⟩,
-    ⟨95, 8064000000, none, false⟩,
+    ⟨87, 8064000000, none, true⟩,
     ⟨96, 8064000000, none, false⟩,
-    ⟨97, 8064000000, none, true⟩,
-    ⟨102, 8064000000, some 3, false⟩,
+    ⟨97, 8064000000, none, false⟩,
+    ⟨98, 8064000000, none, true⟩,
+    ⟨103, 8064000000, some 3, false⟩,
     ⟨24, 8064000064, none, false⟩,
     ⟨40, 8064000064, none, false⟩,
     ⟨25, 8064000192, none, false⟩,
@@ -9008,7 +8981,7 @@ def «BOE-A-1998-23284» : Norma where
     ⟨26, 8192000000, none, false⟩,
     ⟨66, 8192000000, none, false⟩,
     ⟨75, 8320000000, none, false⟩,
-    ⟨90, 8320000000, none, false⟩,
+    ⟨91, 8320000000, none, false⟩,
     ⟨43, 8320000064, none, true⟩,
     ⟨28, 8320000128, none, true⟩,
     ⟨67, 8320000128, some 1, false⟩,
@@ -9021,28 +8994,28 @@ def «BOE-A-1998-23284» : Norma where
     ⟨53, 9344000000, none, false⟩,
     ⟨54, 9472000000, none, true⟩,
     ⟨55, 9600000000, none, true⟩,
-    ⟨99, 9856000000, some 3, true⟩,
+    ⟨100, 9856000000, some 3, true⟩,
     ⟨62, 9984000000, some 4, true⟩,
-    ⟨87, 9984000000, none, false⟩,
-    ⟨93, 9984000000, none, false⟩,
+    ⟨88, 9984000000, none, false⟩,
+    ⟨94, 9984000000, none, false⟩,
     ⟨58, 10368000000, none, false⟩,
     ⟨59, 10368000000, some 2, true⟩,
     ⟨60, 10496000000, none, true⟩,
-    ⟨88, 10624000000, none, false⟩,
-    ⟨98, 11776000000, some 2, true⟩,
+    ⟨89, 10624000000, none, false⟩,
+    ⟨99, 11776000000, some 2, true⟩,
     ⟨49, 12544000000, none, false⟩,
     ⟨56, 12544000000, none, false⟩,
-    ⟨100, 12544000000, none, true⟩,
+    ⟨101, 12544000000, none, true⟩,
     ⟨69, 12928000000, none, false⟩,
     ⟨64, 13184000000, some 2, true⟩,
-    ⟨85, 13184000000, some 2, true⟩,
-    ⟨101, 13184000000, some 1, true⟩,
+    ⟨86, 13184000000, some 2, true⟩,
+    ⟨102, 13184000000, some 1, true⟩,
     ⟨76, 13696000000, none, false⟩,
     ⟨77, 13696000000, none, true⟩,
     ⟨13, 13952000000, none, true⟩,
     ⟨78, 13952000000, none, false⟩,
     ⟨81, 13952000000, none, false⟩,
-    ⟨89, 13952000000, none, true⟩,
+    ⟨90, 13952000000, none, true⟩,
     ⟨79, 14080000000, none, false⟩,
     ⟨82, 14080000000, none, false⟩,
     ⟨80, 14208000000, none, false⟩,
@@ -9050,7 +9023,7 @@ def «BOE-A-1998-23284» : Norma where
 
 /-- Ley 34/1998, de 7 de octubre, del sector de hidrocarburos.
 
-103 remisiones internas, 0 no resuelven. -/
+104 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1998-23284».remisiones : bienFormada «BOE-A-1998-23284» = true ∧ fallos «BOE-A-1998-23284» = [] := by
   decide +kernel
 
@@ -9469,13 +9442,13 @@ def «BOE-A-1998-26925» : Norma where
     ⟨128000000, [], false, false⟩,
     ⟨256000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨384000000, [1, 2, 3, 4], false, true⟩,
-    ⟨512000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨512000000, [1, 2, 5], false, true⟩,
     ⟨640000000, [], true, true⟩,
     ⟨768000000, [], true, true⟩,
     ⟨896000000, [], true, true⟩,
     ⟨1024000000, [], true, true⟩,
     ⟨1152000000, [], true, true⟩,
-    ⟨1280000000, [1, 2], false, true⟩,
+    ⟨1280000000, [1], false, true⟩,
     ⟨1408000000, [], true, true⟩,
     ⟨1536000000, [], true, true⟩]
   citas := [
@@ -9689,13 +9662,13 @@ def «BOE-A-1998-27047» : Norma where
   citas := [
     ⟨15, 384000000, none, false⟩,
     ⟨16, 384000000, none, false⟩,
-    ⟨105, 384000000, none, true⟩,
-    ⟨106, 384000000, none, true⟩,
+    ⟨109, 384000000, none, true⟩,
+    ⟨110, 384000000, none, true⟩,
     ⟨21, 512000000, none, true⟩,
     ⟨22, 512000000, some 2, true⟩,
     ⟨31, 640000000, none, true⟩,
-    ⟨98, 1152000000, none, true⟩,
-    ⟨99, 1280000000, none, true⟩,
+    ⟨102, 1152000000, none, true⟩,
+    ⟨103, 1280000000, none, true⟩,
     ⟨0, 1408000000, none, false⟩,
     ⟨25, 1408000000, some 1, true⟩,
     ⟨26, 1408000000, some 1, false⟩,
@@ -9706,163 +9679,167 @@ def «BOE-A-1998-27047» : Norma where
     ⟨1, 2944000000, none, false⟩,
     ⟨17, 3072000000, none, true⟩,
     ⟨30, 3072000000, none, true⟩,
-    ⟨145, 3072000000, none, true⟩,
+    ⟨149, 3072000000, none, true⟩,
     ⟨18, 3200000000, none, true⟩,
-    ⟨38, 3968000000, none, false⟩,
-    ⟨114, 3968000000, none, true⟩,
-    ⟨150, 3968000000, none, true⟩,
-    ⟨151, 3968000000, none, false⟩,
-    ⟨152, 3968000000, some 2, false⟩,
-    ⟨32, 4224000000, none, true⟩,
-    ⟨39, 4224000000, none, true⟩,
-    ⟨40, 4224000000, some 1, true⟩,
-    ⟨42, 4224000000, some 2, false⟩,
-    ⟨43, 4224000000, some 2, false⟩,
+    ⟨41, 3968000000, none, false⟩,
+    ⟨118, 3968000000, none, true⟩,
+    ⟨154, 3968000000, none, true⟩,
+    ⟨155, 3968000000, none, false⟩,
+    ⟨156, 3968000000, some 2, false⟩,
+    ⟨32, 4224000000, some 2, false⟩,
+    ⟨33, 4224000000, some 2, false⟩,
+    ⟨34, 4224000000, none, true⟩,
+    ⟨42, 4224000000, none, true⟩,
+    ⟨43, 4224000000, some 1, true⟩,
     ⟨45, 4224000000, some 2, false⟩,
-    ⟨70, 4224000000, some 2, true⟩,
-    ⟨71, 4224000000, some 2, true⟩,
-    ⟨85, 4224000000, some 1, false⟩,
-    ⟨86, 4224000000, some 2, false⟩,
-    ⟨87, 4224000000, some 1, false⟩,
-    ⟨88, 4224000000, some 2, false⟩,
-    ⟨101, 4224000000, none, true⟩,
-    ⟨102, 4224000000, some 2, true⟩,
-    ⟨103, 4224000000, none, true⟩,
-    ⟨104, 4224000000, some 1, true⟩,
-    ⟨153, 4224000000, none, true⟩,
-    ⟨154, 4224000000, none, true⟩,
-    ⟨155, 4224000000, some 1, true⟩,
-    ⟨156, 4224000000, none, true⟩,
+    ⟨46, 4224000000, some 2, false⟩,
+    ⟨47, 4224000000, some 2, false⟩,
+    ⟨49, 4224000000, some 2, false⟩,
+    ⟨74, 4224000000, some 2, true⟩,
+    ⟨75, 4224000000, some 2, true⟩,
+    ⟨89, 4224000000, some 1, false⟩,
+    ⟨90, 4224000000, some 2, false⟩,
+    ⟨91, 4224000000, some 1, false⟩,
+    ⟨92, 4224000000, some 2, false⟩,
+    ⟨105, 4224000000, none, true⟩,
+    ⟨106, 4224000000, some 2, true⟩,
+    ⟨107, 4224000000, none, true⟩,
+    ⟨108, 4224000000, some 1, true⟩,
     ⟨157, 4224000000, none, true⟩,
-    ⟨158, 4352000000, none, true⟩,
-    ⟨159, 4352000000, some 1, true⟩,
-    ⟨84, 4992000000, some 3, false⟩,
-    ⟨110, 4992000000, none, true⟩,
-    ⟨111, 4992000000, some 4, true⟩,
-    ⟨112, 5248000000, none, true⟩,
-    ⟨113, 5248000000, some 3, true⟩,
-    ⟨33, 5504000000, none, false⟩,
-    ⟨34, 5504000000, none, true⟩,
-    ⟨35, 5504000000, none, true⟩,
-    ⟨36, 5504000000, none, false⟩,
-    ⟨37, 5504000000, none, false⟩,
-    ⟨146, 5504000000, none, true⟩,
-    ⟨147, 5504000000, none, true⟩,
-    ⟨80, 5760000000, none, false⟩,
-    ⟨164, 5888000000, none, false⟩,
-    ⟨79, 6016000000, none, false⟩,
+    ⟨158, 4224000000, none, true⟩,
+    ⟨159, 4224000000, some 1, true⟩,
+    ⟨160, 4224000000, none, true⟩,
+    ⟨161, 4224000000, none, true⟩,
+    ⟨162, 4352000000, none, true⟩,
+    ⟨163, 4352000000, some 1, true⟩,
+    ⟨88, 4992000000, some 3, false⟩,
+    ⟨114, 4992000000, none, true⟩,
+    ⟨115, 4992000000, some 4, true⟩,
+    ⟨40, 5248000000, none, false⟩,
+    ⟨116, 5248000000, none, true⟩,
+    ⟨117, 5248000000, some 3, true⟩,
+    ⟨35, 5504000000, none, false⟩,
+    ⟨36, 5504000000, none, true⟩,
+    ⟨37, 5504000000, none, true⟩,
+    ⟨38, 5504000000, none, false⟩,
+    ⟨39, 5504000000, none, false⟩,
+    ⟨150, 5504000000, none, true⟩,
+    ⟨151, 5504000000, none, true⟩,
+    ⟨84, 5760000000, none, false⟩,
+    ⟨168, 5888000000, none, false⟩,
+    ⟨83, 6016000000, none, false⟩,
     ⟨19, 6400000000, none, false⟩,
-    ⟨44, 6400000000, none, false⟩,
-    ⟨47, 6400000000, none, false⟩,
-    ⟨50, 6400000000, none, true⟩,
+    ⟨48, 6400000000, none, false⟩,
     ⟨51, 6400000000, none, false⟩,
-    ⟨52, 6400000000, none, false⟩,
-    ⟨53, 6400000000, none, false⟩,
-    ⟨54, 6400000000, some 5, false⟩,
-    ⟨55, 6400000000, none, true⟩,
+    ⟨54, 6400000000, none, true⟩,
+    ⟨55, 6400000000, none, false⟩,
     ⟨56, 6400000000, none, false⟩,
     ⟨57, 6400000000, none, false⟩,
     ⟨58, 6400000000, some 5, false⟩,
-    ⟨59, 6400000000, some 5, false⟩,
+    ⟨59, 6400000000, none, true⟩,
     ⟨60, 6400000000, none, false⟩,
-    ⟨61, 6400000000, some 13, false⟩,
-    ⟨62, 6400000000, none, false⟩,
-    ⟨63, 6400000000, none, false⟩,
-    ⟨64, 6400000000, some 17, false⟩,
-    ⟨65, 6400000000, some 9, false⟩,
+    ⟨61, 6400000000, none, false⟩,
+    ⟨62, 6400000000, some 5, false⟩,
+    ⟨63, 6400000000, some 5, false⟩,
+    ⟨64, 6400000000, none, false⟩,
+    ⟨65, 6400000000, some 13, false⟩,
     ⟨66, 6400000000, none, false⟩,
+    ⟨67, 6400000000, none, false⟩,
+    ⟨68, 6400000000, some 17, false⟩,
+    ⟨69, 6400000000, some 9, false⟩,
+    ⟨70, 6400000000, none, false⟩,
     ⟨20, 6528000000, none, true⟩,
-    ⟨48, 6528000000, none, false⟩,
-    ⟨131, 6656000000, none, false⟩,
-    ⟨49, 6656000064, none, false⟩,
-    ⟨89, 6656000064, none, false⟩,
-    ⟨67, 6784000000, none, true⟩,
-    ⟨120, 7040000000, some 1, false⟩,
-    ⟨90, 7168000000, none, true⟩,
-    ⟨68, 7296000000, none, true⟩,
-    ⟨69, 7296000000, some 1, true⟩,
-    ⟨115, 7296000000, none, false⟩,
-    ⟨117, 7296000000, some 1, false⟩,
-    ⟨116, 7424000000, none, true⟩,
-    ⟨118, 7424000000, some 4, true⟩,
-    ⟨139, 7424000000, none, false⟩,
-    ⟨142, 7424000000, some 1, false⟩,
-    ⟨73, 7552000000, none, false⟩,
-    ⟨74, 7552000000, none, false⟩,
-    ⟨75, 7552000000, none, false⟩,
-    ⟨76, 7552000000, none, false⟩,
+    ⟨52, 6528000000, none, false⟩,
+    ⟨135, 6656000000, none, false⟩,
+    ⟨53, 6656000064, none, false⟩,
+    ⟨93, 6656000064, none, false⟩,
+    ⟨71, 6784000000, none, true⟩,
+    ⟨124, 7040000000, some 1, false⟩,
+    ⟨94, 7168000000, none, true⟩,
+    ⟨72, 7296000000, none, true⟩,
+    ⟨73, 7296000000, some 1, true⟩,
+    ⟨119, 7296000000, none, false⟩,
+    ⟨121, 7296000000, some 1, false⟩,
+    ⟨120, 7424000000, none, true⟩,
+    ⟨122, 7424000000, some 4, true⟩,
+    ⟨143, 7424000000, none, false⟩,
+    ⟨146, 7424000000, some 1, false⟩,
     ⟨77, 7552000000, none, false⟩,
     ⟨78, 7552000000, none, false⟩,
+    ⟨79, 7552000000, none, false⟩,
+    ⟨80, 7552000000, none, false⟩,
+    ⟨81, 7552000000, none, false⟩,
     ⟨82, 7552000000, none, false⟩,
-    ⟨83, 7552000000, some 2, false⟩,
-    ⟨107, 7552000000, none, true⟩,
-    ⟨81, 7808000000, none, false⟩,
-    ⟨140, 7808000000, none, true⟩,
-    ⟨143, 7808000000, none, true⟩,
-    ⟨141, 7936000000, none, true⟩,
-    ⟨144, 7936000000, none, true⟩,
-    ⟨130, 8448000000, none, false⟩,
+    ⟨86, 7552000000, none, false⟩,
+    ⟨87, 7552000000, some 2, false⟩,
+    ⟨111, 7552000000, none, true⟩,
+    ⟨85, 7808000000, none, false⟩,
+    ⟨144, 7808000000, none, true⟩,
+    ⟨147, 7808000000, none, true⟩,
+    ⟨145, 7936000000, none, true⟩,
+    ⟨148, 7936000000, none, true⟩,
+    ⟨134, 8448000000, none, false⟩,
     ⟨2, 8960000000, none, false⟩,
-    ⟨92, 8960000000, none, true⟩,
-    ⟨93, 8960000000, some 7, true⟩,
-    ⟨94, 8960000000, none, false⟩,
-    ⟨96, 8960000000, none, false⟩,
+    ⟨96, 8960000000, none, true⟩,
+    ⟨97, 8960000000, some 7, true⟩,
+    ⟨98, 8960000000, none, false⟩,
+    ⟨100, 8960000000, none, false⟩,
     ⟨3, 9088000000, none, false⟩,
-    ⟨91, 9216000000, some 7, true⟩,
-    ⟨95, 9216000000, none, true⟩,
-    ⟨97, 9216000000, some 7, true⟩,
+    ⟨95, 9216000000, some 7, true⟩,
+    ⟨99, 9216000000, none, true⟩,
+    ⟨101, 9216000000, some 7, true⟩,
     ⟨4, 9472000000, none, false⟩,
     ⟨23, 9600000000, none, true⟩,
     ⟨5, 9728000000, none, false⟩,
-    ⟨148, 10112000000, none, true⟩,
-    ⟨163, 10112000000, none, false⟩,
-    ⟨41, 10240000000, none, false⟩,
-    ⟨149, 10240000000, none, true⟩,
-    ⟨46, 10496000000, none, false⟩,
-    ⟨119, 10496000000, none, true⟩,
+    ⟨152, 10112000000, none, true⟩,
+    ⟨167, 10112000000, none, false⟩,
+    ⟨44, 10240000000, none, false⟩,
+    ⟨153, 10240000000, none, true⟩,
+    ⟨50, 10496000000, none, false⟩,
+    ⟨123, 10496000000, none, true⟩,
     ⟨6, 10624000000, none, false⟩,
-    ⟨109, 11136000000, none, true⟩,
+    ⟨113, 11136000000, none, true⟩,
     ⟨7, 11520000000, none, false⟩,
     ⟨8, 11648000000, none, false⟩,
-    ⟨136, 12800000000, none, true⟩,
-    ⟨127, 13312000000, none, true⟩,
-    ⟨128, 13312000000, none, false⟩,
-    ⟨160, 13312000000, none, true⟩,
-    ⟨100, 13440000000, some 1, true⟩,
-    ⟨129, 13440000000, none, false⟩,
-    ⟨161, 13440000000, none, true⟩,
-    ⟨162, 13568000000, none, true⟩,
+    ⟨140, 12800000000, none, true⟩,
+    ⟨131, 13312000000, none, true⟩,
+    ⟨132, 13312000000, none, false⟩,
+    ⟨164, 13312000000, none, true⟩,
+    ⟨104, 13440000000, some 1, true⟩,
+    ⟨133, 13440000000, none, false⟩,
+    ⟨165, 13440000000, none, true⟩,
+    ⟨166, 13568000000, none, true⟩,
     ⟨9, 13824000000, none, false⟩,
     ⟨10, 13952000000, none, false⟩,
-    ⟨72, 14080000000, none, false⟩,
+    ⟨76, 14080000000, none, false⟩,
     ⟨11, 14336000000, none, false⟩,
-    ⟨121, 14336000000, none, true⟩,
-    ⟨132, 14464000000, none, false⟩,
+    ⟨125, 14336000000, none, true⟩,
+    ⟨136, 14464000000, none, false⟩,
     ⟨12, 14592000000, none, false⟩,
     ⟨13, 14848000000, none, false⟩,
-    ⟨122, 15232000000, none, true⟩,
-    ⟨134, 15616000000, none, true⟩,
-    ⟨137, 15616000000, none, true⟩,
+    ⟨126, 15232000000, none, true⟩,
     ⟨138, 15616000000, none, true⟩,
-    ⟨133, 15744000000, none, false⟩,
-    ⟨135, 16000000000, none, true⟩,
+    ⟨141, 15616000000, none, true⟩,
+    ⟨142, 15616000000, none, true⟩,
+    ⟨137, 15744000000, none, false⟩,
+    ⟨139, 16000000000, none, true⟩,
     ⟨14, 16256000000, none, false⟩,
-    ⟨123, 17408000000, none, false⟩,
-    ⟨124, 17536000000, none, true⟩,
-    ⟨125, 17536000000, some 1, true⟩,
-    ⟨126, 17536000000, some 3, true⟩,
-    ⟨108, 33664000000, none, false⟩]
+    ⟨127, 17408000000, none, false⟩,
+    ⟨128, 17536000000, none, true⟩,
+    ⟨129, 17536000000, some 1, true⟩,
+    ⟨130, 17536000000, some 3, true⟩,
+    ⟨112, 33664000000, none, false⟩]
 
 /-- Real Decreto 2486/1998, de 20 de noviembre, por el que se aprueba el Reglamento de Ordenación y Supervisión de los Seguros Privados.
 
-165 remisiones internas, 3 no resuelven:
+169 remisiones internas, 3 no resuelven:
 * cita 9: Disposición final primera → «artículos 108 y 109» (implícita): `sinContenido`
 * cita 10: Disposición final primera → «artículos 108 y 109» (implícita): `sinContenido`
-* cita 108: Artículo 83 → «artículo 263» (implícita): `articuloNoExiste` -/
+* cita 112: Artículo 83 → «artículo 263» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-1998-27047».remisiones : bienFormada «BOE-A-1998-27047» = true ∧ fallos «BOE-A-1998-27047» = [
       ⟨9, .sinContenido⟩,
       ⟨10, .sinContenido⟩,
-      ⟨108, .articuloNoExiste⟩] := by
+      ⟨112, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Real Decreto 71/1998, de 23 de enero, por el que se regula el ejercicio de la pesca de túnidos y especies afines en el Mediterráneo. (Real Decreto; texto consolidado actualizado el 18/12/2025) -/
@@ -9994,7 +9971,7 @@ def «BOE-A-1998-28220» : Norma where
     ⟨768000000, [], true, true⟩,
     ⟨896000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1024000000, [], false, true⟩,
-    ⟨1152000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1152000000, [1, 3, 4], false, true⟩,
     ⟨1280000000, [], true, true⟩]
   citas := [
     ⟨4, 384000000, none, false⟩,
@@ -10512,24 +10489,23 @@ def «BOE-A-1998-29658» : Norma where
     ⟨2432000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨2560000000, [1, 2], false, true⟩]
   citas := [
-    ⟨0, 640000000, none, false⟩,
-    ⟨5, 1152000000, none, true⟩,
+    ⟨4, 1152000000, none, true⟩,
+    ⟨5, 1152000000, none, false⟩,
     ⟨6, 1152000000, none, false⟩,
-    ⟨7, 1152000000, none, false⟩,
-    ⟨8, 1152000000, some 5, false⟩,
-    ⟨1, 1664000000, none, true⟩,
-    ⟨2, 1920000000, none, true⟩,
-    ⟨3, 2176000000, none, true⟩,
-    ⟨4, 10496000000, none, false⟩]
+    ⟨7, 1152000000, some 5, false⟩,
+    ⟨0, 1664000000, none, true⟩,
+    ⟨1, 1920000000, none, true⟩,
+    ⟨2, 2176000000, none, true⟩,
+    ⟨3, 10496000000, none, false⟩]
 
 /-- Real Decreto 2668/1998, de 11 de diciembre, por el que se aprueba el Estatuto del Organismo autónomo Comisionado para el Mercado de Tabacos.
 
-9 remisiones internas, 2 no resuelven:
-* cita 8: Artículo 11 → «apartado 5 del artículo 9» (implícita): `apartadoNoExiste`
-* cita 4: Artículo 6 → «artículo 82» (implícita): `articuloNoExiste` -/
+8 remisiones internas, 2 no resuelven:
+* cita 7: Artículo 11 → «apartado 5 del artículo 9» (implícita): `apartadoNoExiste`
+* cita 3: Artículo 6 → «artículo 82» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-1998-29658».remisiones : bienFormada «BOE-A-1998-29658» = true ∧ fallos «BOE-A-1998-29658» = [
-      ⟨8, .apartadoNoExiste⟩,
-      ⟨4, .articuloNoExiste⟩] := by
+      ⟨7, .apartadoNoExiste⟩,
+      ⟨3, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Real Decreto 2814/1998, de 23 de diciembre, por el que se aprueban las normas sobre los aspectos contables de la introducción del euro. (Real Decreto; texto consolidado actualizado el 18/12/2025) -/
@@ -10854,7 +10830,7 @@ def «BOE-A-1998-30155» : Norma where
     ⟨10112000000, [], false, true⟩,
     ⟨10240000000, [1, 2, 3, 4], false, true⟩,
     ⟨10368000000, [], false, true⟩,
-    ⟨10496000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨10496000000, [1, 2, 3, 4, 5, 6, 8], false, true⟩,
     ⟨10624000000, [], false, true⟩,
     ⟨10752000000, [], false, true⟩,
     ⟨10880000000, [], false, true⟩,
@@ -10932,7 +10908,7 @@ def «BOE-A-1998-3823» : Norma where
     ⟨1664000000, [], false, true⟩,
     ⟨1792000000, [], false, true⟩,
     ⟨1920000000, [], false, true⟩,
-    ⟨2048000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨2048000000, [2, 3, 4, 5], false, true⟩,
     ⟨2176000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨2304000000, [], false, true⟩,
     ⟨2432000000, [], false, true⟩,
@@ -11274,7 +11250,7 @@ def «BOE-A-1998-8789» : Norma where
     ⟨256000000, [1, 2, 3], false, true⟩,
     ⟨384000000, [], false, true⟩,
     ⟨512000000, [], false, true⟩,
-    ⟨640000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨640000000, [1, 2, 3, 5], false, true⟩,
     ⟨768000000, [1, 2, 3], false, true⟩,
     ⟨896000000, [], false, true⟩,
     ⟨1024000000, [1, 2], false, true⟩,
@@ -11341,11 +11317,11 @@ theorem «BOE-A-1998-9477».remisiones : bienFormada «BOE-A-1998-9477» = true 
 def «BOE-A-1998-9963» : Norma where
   articulos := [
     ⟨128000000, [], false, false⟩,
-    ⟨256000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], false, true⟩,
+    ⟨256000000, [1, 2, 3, 6, 8, 9, 10, 11], false, true⟩,
     ⟨384000000, [1, 2], false, true⟩,
     ⟨512000000, [], true, true⟩,
     ⟨640000000, [], true, true⟩,
-    ⟨768000000, [1, 2], false, true⟩,
+    ⟨768000000, [], false, true⟩,
     ⟨896000000, [], true, true⟩,
     ⟨1024000000, [], true, true⟩,
     ⟨1152000000, [], true, true⟩,
@@ -11356,7 +11332,7 @@ def «BOE-A-1998-9963» : Norma where
     ⟨1792000000, [], true, true⟩,
     ⟨1920000000, [], true, true⟩,
     ⟨2048000000, [], true, true⟩,
-    ⟨2176000000, [1, 2], false, true⟩,
+    ⟨2176000000, [1], false, true⟩,
     ⟨2304000000, [], true, true⟩,
     ⟨2432000000, [], true, true⟩,
     ⟨2560000000, [], true, true⟩,
@@ -11377,9 +11353,11 @@ def «BOE-A-1998-9963» : Norma where
 
 /-- Real Decreto 618/1998, de 17 de abril, por el que se aprueba la Reglamentación técnico-sanitaria para la elaboración, circulación y comercio de helados y mezclas envasadas para congelar.
 
-8 remisiones internas, 1 no resuelven:
+8 remisiones internas, 2 no resuelven:
+* cita 0: Disposición adicional única → «artículo 17.2» (implícita): `apartadoNoExiste`
 * cita 1: Disposición adicional única → «artículo 18» (implícita): `sinContenido` -/
 theorem «BOE-A-1998-9963».remisiones : bienFormada «BOE-A-1998-9963» = true ∧ fallos «BOE-A-1998-9963» = [
+      ⟨0, .apartadoNoExiste⟩,
       ⟨1, .sinContenido⟩] := by
   decide +kernel
 
@@ -11718,15 +11696,12 @@ def «BOE-A-1999-14374» : Norma where
     ⟨256000000, [1, 2], false, true⟩,
     ⟨384000000, [1, 2], false, true⟩,
     ⟨512000000, [1, 2, 3], false, true⟩]
-  citas := [
-    ⟨0, 6400000000, none, false⟩]
+  citas := []
 
 /-- Orden de 23 de junio de 1999 por la que se regula el procedimiento para dar cumplimiento a la obligación establecida en la Ley 13/1996, de 30 de diciembre, sobre suministro de información a la Dirección General del Catastro por los Notarios y Registradores de la Propiedad.
 
-1 remisiones internas, 1 no resuelven:
-* cita 0: Artículo 4 → «artículo 50» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-1999-14374».remisiones : bienFormada «BOE-A-1999-14374» = true ∧ fallos «BOE-A-1999-14374» = [
-      ⟨0, .articuloNoExiste⟩] := by
+0 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-1999-14374».remisiones : bienFormada «BOE-A-1999-14374» = true ∧ fallos «BOE-A-1999-14374» = [] := by
   decide +kernel
 
 /-- Real Decreto 1032/1999, de 18 de junio, por el que se determinan las normas de seguridad a cumplir por los buques pesqueros de eslora igual o superior a 24 metros. (Real Decreto; texto consolidado actualizado el 18/12/2025) -/

@@ -1,0 +1,21 @@
+{
+ "corte": "20261211",
+ "total": 35,
+ "por_cambio": {
+  "nace_rota": 11,
+  "se_arreglara": 9,
+  "se_rompera": 15
+ },
+ "por_cambio_y_tipo": {
+  "nace_rota|enlace": 1,
+  "nace_rota|interna_implicita": 10,
+  "se_arreglara|interna_implicita": 9,
+  "se_rompera|enlace": 3,
+  "se_rompera|interna_implicita": 12
+ },
+ "fechas": {
+  "202701": 29,
+  "202702": 1,
+  "202707": 2
+ }
+}

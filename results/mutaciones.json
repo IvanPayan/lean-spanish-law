@@ -1,0 +1,123 @@
+{
+ "semilla": 20261212,
+ "pruebas": [
+  {
+   "capa": "Normas",
+   "modulo": "lean/EsLaw/Normas/Estatal023.lean",
+   "mutacion": "control (sin cambios)",
+   "teorema": "",
+   "debe": "compilar",
+   "compila": true,
+   "correcto": true
+  },
+  {
+   "capa": "Normas",
+   "modulo": "lean/EsLaw/Normas/Estatal023.lean",
+   "mutacion": "quita",
+   "teorema": "«BOE-A-2022-22677».remisiones",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Normas",
+   "modulo": "lean/EsLaw/Normas/Estatal023.lean",
+   "mutacion": "cambia",
+   "teorema": "«BOE-A-2022-22677».remisiones",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Normas",
+   "modulo": "lean/EsLaw/Normas/Estatal023.lean",
+   "mutacion": "añade",
+   "teorema": "«BOE-A-2022-2465».remisiones",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Normas",
+   "modulo": "lean/EsLaw/Normas/Estatal023.lean",
+   "mutacion": "dato",
+   "teorema": "«BOE-A-2022-22131»",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Externas",
+   "modulo": "lean/EsLaw/Externas/Entrantes010.lean",
+   "mutacion": "control (sin cambios)",
+   "teorema": "",
+   "debe": "compilar",
+   "compila": true,
+   "correcto": true
+  },
+  {
+   "capa": "Externas",
+   "modulo": "lean/EsLaw/Externas/Entrantes010.lean",
+   "mutacion": "quita",
+   "teorema": "«BOE-A-2003-21941».entrantes_remisiones",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Externas",
+   "modulo": "lean/EsLaw/Externas/Entrantes010.lean",
+   "mutacion": "cambia",
+   "teorema": "«BOE-A-2003-21941».entrantes_remisiones",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Externas",
+   "modulo": "lean/EsLaw/Externas/Entrantes010.lean",
+   "mutacion": "añade",
+   "teorema": "«BOE-A-2003-613».entrantes_remisiones",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Enlaces",
+   "modulo": "lean/EsLaw/Enlaces/Enlaces001.lean",
+   "mutacion": "control (sin cambios)",
+   "teorema": "",
+   "debe": "compilar",
+   "compila": true,
+   "correcto": true
+  },
+  {
+   "capa": "Enlaces",
+   "modulo": "lean/EsLaw/Enlaces/Enlaces001.lean",
+   "mutacion": "quita",
+   "teorema": "«BOE-A-1972-426».enlaces",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Enlaces",
+   "modulo": "lean/EsLaw/Enlaces/Enlaces001.lean",
+   "mutacion": "cambia",
+   "teorema": "«BOE-A-1972-426».enlaces",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Enlaces",
+   "modulo": "lean/EsLaw/Enlaces/Enlaces001.lean",
+   "mutacion": "añade",
+   "teorema": "«BOE-A-1980-25463».enlaces",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  }
+ ],
+ "todas_correctas": true
+}

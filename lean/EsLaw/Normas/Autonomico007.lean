@@ -9,6 +9,39 @@ set_option maxHeartbeats 0
 namespace EsLaw.Normas
 open EsLaw
 
+/-- Ley 6/2007, de 26 de junio, de Promoción y Defensa de la Competencia de Andalucía. (Ley; texto consolidado actualizado el 19/12/2025) -/
+def «BOE-A-2007-14406» : Norma where
+  articulos := [
+    ⟨128000000, [1, 2, 3], false, true⟩,
+    ⟨256000000, [1, 2], false, true⟩,
+    ⟨384000000, [], false, true⟩,
+    ⟨512000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨640000000, [1, 2, 3, 4], false, true⟩,
+    ⟨768000000, [1, 2], false, true⟩,
+    ⟨896000000, [1, 3, 4], false, true⟩,
+    ⟨1024000000, [1, 2, 3], false, true⟩,
+    ⟨1152000000, [], false, true⟩,
+    ⟨1280000000, [1, 2], false, true⟩,
+    ⟨1408000000, [], false, true⟩,
+    ⟨1536000000, [], false, true⟩,
+    ⟨1664000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨1792000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1920000000, [1, 2, 3], false, true⟩,
+    ⟨2048000000, [1, 2, 3], false, true⟩,
+    ⟨2176000000, [], false, true⟩,
+    ⟨2304000000, [1, 2], false, true⟩,
+    ⟨2432000000, [1, 2, 3], false, true⟩,
+    ⟨2560000000, [1, 2, 3], false, true⟩,
+    ⟨2688000000, [1, 2], false, true⟩]
+  citas := [
+    ⟨0, 1920000000, some 3, false⟩]
+
+/-- Ley 6/2007, de 26 de junio, de Promoción y Defensa de la Competencia de Andalucía.
+
+1 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2007-14406».remisiones : bienFormada «BOE-A-2007-14406» = true ∧ fallos «BOE-A-2007-14406» = [] := by
+  decide +kernel
+
 /-- Ley 3/2007, de 4 de julio, de la obra pública. (Ley; texto consolidado actualizado el 10/03/2026) -/
 def «BOE-A-2007-14801» : Norma where
   articulos := [
@@ -70,33 +103,32 @@ def «BOE-A-2007-14801» : Norma where
     ⟨3, 256000000, none, false⟩,
     ⟨1, 512000000, none, false⟩,
     ⟨2, 512000000, none, false⟩,
-    ⟨15, 640000000, none, false⟩,
+    ⟨14, 640000000, none, false⟩,
     ⟨5, 768000000, some 3, false⟩,
-    ⟨13, 1280000000, none, false⟩,
+    ⟨12, 1280000000, none, false⟩,
     ⟨7, 1536000000, none, false⟩,
-    ⟨11, 1920000000, none, false⟩,
-    ⟨10, 2304000000, none, false⟩,
-    ⟨14, 2304000000, none, false⟩,
-    ⟨12, 2432000000, some 5, false⟩,
-    ⟨17, 2688000000, none, false⟩,
-    ⟨21, 2688000000, some 1, false⟩,
+    ⟨10, 1920000000, none, false⟩,
+    ⟨9, 2304000000, none, false⟩,
+    ⟨13, 2304000000, none, false⟩,
+    ⟨11, 2432000000, some 5, false⟩,
+    ⟨16, 2688000000, none, false⟩,
+    ⟨20, 2688000000, some 1, false⟩,
+    ⟨23, 2688000000, some 1, false⟩,
     ⟨24, 2688000000, some 1, false⟩,
     ⟨25, 2688000000, some 1, false⟩,
-    ⟨26, 2688000000, some 1, false⟩,
     ⟨4, 3072000000, none, false⟩,
-    ⟨16, 3200000000, none, false⟩,
-    ⟨22, 4608000000, none, false⟩,
-    ⟨19, 5888000000, none, false⟩,
-    ⟨23, 5888000000, some 2, false⟩,
-    ⟨18, 6272000000, none, false⟩,
+    ⟨15, 3200000000, none, false⟩,
+    ⟨21, 4608000000, none, false⟩,
+    ⟨18, 5888000000, none, false⟩,
+    ⟨22, 5888000000, some 2, false⟩,
+    ⟨17, 6272000000, none, false⟩,
     ⟨6, 6656000000, some 1, false⟩,
     ⟨8, 6656000000, some 1, false⟩,
-    ⟨9, 6656000000, some 1, false⟩,
-    ⟨20, 6656000000, some 1, false⟩]
+    ⟨19, 6656000000, some 1, false⟩]
 
 /-- Ley 3/2007, de 4 de julio, de la obra pública.
 
-27 remisiones internas, 0 no resuelven. -/
+26 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2007-14801».remisiones : bienFormada «BOE-A-2007-14801» = true ∧ fallos «BOE-A-2007-14801» = [] := by
   decide +kernel
 
@@ -126,25 +158,23 @@ def «BOE-A-2007-15211» : Norma where
     ⟨2688000000, [1, 2, 3], false, true⟩,
     ⟨2816000000, [1, 2, 3, 4, 5], false, true⟩]
   citas := [
-    ⟨9, 256000000, none, false⟩,
-    ⟨10, 256000000, none, false⟩,
+    ⟨7, 256000000, none, false⟩,
+    ⟨8, 256000000, none, false⟩,
     ⟨4, 384000000, none, false⟩,
     ⟨5, 384000000, none, false⟩,
     ⟨6, 384000000, none, false⟩,
-    ⟨7, 384000000, none, false⟩,
-    ⟨8, 384000000, none, false⟩,
-    ⟨11, 384000000, none, false⟩,
-    ⟨13, 768000000, some 7, false⟩,
-    ⟨14, 768000000, some 3, false⟩,
+    ⟨9, 384000000, none, false⟩,
+    ⟨11, 768000000, some 7, false⟩,
+    ⟨12, 768000000, some 3, false⟩,
     ⟨0, 1408000000, some 1, false⟩,
     ⟨2, 2176000000, none, false⟩,
     ⟨3, 2176000000, some 2, false⟩,
     ⟨1, 2304000000, some 3, false⟩,
-    ⟨12, 2432000000, some 5, false⟩]
+    ⟨10, 2432000000, some 5, false⟩]
 
 /-- Ley 6/2007, de 17 de julio, del Centro de Estudios de Opinión.
 
-15 remisiones internas, 0 no resuelven. -/
+13 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2007-15211».remisiones : bienFormada «BOE-A-2007-15211» = true ∧ fallos «BOE-A-2007-15211» = [] := by
   decide +kernel
 
@@ -162,7 +192,7 @@ def «BOE-A-2007-15544» : Norma where
     ⟨1152000000, [], false, true⟩,
     ⟨1280000000, [], false, true⟩,
     ⟨1408000000, [1, 2, 3, 4], false, true⟩,
-    ⟨1536000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨1536000000, [1, 2, 3, 6], false, true⟩,
     ⟨1664000000, [1, 2], false, true⟩,
     ⟨1792000000, [1, 2, 3, 4], false, true⟩,
     ⟨1920000000, [1, 2], false, true⟩,
@@ -1053,10 +1083,10 @@ def «BOE-A-2007-1893» : Norma where
     ⟨23296000000, [1, 2, 3, 4], false, true⟩,
     ⟨23424000000, [1, 2, 3], false, true⟩,
     ⟨23552000000, [1, 2, 3, 4], false, true⟩,
-    ⟨23680000000, [1, 2, 3], false, true⟩,
+    ⟨23680000000, [3], false, true⟩,
     ⟨23808000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨23936000000, [1, 2], false, true⟩,
-    ⟨24064000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨24064000000, [1, 2, 4, 5, 6, 7, 8], false, true⟩,
     ⟨24192000000, [1, 2, 3], false, true⟩,
     ⟨24320000000, [1, 2, 3, 4], false, true⟩,
     ⟨24448000000, [1, 2, 3], false, true⟩,
@@ -1113,8 +1143,8 @@ def «BOE-A-2007-1894» : Norma where
     ⟨1664000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1792000000, [1, 2, 3, 4], false, true⟩,
     ⟨1920000000, [1, 2, 3], false, true⟩,
-    ⟨2048000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨2176000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], false, true⟩,
+    ⟨2048000000, [1, 2, 3, 4, 5, 7], false, true⟩,
+    ⟨2176000000, [1, 3, 4, 5, 8, 9, 10, 11, 12, 13, 15], false, true⟩,
     ⟨2304000000, [1, 2, 3, 4], false, true⟩,
     ⟨2432000000, [], false, true⟩,
     ⟨2560000000, [], true, true⟩,
@@ -1868,7 +1898,7 @@ def «BOE-A-2007-19819» : Norma where
     ⟨20, 8064000000, none, true⟩,
     ⟨39, 8192000000, none, true⟩,
     ⟨29, 8320000000, some 1, true⟩,
-    ⟨18, 8704000000, some 1, false⟩,
+    ⟨18, 8704000000, some 1, true⟩,
     ⟨19, 8704000000, some 1, false⟩,
     ⟨25, 8704000000, none, true⟩,
     ⟨26, 8704000000, some 1, true⟩,
@@ -2226,7 +2256,7 @@ def «BOE-A-2007-3036» : Norma where
     ⟨1024000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1152000000, [], false, true⟩,
     ⟨1280000000, [1, 2, 3], false, true⟩,
-    ⟨1408000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨1408000000, [1, 2, 3, 4, 6], false, true⟩,
     ⟨1536000000, [1, 2], false, true⟩,
     ⟨1664000000, [1, 2, 3, 4], false, true⟩,
     ⟨1792000000, [1, 2], false, true⟩,
@@ -2817,7 +2847,7 @@ def «BOE-A-2007-491» : Norma where
   articulos := [
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [], false, true⟩,
-    ⟨384000000, [1, 2, 3], false, true⟩,
+    ⟨384000000, [1, 2], false, true⟩,
     ⟨512000000, [], false, true⟩]
   citas := []
 
@@ -2848,7 +2878,7 @@ def «BOE-A-2007-493» : Norma where
   articulos := [
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [], false, true⟩,
-    ⟨384000000, [1, 2, 3], false, true⟩,
+    ⟨384000000, [1, 2], false, true⟩,
     ⟨512000000, [], false, true⟩]
   citas := []
 
@@ -2863,7 +2893,7 @@ def «BOE-A-2007-494» : Norma where
   articulos := [
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [], false, true⟩,
-    ⟨384000000, [1, 2, 3], false, true⟩,
+    ⟨384000000, [1, 2], false, true⟩,
     ⟨512000000, [], false, true⟩]
   citas := []
 
@@ -2915,7 +2945,7 @@ def «BOE-A-2007-4944» : Norma where
     ⟨4736000000, [1, 2, 3, 4], false, true⟩,
     ⟨4864000000, [1, 2], false, true⟩,
     ⟨4992000000, [], false, true⟩,
-    ⟨5120000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨5120000000, [1, 2, 3, 4, 6], false, true⟩,
     ⟨5248000000, [1, 2, 3], false, true⟩,
     ⟨5376000000, [], false, true⟩,
     ⟨5504000000, [], false, true⟩,
@@ -2933,24 +2963,23 @@ def «BOE-A-2007-4944» : Norma where
     ⟨7040000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨7168000000, [], false, true⟩]
   citas := [
-    ⟨0, 1024000000, none, false⟩,
-    ⟨7, 1024000000, none, true⟩,
-    ⟨10, 1024000000, some 1, false⟩,
-    ⟨11, 1024000000, some 2, false⟩,
-    ⟨12, 1024000000, some 3, false⟩,
-    ⟨13, 1024000000, some 4, false⟩,
-    ⟨4, 2048000000, none, true⟩,
-    ⟨2, 2176000000, some 1, true⟩,
-    ⟨8, 2304000000, none, true⟩,
-    ⟨3, 4352000000, none, true⟩,
-    ⟨5, 4608000000, none, true⟩,
-    ⟨6, 4736000000, none, true⟩,
-    ⟨9, 4736000000, some 4, true⟩,
-    ⟨1, 5504000000, none, true⟩]
+    ⟨6, 1024000000, none, true⟩,
+    ⟨9, 1024000000, some 1, false⟩,
+    ⟨10, 1024000000, some 2, false⟩,
+    ⟨11, 1024000000, some 3, false⟩,
+    ⟨12, 1024000000, some 4, false⟩,
+    ⟨3, 2048000000, none, true⟩,
+    ⟨1, 2176000000, some 1, true⟩,
+    ⟨7, 2304000000, none, true⟩,
+    ⟨2, 4352000000, none, true⟩,
+    ⟨4, 4608000000, none, true⟩,
+    ⟨5, 4736000000, none, true⟩,
+    ⟨8, 4736000000, some 4, true⟩,
+    ⟨0, 5504000000, none, true⟩]
 
 /-- Ley 1/2007, de 12 de febrero, de Fundaciones de la Comunidad Autónoma de La Rioja.
 
-14 remisiones internas, 0 no resuelven. -/
+13 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2007-4944».remisiones : bienFormada «BOE-A-2007-4944» = true ∧ fallos «BOE-A-2007-4944» = [] := by
   decide +kernel
 
@@ -3062,20 +3091,19 @@ def «BOE-A-2007-6118» : Norma where
     ⟨4736000000, [1, 2, 3, 4], false, true⟩,
     ⟨4864000000, [1, 2], false, true⟩]
   citas := [
-    ⟨8, 256000000, none, false⟩,
+    ⟨7, 256000000, none, false⟩,
     ⟨0, 896000000, none, true⟩,
     ⟨1, 896000000, some 1, true⟩,
     ⟨2, 896000000, some 2, true⟩,
     ⟨3, 896000000, some 3, true⟩,
-    ⟨9, 2048000000, none, true⟩,
+    ⟨8, 2048000000, none, true⟩,
     ⟨5, 2688000000, none, true⟩,
     ⟨4, 3584000000, none, false⟩,
-    ⟨7, 3712000000, some 2, false⟩,
     ⟨6, 3968000000, none, true⟩]
 
 /-- Ley 4/2007, de 9 de febrero, de coordinación del Sistema Universitario Valenciano.
 
-10 remisiones internas, 0 no resuelven. -/
+9 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2007-6118».remisiones : bienFormada «BOE-A-2007-6118» = true ∧ fallos «BOE-A-2007-6118» = [] := by
   decide +kernel
 
@@ -3586,7 +3614,7 @@ def «BOE-A-2007-7789» : Norma where
     ⟨768000000, [1, 2], false, true⟩,
     ⟨896000000, [], false, true⟩,
     ⟨1024000000, [], true, true⟩,
-    ⟨1152000000, [1, 2, 3], false, true⟩]
+    ⟨1152000000, [2, 3], false, true⟩]
   citas := [
     ⟨0, 768000000, none, true⟩,
     ⟨1, 768000000, some 2, true⟩]
@@ -4228,7 +4256,7 @@ def «BOE-A-2007-8713» : Norma where
     ⟨11008000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨11136000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨11264000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨11264000064, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨11264000064, [1, 2, 4, 5, 6], false, true⟩,
     ⟨11264000128, [1, 2, 3, 4], false, true⟩,
     ⟨11392000000, [1, 2], false, true⟩,
     ⟨11520000000, [1, 2], false, true⟩,
@@ -4236,7 +4264,7 @@ def «BOE-A-2007-8713» : Norma where
     ⟨11776000000, [1, 2], false, true⟩,
     ⟨11904000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨12032000000, [1, 2], false, true⟩,
-    ⟨12160000000, [1, 2], false, true⟩,
+    ⟨12160000000, [2], false, true⟩,
     ⟨12288000000, [1, 2, 3], false, true⟩,
     ⟨12288000064, [1, 2, 3], false, true⟩,
     ⟨12416000000, [], false, true⟩,
@@ -4682,20 +4710,19 @@ def «BOE-A-2007-9330» : Norma where
   citas := [
     ⟨1, 1792000000, none, true⟩,
     ⟨2, 1792000000, some 3, true⟩,
-    ⟨5, 3328000000, none, false⟩,
+    ⟨4, 3328000000, none, false⟩,
     ⟨3, 3968000000, none, false⟩,
     ⟨0, 5504000000, none, true⟩,
-    ⟨6, 5504000000, none, false⟩,
-    ⟨7, 5504000000, some 3, false⟩,
-    ⟨8, 5504000000, some 4, false⟩,
+    ⟨5, 5504000000, none, false⟩,
+    ⟨6, 5504000000, some 3, false⟩,
+    ⟨7, 5504000000, some 4, false⟩,
+    ⟨9, 5760000000, none, false⟩,
     ⟨10, 5760000000, none, false⟩,
-    ⟨11, 5760000000, none, false⟩,
-    ⟨4, 6016000000, none, false⟩,
-    ⟨9, 7936000000, none, true⟩]
+    ⟨8, 7936000000, none, true⟩]
 
 /-- Ley 3/2007, de 4 de abril, de Pesca en Aguas Continentales.
 
-12 remisiones internas, 0 no resuelven. -/
+11 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2007-9330».remisiones : bienFormada «BOE-A-2007-9330» = true ∧ fallos «BOE-A-2007-9330» = [] := by
   decide +kernel
 
@@ -5861,18 +5888,17 @@ def «BOE-A-2008-10055» : Norma where
     ⟨2176000000, [], false, true⟩,
     ⟨2304000000, [1, 2, 3], false, true⟩]
   citas := [
-    ⟨0, 128000000, none, false⟩,
-    ⟨1, 512000000, none, false⟩,
-    ⟨7, 512000000, none, false⟩,
-    ⟨4, 768000000, none, false⟩,
-    ⟨3, 1024000000, none, false⟩,
+    ⟨0, 512000000, none, false⟩,
+    ⟨6, 512000000, none, false⟩,
+    ⟨3, 768000000, none, false⟩,
+    ⟨2, 1024000000, none, false⟩,
+    ⟨4, 1152000000, some 3, false⟩,
     ⟨5, 1152000000, some 3, false⟩,
-    ⟨6, 1152000000, some 3, false⟩,
-    ⟨2, 1408000000, none, false⟩]
+    ⟨1, 1408000000, none, false⟩]
 
 /-- Ley 6/2008, de 13 de mayo, del Consejo Nacional de la Cultura y de las Artes.
 
-8 remisiones internas, 0 no resuelven. -/
+7 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2008-10055».remisiones : bienFormada «BOE-A-2008-10055» = true ∧ fallos «BOE-A-2008-10055» = [] := by
   decide +kernel
 
@@ -6467,7 +6493,7 @@ def «BOE-A-2008-11792» : Norma where
     ⟨20096000000, [1, 2, 3], false, true⟩,
     ⟨20224000000, [1, 2, 3], false, true⟩,
     ⟨20352000000, [1, 2, 3, 4], false, true⟩,
-    ⟨20480000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨20480000000, [1, 4, 5, 6], false, true⟩,
     ⟨20608000000, [], false, true⟩,
     ⟨20736000000, [], false, true⟩,
     ⟨20864000000, [1, 2], false, true⟩,
@@ -6675,19 +6701,16 @@ def «BOE-A-2008-1183» : Norma where
     ⟨7680000000, [], false, true⟩,
     ⟨7808000000, [1, 2, 3, 4, 5], false, true⟩]
   citas := [
-    ⟨1, 256000000, none, true⟩,
-    ⟨2, 5760000000, none, true⟩,
-    ⟨3, 6912000000, none, true⟩,
-    ⟨4, 7424000000, none, true⟩,
-    ⟨5, 7424000000, some 1, true⟩,
-    ⟨0, 8704000000, some 1, false⟩]
+    ⟨0, 256000000, none, true⟩,
+    ⟨1, 5760000000, none, true⟩,
+    ⟨2, 6912000000, none, true⟩,
+    ⟨3, 7424000000, none, true⟩,
+    ⟨4, 7424000000, some 1, true⟩]
 
 /-- Ley 16/2007, de 3 de diciembre, Andaluza de la Ciencia y el Conocimiento.
 
-6 remisiones internas, 1 no resuelven:
-* cita 0: Artículo 27 → «artículo 68.1» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2008-1183».remisiones : bienFormada «BOE-A-2008-1183» = true ∧ fallos «BOE-A-2008-1183» = [
-      ⟨0, .articuloNoExiste⟩] := by
+5 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2008-1183».remisiones : bienFormada «BOE-A-2008-1183» = true ∧ fallos «BOE-A-2008-1183» = [] := by
   decide +kernel
 
 /-- Ley 17/2007, de 10 de diciembre, de Educación de Andalucía. (Ley; texto consolidado actualizado el 19/12/2025) -/
@@ -7476,7 +7499,7 @@ def «BOE-A-2008-12526» : Norma where
     ⟨15, 1024000000, none, true⟩,
     ⟨17, 1024000000, none, true⟩,
     ⟨29, 1024000000, some 2, true⟩,
-    ⟨31, 1024000000, some 3, false⟩,
+    ⟨31, 1024000000, some 3, true⟩,
     ⟨12, 1664000000, none, false⟩,
     ⟨18, 2176000000, none, true⟩,
     ⟨39, 2304000000, none, true⟩,
@@ -7990,7 +8013,7 @@ def «BOE-A-2008-13533» : Norma where
     ⟨53888768000, [1, 2, 3], false, true⟩,
     ⟨53888896000, [], false, true⟩,
     ⟨53889024000, [1, 2], false, true⟩,
-    ⟨53889152000, [], false, true⟩,
+    ⟨53889152000, [1, 2, 3], false, true⟩,
     ⟨53889280000, [1, 2], false, true⟩,
     ⟨53889408000, [1, 2, 3], false, true⟩,
     ⟨53889536000, [1, 2, 3], false, true⟩,
@@ -8195,7 +8218,7 @@ def «BOE-A-2008-13533» : Norma where
     ⟨55168128000, [1, 2], false, true⟩,
     ⟨55168256000, [], false, true⟩,
     ⟨55168384000, [1, 2], false, true⟩,
-    ⟨55168512000, [1, 2], false, true⟩,
+    ⟨55168512000, [], false, true⟩,
     ⟨55168640000, [1, 2], false, true⟩,
     ⟨55168768000, [1, 2], false, true⟩,
     ⟨55168896000, [1, 2, 3], false, true⟩,
@@ -8344,113 +8367,114 @@ def «BOE-A-2008-13533» : Norma where
     ⟨59520128000, [1, 2, 3], false, true⟩,
     ⟨59520256000, [1, 2, 3], false, true⟩]
   citas := [
-    ⟨86, 52736384000, none, false⟩,
-    ⟨59, 52736768000, none, false⟩,
-    ⟨60, 52736896000, none, false⟩,
-    ⟨0, 53888640000, none, false⟩,
-    ⟨7, 53890176000, none, false⟩,
-    ⟨3, 54016128000, none, false⟩,
-    ⟨8, 54016256000, some 1, false⟩,
-    ⟨2, 54016384000, some 3, false⟩,
-    ⟨5, 54016384000, some 2, false⟩,
-    ⟨6, 54016384000, some 3, false⟩,
-    ⟨4, 54016896000, none, false⟩,
-    ⟨61, 54017664000, some 1, false⟩,
-    ⟨62, 54017664000, some 2, false⟩,
-    ⟨63, 54017664000, some 4, false⟩,
-    ⟨45, 54145664000, some 2, false⟩,
-    ⟨42, 54145792000, some 2, false⟩,
-    ⟨43, 54145920000, none, false⟩,
-    ⟨44, 54146432000, none, false⟩,
-    ⟨67, 54272128000, none, false⟩,
-    ⟨11, 54272512000, some 1, false⟩,
-    ⟨68, 54272512000, none, false⟩,
-    ⟨9, 54272640000, none, false⟩,
-    ⟨89, 54272640000, none, false⟩,
-    ⟨10, 54272768000, some 1, false⟩,
-    ⟨99, 54529280000, none, false⟩,
-    ⟨36, 54529408000, none, false⟩,
+    ⟨87, 52736384000, none, false⟩,
+    ⟨60, 52736768000, none, false⟩,
+    ⟨61, 52736896000, none, false⟩,
+    ⟨1, 53888640000, none, false⟩,
+    ⟨0, 53888896000, none, false⟩,
+    ⟨8, 53890176000, none, false⟩,
+    ⟨4, 54016128000, none, false⟩,
+    ⟨9, 54016256000, some 1, false⟩,
+    ⟨3, 54016384000, some 3, false⟩,
+    ⟨6, 54016384000, some 2, false⟩,
+    ⟨7, 54016384000, some 3, false⟩,
+    ⟨5, 54016896000, none, false⟩,
+    ⟨62, 54017664000, some 1, false⟩,
+    ⟨63, 54017664000, some 2, false⟩,
+    ⟨64, 54017664000, some 4, false⟩,
+    ⟨46, 54145664000, some 2, false⟩,
+    ⟨43, 54145792000, some 2, false⟩,
+    ⟨44, 54145920000, none, false⟩,
+    ⟨45, 54146432000, none, false⟩,
+    ⟨68, 54272128000, none, false⟩,
+    ⟨12, 54272512000, some 1, false⟩,
+    ⟨69, 54272512000, none, false⟩,
+    ⟨10, 54272640000, none, false⟩,
+    ⟨90, 54272640000, none, false⟩,
+    ⟨11, 54272768000, some 1, false⟩,
+    ⟨100, 54529280000, none, false⟩,
     ⟨37, 54529408000, none, false⟩,
-    ⟨18, 54530560000, none, false⟩,
-    ⟨50, 54530560000, none, false⟩,
+    ⟨38, 54529408000, none, false⟩,
+    ⟨19, 54530560000, none, false⟩,
     ⟨51, 54530560000, none, false⟩,
-    ⟨19, 54530688000, none, false⟩,
-    ⟨100, 54530688000, none, false⟩,
-    ⟨25, 54530816000, some 2, false⟩,
-    ⟨14, 54530944000, some 2, false⟩,
-    ⟨15, 54531072000, none, false⟩,
-    ⟨23, 54531072000, none, false⟩,
-    ⟨33, 54531072000, none, false⟩,
-    ⟨13, 54532608000, some 3, false⟩,
-    ⟨24, 54532608000, some 3, false⟩,
-    ⟨34, 54532608000, some 2, false⟩,
-    ⟨101, 54532608000, none, false⟩,
-    ⟨32, 54532736000, some 2, false⟩,
-    ⟨17, 54532864000, none, false⟩,
-    ⟨21, 54532864000, none, false⟩,
-    ⟨31, 54532864000, none, false⟩,
-    ⟨16, 54533120000, none, false⟩,
-    ⟨20, 54533376000, none, false⟩,
-    ⟨22, 54533376000, none, false⟩,
-    ⟨29, 54533376000, none, false⟩,
-    ⟨102, 54533504000, none, false⟩,
-    ⟨27, 54533760000, none, false⟩,
-    ⟨26, 54534016000, none, false⟩,
-    ⟨28, 54534016000, none, false⟩,
-    ⟨30, 54534016000, none, false⟩,
-    ⟨35, 54535168000, some 2, false⟩,
-    ⟨38, 54656384000, none, false⟩,
-    ⟨40, 54656896000, none, false⟩,
-    ⟨48, 54657280000, none, false⟩,
-    ⟨49, 54657920000, none, false⟩,
-    ⟨57, 54784384000, none, false⟩,
-    ⟨97, 54784768000, none, false⟩,
-    ⟨12, 54912640000, some 2, false⟩,
-    ⟨52, 54913152000, none, false⟩,
-    ⟨54, 54913152000, none, false⟩,
-    ⟨56, 54913152000, none, false⟩,
-    ⟨53, 54913280000, none, false⟩,
-    ⟨55, 54913280000, none, false⟩,
-    ⟨41, 54913664000, none, false⟩,
-    ⟨58, 55168512000, none, false⟩,
-    ⟨64, 55169664000, none, false⟩,
-    ⟨65, 55169792000, none, false⟩,
-    ⟨66, 55170688000, none, false⟩,
-    ⟨70, 55170688000, none, false⟩,
-    ⟨71, 55171072000, some 1, false⟩,
-    ⟨98, 55171456000, none, false⟩,
-    ⟨72, 56576384000, some 1, false⟩,
-    ⟨75, 56576512000, some 3, false⟩,
-    ⟨74, 56576640000, none, false⟩,
-    ⟨91, 56576768000, none, false⟩,
-    ⟨73, 56577280000, some 2, false⟩,
-    ⟨76, 56704256000, none, false⟩,
-    ⟨78, 56704256000, none, false⟩,
-    ⟨80, 56704256000, none, false⟩,
-    ⟨79, 56704384000, none, false⟩,
-    ⟨77, 56704512000, none, false⟩,
-    ⟨81, 56704512000, none, false⟩,
-    ⟨92, 57728640000, none, false⟩,
-    ⟨96, 57728640000, none, false⟩,
-    ⟨83, 57728768000, none, false⟩,
-    ⟨84, 57728896000, some 2, false⟩,
-    ⟨85, 57729408000, none, false⟩,
-    ⟨1, 57730048000, some 2, false⟩,
-    ⟨87, 57730176000, none, false⟩,
-    ⟨88, 57730304000, none, false⟩,
-    ⟨82, 57731200000, some 2, false⟩,
-    ⟨93, 57856128000, none, false⟩,
-    ⟨90, 57856384000, none, false⟩,
-    ⟨46, 59009536000, some 2, false⟩,
+    ⟨52, 54530560000, none, false⟩,
+    ⟨20, 54530688000, none, false⟩,
+    ⟨101, 54530688000, none, false⟩,
+    ⟨26, 54530816000, some 2, false⟩,
+    ⟨15, 54530944000, some 2, false⟩,
+    ⟨16, 54531072000, none, false⟩,
+    ⟨24, 54531072000, none, false⟩,
+    ⟨34, 54531072000, none, false⟩,
+    ⟨14, 54532608000, some 3, false⟩,
+    ⟨25, 54532608000, some 3, false⟩,
+    ⟨35, 54532608000, some 2, false⟩,
+    ⟨102, 54532608000, none, false⟩,
+    ⟨33, 54532736000, some 2, false⟩,
+    ⟨18, 54532864000, none, false⟩,
+    ⟨22, 54532864000, none, false⟩,
+    ⟨32, 54532864000, none, false⟩,
+    ⟨17, 54533120000, none, false⟩,
+    ⟨21, 54533376000, none, false⟩,
+    ⟨23, 54533376000, none, false⟩,
+    ⟨30, 54533376000, none, false⟩,
+    ⟨103, 54533504000, none, false⟩,
+    ⟨28, 54533760000, none, false⟩,
+    ⟨27, 54534016000, none, false⟩,
+    ⟨29, 54534016000, none, false⟩,
+    ⟨31, 54534016000, none, false⟩,
+    ⟨36, 54535168000, some 2, false⟩,
+    ⟨39, 54656384000, none, false⟩,
+    ⟨41, 54656896000, none, false⟩,
+    ⟨49, 54657280000, none, false⟩,
+    ⟨50, 54657920000, none, false⟩,
+    ⟨58, 54784384000, none, false⟩,
+    ⟨98, 54784768000, none, false⟩,
+    ⟨13, 54912640000, some 2, false⟩,
+    ⟨53, 54913152000, none, false⟩,
+    ⟨55, 54913152000, none, false⟩,
+    ⟨57, 54913152000, none, false⟩,
+    ⟨54, 54913280000, none, false⟩,
+    ⟨56, 54913280000, none, false⟩,
+    ⟨42, 54913664000, none, false⟩,
+    ⟨59, 55168512000, some 2, false⟩,
+    ⟨65, 55169664000, none, false⟩,
+    ⟨66, 55169792000, none, false⟩,
+    ⟨67, 55170688000, none, false⟩,
+    ⟨71, 55170688000, none, false⟩,
+    ⟨72, 55171072000, some 1, false⟩,
+    ⟨99, 55171456000, none, false⟩,
+    ⟨73, 56576384000, some 1, false⟩,
+    ⟨76, 56576512000, some 3, false⟩,
+    ⟨75, 56576640000, none, false⟩,
+    ⟨92, 56576768000, none, false⟩,
+    ⟨74, 56577280000, some 2, false⟩,
+    ⟨77, 56704256000, none, false⟩,
+    ⟨79, 56704256000, none, false⟩,
+    ⟨81, 56704256000, none, false⟩,
+    ⟨80, 56704384000, none, false⟩,
+    ⟨78, 56704512000, none, false⟩,
+    ⟨82, 56704512000, none, false⟩,
+    ⟨93, 57728640000, none, false⟩,
+    ⟨97, 57728640000, none, false⟩,
+    ⟨84, 57728768000, none, false⟩,
+    ⟨85, 57728896000, some 2, false⟩,
+    ⟨86, 57729408000, none, false⟩,
+    ⟨2, 57730048000, some 2, false⟩,
+    ⟨88, 57730176000, none, false⟩,
+    ⟨89, 57730304000, none, false⟩,
+    ⟨83, 57731200000, some 2, false⟩,
+    ⟨94, 57856128000, none, false⟩,
+    ⟨91, 57856384000, none, false⟩,
     ⟨47, 59009536000, some 2, false⟩,
-    ⟨69, 59009920000, none, false⟩,
-    ⟨94, 59009920000, none, false⟩,
-    ⟨95, 59264128000, none, false⟩,
-    ⟨39, 59392768000, some 1, false⟩]
+    ⟨48, 59009536000, some 2, false⟩,
+    ⟨70, 59009920000, none, false⟩,
+    ⟨95, 59009920000, none, false⟩,
+    ⟨96, 59264128000, none, false⟩,
+    ⟨40, 59392768000, some 1, false⟩]
 
 /-- Ley 10/2008, de 10 de julio, del libro cuarto del Código Civil de Cataluña, relativo a las sucesiones.
 
-103 remisiones internas, 0 no resuelven. -/
+104 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2008-13533».remisiones : bienFormada «BOE-A-2008-13533» = true ∧ fallos «BOE-A-2008-13533» = [] := by
   decide +kernel
 
@@ -9040,56 +9064,55 @@ def «BOE-A-2008-14194» : Norma where
   caducados := [1152000000, 1280000000, 1408000000, 1536000000, 1664000000, 1792000000, 1920000000, 2048000000, 2176000000, 2304000000, 2432000000, 2560000000, 2688000000, 2816000000, 2944000000, 3072000000]
   citas := [
     ⟨0, 128000000, none, false⟩,
-    ⟨14, 128000000, none, false⟩,
-    ⟨1, 384000000, none, false⟩,
-    ⟨33, 512000000, none, false⟩,
-    ⟨13, 640000000, some 2, false⟩,
-    ⟨32, 640000000, none, false⟩,
+    ⟨13, 128000000, none, false⟩,
+    ⟨32, 512000000, none, false⟩,
+    ⟨12, 640000000, some 2, false⟩,
+    ⟨31, 640000000, none, false⟩,
+    ⟨33, 640000000, none, false⟩,
     ⟨34, 640000000, none, false⟩,
-    ⟨35, 640000000, none, false⟩,
-    ⟨37, 640000000, none, false⟩,
-    ⟨5, 768000000, none, false⟩,
-    ⟨6, 896000000, none, false⟩,
-    ⟨7, 896000000, some 2, false⟩,
+    ⟨36, 640000000, none, false⟩,
+    ⟨4, 768000000, none, false⟩,
+    ⟨5, 896000000, none, false⟩,
+    ⟨6, 896000000, some 2, false⟩,
+    ⟨1, 1024000000, none, false⟩,
     ⟨2, 1024000000, none, false⟩,
     ⟨3, 1024000000, none, false⟩,
-    ⟨4, 1024000000, none, false⟩,
-    ⟨12, 3328000000, some 4, false⟩,
-    ⟨36, 3456000000, none, false⟩,
-    ⟨44, 3584000000, none, false⟩,
-    ⟨10, 3712000000, none, false⟩,
-    ⟨8, 3840000000, some 1, false⟩,
+    ⟨11, 3328000000, some 4, false⟩,
+    ⟨35, 3456000000, none, false⟩,
+    ⟨43, 3584000000, none, false⟩,
+    ⟨9, 3712000000, none, false⟩,
+    ⟨7, 3840000000, some 1, false⟩,
+    ⟨15, 3840000000, none, false⟩,
     ⟨16, 3840000000, none, false⟩,
     ⟨17, 3840000000, none, false⟩,
-    ⟨18, 3840000000, none, false⟩,
-    ⟨20, 3840000000, none, false⟩,
-    ⟨39, 3840000000, none, false⟩,
-    ⟨41, 3840000000, none, false⟩,
-    ⟨45, 3968000000, none, false⟩,
-    ⟨19, 4096000000, none, false⟩,
-    ⟨11, 4480000000, none, false⟩,
-    ⟨24, 4480000000, none, false⟩,
-    ⟨15, 4608000000, some 1, false⟩,
+    ⟨19, 3840000000, none, false⟩,
+    ⟨38, 3840000000, none, false⟩,
+    ⟨40, 3840000000, none, false⟩,
+    ⟨44, 3968000000, none, false⟩,
+    ⟨18, 4096000000, none, false⟩,
+    ⟨10, 4480000000, none, false⟩,
+    ⟨23, 4480000000, none, false⟩,
+    ⟨14, 4608000000, some 1, false⟩,
+    ⟨24, 4608000000, none, false⟩,
     ⟨25, 4608000000, none, false⟩,
-    ⟨26, 4608000000, none, false⟩,
-    ⟨29, 4608000000, none, false⟩,
-    ⟨40, 4608000000, none, false⟩,
-    ⟨42, 4608000000, some 1, false⟩,
-    ⟨9, 4736000000, some 2, false⟩,
-    ⟨22, 4736000000, some 2, false⟩,
-    ⟨23, 4736000000, some 3, false⟩,
-    ⟨27, 4736000000, some 2, false⟩,
-    ⟨28, 4736000000, none, false⟩,
-    ⟨30, 4736000000, some 2, false⟩,
-    ⟨43, 4736000000, some 3, false⟩,
-    ⟨46, 4736000000, some 2, false⟩,
-    ⟨21, 5760000000, some 3, false⟩,
-    ⟨31, 5760000000, some 3, false⟩,
-    ⟨38, 5760000000, none, false⟩]
+    ⟨28, 4608000000, none, false⟩,
+    ⟨39, 4608000000, none, false⟩,
+    ⟨41, 4608000000, some 1, false⟩,
+    ⟨8, 4736000000, some 2, false⟩,
+    ⟨21, 4736000000, some 2, false⟩,
+    ⟨22, 4736000000, some 3, false⟩,
+    ⟨26, 4736000000, some 2, false⟩,
+    ⟨27, 4736000000, none, false⟩,
+    ⟨29, 4736000000, some 2, false⟩,
+    ⟨42, 4736000000, some 3, false⟩,
+    ⟨45, 4736000000, some 2, false⟩,
+    ⟨20, 5760000000, some 3, false⟩,
+    ⟨30, 5760000000, some 3, false⟩,
+    ⟨37, 5760000000, none, false⟩]
 
 /-- Ley 12/2008, de 31 de julio, de seguridad industrial.
 
-47 remisiones internas, 0 no resuelven. -/
+46 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2008-14194».remisiones : bienFormada «BOE-A-2008-14194» = true ∧ fallos «BOE-A-2008-14194» = [] := by
   decide +kernel
 
@@ -9225,7 +9248,7 @@ def «BOE-A-2008-19526» : Norma where
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [1, 2], false, true⟩,
     ⟨384000000, [1, 2], false, true⟩,
-    ⟨512000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨512000000, [1, 2, 4, 5, 6, 7], false, true⟩,
     ⟨640000000, [1, 2], false, true⟩,
     ⟨768000000, [1, 2, 3, 4], false, true⟩,
     ⟨896000000, [1, 2, 3], false, true⟩,
@@ -10160,7 +10183,7 @@ def «BOE-A-2008-2679» : Norma where
   articulos := [
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [], false, true⟩,
-    ⟨384000000, [1, 2, 3], false, true⟩,
+    ⟨384000000, [1, 2], false, true⟩,
     ⟨512000000, [], false, true⟩]
   citas := []
 
@@ -10505,7 +10528,7 @@ def «BOE-A-2008-3179» : Norma where
     ⟨11, 3968000000, some 3, true⟩,
     ⟨15, 4224000000, none, true⟩,
     ⟨0, 5120000000, some 2, true⟩,
-    ⟨12, 5120000000, some 1, false⟩,
+    ⟨12, 5120000000, some 1, true⟩,
     ⟨22, 5120000000, some 1, true⟩,
     ⟨23, 5248000000, none, true⟩,
     ⟨24, 5248000000, some 1, true⟩,
@@ -10518,7 +10541,7 @@ def «BOE-A-2008-3179» : Norma where
 /-- Ley 22/2007, de 18 de diciembre, de Farmacia de Andalucía.
 
 34 remisiones internas, 2 no resuelven:
-* cita 12: Artículo 36 → «artículo 40.1.a)» (implícita): `apartadoNoExiste`
+* cita 12: Artículo 36 → «artículo 40.1.a)» (explícita): `apartadoNoExiste`
 * cita 22: Artículo 47 → «artículo 40.1.b)» (explícita): `apartadoNoExiste` -/
 theorem «BOE-A-2008-3179».remisiones : bienFormada «BOE-A-2008-3179» = true ∧ fallos «BOE-A-2008-3179» = [
       ⟨12, .apartadoNoExiste⟩,
@@ -10628,12 +10651,12 @@ def «BOE-A-2008-3657» : Norma where
     ⟨1152000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1280000000, [1, 2], false, true⟩,
     ⟨1408000000, [1, 2, 3], false, true⟩,
-    ⟨1536000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
+    ⟨1536000000, [1, 2, 3, 5, 6, 7, 8, 9, 10], false, true⟩,
     ⟨1664000000, [1, 2, 3], false, true⟩,
-    ⟨1792000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], false, true⟩,
+    ⟨1792000000, [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14], false, true⟩,
     ⟨1920000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
     ⟨2048000000, [1, 2], false, true⟩,
-    ⟨2176000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨2176000000, [1, 5, 6, 7, 8], false, true⟩,
     ⟨2304000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨2304000064, [1, 2, 3], false, true⟩,
     ⟨2432000000, [1, 2], false, true⟩,
@@ -10663,7 +10686,7 @@ def «BOE-A-2008-3657» : Norma where
     ⟨4992000320, [1, 2, 3], false, true⟩,
     ⟨5120000000, [1, 2, 3], false, true⟩,
     ⟨5248000000, [1, 2, 3, 4], false, true⟩,
-    ⟨5376000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨5376000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨5504000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨5632000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨5632000064, [1, 2, 3, 4, 5, 6], false, true⟩,
@@ -10707,7 +10730,7 @@ def «BOE-A-2008-3657» : Norma where
     ⟨9600000000, [1, 2], false, true⟩,
     ⟨9728000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨9856000000, [1, 2, 3, 4], false, true⟩,
-    ⟨9984000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], false, true⟩,
+    ⟨9984000000, [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], false, true⟩,
     ⟨10112000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨10240000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨10368000000, [1, 2, 3, 4, 5], false, true⟩,
@@ -10730,7 +10753,7 @@ def «BOE-A-2008-3657» : Norma where
     ⟨12288000000, [1, 2], false, true⟩,
     ⟨12416000000, [], true, true⟩,
     ⟨12544000000, [1, 2, 3], false, true⟩,
-    ⟨12672000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨12672000000, [1, 2, 5, 6, 7], false, true⟩,
     ⟨12800000000, [1, 2, 3, 4], false, true⟩,
     ⟨12928000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨12928000064, [1, 2, 3, 4], false, true⟩,
@@ -10760,7 +10783,7 @@ def «BOE-A-2008-3657» : Norma where
     ⟨15744000000, [1, 2, 3, 4], false, true⟩,
     ⟨15872000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨16000000000, [1, 2, 3, 4], false, true⟩,
-    ⟨16128000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨16128000000, [1, 2, 3, 4], false, true⟩,
     ⟨16256000000, [1, 2], false, true⟩,
     ⟨16384000000, [1, 2], false, true⟩,
     ⟨16512000000, [1, 2], false, true⟩,
@@ -10780,14 +10803,13 @@ def «BOE-A-2008-3657» : Norma where
     ⟨60, 384000000, none, false⟩,
     ⟨64, 384000000, none, false⟩,
     ⟨68, 384000000, none, false⟩,
-    ⟨156, 384000000, none, false⟩,
     ⟨44, 640000000, some 2, false⟩,
-    ⟨162, 768000000, none, false⟩,
+    ⟨161, 768000000, none, false⟩,
     ⟨32, 1408000000, none, false⟩,
     ⟨3, 1792000000, none, false⟩,
     ⟨18, 1792000000, none, false⟩,
-    ⟨160, 1792000000, none, false⟩,
-    ⟨161, 1792000000, some 3, false⟩,
+    ⟨159, 1792000000, none, false⟩,
+    ⟨160, 1792000000, some 3, false⟩,
     ⟨6, 1920000000, none, false⟩,
     ⟨34, 1920000000, none, false⟩,
     ⟨47, 1920000000, none, false⟩,
@@ -10806,8 +10828,8 @@ def «BOE-A-2008-3657» : Norma where
     ⟨23, 2944000000, none, false⟩,
     ⟨143, 3072000000, none, false⟩,
     ⟨144, 3200000000, some 2, false⟩,
-    ⟨157, 3584000000, some 2, false⟩,
-    ⟨158, 3584000000, some 5, false⟩,
+    ⟨156, 3584000000, some 2, false⟩,
+    ⟨157, 3584000000, some 5, false⟩,
     ⟨27, 4480000000, some 3, false⟩,
     ⟨29, 4480000000, some 3, false⟩,
     ⟨5, 4608000000, none, false⟩,
@@ -10858,8 +10880,8 @@ def «BOE-A-2008-3657» : Norma where
     ⟨126, 7808000000, none, false⟩,
     ⟨61, 7936000000, some 2, false⟩,
     ⟨129, 7936000000, some 1, false⟩,
-    ⟨163, 8320000000, some 1, false⟩,
-    ⟨164, 8320000000, some 2, false⟩,
+    ⟨162, 8320000000, some 1, false⟩,
+    ⟨163, 8320000000, some 2, false⟩,
     ⟨63, 8448000000, none, false⟩,
     ⟨127, 8448000000, some 3, false⟩,
     ⟨128, 8448000192, none, false⟩,
@@ -10932,7 +10954,7 @@ def «BOE-A-2008-3657» : Norma where
     ⟨117, 15872000000, some 1, false⟩,
     ⟨73, 16000000000, some 3, false⟩,
     ⟨154, 16000000000, none, false⟩,
-    ⟨159, 16640000000, none, false⟩,
+    ⟨158, 16640000000, none, false⟩,
     ⟨25, 16896000000, none, false⟩,
     ⟨59, 16896000000, none, false⟩,
     ⟨136, 16896000000, none, false⟩,
@@ -10941,7 +10963,7 @@ def «BOE-A-2008-3657» : Norma where
 
 /-- Ley 18/2007, de 28 de diciembre, del derecho a la vivienda.
 
-165 remisiones internas, 1 no resuelven:
+164 remisiones internas, 1 no resuelven:
 * cita 50: Artículo 43 → «artículo 41.5» (implícita): `apartadoNoExiste` -/
 theorem «BOE-A-2008-3657».remisiones : bienFormada «BOE-A-2008-3657» = true ∧ fallos «BOE-A-2008-3657» = [
       ⟨50, .apartadoNoExiste⟩] := by
@@ -11189,7 +11211,7 @@ def «BOE-A-2008-9292» : Norma where
     ⟨768000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
     ⟨768000064, [1, 2], false, true⟩,
     ⟨896000000, [1, 2, 3, 4], false, true⟩,
-    ⟨1024000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨1024000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1152000000, [1, 2], false, true⟩,
     ⟨1280000000, [1, 2], false, true⟩,
     ⟨1408000000, [1, 2, 3], false, true⟩,
@@ -11201,21 +11223,18 @@ def «BOE-A-2008-9292» : Norma where
   citas := [
     ⟨0, 256000000, none, false⟩,
     ⟨2, 384000000, none, false⟩,
-    ⟨6, 512000000, some 2, false⟩,
+    ⟨5, 512000000, some 2, false⟩,
     ⟨1, 768000000, none, false⟩,
     ⟨3, 768000000, none, false⟩,
-    ⟨5, 1024000000, some 4, false⟩,
-    ⟨7, 1664000000, none, true⟩,
-    ⟨8, 1664000000, some 1, true⟩,
-    ⟨9, 1664000000, some 3, true⟩,
-    ⟨4, 9472000000, none, false⟩]
+    ⟨4, 1024000000, some 4, false⟩,
+    ⟨6, 1664000000, none, true⟩,
+    ⟨7, 1664000000, some 1, true⟩,
+    ⟨8, 1664000000, some 3, true⟩]
 
 /-- Ley 3/2008, de 23 de abril, del ejercicio de las profesiones del deporte.
 
-10 remisiones internas, 1 no resuelven:
-* cita 4: Artículo 13 → «artículo 74» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2008-9292».remisiones : bienFormada «BOE-A-2008-9292» = true ∧ fallos «BOE-A-2008-9292» = [
-      ⟨4, .articuloNoExiste⟩] := by
+9 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2008-9292».remisiones : bienFormada «BOE-A-2008-9292» = true ∧ fallos «BOE-A-2008-9292» = [] := by
   decide +kernel
 
 /-- Ley 4/2008, de 24 de abril, del Libro Tercero del Código Civil de Cataluña, relativo a las personas jurídicas. (Ley; texto consolidado actualizado el 18/11/2026) -/
@@ -11383,7 +11402,7 @@ def «BOE-A-2008-9293» : Norma where
     ⟨51, 40192256000, some 1, false⟩,
     ⟨15, 40192384000, none, false⟩,
     ⟨13, 41216640000, some 3, false⟩,
-    ⟨8, 41217408000, some 3, false⟩,
+    ⟨8, 41217408000, none, false⟩,
     ⟨6, 41344256000, none, false⟩,
     ⟨9, 41344256000, none, false⟩,
     ⟨17, 41472000000, some 4, false⟩,

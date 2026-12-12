@@ -24,7 +24,7 @@ PREVIO = re.compile(rf'(?P<cit>(?:apartados?\s+[\d\sy,]+\s+del\s+)?\b(?:[Aa]rt[�
 
 MODIFICA2 = re.compile(r'quedar[áa]n?\s+redactad|quedan?\s+(?:derogad|modificad|sin\s+efecto)|pasa(?:rá)?n?\s+a\s+tener\s+la\s+siguiente\s+redacci', re.I)
 
-def texto(s): return html.unescape(re.sub(r'<[^>]+>', '', s))
+def texto(s): return html.unescape(re.sub(r'<[^>]+>', '', s)).replace('\xad', '')   # guion blando invisible
 
 # ---------- destino: estructura desde el XML local ----------
 _dest = {}
@@ -40,7 +40,13 @@ def destino(nid):
             bloques = {}
             for m in re.finditer(r'<bloque ([^>]*)>(.*?)</bloque>', xml, re.S):
                 a = dict(re.findall(r'(\w+)="([^"]*)"', m.group(1)))
-                vers = m.group(2).split('<version')[1:]
+                todas_v = m.group(2).split('<version')[1:]
+                vers = corpus.hasta(todas_v)
+                if todas_v and not vers:   # bloque publicado que aún no ha entrado en vigor
+                    bloques[a.get('id', '')] = dict(tit=html.unescape(a.get('titulo', '')), fvig=corpus.ver_attrs(todas_v[0])[1],
+                                                    tipo=a.get('tipo', ''), claves=[], caducado=False, vacio=False, apartados=set(),
+                                                    aun_no_vigente=True, futuro=True)
+                    continue
                 ult = re.sub(r'<blockquote.*?</blockquote>', '', vers[-1] if vers else '', flags=re.S)
                 paras = [texto(p) for c, p in re.findall(r'<p class="([^"]*)"[^>]*>(.*?)</p>', ult, re.S) if c.startswith('parrafo')]
                 todo = ' '.join(paras)
@@ -48,9 +54,10 @@ def destino(nid):
                 cad = a.get('fecha_caducidad', '')
                 bloques[a.get('id', '')] = dict(
                     tit=tit, fvig=corpus.ver_attrs(vers[-1])[1] if vers else '', tipo=a.get('tipo', ''), claves=corpus.claves_titulo(tit),
-                    caducado=bool(cad and cad <= corpus.HOY),
+                    caducado=bool(cad and cad <= corpus.HOY), aun_no_vigente=False,
+                    futuro=len(vers) < len(todas_v),   # el HTML muestra la última versión publicada, que aún no rige
                     vacio=a.get('tipo') == 'precepto' and ((not todo.strip()) or bool(re.match(r'^\s*\(?\s*(Sin contenido|Derogad[oa]|Suprimid[oa]|Anulad[oa])', todo, re.I))),
-                    apartados={x for p in paras for x in re.findall(r'^\s*(\d+)\.(?:\s|[A-Za-z]|\d+\.)', p)})
+                    apartados={x for p in paras for x in re.findall(r'^\s*(\d+)\.(?:\s|[A-Za-z]|\d+\.)', p)} - corpus.vacios(paras))
             unidades, _, _, caducados, renumerados = corpus.cargar(xml)
             claves = collections.defaultdict(list)
             for u in unidades:
@@ -127,6 +134,8 @@ def analizar(nid):
     tipos = {k: v['tipo'] for k, v in propia['bloques'].items()} if propia['local'] else {}
     for bid, tit, fecha, paras in preceptos(h):
         if tipos.get(bid, 'precepto') != 'precepto': continue          # preámbulo, firma, anexos
+        if propia['local'] and bid in propia['bloques'] and propia['bloques'][bid].get('futuro') and corpus.FECHA != '99999999':
+            continue   # el HTML trae una redacción que aún no está en vigor: va en el análisis de futuro (FECHA=99999999)
         if propia['local'] and bid in propia['bloques'] and propia['bloques'][bid]['fvig']:
             fecha = propia['bloques'][bid]['fvig']                         # vigencia de la versión vigente (XML)
         todo = ' '.join(texto(x) for x in paras)
@@ -160,6 +169,7 @@ def analizar(nid):
                 if ancla:
                     b = d['bloques'].get(ancla)
                     if b is None: r['estado'] = 'ANCLA_NO_EXISTE'
+                    elif b.get('aun_no_vigente'): r['estado'] = 'destino_aun_no_vigente'; r['detalle'] = b['tit']
                     elif b['caducado']: r['estado'] = 'DESTINO_CADUCADO'; r['detalle'] = b['tit']
                     elif b['vacio']: r['estado'] = 'DESTINO_SIN_CONTENIDO'; r['detalle'] = b['tit']
                     else:

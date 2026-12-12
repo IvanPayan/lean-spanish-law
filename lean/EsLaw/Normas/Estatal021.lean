@@ -9,507 +9,6 @@ set_option maxHeartbeats 0
 namespace EsLaw.Normas
 open EsLaw
 
-/-- Orden APA/1156/2020, de 26 de noviembre, por la que se crean y regulan la Junta de Contratación y la Mesa de Contratación del Fondo Español de Garantía Agraria, O.A. (Orden; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-15600» : Norma where
-  articulos := [
-    ⟨128000000, [1, 2, 3], false, true⟩,
-    ⟨256000000, [1, 2, 3], false, true⟩,
-    ⟨384000000, [1, 2, 3], false, true⟩,
-    ⟨512000000, [1, 2, 3], false, true⟩,
-    ⟨640000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨768000000, [1, 2, 3], false, true⟩,
-    ⟨896000000, [1, 2, 3], false, true⟩,
-    ⟨1024000000, [1, 2], false, true⟩]
-  citas := []
-
-/-- Orden APA/1156/2020, de 26 de noviembre, por la que se crean y regulan la Junta de Contratación y la Mesa de Contratación del Fondo Español de Garantía Agraria, O.A.
-
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-2020-15600».remisiones : bienFormada «BOE-A-2020-15600» = true ∧ fallos «BOE-A-2020-15600» = [] := by
-  decide +kernel
-
-/-- Orden TED/1161/2020, de 4 de diciembre, por la que se regula el primer mecanismo de subasta para el otorgamiento del régimen económico de energías renovables y se establece el calendario indicativo para el periodo 2020-2025. (Orden; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-15689» : Norma where
-  articulos := [
-    ⟨128000000, [1, 2], false, true⟩,
-    ⟨256000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨384000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
-    ⟨512000000, [1, 2], false, true⟩,
-    ⟨640000000, [1, 2], false, true⟩,
-    ⟨768000000, [], false, true⟩,
-    ⟨896000000, [1, 2, 3], false, true⟩,
-    ⟨1024000000, [1, 2, 3, 4], false, true⟩,
-    ⟨1152000000, [1, 2, 3], false, true⟩,
-    ⟨1280000000, [], false, true⟩,
-    ⟨1408000000, [], false, true⟩,
-    ⟨1536000000, [1, 2], false, true⟩,
-    ⟨1664000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨1792000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
-    ⟨1920000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨2048000000, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨2176000000, [], false, true⟩,
-    ⟨2304000000, [1, 2, 3], false, true⟩,
-    ⟨2304000064, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨2432000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨2560000000, [1, 2, 3], false, true⟩,
-    ⟨2688000000, [1, 2, 3], false, true⟩,
-    ⟨2816000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2944000000, [1, 2], false, true⟩]
-  citas := [
-    ⟨20, 256000000, some 5, false⟩,
-    ⟨21, 256000000, some 4, false⟩,
-    ⟨1, 1024000000, some 2, false⟩,
-    ⟨2, 1024000000, some 3, false⟩,
-    ⟨3, 1024000000, some 4, false⟩,
-    ⟨0, 1280000000, none, true⟩,
-    ⟨10, 1408000000, none, false⟩,
-    ⟨11, 1536000000, none, true⟩,
-    ⟨12, 1536000000, some 2, false⟩,
-    ⟨13, 1536000000, some 2, false⟩,
-    ⟨16, 1536000000, some 2, false⟩,
-    ⟨17, 1536000000, some 2, false⟩,
-    ⟨22, 1536000000, some 2, false⟩,
-    ⟨23, 1536000000, some 2, false⟩,
-    ⟨24, 1536000000, some 2, false⟩,
-    ⟨25, 1536000000, some 2, false⟩,
-    ⟨32, 1536000000, none, false⟩,
-    ⟨4, 1664000000, none, false⟩,
-    ⟨5, 1792000000, none, false⟩,
-    ⟨14, 1792000000, none, false⟩,
-    ⟨15, 1792000000, some 5, false⟩,
-    ⟨18, 1792000000, some 8, false⟩,
-    ⟨19, 1792000000, some 5, false⟩,
-    ⟨26, 1792000000, some 8, false⟩,
-    ⟨33, 1792000000, some 2, false⟩,
-    ⟨7, 1920000000, none, false⟩,
-    ⟨34, 1920000000, some 2, false⟩,
-    ⟨9, 2048000000, none, false⟩,
-    ⟨6, 2304000000, none, false⟩,
-    ⟨27, 2560000000, none, false⟩,
-    ⟨28, 2560000000, none, false⟩,
-    ⟨29, 2560000000, none, false⟩,
-    ⟨31, 2560000000, none, false⟩,
-    ⟨30, 2688000000, none, false⟩,
-    ⟨8, 3840000000, none, false⟩]
-
-/-- Orden TED/1161/2020, de 4 de diciembre, por la que se regula el primer mecanismo de subasta para el otorgamiento del régimen económico de energías renovables y se establece el calendario indicativo para el periodo 2020-2025.
-
-35 remisiones internas, 1 no resuelven:
-* cita 8: Artículo 12 → «artículo 15 y 30» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2020-15689».remisiones : bienFormada «BOE-A-2020-15689» = true ∧ fallos «BOE-A-2020-15689» = [
-      ⟨8, .articuloNoExiste⟩] := by
-  decide +kernel
-
-/-- Orden ISM/1178/2020, de 27 de noviembre, por la que se establecen los precios públicos de determinados servicios prestados por el Instituto Social de la Marina. (Orden; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-15866» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [1, 2], false, true⟩,
-    ⟨384000000, [1, 2, 3], false, true⟩,
-    ⟨512000000, [], false, true⟩,
-    ⟨640000000, [1, 2, 3], false, true⟩,
-    ⟨768000000, [1, 2, 3], false, true⟩,
-    ⟨896000000, [], false, true⟩,
-    ⟨1024000000, [], false, true⟩]
-  citas := [
-    ⟨0, 768000000, none, false⟩,
-    ⟨1, 1024000000, none, false⟩]
-
-/-- Orden ISM/1178/2020, de 27 de noviembre, por la que se establecen los precios públicos de determinados servicios prestados por el Instituto Social de la Marina.
-
-2 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-2020-15866».remisiones : bienFormada «BOE-A-2020-15866» = true ∧ fallos «BOE-A-2020-15866» = [] := by
-  decide +kernel
-
-/-- Real Decreto 1084/2020, de 9 de diciembre, por el que se modifica el Real Decreto 106/2018, de 9 de marzo, por el que se regula el Plan Estatal de Vivienda 2018-2021 y la Orden TMA/378/2020, de 30 de abril, por la que se definen los criterios y requisitos de los arrendatarios de vivienda habitual que pueden acceder a las ayudas transitorias de financiación establecidas en el artículo 9 del Real Decreto-ley 11/2020, de 31 de marzo, por el que se adoptan medidas urgentes complementarias en el ámbito social y económico para hacer frente al COVID-19. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-15870» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [], false, true⟩]
-  citas := []
-
-/-- Real Decreto 1084/2020, de 9 de diciembre, por el que se modifica el Real Decreto 106/2018, de 9 de marzo, por el que se regula el Plan Estatal de Vivienda 2018-2021 y la Orden TMA/378/2020, de 30 de abril, por la que se definen los criterios y requisitos de los arrendatarios de vivienda habitual que pueden acceder a las ayudas transitorias de financiación establecidas en el artículo 9 del Real Decreto-ley 11/2020, de 31 de marzo, por el que se adoptan medidas urgentes complementarias en el ámbito social y económico para hacer frente al COVID-19.
-
-0 remisiones internas, 0 no resuelven (norma modificadora). -/
-theorem «BOE-A-2020-15870».remisiones : bienFormada «BOE-A-2020-15870» = true ∧ fallos «BOE-A-2020-15870» = [] := by
-  decide +kernel
-
-/-- Orden TES/1180/2020, de 4 de diciembre, por la que se adapta en función del progreso técnico el Real Decreto 664/1997, de 12 de mayo, sobre la protección de los trabajadores contra los riesgos relacionados con la exposición a agentes biológicos durante el trabajo. (Orden; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-15871» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩]
-  citas := []
-
-/-- Orden TES/1180/2020, de 4 de diciembre, por la que se adapta en función del progreso técnico el Real Decreto 664/1997, de 12 de mayo, sobre la protección de los trabajadores contra los riesgos relacionados con la exposición a agentes biológicos durante el trabajo.
-
-0 remisiones internas, 0 no resuelven (norma modificadora). -/
-theorem «BOE-A-2020-15871».remisiones : bienFormada «BOE-A-2020-15871» = true ∧ fallos «BOE-A-2020-15871» = [] := by
-  decide +kernel
-
-/-- Real Decreto 1086/2020, de 9 de diciembre, por el que se regulan y flexibilizan determinadas condiciones de aplicación de las disposiciones de la Unión Europea en materia de higiene de la producción y comercialización de los productos alimenticios y se regulan actividades excluidas de su ámbito de aplicación. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-15872» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [1, 2], false, true⟩,
-    ⟨384000000, [1, 2, 3, 4], false, true⟩,
-    ⟨512000000, [1, 2, 3], false, true⟩,
-    ⟨640000000, [1, 2], false, true⟩,
-    ⟨640000064, [], false, true⟩,
-    ⟨640000128, [1, 2, 3], false, true⟩,
-    ⟨768000000, [], false, true⟩,
-    ⟨896000000, [1, 2, 3], false, true⟩,
-    ⟨1024000000, [1, 2], false, true⟩,
-    ⟨1152000000, [], false, true⟩,
-    ⟨1280000000, [], false, true⟩,
-    ⟨1408000000, [], false, true⟩,
-    ⟨1536000000, [], false, true⟩,
-    ⟨1664000000, [1, 2, 3], false, true⟩,
-    ⟨1792000000, [1, 2, 3], false, true⟩,
-    ⟨1920000000, [1, 2, 3], false, true⟩,
-    ⟨2048000000, [1, 2, 3], false, true⟩,
-    ⟨2176000000, [], false, true⟩,
-    ⟨2304000000, [1, 2], false, true⟩,
-    ⟨2432000000, [1, 2, 3], false, true⟩,
-    ⟨2560000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2688000000, [1, 2], false, true⟩,
-    ⟨2816000000, [1, 2], false, true⟩,
-    ⟨2944000000, [], false, true⟩,
-    ⟨3072000000, [], false, true⟩,
-    ⟨3200000000, [1, 2], false, true⟩,
-    ⟨3328000000, [1, 2, 3], false, true⟩,
-    ⟨3456000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨3584000000, [], false, true⟩,
-    ⟨3712000000, [1, 2, 3], false, true⟩,
-    ⟨3840000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], false, true⟩,
-    ⟨3968000000, [1, 2, 3], false, true⟩,
-    ⟨4096000000, [], false, true⟩]
-  citas := [
-    ⟨0, 256000000, none, false⟩,
-    ⟨9, 640000064, none, false⟩,
-    ⟨10, 640000128, none, false⟩,
-    ⟨3, 1280000000, some 3, false⟩,
-    ⟨4, 1280000000, some 4, false⟩,
-    ⟨7, 1536000000, none, false⟩,
-    ⟨1, 1664000000, some 3, false⟩,
-    ⟨2, 1664000000, some 4, false⟩,
-    ⟨5, 1664000000, some 3, false⟩,
-    ⟨6, 1664000000, some 4, false⟩,
-    ⟨8, 1664000000, none, false⟩,
-    ⟨11, 2688000000, some 2, false⟩,
-    ⟨12, 2688000000, some 2, false⟩,
-    ⟨13, 2944000000, none, false⟩,
-    ⟨14, 2944000000, none, false⟩,
-    ⟨15, 3456000000, none, false⟩]
-
-/-- Real Decreto 1086/2020, de 9 de diciembre, por el que se regulan y flexibilizan determinadas condiciones de aplicación de las disposiciones de la Unión Europea en materia de higiene de la producción y comercialización de los productos alimenticios y se regulan actividades excluidas de su ámbito de aplicación.
-
-16 remisiones internas, 2 no resuelven:
-* cita 2: Artículo 5 ter → «artículos 13.3 y 13.4.a)» (implícita): `apartadoNoExiste`
-* cita 6: Artículo 5 ter → «artículos 13.3 y 13.4.a)» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2020-15872».remisiones : bienFormada «BOE-A-2020-15872» = true ∧ fallos «BOE-A-2020-15872» = [
-      ⟨2, .apartadoNoExiste⟩,
-      ⟨6, .apartadoNoExiste⟩] := by
-  decide +kernel
-
-/-- Real Decreto 1088/2020, de 9 de diciembre, por el que se completa el régimen aplicable a la notificación de sucesos de la aviación civil y se modifica el Real Decreto 1036/2017, de 15 de diciembre, por el que se regula la utilización civil de las aeronaves pilotadas por control remoto, y se modifican el Real Decreto 552/2014, de 27 de junio, por el que se desarrolla el Reglamento del aire y disposiciones operativas comunes para los servicios y procedimientos de navegación aérea y el Real Decreto 57/2002, de 18 de enero, por el que se aprueba el Reglamento de Circulación Aérea. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-15874» : Norma where
-  articulos := [
-    ⟨128000000, [1, 2], false, true⟩,
-    ⟨256000000, [1, 2, 3, 4], false, true⟩,
-    ⟨384000000, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨512000000, [1, 2, 3], false, true⟩]
-  citas := [
-    ⟨1, 128000000, some 1, false⟩,
-    ⟨0, 256000000, some 3, false⟩,
-    ⟨7, 256000000, some 3, false⟩,
-    ⟨8, 256000000, some 3, false⟩,
-    ⟨2, 512000000, none, false⟩,
-    ⟨9, 512000000, none, false⟩,
-    ⟨10, 512000000, none, false⟩,
-    ⟨11, 512000000, some 1, false⟩,
-    ⟨3, 896000000, none, false⟩,
-    ⟨4, 1664000000, none, false⟩,
-    ⟨5, 1920000000, none, false⟩,
-    ⟨6, 2048000000, none, false⟩]
-
-/-- Real Decreto 1088/2020, de 9 de diciembre, por el que se completa el régimen aplicable a la notificación de sucesos de la aviación civil y se modifica el Real Decreto 1036/2017, de 15 de diciembre, por el que se regula la utilización civil de las aeronaves pilotadas por control remoto, y se modifican el Real Decreto 552/2014, de 27 de junio, por el que se desarrolla el Reglamento del aire y disposiciones operativas comunes para los servicios y procedimientos de navegación aérea y el Real Decreto 57/2002, de 18 de enero, por el que se aprueba el Reglamento de Circulación Aérea.
-
-12 remisiones internas, 4 no resuelven (norma modificadora):
-* cita 3: Artículo 4 → «artículo 7» (implícita): `articuloNoExiste`
-* cita 4: Artículo 4 → «artículo 13» (implícita): `articuloNoExiste`
-* cita 5: Artículo 4 → «artículo 15» (implícita): `articuloNoExiste`
-* cita 6: Artículo 4 → «artículo 16» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2020-15874».remisiones : bienFormada «BOE-A-2020-15874» = true ∧ fallos «BOE-A-2020-15874» = [
-      ⟨3, .articuloNoExiste⟩,
-      ⟨4, .articuloNoExiste⟩,
-      ⟨5, .articuloNoExiste⟩,
-      ⟨6, .articuloNoExiste⟩] := by
-  decide +kernel
-
-/-- Real Decreto 1089/2020, de 9 de diciembre, por el que se desarrollan aspectos relativos al ajuste de la asignación gratuita de derechos de emisión de gases de efecto invernadero en el periodo 2021-2030. (Real Decreto; texto consolidado actualizado el 20/02/2026) -/
-def «BOE-A-2020-15876» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [1, 2], false, true⟩,
-    ⟨512000000, [1, 2, 3], false, true⟩,
-    ⟨640000000, [1, 2], false, true⟩,
-    ⟨768000000, [1, 2, 3, 4], false, true⟩,
-    ⟨896000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨1024000000, [1, 2, 3], false, true⟩,
-    ⟨1152000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨1280000000, [1, 2], false, true⟩,
-    ⟨1408000000, [1, 2], false, true⟩,
-    ⟨1536000000, [1, 2, 3], false, true⟩,
-    ⟨1664000000, [1, 2, 3], false, true⟩,
-    ⟨1792000000, [1, 2, 3, 4], false, true⟩,
-    ⟨1920000000, [1, 2], false, true⟩,
-    ⟨2048000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨2176000000, [1, 2, 3, 4, 5, 6], false, true⟩]
-  citas := [
-    ⟨29, 256000000, none, false⟩,
-    ⟨8, 384000064, none, false⟩,
-    ⟨9, 384000180, none, false⟩,
-    ⟨10, 384000180, none, false⟩,
-    ⟨24, 768000000, none, true⟩,
-    ⟨6, 896000000, none, true⟩,
-    ⟨7, 896000000, none, true⟩,
-    ⟨23, 896000000, none, false⟩,
-    ⟨25, 896000000, none, false⟩,
-    ⟨30, 896000000, none, false⟩,
-    ⟨11, 1024000000, none, false⟩,
-    ⟨0, 1152000000, none, true⟩,
-    ⟨3, 1152000000, none, true⟩,
-    ⟨4, 1152000000, none, false⟩,
-    ⟨5, 1152000000, some 6, false⟩,
-    ⟨18, 1152000000, none, true⟩,
-    ⟨19, 1152000000, some 1, true⟩,
-    ⟨20, 1152000000, none, false⟩,
-    ⟨26, 1152000000, none, false⟩,
-    ⟨1, 1280000000, none, true⟩,
-    ⟨12, 1280000000, none, false⟩,
-    ⟨15, 1280000000, some 2, false⟩,
-    ⟨21, 1280000000, none, false⟩,
-    ⟨27, 1280000000, none, false⟩,
-    ⟨2, 1408000000, none, true⟩,
-    ⟨22, 1408000000, none, false⟩,
-    ⟨28, 1408000000, none, false⟩,
-    ⟨13, 1792000000, none, false⟩,
-    ⟨14, 1792000000, none, false⟩,
-    ⟨16, 1792000000, some 3, false⟩,
-    ⟨17, 1792000000, some 4, false⟩]
-
-/-- Real Decreto 1089/2020, de 9 de diciembre, por el que se desarrollan aspectos relativos al ajuste de la asignación gratuita de derechos de emisión de gases de efecto invernadero en el periodo 2021-2030.
-
-31 remisiones internas, 3 no resuelven:
-* cita 8: Artículo 9 → «artículos 3 bis, 3 ter y» (implícita): `articuloNoExiste`
-* cita 9: Artículo 9 → «artículos 3 bis, 3 ter y» (implícita): `articuloNoExiste`
-* cita 10: Artículo 9 → «artículos 3 ter y» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2020-15876».remisiones : bienFormada «BOE-A-2020-15876» = true ∧ fallos «BOE-A-2020-15876» = [
-      ⟨8, .articuloNoExiste⟩,
-      ⟨9, .articuloNoExiste⟩,
-      ⟨10, .articuloNoExiste⟩] := by
-  decide +kernel
-
-/-- Real Decreto 1105/2020, de 15 de diciembre, por el que se constituye la Comisión de coordinación en materia de investigación. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-16254» : Norma where
-  articulos := [
-    ⟨128000000, [1, 2], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [], false, true⟩,
-    ⟨512000000, [1, 2], false, true⟩,
-    ⟨640000000, [1, 2, 3, 4], false, true⟩]
-  citas := [
-    ⟨0, 512000000, some 1, false⟩]
-
-/-- Real Decreto 1105/2020, de 15 de diciembre, por el que se constituye la Comisión de coordinación en materia de investigación.
-
-1 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-2020-16254».remisiones : bienFormada «BOE-A-2020-16254» = true ∧ fallos «BOE-A-2020-16254» = [] := by
-  decide +kernel
-
-/-- Real Decreto 1113/2020, de 15 de diciembre, por el que se aprueban los Estatutos de la Real Academia de Ciencias Exactas, Físicas y Naturales de España. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-16258» : Norma where
-  articulos := [
-    ⟨128000000, [], false, false⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [1, 2], false, true⟩,
-    ⟨512000000, [], false, true⟩,
-    ⟨640000000, [], false, true⟩,
-    ⟨768000000, [1, 2, 3, 4], false, true⟩,
-    ⟨896000000, [], false, true⟩,
-    ⟨1024000000, [1, 2, 3], false, true⟩,
-    ⟨1152000000, [1, 2, 3], false, true⟩,
-    ⟨1280000000, [1, 2], false, true⟩,
-    ⟨1408000000, [1, 2, 3], false, true⟩,
-    ⟨1536000000, [], false, true⟩,
-    ⟨1664000000, [], false, true⟩,
-    ⟨1792000000, [1, 2, 3, 4], false, true⟩,
-    ⟨1920000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2048000000, [], false, true⟩,
-    ⟨2176000000, [1, 2], false, true⟩,
-    ⟨2304000000, [1, 2, 3], false, true⟩,
-    ⟨2432000000, [1, 2], false, true⟩,
-    ⟨2560000000, [1, 2], false, true⟩,
-    ⟨2688000000, [], false, true⟩,
-    ⟨2816000000, [], false, true⟩,
-    ⟨2944000000, [], false, true⟩,
-    ⟨3072000000, [], false, true⟩,
-    ⟨3200000000, [], false, true⟩,
-    ⟨3328000000, [], false, true⟩]
-  citas := []
-
-/-- Real Decreto 1113/2020, de 15 de diciembre, por el que se aprueban los Estatutos de la Real Academia de Ciencias Exactas, Físicas y Naturales de España.
-
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-2020-16258».remisiones : bienFormada «BOE-A-2020-16258» = true ∧ fallos «BOE-A-2020-16258» = [] := by
-  decide +kernel
-
-/-- Ley Orgánica 2/2020, de 16 de diciembre, de modificación del Código Penal para la erradicación de la esterilización forzada o no consentida de personas con discapacidad incapacitadas judicialmente. (Ley Orgánica; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-16345» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩]
-  citas := []
-
-/-- Ley Orgánica 2/2020, de 16 de diciembre, de modificación del Código Penal para la erradicación de la esterilización forzada o no consentida de personas con discapacidad incapacitadas judicialmente.
-
-0 remisiones internas, 0 no resuelven (norma modificadora). -/
-theorem «BOE-A-2020-16345».remisiones : bienFormada «BOE-A-2020-16345» = true ∧ fallos «BOE-A-2020-16345» = [] := by
-  decide +kernel
-
-/-- Ley 8/2020, de 16 de diciembre, por la que se adoptan determinadas medidas urgentes en materia de agricultura y alimentación. (Ley; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-16346» : Norma where
-  articulos := [
-    ⟨128000000, [1, 2, 3, 4], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [1, 2, 3], false, true⟩,
-    ⟨512000000, [1, 2, 3, 4], false, true⟩,
-    ⟨640000000, [], false, true⟩]
-  citas := [
-    ⟨0, 256000000, some 1, false⟩]
-
-/-- Ley 8/2020, de 16 de diciembre, por la que se adoptan determinadas medidas urgentes en materia de agricultura y alimentación.
-
-1 remisiones internas, 0 no resuelven (norma modificadora). -/
-theorem «BOE-A-2020-16346».remisiones : bienFormada «BOE-A-2020-16346» = true ∧ fallos «BOE-A-2020-16346» = [] := by
-  decide +kernel
-
-/-- Ley 9/2020, de 16 de diciembre, por la que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero, para intensificar las reducciones de emisiones de forma eficaz en relación con los costes. (Ley; texto consolidado actualizado el 20/12/2025) -/
-def «BOE-A-2020-16347» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩]
-  citas := []
-
-/-- Ley 9/2020, de 16 de diciembre, por la que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero, para intensificar las reducciones de emisiones de forma eficaz en relación con los costes.
-
-0 remisiones internas, 0 no resuelven (norma modificadora). -/
-theorem «BOE-A-2020-16347».remisiones : bienFormada «BOE-A-2020-16347» = true ∧ fallos «BOE-A-2020-16347» = [] := by
-  decide +kernel
-
-/-- Resolución de 16 de diciembre de 2020, de la Subsecretaría, por la que se publica el Acuerdo del Consejo de Ministros de 15 de diciembre de 2020, por el que se aprueba el Plan Estatal General de Emergencias de Protección Civil. (Resolución; texto consolidado actualizado el 23/02/2026) -/
-def «BOE-A-2020-16349» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩]
-  citas := []
-
-/-- Resolución de 16 de diciembre de 2020, de la Subsecretaría, por la que se publica el Acuerdo del Consejo de Ministros de 15 de diciembre de 2020, por el que se aprueba el Plan Estatal General de Emergencias de Protección Civil.
-
-0 remisiones internas, 0 no resuelven (norma modificadora). -/
-theorem «BOE-A-2020-16349».remisiones : bienFormada «BOE-A-2020-16349» = true ∧ fallos «BOE-A-2020-16349» = [] := by
-  decide +kernel
-
-/-- Real Decreto 1106/2020, de 15 de diciembre, por el que se regula el Estatuto de los consumidores electrointensivos. (Real Decreto; texto consolidado actualizado el 18/11/2026) -/
-def «BOE-A-2020-16350» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [1, 2, 3], false, true⟩,
-    ⟨512000000, [1, 2], false, true⟩,
-    ⟨640000000, [1, 2, 3], false, true⟩,
-    ⟨768000000, [], false, true⟩,
-    ⟨896000000, [1, 2], false, true⟩,
-    ⟨1024000000, [], false, true⟩,
-    ⟨1152000000, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨1280000000, [], false, true⟩,
-    ⟨1408000000, [], false, true⟩,
-    ⟨1536000000, [], true, true⟩,
-    ⟨1664000000, [1, 2, 3], false, true⟩,
-    ⟨1792000000, [], false, true⟩,
-    ⟨1920000000, [], false, true⟩,
-    ⟨2048000000, [], false, true⟩,
-    ⟨2176000000, [], false, true⟩,
-    ⟨2304000000, [1, 2], false, true⟩,
-    ⟨2432000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2560000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
-    ⟨2688000000, [], false, true⟩,
-    ⟨2816000000, [1, 2, 3], false, true⟩,
-    ⟨2944000000, [1, 2, 3], false, true⟩,
-    ⟨3072000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨3200000000, [1, 2, 3, 4], false, true⟩,
-    ⟨3328000000, [1, 2], false, true⟩,
-    ⟨3456000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨3584000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨3712000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
-    ⟨3840000000, [1, 2, 3], false, true⟩,
-    ⟨3968000000, [1, 2], false, true⟩,
-    ⟨4096000000, [], false, true⟩,
-    ⟨4224000000, [1, 2], false, true⟩,
-    ⟨4352000000, [1, 2, 3], false, true⟩,
-    ⟨4480000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
-    ⟨4608000000, [1, 2, 3], false, true⟩,
-    ⟨4736000000, [], false, true⟩,
-    ⟨4864000000, [], false, true⟩,
-    ⟨4992000000, [], false, true⟩,
-    ⟨5120000000, [], false, true⟩,
-    ⟨5248000000, [], false, true⟩,
-    ⟨5376000000, [1, 2, 3], false, true⟩,
-    ⟨5504000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨5632000000, [1, 2, 3, 4], false, true⟩,
-    ⟨5760000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨5888000000, [], false, true⟩,
-    ⟨6016000000, [], false, true⟩,
-    ⟨6144000000, [1, 2], false, true⟩]
-  citas := [
-    ⟨1, 384000000, none, false⟩,
-    ⟨2, 384000000, none, false⟩,
-    ⟨5, 384000000, none, false⟩,
-    ⟨8, 384000000, some 1, false⟩,
-    ⟨11, 384000000, none, false⟩,
-    ⟨0, 640000000, none, false⟩,
-    ⟨4, 640000000, none, false⟩,
-    ⟨9, 640000000, none, false⟩,
-    ⟨12, 640000000, none, false⟩,
-    ⟨10, 768000000, none, false⟩,
-    ⟨13, 896000000, none, false⟩,
-    ⟨14, 896000000, none, false⟩,
-    ⟨7, 1152000000, none, false⟩,
-    ⟨3, 1280000000, none, false⟩,
-    ⟨6, 1280000000, none, false⟩,
-    ⟨25, 1408000000, none, true⟩,
-    ⟨26, 1408000000, none, false⟩,
-    ⟨27, 1408000000, none, false⟩,
-    ⟨28, 1408000000, none, false⟩,
-    ⟨29, 1408000000, none, false⟩,
-    ⟨30, 1408000000, none, false⟩,
-    ⟨31, 1408000000, none, false⟩,
-    ⟨21, 2304000000, none, false⟩,
-    ⟨18, 2432000000, some 4, false⟩,
-    ⟨16, 2560000000, none, false⟩,
-    ⟨19, 2560000000, some 5, false⟩,
-    ⟨20, 2560000000, some 6, false⟩,
-    ⟨23, 2560000000, none, false⟩,
-    ⟨15, 2688000000, none, false⟩,
-    ⟨24, 2688000000, none, false⟩,
-    ⟨22, 3456000000, none, false⟩,
-    ⟨17, 5760000000, some 1, false⟩,
-    ⟨32, 6016000000, none, true⟩]
-
-/-- Real Decreto 1106/2020, de 15 de diciembre, por el que se regula el Estatuto de los consumidores electrointensivos.
-
-33 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-2020-16350».remisiones : bienFormada «BOE-A-2020-16350» = true ∧ fallos «BOE-A-2020-16350» = [] := by
-  decide +kernel
-
 /-- Orden APA/1200/2020, de 16 de diciembre, por la que se establecen medidas de mitigación y mejora del conocimiento científico para reducir las capturas accidentales de cetáceos durante las actividades pesqueras. (Orden; texto consolidado actualizado el 20/12/2025) -/
 def «BOE-A-2020-16490» : Norma where
   articulos := [
@@ -1830,10 +1329,10 @@ def «BOE-A-2020-17339» : Norma where
     ⟨12, 128000000, none, true⟩,
     ⟨13, 128000000, none, true⟩,
     ⟨14, 128000000, none, true⟩,
-    ⟨131, 128000000, none, true⟩,
-    ⟨158, 128000000, some 1, false⟩,
+    ⟨130, 128000000, none, true⟩,
+    ⟨156, 128000000, some 1, false⟩,
     ⟨0, 256000000, none, true⟩,
-    ⟨94, 256000000, none, false⟩,
+    ⟨93, 256000000, none, false⟩,
     ⟨10, 1024000000, none, false⟩,
     ⟨6, 1152000000, none, false⟩,
     ⟨15, 1152000000, none, false⟩,
@@ -1843,13 +1342,13 @@ def «BOE-A-2020-17339» : Norma where
     ⟨21, 1152000000, some 3, false⟩,
     ⟨22, 1152000000, some 4, false⟩,
     ⟨23, 1152000000, some 5, false⟩,
-    ⟨125, 1152000000, none, false⟩,
-    ⟨126, 1408000000, none, false⟩,
-    ⟨159, 1536000000, none, false⟩,
+    ⟨124, 1152000000, none, false⟩,
+    ⟨125, 1408000000, none, false⟩,
+    ⟨157, 1536000000, none, false⟩,
     ⟨8, 1920000000, none, false⟩,
     ⟨16, 1920000000, none, false⟩,
     ⟨18, 1920000000, some 1, false⟩,
-    ⟨151, 2176000000, none, false⟩,
+    ⟨149, 2176000000, none, false⟩,
     ⟨29, 2304000000, none, false⟩,
     ⟨30, 2304000000, none, false⟩,
     ⟨31, 2304000000, none, false⟩,
@@ -1898,117 +1397,115 @@ def «BOE-A-2020-17339» : Norma where
     ⟨80, 2304000000, none, false⟩,
     ⟨81, 2304000000, none, false⟩,
     ⟨82, 2304000000, none, false⟩,
+    ⟨83, 2304000000, none, false⟩,
     ⟨84, 2304000000, none, false⟩,
     ⟨85, 2304000000, none, false⟩,
-    ⟨86, 2304000000, none, false⟩,
+    ⟨91, 2304000000, none, false⟩,
     ⟨92, 2304000000, none, false⟩,
-    ⟨93, 2304000000, none, false⟩,
+    ⟨94, 2304000000, none, false⟩,
     ⟨95, 2304000000, none, false⟩,
     ⟨96, 2304000000, none, false⟩,
-    ⟨97, 2304000000, none, false⟩,
-    ⟨100, 2304000000, none, false⟩,
-    ⟨132, 2304000000, none, false⟩,
-    ⟨137, 2304000000, none, false⟩,
-    ⟨144, 2304000000, none, false⟩,
+    ⟨99, 2304000000, none, false⟩,
+    ⟨131, 2304000000, none, false⟩,
+    ⟨136, 2304000000, none, false⟩,
+    ⟨143, 2304000000, none, false⟩,
+    ⟨146, 2304000000, none, false⟩,
+    ⟨147, 2304000000, none, false⟩,
     ⟨148, 2304000000, none, false⟩,
-    ⟨149, 2304000000, none, false⟩,
-    ⟨150, 2304000000, none, false⟩,
-    ⟨161, 2304000000, none, false⟩,
-    ⟨99, 2432000000, none, false⟩,
+    ⟨159, 2304000000, none, false⟩,
+    ⟨98, 2432000000, none, false⟩,
+    ⟨132, 2432000000, none, false⟩,
     ⟨133, 2432000000, none, false⟩,
     ⟨134, 2432000000, none, false⟩,
     ⟨135, 2432000000, none, false⟩,
-    ⟨136, 2432000000, none, false⟩,
+    ⟨137, 2432000000, none, false⟩,
     ⟨138, 2432000000, none, false⟩,
     ⟨139, 2432000000, none, false⟩,
     ⟨140, 2432000000, none, false⟩,
-    ⟨141, 2432000000, none, false⟩,
-    ⟨160, 2432000000, none, true⟩,
-    ⟨143, 2560000000, none, true⟩,
+    ⟨158, 2432000000, none, true⟩,
+    ⟨142, 2560000000, none, true⟩,
     ⟨28, 2816000000, none, false⟩,
     ⟨34, 2816000000, none, false⟩,
     ⟨61, 2816000000, none, true⟩,
     ⟨69, 2816000000, none, true⟩,
-    ⟨87, 2816000000, none, true⟩,
+    ⟨86, 2816000000, none, true⟩,
+    ⟨87, 2816000000, none, false⟩,
     ⟨88, 2816000000, none, false⟩,
     ⟨89, 2816000000, none, false⟩,
     ⟨90, 2816000000, none, false⟩,
-    ⟨91, 2816000000, none, false⟩,
-    ⟨98, 2944000000, none, true⟩,
-    ⟨142, 2944000000, none, false⟩,
-    ⟨146, 2944000000, none, true⟩,
+    ⟨97, 2944000000, none, true⟩,
+    ⟨141, 2944000000, none, false⟩,
+    ⟨145, 2944000000, none, true⟩,
     ⟨43, 3072000000, none, false⟩,
     ⟨27, 3328000000, none, false⟩,
     ⟨33, 3328000000, none, false⟩,
-    ⟨147, 3456000000, none, false⟩,
-    ⟨83, 4096000000, none, false⟩,
     ⟨40, 4224000000, none, false⟩,
-    ⟨102, 4480000000, none, true⟩,
-    ⟨101, 4608000000, none, false⟩,
-    ⟨103, 4736000000, none, false⟩,
-    ⟨108, 4736000000, none, true⟩,
-    ⟨104, 4864000000, none, false⟩,
-    ⟨107, 4864000000, none, false⟩,
-    ⟨105, 4992000000, none, false⟩,
+    ⟨101, 4480000000, none, true⟩,
+    ⟨100, 4608000000, none, false⟩,
+    ⟨102, 4736000000, none, false⟩,
+    ⟨107, 4736000000, none, true⟩,
+    ⟨103, 4864000000, none, false⟩,
+    ⟨106, 4864000000, none, false⟩,
+    ⟨104, 4992000000, none, false⟩,
     ⟨1, 5120000000, none, false⟩,
-    ⟨106, 5120000000, none, false⟩,
+    ⟨105, 5120000000, none, false⟩,
     ⟨2, 5504000000, none, false⟩,
-    ⟨127, 5760000000, none, false⟩,
-    ⟨128, 7680000000, none, false⟩,
+    ⟨126, 5760000000, none, false⟩,
+    ⟨127, 7680000000, none, false⟩,
     ⟨26, 7936000000, none, false⟩,
-    ⟨129, 7936000000, none, false⟩,
+    ⟨128, 7936000000, none, false⟩,
     ⟨3, 8960000000, none, false⟩,
     ⟨4, 9344000000, none, false⟩,
     ⟨25, 9728000000, none, false⟩,
-    ⟨162, 10240000000, none, true⟩,
-    ⟨166, 10240000000, none, false⟩,
+    ⟨160, 10240000000, none, true⟩,
+    ⟨164, 10240000000, none, false⟩,
+    ⟨111, 10880000000, none, true⟩,
     ⟨112, 10880000000, none, true⟩,
-    ⟨113, 10880000000, none, true⟩,
+    ⟨117, 11008000000, none, true⟩,
     ⟨118, 11008000000, none, true⟩,
-    ⟨119, 11008000000, none, true⟩,
-    ⟨120, 11136000000, none, true⟩,
-    ⟨123, 11136000000, none, true⟩,
-    ⟨145, 11264000000, none, false⟩,
+    ⟨119, 11136000000, none, true⟩,
+    ⟨122, 11136000000, none, true⟩,
+    ⟨144, 11264000000, none, false⟩,
+    ⟨115, 11392000000, none, false⟩,
     ⟨116, 11392000000, none, false⟩,
-    ⟨117, 11392000000, none, false⟩,
-    ⟨121, 11776000000, none, true⟩,
-    ⟨124, 11776000000, none, true⟩,
+    ⟨120, 11776000000, none, true⟩,
+    ⟨123, 11776000000, none, true⟩,
+    ⟨108, 12544000000, some 4, false⟩,
     ⟨109, 12544000000, some 4, false⟩,
     ⟨110, 12544000000, some 4, false⟩,
-    ⟨111, 12544000000, some 4, false⟩,
+    ⟨161, 12544000000, some 4, false⟩,
+    ⟨162, 12544000000, some 4, false⟩,
     ⟨163, 12544000000, some 4, false⟩,
-    ⟨164, 12544000000, some 4, false⟩,
-    ⟨165, 12544000000, some 4, false⟩,
-    ⟨114, 13568000000, none, false⟩,
-    ⟨115, 14464000000, none, false⟩,
+    ⟨113, 13568000000, none, false⟩,
+    ⟨114, 14464000000, none, false⟩,
     ⟨24, 14848000000, some 1, false⟩,
-    ⟨130, 15360000000, none, false⟩,
-    ⟨122, 16000000000, none, false⟩,
-    ⟨152, 45184000000, some 1, false⟩,
-    ⟨153, 45184000000, some 1, false⟩,
-    ⟨154, 45184000000, some 2, false⟩,
-    ⟨156, 45696000000, some 3, false⟩,
-    ⟨155, 45824000000, some 1, false⟩,
-    ⟨157, 45824000000, some 2, false⟩]
+    ⟨129, 15360000000, none, false⟩,
+    ⟨121, 16000000000, none, false⟩,
+    ⟨150, 45184000000, some 1, false⟩,
+    ⟨151, 45184000000, some 1, false⟩,
+    ⟨152, 45184000000, some 2, false⟩,
+    ⟨154, 45696000000, some 3, false⟩,
+    ⟨153, 45824000000, some 1, false⟩,
+    ⟨155, 45824000000, some 2, false⟩]
 
 /-- Ley 11/2020, de 30 de diciembre, de Presupuestos Generales del Estado para el año 2021.
 
-167 remisiones internas, 7 no resuelven (norma modificadora):
-* cita 122: Artículo 95 → «artículo 125» (implícita): `articuloNoExiste`
-* cita 152: Disposición adicional cuadragésima primera → «artículo 353.1» (implícita): `articuloNoExiste`
-* cita 153: Disposición adicional cuadragésima primera → «artículo 353.1» (implícita): `articuloNoExiste`
-* cita 154: Disposición adicional cuadragésima primera → «artículo 353.2» (implícita): `articuloNoExiste`
-* cita 156: Disposición adicional cuadragésima primera → «artículo 357.3» (implícita): `articuloNoExiste`
-* cita 155: Disposición adicional cuadragésima primera → «artículo 358.1» (implícita): `articuloNoExiste`
-* cita 157: Disposición adicional cuadragésima primera → «artículo 358.2» (implícita): `articuloNoExiste` -/
+165 remisiones internas, 7 no resuelven (norma modificadora):
+* cita 121: Artículo 95 → «artículo 125» (implícita): `articuloNoExiste`
+* cita 150: Disposición adicional cuadragésima primera → «artículo 353.1» (implícita): `articuloNoExiste`
+* cita 151: Disposición adicional cuadragésima primera → «artículo 353.1» (implícita): `articuloNoExiste`
+* cita 152: Disposición adicional cuadragésima primera → «artículo 353.2» (implícita): `articuloNoExiste`
+* cita 154: Disposición adicional cuadragésima primera → «artículo 357.3» (implícita): `articuloNoExiste`
+* cita 153: Disposición adicional cuadragésima primera → «artículo 358.1» (implícita): `articuloNoExiste`
+* cita 155: Disposición adicional cuadragésima primera → «artículo 358.2» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2020-17339».remisiones : bienFormada «BOE-A-2020-17339» = true ∧ fallos «BOE-A-2020-17339» = [
-      ⟨122, .articuloNoExiste⟩,
+      ⟨121, .articuloNoExiste⟩,
+      ⟨150, .articuloNoExiste⟩,
+      ⟨151, .articuloNoExiste⟩,
       ⟨152, .articuloNoExiste⟩,
-      ⟨153, .articuloNoExiste⟩,
       ⟨154, .articuloNoExiste⟩,
-      ⟨156, .articuloNoExiste⟩,
-      ⟨155, .articuloNoExiste⟩,
-      ⟨157, .articuloNoExiste⟩] := by
+      ⟨153, .articuloNoExiste⟩,
+      ⟨155, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Real Decreto-ley 36/2020, de 30 de diciembre, por el que se aprueban medidas urgentes para la modernización de la Administración Pública y para la ejecución del Plan de Recuperación, Transformación y Resiliencia. (Real Decreto-ley; texto consolidado actualizado el 31/07/2026) -/
@@ -2284,7 +1781,7 @@ def «BOE-A-2020-2110» : Norma where
     ⟨384000000, [1, 2, 3], false, true⟩,
     ⟨512000000, [1, 2, 3, 4], false, true⟩,
     ⟨640000000, [1, 2, 3, 4], false, true⟩,
-    ⟨768000000, [1, 2], false, true⟩,
+    ⟨768000000, [1], false, true⟩,
     ⟨896000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1024000000, [], false, true⟩,
     ⟨1152000000, [1, 2, 3, 4], false, true⟩,
@@ -2798,7 +2295,7 @@ def «BOE-A-2020-3824» : Norma where
     ⟨1920000000, [1, 2], false, true⟩,
     ⟨2048000000, [1, 2, 3], false, true⟩,
     ⟨2048000064, [1, 2], false, true⟩,
-    ⟨2048000128, [1, 2, 3], false, true⟩,
+    ⟨2048000128, [1, 3], false, true⟩,
     ⟨2176000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], false, true⟩,
     ⟨2304000000, [], false, true⟩,
     ⟨2432000000, [1, 2], false, true⟩,
@@ -2834,7 +2331,7 @@ def «BOE-A-2020-3824» : Norma where
     ⟨10, 1152000000, none, false⟩,
     ⟨5, 1536000000, none, true⟩,
     ⟨9, 1536000000, none, false⟩,
-    ⟨40, 1536000000, none, false⟩,
+    ⟨37, 1536000000, none, false⟩,
     ⟨6, 1664000000, some 3, true⟩,
     ⟨13, 1664000000, none, false⟩,
     ⟨14, 1664000000, none, false⟩,
@@ -2842,62 +2339,53 @@ def «BOE-A-2020-3824» : Norma where
     ⟨16, 1664000000, some 4, false⟩,
     ⟨7, 1792000000, none, true⟩,
     ⟨8, 1920000000, none, true⟩,
-    ⟨41, 1920000000, none, true⟩,
+    ⟨38, 1920000000, none, true⟩,
     ⟨3, 2048000000, none, false⟩,
     ⟨12, 2048000000, none, false⟩,
-    ⟨42, 2048000000, none, true⟩,
+    ⟨39, 2048000000, none, true⟩,
     ⟨18, 2816000000, none, false⟩,
     ⟨19, 2816000000, none, true⟩,
-    ⟨28, 2816000000, none, true⟩,
-    ⟨29, 2816000000, none, false⟩,
-    ⟨31, 2816000000, none, false⟩,
-    ⟨35, 2816000000, none, false⟩,
+    ⟨25, 2816000000, none, true⟩,
+    ⟨26, 2816000000, none, false⟩,
+    ⟨28, 2816000000, none, false⟩,
+    ⟨32, 2816000000, none, false⟩,
     ⟨20, 2944000000, none, true⟩,
-    ⟨30, 2944000000, none, false⟩,
+    ⟨27, 2944000000, none, false⟩,
+    ⟨30, 2944000000, none, true⟩,
+    ⟨31, 2944000000, none, false⟩,
     ⟨33, 2944000000, none, true⟩,
-    ⟨34, 2944000000, none, false⟩,
-    ⟨36, 2944000000, none, true⟩,
     ⟨21, 3072000000, none, true⟩,
-    ⟨37, 3072000000, none, false⟩,
+    ⟨34, 3072000000, none, false⟩,
     ⟨22, 3200000000, none, true⟩,
-    ⟨38, 3200000000, none, false⟩,
-    ⟨39, 3200000000, some 6, false⟩,
-    ⟨32, 3584000000, none, false⟩,
-    ⟨43, 4224000000, none, false⟩,
+    ⟨35, 3200000000, none, false⟩,
+    ⟨36, 3200000000, some 6, false⟩,
+    ⟨29, 3584000000, none, false⟩,
+    ⟨40, 4224000000, none, false⟩,
     ⟨1, 4736000000, some 6, false⟩,
     ⟨2, 4736000000, none, false⟩,
-    ⟨27, 5120000000, some 6, false⟩,
-    ⟨24, 6016000000, some 2, false⟩,
-    ⟨25, 6016000000, some 2, false⟩,
-    ⟨26, 6016000000, some 2, false⟩,
-    ⟨23, 13312000000, none, false⟩,
-    ⟨44, 19072000000, some 1, false⟩,
-    ⟨45, 19072000000, some 6, false⟩,
-    ⟨46, 19072000000, some 7, false⟩,
-    ⟨47, 19072000000, some 8, false⟩]
+    ⟨24, 5120000000, some 6, false⟩,
+    ⟨23, 6016000000, some 2, false⟩,
+    ⟨41, 19072000000, some 1, false⟩,
+    ⟨42, 19072000000, some 6, false⟩,
+    ⟨43, 19072000000, some 7, false⟩,
+    ⟨44, 19072000000, some 8, false⟩]
 
 /-- Real Decreto-ley 8/2020, de 17 de marzo, de medidas urgentes extraordinarias para hacer frente al impacto económico y social del COVID-19.
 
-48 remisiones internas, 9 no resuelven:
+45 remisiones internas, 6 no resuelven:
 * cita 17: Artículo 17 → «artículo 2 bis.2» (explícita): `articuloNoExiste`
-* cita 24: Artículo 34 → «artículo 47.2» (implícita): `articuloNoExiste`
-* cita 25: Artículo 34 → «artículo 47.2» (implícita): `articuloNoExiste`
-* cita 26: Artículo 34 → «artículo 47.2» (implícita): `articuloNoExiste`
-* cita 23: Artículo 33 → «artículo 104» (implícita): `articuloNoExiste`
-* cita 44: Disposición final octava → «artículo 149.1.1.ª, 6.ª, 7.ª, 8.ª» (implícita): `articuloNoExiste`
-* cita 45: Disposición final octava → «artículo 149.1.1.ª, 6.ª, 7.ª, 8.ª» (implícita): `articuloNoExiste`
-* cita 46: Disposición final octava → «artículo 149.1.1.ª, 6.ª, 7.ª, 8.ª» (implícita): `articuloNoExiste`
-* cita 47: Disposición final octava → «artículo 149.1.1.ª, 6.ª, 7.ª, 8.ª» (implícita): `articuloNoExiste` -/
+* cita 23: Artículo 34 → «artículo 47.2» (implícita): `articuloNoExiste`
+* cita 41: Disposición final octava → «artículo 149.1.1.ª, 6.ª, 7.ª, 8.ª» (implícita): `articuloNoExiste`
+* cita 42: Disposición final octava → «artículo 149.1.1.ª, 6.ª, 7.ª, 8.ª» (implícita): `articuloNoExiste`
+* cita 43: Disposición final octava → «artículo 149.1.1.ª, 6.ª, 7.ª, 8.ª» (implícita): `articuloNoExiste`
+* cita 44: Disposición final octava → «artículo 149.1.1.ª, 6.ª, 7.ª, 8.ª» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2020-3824».remisiones : bienFormada «BOE-A-2020-3824» = true ∧ fallos «BOE-A-2020-3824» = [
       ⟨17, .articuloNoExiste⟩,
-      ⟨24, .articuloNoExiste⟩,
-      ⟨25, .articuloNoExiste⟩,
-      ⟨26, .articuloNoExiste⟩,
       ⟨23, .articuloNoExiste⟩,
-      ⟨44, .articuloNoExiste⟩,
-      ⟨45, .articuloNoExiste⟩,
-      ⟨46, .articuloNoExiste⟩,
-      ⟨47, .articuloNoExiste⟩] := by
+      ⟨41, .articuloNoExiste⟩,
+      ⟨42, .articuloNoExiste⟩,
+      ⟨43, .articuloNoExiste⟩,
+      ⟨44, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Orden HAC/253/2020, de 3 de marzo, por la que se aprueban los modelos de declaración del Impuesto sobre la Renta de las Personas Físicas y del Impuesto sobre el Patrimonio, ejercicio 2019, se determinan el lugar, forma y plazos de presentación de los mismos, se establecen los procedimientos de obtención, modificación, confirmación y presentación del borrador de declaración del Impuesto sobre la Renta de las Personas Físicas, y se determinan las condiciones generales y el procedimiento para la presentación de ambos por medios telemáticos o telefónicos. (Orden; texto consolidado actualizado el 23/02/2026) -/
@@ -2920,8 +2408,6 @@ def «BOE-A-2020-3861» : Norma where
     ⟨1920000000, [1, 2, 3, 4], false, true⟩,
     ⟨2048000000, [1, 2, 3, 4], false, true⟩]
   citas := [
-    ⟨18, 256000000, none, false⟩,
-    ⟨19, 256000000, none, false⟩,
     ⟨13, 1024000000, none, true⟩,
     ⟨16, 1024000000, none, true⟩,
     ⟨17, 1280000000, none, true⟩,
@@ -2931,13 +2417,13 @@ def «BOE-A-2020-3861» : Norma where
     ⟨8, 1792000000, some 3, true⟩,
     ⟨11, 1792000000, none, true⟩,
     ⟨12, 1792000000, none, true⟩,
-    ⟨20, 1792000000, some 2, true⟩,
+    ⟨18, 1792000000, some 2, true⟩,
     ⟨1, 1920000000, some 4, true⟩,
     ⟨2, 1920000000, some 4, true⟩,
     ⟨3, 1920000000, some 4, true⟩,
     ⟨6, 1920000000, some 4, true⟩,
     ⟨14, 1920000000, none, true⟩,
-    ⟨21, 1920000000, some 4, false⟩,
+    ⟨19, 1920000000, some 4, false⟩,
     ⟨4, 2048000000, none, true⟩,
     ⟨5, 2048000000, some 2, true⟩,
     ⟨15, 2048000000, none, true⟩,
@@ -2945,7 +2431,7 @@ def «BOE-A-2020-3861» : Norma where
 
 /-- Orden HAC/253/2020, de 3 de marzo, por la que se aprueban los modelos de declaración del Impuesto sobre la Renta de las Personas Físicas y del Impuesto sobre el Patrimonio, ejercicio 2019, se determinan el lugar, forma y plazos de presentación de los mismos, se establecen los procedimientos de obtención, modificación, confirmación y presentación del borrador de declaración del Impuesto sobre la Renta de las Personas Físicas, y se determinan las condiciones generales y el procedimiento para la presentación de ambos por medios telemáticos o telefónicos.
 
-22 remisiones internas, 1 no resuelven:
+20 remisiones internas, 1 no resuelven:
 * cita 0: Artículo 1 → «artículo 89» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2020-3861».remisiones : bienFormada «BOE-A-2020-3861» = true ∧ fallos «BOE-A-2020-3861» = [
       ⟨0, .articuloNoExiste⟩] := by
@@ -3023,11 +2509,11 @@ def «BOE-A-2020-4208» : Norma where
     ⟨6784000000, [], false, true⟩,
     ⟨6912000000, [1, 2, 3], false, true⟩]
   citas := [
-    ⟨43, 256000000, none, false⟩,
+    ⟨42, 256000000, none, false⟩,
     ⟨18, 384000000, none, false⟩,
     ⟨23, 384000000, none, false⟩,
     ⟨12, 512000000, none, false⟩,
-    ⟨44, 512000000, some 1, false⟩,
+    ⟨43, 512000000, some 1, false⟩,
     ⟨0, 640000000, some 1, true⟩,
     ⟨2, 640000000, some 1, false⟩,
     ⟨3, 640000000, some 1, false⟩,
@@ -3037,13 +2523,13 @@ def «BOE-A-2020-4208» : Norma where
     ⟨11, 640000000, none, false⟩,
     ⟨13, 640000000, none, false⟩,
     ⟨14, 640000000, none, true⟩,
-    ⟨37, 640000000, none, true⟩,
-    ⟨41, 640000000, none, false⟩,
+    ⟨36, 640000000, none, true⟩,
+    ⟨40, 640000000, none, false⟩,
     ⟨1, 768000000, some 1, false⟩,
     ⟨5, 768000000, some 1, false⟩,
-    ⟨42, 768000000, none, false⟩,
-    ⟨38, 896000000, some 1, false⟩,
-    ⟨39, 896000000, none, false⟩,
+    ⟨41, 768000000, none, false⟩,
+    ⟨37, 896000000, some 1, false⟩,
+    ⟨38, 896000000, none, false⟩,
     ⟨6, 1152000000, some 1, false⟩,
     ⟨7, 1152000000, none, false⟩,
     ⟨8, 1152000000, none, false⟩,
@@ -3054,10 +2540,10 @@ def «BOE-A-2020-4208» : Norma where
     ⟨26, 2048000000, some 1, false⟩,
     ⟨27, 2048000000, none, false⟩,
     ⟨28, 2048000000, none, false⟩,
-    ⟨45, 2048000000, none, false⟩,
+    ⟨44, 2048000000, none, false⟩,
     ⟨25, 2176000000, none, true⟩,
     ⟨29, 2176000000, none, false⟩,
-    ⟨46, 2304000000, none, false⟩,
+    ⟨45, 2304000000, none, false⟩,
     ⟨15, 2432000000, none, false⟩,
     ⟨16, 2432000000, none, false⟩,
     ⟨17, 2432000000, none, false⟩,
@@ -3067,16 +2553,15 @@ def «BOE-A-2020-4208» : Norma where
     ⟨31, 3072000000, some 2, true⟩,
     ⟨32, 3200000000, none, true⟩,
     ⟨34, 3328000000, none, false⟩,
-    ⟨35, 6272000000, some 1, false⟩,
-    ⟨40, 6784000000, none, true⟩,
-    ⟨36, 21376000000, none, false⟩]
+    ⟨39, 6784000000, none, true⟩,
+    ⟨35, 21376000000, none, false⟩]
 
 /-- Real Decreto-ley 11/2020, de 31 de marzo, por el que se adoptan medidas urgentes complementarias en el ámbito social y económico para hacer frente al COVID-19.
 
-47 remisiones internas, 1 no resuelven:
-* cita 36: Artículo 52 → «artículo 167» (implícita): `articuloNoExiste` -/
+46 remisiones internas, 1 no resuelven:
+* cita 35: Artículo 52 → «artículo 167» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2020-4208».remisiones : bienFormada «BOE-A-2020-4208» = true ∧ fallos «BOE-A-2020-4208» = [
-      ⟨36, .articuloNoExiste⟩] := by
+      ⟨35, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Orden APA/315/2020, de 1 de abril, por la que se establecen criterios de gestión de las posibilidades de pesca asignadas al Reino de España y se modifican determinadas órdenes ministeriales que regulan la actividad pesquera de las flotas que hacen uso de las mismas. (Orden; texto consolidado actualizado el 20/11/2026) -/
@@ -4143,7 +3628,7 @@ def «BOE-A-2020-4859» : Norma where
     ⟨78464000000, [], false, true⟩,
     ⟨78592000000, [], false, true⟩,
     ⟨78720000000, [1, 2], false, true⟩,
-    ⟨78848000000, [1, 2, 3, 4], false, true⟩,
+    ⟨78848000000, [1, 2, 3], false, true⟩,
     ⟨78848000064, [1, 2], false, true⟩,
     ⟨78976000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨79104000000, [1, 2], false, true⟩,
@@ -4517,16 +4002,13 @@ def «BOE-A-2020-501» : Norma where
     ⟨128000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
     ⟨256000000, [1, 2, 3], false, true⟩]
   citas := [
-    ⟨1, 128000000, some 2, false⟩,
-    ⟨2, 128000000, none, true⟩,
-    ⟨0, 5120000000, none, false⟩]
+    ⟨0, 128000000, some 2, false⟩,
+    ⟨1, 128000000, none, true⟩]
 
 /-- Real Decreto-ley 1/2020, de 14 de enero, por el que se establece la revalorización y mantenimiento de las pensiones y prestaciones públicas del sistema de Seguridad Social.
 
-3 remisiones internas, 1 no resuelven:
-* cita 0: Artículo 1 → «artículo 40» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2020-501».remisiones : bienFormada «BOE-A-2020-501» = true ∧ fallos «BOE-A-2020-501» = [
-      ⟨0, .articuloNoExiste⟩] := by
+2 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2020-501».remisiones : bienFormada «BOE-A-2020-501» = true ∧ fallos «BOE-A-2020-501» = [] := by
   decide +kernel
 
 /-- Orden DEF/420/2020, de 14 de mayo, por la que se aprueban las normas por las que han de regirse los procesos de selección para el ingreso en los centros docentes militares de formación para la incorporación o adscripción a las escalas de oficiales y a las escalas técnicas de los Cuerpos de Ingenieros Politécnicos del Ejército de Tierra y de los Cuerpos de Ingenieros de la Armada y del Ejército del Aire. (Orden; texto consolidado actualizado el 20/12/2025) -/
@@ -5699,41 +5181,35 @@ def «BOE-A-2020-7432» : Norma where
     ⟨4224000000, [], false, true⟩,
     ⟨4352000000, [], false, true⟩]
   citas := [
-    ⟨2, 1152000000, none, true⟩,
-    ⟨4, 2048000000, none, false⟩,
-    ⟨6, 2304000000, none, false⟩,
-    ⟨13, 2304000000, none, false⟩,
-    ⟨5, 2432000000, none, false⟩,
-    ⟨7, 2560000000, none, false⟩,
-    ⟨14, 2944000000, none, false⟩,
-    ⟨16, 3072000000, none, false⟩,
-    ⟨17, 3200000000, none, false⟩,
-    ⟨18, 3328000000, none, false⟩,
-    ⟨19, 3712000000, none, false⟩,
-    ⟨15, 3840000000, none, false⟩,
-    ⟨11, 4096000000, none, false⟩,
-    ⟨12, 4224000000, none, false⟩,
-    ⟨8, 4352000000, none, false⟩,
-    ⟨3, 10880000000, none, false⟩,
-    ⟨9, 19072000000, some 1, false⟩,
-    ⟨10, 19072000000, some 16, false⟩,
-    ⟨0, 24064000000, none, false⟩,
-    ⟨1, 25216000000, some 1, false⟩]
+    ⟨0, 1152000000, none, true⟩,
+    ⟨2, 2048000000, none, false⟩,
+    ⟨4, 2304000000, none, false⟩,
+    ⟨11, 2304000000, none, false⟩,
+    ⟨3, 2432000000, none, false⟩,
+    ⟨5, 2560000000, none, false⟩,
+    ⟨12, 2944000000, none, false⟩,
+    ⟨14, 3072000000, none, false⟩,
+    ⟨15, 3200000000, none, false⟩,
+    ⟨16, 3328000000, none, false⟩,
+    ⟨17, 3712000000, none, false⟩,
+    ⟨13, 3840000000, none, false⟩,
+    ⟨9, 4096000000, none, false⟩,
+    ⟨10, 4224000000, none, false⟩,
+    ⟨6, 4352000000, none, false⟩,
+    ⟨1, 10880000000, none, false⟩,
+    ⟨7, 19072000000, some 1, false⟩,
+    ⟨8, 19072000000, some 16, false⟩]
 
 /-- Real Decreto-ley 26/2020, de 7 de julio, de medidas de reactivación económica para hacer frente al impacto del COVID-19 en los ámbitos de transportes y vivienda.
 
-20 remisiones internas, 5 no resuelven:
-* cita 3: Artículo 16 → «Artículo 85» (implícita): `articuloNoExiste`
-* cita 9: Disposición final decimotercera → «artículo 149.1.13.ª, 16.ª» (implícita): `articuloNoExiste`
-* cita 10: Disposición final decimotercera → «artículo 149.1.13.ª, 16.ª» (implícita): `articuloNoExiste`
-* cita 0: Artículo 10 → «artículo 188.b)» (implícita): `articuloNoExiste`
-* cita 1: Artículo 11 → «artículo 197.1.e)» (implícita): `articuloNoExiste` -/
+18 remisiones internas, 3 no resuelven:
+* cita 1: Artículo 16 → «Artículo 85» (implícita): `articuloNoExiste`
+* cita 7: Disposición final decimotercera → «artículo 149.1.13.ª, 16.ª» (implícita): `articuloNoExiste`
+* cita 8: Disposición final decimotercera → «artículo 149.1.13.ª, 16.ª» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2020-7432».remisiones : bienFormada «BOE-A-2020-7432» = true ∧ fallos «BOE-A-2020-7432» = [
-      ⟨3, .articuloNoExiste⟩,
-      ⟨9, .articuloNoExiste⟩,
-      ⟨10, .articuloNoExiste⟩,
-      ⟨0, .articuloNoExiste⟩,
-      ⟨1, .articuloNoExiste⟩] := by
+      ⟨1, .articuloNoExiste⟩,
+      ⟨7, .articuloNoExiste⟩,
+      ⟨8, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Real Decreto 646/2020, de 7 de julio, por el que se regula la eliminación de residuos mediante depósito en vertedero. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
@@ -6010,15 +5486,12 @@ def «BOE-A-2020-8296» : Norma where
     ⟨3, 640000000, none, true⟩,
     ⟨4, 640000000, none, false⟩,
     ⟨1, 768000000, none, false⟩,
-    ⟨2, 768000000, none, false⟩,
-    ⟨5, 11008000000, some 2, false⟩]
+    ⟨2, 768000000, none, false⟩]
 
 /-- Real Decreto 687/2020, de 21 de julio, por el que se establecen las bases reguladoras para la concesión de las subvenciones estatales destinadas al sector porcino ibérico en el año 2020.
 
-6 remisiones internas, 1 no resuelven:
-* cita 5: Artículo 13 → «artículo 86.2» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2020-8296».remisiones : bienFormada «BOE-A-2020-8296» = true ∧ fallos «BOE-A-2020-8296» = [
-      ⟨5, .articuloNoExiste⟩] := by
+5 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2020-8296».remisiones : bienFormada «BOE-A-2020-8296» = true ∧ fallos «BOE-A-2020-8296» = [] := by
   decide +kernel
 
 /-- Real Decreto 688/2020, de 21 de julio, por el que se establecen los umbrales de renta y patrimonio familiar y las cuantías de las becas y ayudas al estudio para el curso 2020-2021 y se modifica parcialmente el Real Decreto 1721/2007, de 21 de diciembre, por el que se establece el régimen de las becas y ayudas al estudio personalizadas. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
@@ -6245,8 +5718,7 @@ def «BOE-A-2020-8556» : Norma where
     ⟨4864000000, [1, 2, 3, 4], false, true⟩]
   citas := [
     ⟨2, 512000000, none, true⟩,
-    ⟨25, 768000000, none, false⟩,
-    ⟨24, 896000000, some 1, false⟩,
+    ⟨24, 768000000, none, false⟩,
     ⟨6, 1280000000, none, false⟩,
     ⟨7, 1280000000, none, false⟩,
     ⟨8, 1408000000, none, false⟩,
@@ -6256,19 +5728,19 @@ def «BOE-A-2020-8556» : Norma where
     ⟨12, 1792000000, some 2, false⟩,
     ⟨3, 1920000000, none, false⟩,
     ⟨17, 2432000000, none, true⟩,
-    ⟨26, 2432000000, none, false⟩,
+    ⟨25, 2432000000, none, false⟩,
     ⟨4, 2688000000, none, false⟩,
-    ⟨29, 2688000000, none, true⟩,
+    ⟨28, 2688000000, none, true⟩,
     ⟨13, 3072000000, none, false⟩,
     ⟨5, 3200000000, none, false⟩,
     ⟨22, 3200000000, none, false⟩,
-    ⟨28, 3200000000, none, false⟩,
+    ⟨27, 3200000000, none, false⟩,
     ⟨14, 3328000000, some 1, false⟩,
     ⟨16, 3584000000, none, false⟩,
     ⟨20, 3584000000, none, false⟩,
-    ⟨27, 3584000000, none, false⟩,
+    ⟨26, 3584000000, none, false⟩,
     ⟨23, 3712000000, none, true⟩,
-    ⟨30, 4096000000, none, true⟩,
+    ⟨29, 4096000000, none, true⟩,
     ⟨18, 4224000000, none, false⟩,
     ⟨21, 4480000000, none, false⟩,
     ⟨15, 4608000000, none, true⟩,
@@ -6278,7 +5750,7 @@ def «BOE-A-2020-8556» : Norma where
 
 /-- Circular 6/2020, de 22 de julio, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la metodología para el cálculo de los peajes de transporte, redes locales y regasificación de gas natural.
 
-31 remisiones internas, 2 no resuelven:
+30 remisiones internas, 2 no resuelven:
 * cita 0: Artículo 2 → «artículo 59.2.a)» (implícita): `articuloNoExiste`
 * cita 1: Artículo 2 → «artículo 59» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2020-8556».remisiones : bienFormada «BOE-A-2020-8556» = true ∧ fallos «BOE-A-2020-8556» = [
@@ -6371,7 +5843,7 @@ def «BOE-A-2020-8636» : Norma where
     ⟨3712000000, [1, 2], false, true⟩,
     ⟨3840000000, [1, 2, 3], false, true⟩,
     ⟨3968000000, [1, 2], false, true⟩,
-    ⟨4096000000, [1, 2, 3], false, true⟩,
+    ⟨4096000000, [1, 3], false, true⟩,
     ⟨4224000000, [1, 2, 3], false, true⟩,
     ⟨4352000000, [1, 2], false, true⟩,
     ⟨4352000064, [1, 2, 3], false, true⟩,
@@ -6555,8 +6027,8 @@ def «BOE-A-2020-909» : Norma where
     ⟨2816000000, [], false, true⟩,
     ⟨2944000000, [], false, true⟩]
   citas := [
-    ⟨88, 128000000, none, true⟩,
-    ⟨72, 256000000, none, false⟩,
+    ⟨87, 128000000, none, true⟩,
+    ⟨71, 256000000, none, false⟩,
     ⟨1, 384000000, none, false⟩,
     ⟨5, 384000000, none, false⟩,
     ⟨6, 384000000, none, false⟩,
@@ -6608,67 +6080,64 @@ def «BOE-A-2020-909» : Norma where
     ⟨58, 384000000, none, false⟩,
     ⟨59, 384000000, none, false⟩,
     ⟨60, 384000000, none, false⟩,
+    ⟨61, 384000000, none, false⟩,
     ⟨62, 384000000, none, false⟩,
     ⟨63, 384000000, none, false⟩,
-    ⟨64, 384000000, none, false⟩,
+    ⟨69, 384000000, none, false⟩,
     ⟨70, 384000000, none, false⟩,
-    ⟨71, 384000000, none, false⟩,
+    ⟨72, 384000000, none, false⟩,
     ⟨73, 384000000, none, false⟩,
     ⟨74, 384000000, none, false⟩,
     ⟨75, 384000000, none, false⟩,
     ⟨76, 384000000, none, false⟩,
-    ⟨77, 384000000, none, false⟩,
-    ⟨81, 384000000, none, false⟩,
-    ⟨83, 384000000, none, false⟩,
+    ⟨80, 384000000, none, false⟩,
+    ⟨82, 384000000, none, false⟩,
+    ⟨84, 384000000, none, false⟩,
     ⟨85, 384000000, none, false⟩,
     ⟨86, 384000000, none, false⟩,
-    ⟨87, 384000000, none, false⟩,
-    ⟨89, 384000000, none, true⟩,
-    ⟨82, 512000000, none, true⟩,
+    ⟨88, 384000000, none, true⟩,
+    ⟨81, 512000000, none, true⟩,
     ⟨4, 768000000, none, false⟩,
     ⟨10, 768000000, none, false⟩,
     ⟨39, 768000000, none, true⟩,
     ⟨47, 768000000, none, true⟩,
-    ⟨65, 768000000, none, true⟩,
+    ⟨64, 768000000, none, true⟩,
+    ⟨65, 768000000, none, false⟩,
     ⟨66, 768000000, none, false⟩,
     ⟨67, 768000000, none, false⟩,
     ⟨68, 768000000, none, false⟩,
-    ⟨69, 768000000, none, false⟩,
-    ⟨79, 896000000, none, true⟩,
-    ⟨84, 896000000, none, false⟩,
-    ⟨90, 2816000000, none, true⟩,
-    ⟨91, 2944000000, none, true⟩,
+    ⟨78, 896000000, none, true⟩,
+    ⟨83, 896000000, none, false⟩,
+    ⟨89, 2816000000, none, true⟩,
+    ⟨90, 2944000000, none, true⟩,
     ⟨21, 3072000000, none, false⟩,
     ⟨3, 3328000000, none, false⟩,
     ⟨9, 3328000000, none, false⟩,
-    ⟨80, 3456000000, none, false⟩,
-    ⟨61, 4096000000, none, false⟩,
+    ⟨79, 3456000000, none, false⟩,
     ⟨18, 4224000000, none, false⟩,
     ⟨2, 9728000000, none, false⟩,
-    ⟨78, 11264000000, none, false⟩,
+    ⟨77, 11264000000, none, false⟩,
     ⟨0, 14848000000, some 1, false⟩]
 
 /-- Real Decreto-ley 2/2020, de 21 de enero de 2020, por el que se aprueban medidas urgentes en materia de retribuciones en el ámbito del sector público.
 
-92 remisiones internas, 9 no resuelven:
+91 remisiones internas, 8 no resuelven:
 * cita 21: Artículo 6 → «artículo 24» (implícita): `articuloNoExiste`
 * cita 3: Artículo 4 → «artículo 26» (implícita): `articuloNoExiste`
 * cita 9: Artículo 4 → «artículo 26» (implícita): `articuloNoExiste`
-* cita 80: Artículo 16 → «artículo 27» (implícita): `articuloNoExiste`
-* cita 61: Artículo 11 → «artículo 32» (implícita): `articuloNoExiste`
+* cita 79: Artículo 16 → «artículo 27» (implícita): `articuloNoExiste`
 * cita 18: Artículo 6 → «artículo 33» (implícita): `articuloNoExiste`
 * cita 2: Artículo 3 → «artículo 76» (implícita): `articuloNoExiste`
-* cita 78: Artículo 16 → «artículo 88» (implícita): `articuloNoExiste`
+* cita 77: Artículo 16 → «artículo 88» (implícita): `articuloNoExiste`
 * cita 0: Artículo 1 → «artículo 116.1» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2020-909».remisiones : bienFormada «BOE-A-2020-909» = true ∧ fallos «BOE-A-2020-909» = [
       ⟨21, .articuloNoExiste⟩,
       ⟨3, .articuloNoExiste⟩,
       ⟨9, .articuloNoExiste⟩,
-      ⟨80, .articuloNoExiste⟩,
-      ⟨61, .articuloNoExiste⟩,
+      ⟨79, .articuloNoExiste⟩,
       ⟨18, .articuloNoExiste⟩,
       ⟨2, .articuloNoExiste⟩,
-      ⟨78, .articuloNoExiste⟩,
+      ⟨77, .articuloNoExiste⟩,
       ⟨0, .articuloNoExiste⟩] := by
   decide +kernel
 
@@ -7959,11 +7428,11 @@ def «BOE-A-2021-1135» : Norma where
     ⟨13, 384000000, some 1, false⟩,
     ⟨14, 384000000, some 2, false⟩,
     ⟨20, 384000000, none, false⟩,
-    ⟨35, 384000000, none, false⟩,
+    ⟨34, 384000000, none, false⟩,
     ⟨16, 640000000, none, false⟩,
     ⟨21, 640000000, none, false⟩,
-    ⟨36, 640000000, none, false⟩,
-    ⟨38, 640000000, none, false⟩,
+    ⟨35, 640000000, none, false⟩,
+    ⟨37, 640000000, none, false⟩,
     ⟨4, 768000000, some 4, false⟩,
     ⟨5, 768000000, some 4, false⟩,
     ⟨23, 768000000, none, false⟩,
@@ -7971,57 +7440,54 @@ def «BOE-A-2021-1135» : Norma where
     ⟨22, 896000000, none, false⟩,
     ⟨24, 896000000, none, false⟩,
     ⟨25, 896000000, some 4, false⟩,
-    ⟨37, 896000000, none, false⟩,
-    ⟨39, 896000000, none, false⟩,
+    ⟨36, 896000000, none, false⟩,
+    ⟨38, 896000000, none, false⟩,
     ⟨0, 1024000000, none, false⟩,
-    ⟨40, 1024000000, none, false⟩,
+    ⟨39, 1024000000, none, false⟩,
     ⟨10, 1152000000, none, false⟩,
     ⟨26, 1152000000, none, false⟩,
-    ⟨34, 1152000000, none, false⟩,
+    ⟨33, 1152000000, none, false⟩,
     ⟨15, 1280000000, some 3, false⟩,
     ⟨19, 1280000000, some 1, false⟩,
     ⟨27, 1408000000, some 1, false⟩,
     ⟨1, 1664000000, none, false⟩,
     ⟨18, 1792000000, some 4, false⟩,
-    ⟨30, 2304000000, none, false⟩,
+    ⟨29, 2304000000, none, false⟩,
+    ⟨31, 2816000000, none, false⟩,
     ⟨32, 2816000000, none, false⟩,
-    ⟨33, 2816000000, none, false⟩,
-    ⟨48, 2816000000, none, false⟩,
-    ⟨49, 2944000000, some 4, false⟩,
-    ⟨29, 3200000000, some 1, false⟩,
-    ⟨31, 3328000000, some 3, false⟩,
-    ⟨41, 5120000000, none, false⟩,
-    ⟨28, 5632000000, none, false⟩,
+    ⟨47, 2816000000, none, false⟩,
+    ⟨48, 2944000000, some 4, false⟩,
+    ⟨28, 3200000000, some 1, false⟩,
+    ⟨30, 3328000000, some 3, false⟩,
+    ⟨40, 5120000000, none, false⟩,
     ⟨2, 27392000000, none, false⟩,
+    ⟨41, 45184000000, some 1, false⟩,
     ⟨42, 45184000000, some 1, false⟩,
-    ⟨43, 45184000000, some 1, false⟩,
-    ⟨44, 45184000000, some 2, false⟩,
-    ⟨46, 45696000000, some 3, false⟩,
-    ⟨45, 45824000000, some 1, false⟩,
-    ⟨47, 45824000000, some 2, false⟩]
+    ⟨43, 45184000000, some 2, false⟩,
+    ⟨45, 45696000000, some 3, false⟩,
+    ⟨44, 45824000000, some 1, false⟩,
+    ⟨46, 45824000000, some 2, false⟩]
 
 /-- Real Decreto 46/2021, de 26 de enero, sobre revalorización de las pensiones del sistema de la Seguridad Social, de las pensiones de Clases Pasivas y de otras prestaciones sociales públicas para el ejercicio 2021.
 
-50 remisiones internas, 9 no resuelven:
-* cita 41: Disposición adicional quinta → «artículo 40» (implícita): `articuloNoExiste`
-* cita 28: Artículo 17 → «artículo 44» (implícita): `articuloNoExiste`
+49 remisiones internas, 8 no resuelven:
+* cita 40: Disposición adicional quinta → «artículo 40» (implícita): `articuloNoExiste`
 * cita 2: Artículo 3 → «artículo 214» (implícita): `articuloNoExiste`
+* cita 41: Disposición adicional sexta → «artículo 353.1» (implícita): `articuloNoExiste`
 * cita 42: Disposición adicional sexta → «artículo 353.1» (implícita): `articuloNoExiste`
-* cita 43: Disposición adicional sexta → «artículo 353.1» (implícita): `articuloNoExiste`
-* cita 44: Disposición adicional sexta → «artículo 353.2» (implícita): `articuloNoExiste`
-* cita 46: Disposición adicional sexta → «artículo 357.3» (implícita): `articuloNoExiste`
-* cita 45: Disposición adicional sexta → «artículo 358.1» (implícita): `articuloNoExiste`
-* cita 47: Disposición adicional sexta → «artículo 358.2» (implícita): `articuloNoExiste` -/
+* cita 43: Disposición adicional sexta → «artículo 353.2» (implícita): `articuloNoExiste`
+* cita 45: Disposición adicional sexta → «artículo 357.3» (implícita): `articuloNoExiste`
+* cita 44: Disposición adicional sexta → «artículo 358.1» (implícita): `articuloNoExiste`
+* cita 46: Disposición adicional sexta → «artículo 358.2» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2021-1135».remisiones : bienFormada «BOE-A-2021-1135» = true ∧ fallos «BOE-A-2021-1135» = [
-      ⟨41, .articuloNoExiste⟩,
-      ⟨28, .articuloNoExiste⟩,
+      ⟨40, .articuloNoExiste⟩,
       ⟨2, .articuloNoExiste⟩,
+      ⟨41, .articuloNoExiste⟩,
       ⟨42, .articuloNoExiste⟩,
       ⟨43, .articuloNoExiste⟩,
-      ⟨44, .articuloNoExiste⟩,
-      ⟨46, .articuloNoExiste⟩,
       ⟨45, .articuloNoExiste⟩,
-      ⟨47, .articuloNoExiste⟩] := by
+      ⟨44, .articuloNoExiste⟩,
+      ⟨46, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Orden ISM/45/2021, de 21 de enero, por la que se crea la Comisión Ministerial de Administración Digital y se regula su composición y funciones. (Orden; texto consolidado actualizado el 20/12/2025) -/
@@ -8120,15 +7586,12 @@ def «BOE-A-2021-11473» : Norma where
     ⟨2176000000, [], false, true⟩,
     ⟨2304000000, [], false, true⟩,
     ⟨2432000000, [], false, true⟩]
-  citas := [
-    ⟨0, 12160000000, none, false⟩]
+  citas := []
 
 /-- Ley 11/2021, de 9 de julio, de medidas de prevención y lucha contra el fraude fiscal, de transposición de la Directiva (UE) 2016/1164, del Consejo, de 12 de julio de 2016, por la que se establecen normas contra las prácticas de elusión fiscal que inciden directamente en el funcionamiento del mercado interior, de modificación de diversas normas tributarias y en materia de regulación del juego.
 
-1 remisiones internas, 1 no resuelven (norma modificadora):
-* cita 0: Disposición transitoria segunda → «artículo 95» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2021-11473».remisiones : bienFormada «BOE-A-2021-11473» = true ∧ fallos «BOE-A-2021-11473» = [
-      ⟨0, .articuloNoExiste⟩] := by
+0 remisiones internas, 0 no resuelven (norma modificadora). -/
+theorem «BOE-A-2021-11473».remisiones : bienFormada «BOE-A-2021-11473» = true ∧ fallos «BOE-A-2021-11473» = [] := by
   decide +kernel
 
 /-- Real Decreto-ley 15/2021, de 13 de julio, por el que se regula el arrendamiento de colecciones de bienes muebles integrantes del Patrimonio Histórico Español por determinadas entidades del sector público y se adoptan otras medidas urgentes en el ámbito cultural y deportivo. (Real Decreto-ley; texto consolidado actualizado el 20/12/2025) -/
@@ -8423,7 +7886,7 @@ def «BOE-A-2021-12609» : Norma where
     ⟨768000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], false, true⟩,
     ⟨896000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1024000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
-    ⟨1152000000, [1, 2], false, true⟩,
+    ⟨1152000000, [1], false, true⟩,
     ⟨1280000000, [1, 2, 3], false, true⟩,
     ⟨1408000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1536000000, [1, 2], false, true⟩,
@@ -8485,12 +7948,12 @@ def «BOE-A-2021-12609» : Norma where
     ⟨55, 1408000000, none, false⟩,
     ⟨65, 1408000000, none, false⟩,
     ⟨74, 1408000000, none, false⟩,
-    ⟨1, 1536000000, none, false⟩,
+    ⟨1, 1536000000, none, true⟩,
     ⟨19, 1536000000, none, false⟩,
     ⟨56, 1536000000, none, false⟩,
     ⟨75, 1536000000, none, false⟩,
     ⟨76, 1536000000, some 1, false⟩,
-    ⟨2, 1664000000, none, false⟩,
+    ⟨2, 1664000000, none, true⟩,
     ⟨20, 1664000000, none, false⟩,
     ⟨47, 1664000000, none, false⟩,
     ⟨57, 1664000000, none, false⟩,
@@ -8508,8 +7971,8 @@ def «BOE-A-2021-12609» : Norma where
     ⟨46, 2176000000, none, false⟩,
     ⟨59, 2304000000, none, false⟩,
     ⟨61, 2304000000, some 2, false⟩,
-    ⟨3, 2432000000, none, false⟩,
-    ⟨4, 2432000000, none, false⟩,
+    ⟨3, 2432000000, none, true⟩,
+    ⟨4, 2432000000, none, true⟩,
     ⟨23, 2432000000, none, false⟩,
     ⟨24, 2432000000, none, false⟩,
     ⟨25, 2432000000, none, false⟩,
@@ -8555,21 +8018,21 @@ def «BOE-A-2021-12613» : Norma where
   articulos := [
     ⟨128000000, [1, 2], false, true⟩,
     ⟨256000000, [], true, true⟩,
-    ⟨384000000, [1, 2], false, true⟩,
+    ⟨384000000, [2], false, true⟩,
     ⟨512000000, [], true, true⟩,
-    ⟨640000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
-    ⟨768000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨640000000, [2], false, true⟩,
+    ⟨768000000, [1], false, true⟩,
     ⟨896000000, [], true, true⟩,
-    ⟨1024000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨1024000000, [1, 2, 3, 4], false, true⟩,
     ⟨1152000000, [], true, true⟩,
-    ⟨1280000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨1408000000, [1, 2, 3], false, true⟩,
-    ⟨1536000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
-    ⟨1664000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], false, true⟩,
+    ⟨1280000000, [2, 3, 5], false, true⟩,
+    ⟨1408000000, [2, 3], false, true⟩,
+    ⟨1536000000, [2], false, true⟩,
+    ⟨1664000000, [2, 3, 4, 5, 6, 9, 10], false, true⟩,
     ⟨1792000000, [], true, true⟩,
     ⟨1920000000, [], true, true⟩,
-    ⟨2048000000, [1, 2], false, true⟩,
-    ⟨2176000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨2048000000, [2], false, true⟩,
+    ⟨2176000000, [1, 2, 5, 6], false, true⟩,
     ⟨2304000000, [], true, true⟩,
     ⟨2432000000, [], true, true⟩]
   citas := [
@@ -8996,7 +8459,7 @@ def «BOE-A-2021-13488» : Norma where
     ⟨3712000000, [], false, true⟩,
     ⟨3840000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨3968000000, [1, 2], false, true⟩,
-    ⟨4096000000, [], false, true⟩,
+    ⟨4096000000, [1, 2, 3], false, true⟩,
     ⟨4224000000, [1, 2, 3, 4], false, true⟩,
     ⟨4352000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨4480000000, [1, 2, 3, 4, 5], false, true⟩,
@@ -9011,7 +8474,7 @@ def «BOE-A-2021-13488» : Norma where
     ⟨5632000000, [1, 2], false, true⟩,
     ⟨5760000000, [1, 2], false, true⟩,
     ⟨5888000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨6016000000, [], true, true⟩]
+    ⟨6016000000, [1, 2, 3, 4], false, true⟩]
   citas := [
     ⟨11, 640000000, none, false⟩,
     ⟨12, 640000000, none, false⟩,
@@ -9019,7 +8482,7 @@ def «BOE-A-2021-13488» : Norma where
     ⟨17, 640000000, none, false⟩,
     ⟨22, 640000000, none, false⟩,
     ⟨28, 640000000, none, false⟩,
-    ⟨59, 640000000, none, false⟩,
+    ⟨60, 640000000, none, false⟩,
     ⟨4, 1408000000, none, false⟩,
     ⟨8, 1408000000, none, false⟩,
     ⟨10, 1408000000, none, false⟩,
@@ -9027,43 +8490,44 @@ def «BOE-A-2021-13488» : Norma where
     ⟨21, 1408000000, none, false⟩,
     ⟨30, 1408000000, none, false⟩,
     ⟨37, 1408000000, none, false⟩,
-    ⟨47, 1408000000, none, false⟩,
-    ⟨48, 1408000000, some 1, false⟩,
-    ⟨49, 1408000000, none, false⟩,
-    ⟨55, 1408000000, none, false⟩,
+    ⟨48, 1408000000, none, false⟩,
+    ⟨49, 1408000000, some 1, false⟩,
+    ⟨50, 1408000000, none, false⟩,
     ⟨56, 1408000000, none, false⟩,
+    ⟨57, 1408000000, none, false⟩,
     ⟨40, 1536000000, none, false⟩,
     ⟨5, 1664000000, none, false⟩,
-    ⟨58, 1664000000, none, false⟩,
+    ⟨59, 1664000000, none, false⟩,
     ⟨6, 1792000000, none, false⟩,
     ⟨41, 1792000000, none, false⟩,
     ⟨44, 1792000000, none, false⟩,
     ⟨42, 1920000000, none, false⟩,
     ⟨7, 2048000000, none, false⟩,
     ⟨29, 2560000000, none, false⟩,
-    ⟨50, 2560000000, none, false⟩,
-    ⟨51, 2560000000, some 3, false⟩,
-    ⟨52, 2560000000, some 4, false⟩,
-    ⟨53, 2560000000, some 6, false⟩,
-    ⟨54, 2560000000, some 7, false⟩,
-    ⟨67, 2560000000, none, false⟩,
-    ⟨68, 2816000000, none, false⟩,
+    ⟨51, 2560000000, none, false⟩,
+    ⟨52, 2560000000, some 3, false⟩,
+    ⟨53, 2560000000, some 4, false⟩,
+    ⟨54, 2560000000, some 6, false⟩,
+    ⟨55, 2560000000, some 7, false⟩,
+    ⟨68, 2560000000, none, false⟩,
+    ⟨69, 2816000000, none, false⟩,
     ⟨9, 3328000000, none, false⟩,
     ⟨18, 3840000000, none, false⟩,
     ⟨23, 3840000000, none, false⟩,
+    ⟨70, 4096000000, none, false⟩,
     ⟨0, 4224000000, none, false⟩,
     ⟨13, 4352000000, none, false⟩,
-    ⟨63, 4352000000, none, false⟩,
-    ⟨62, 4480000000, none, false⟩,
-    ⟨64, 4608000000, none, false⟩,
+    ⟨64, 4352000000, none, false⟩,
+    ⟨63, 4480000000, none, false⟩,
+    ⟨65, 4608000000, none, false⟩,
     ⟨1, 4992000000, none, false⟩,
     ⟨43, 4992000000, none, false⟩,
     ⟨38, 5248000000, none, false⟩,
     ⟨39, 5248000000, some 4, false⟩,
-    ⟨45, 5248000000, none, false⟩,
-    ⟨46, 5248000000, some 4, false⟩,
-    ⟨65, 5248000000, none, false⟩,
-    ⟨57, 5504000000, none, false⟩,
+    ⟨46, 5248000000, none, false⟩,
+    ⟨47, 5248000000, some 4, false⟩,
+    ⟨66, 5248000000, none, false⟩,
+    ⟨58, 5504000000, none, false⟩,
     ⟨2, 5760000000, none, false⟩,
     ⟨15, 5760000000, none, false⟩,
     ⟨19, 5760000000, none, false⟩,
@@ -9071,7 +8535,7 @@ def «BOE-A-2021-13488» : Norma where
     ⟨26, 5760000000, none, false⟩,
     ⟨31, 5760000000, none, false⟩,
     ⟨33, 5760000000, none, false⟩,
-    ⟨60, 5760000000, none, false⟩,
+    ⟨61, 5760000000, none, false⟩,
     ⟨3, 5888000000, none, false⟩,
     ⟨20, 5888000000, none, false⟩,
     ⟨25, 5888000000, none, false⟩,
@@ -9080,12 +8544,13 @@ def «BOE-A-2021-13488» : Norma where
     ⟨34, 5888000000, none, false⟩,
     ⟨35, 5888000000, none, false⟩,
     ⟨36, 5888000000, some 5, false⟩,
-    ⟨61, 5888000000, none, false⟩,
-    ⟨66, 5888000000, none, false⟩]
+    ⟨62, 5888000000, none, false⟩,
+    ⟨67, 5888000000, none, false⟩,
+    ⟨45, 6016000000, none, false⟩]
 
 /-- Orden TMA/851/2021, de 23 de julio, por la que se desarrolla el documento técnico de condiciones básicas de accesibilidad y no discriminación para el acceso y la utilización de los espacios públicos urbanizados.
 
-69 remisiones internas, 0 no resuelven. -/
+71 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2021-13488».remisiones : bienFormada «BOE-A-2021-13488» = true ∧ fallos «BOE-A-2021-13488» = [] := by
   decide +kernel
 
@@ -9249,117 +8714,107 @@ def «BOE-A-2021-1351» : Norma where
     ⟨17920000000, [], false, true⟩,
     ⟨18048000000, [], false, true⟩]
   citas := [
-    ⟨59, 384000000, none, false⟩,
-    ⟨88, 512000000, none, false⟩,
+    ⟨50, 384000000, none, false⟩,
+    ⟨78, 512000000, none, false⟩,
     ⟨11, 1024000000, some 5, false⟩,
     ⟨13, 1024000000, some 4, false⟩,
-    ⟨46, 1024000000, some 4, false⟩,
-    ⟨97, 1024000000, some 1, false⟩,
-    ⟨89, 1152000000, none, false⟩,
+    ⟨37, 1024000000, some 4, false⟩,
+    ⟨87, 1024000000, some 1, false⟩,
+    ⟨79, 1152000000, none, false⟩,
     ⟨4, 1280000000, none, false⟩,
     ⟨14, 1280000000, some 3, false⟩,
-    ⟨86, 1280000000, none, false⟩,
-    ⟨90, 1664000000, none, false⟩,
+    ⟨76, 1280000000, none, false⟩,
+    ⟨80, 1664000000, none, false⟩,
     ⟨12, 2048000000, some 1, false⟩,
-    ⟨16, 2048000000, some 1, false⟩,
-    ⟨17, 2048000000, some 1, false⟩,
+    ⟨20, 2048000000, some 1, false⟩,
     ⟨22, 2048000000, some 1, false⟩,
-    ⟨23, 2048000000, some 1, false⟩,
     ⟨24, 2048000000, some 1, false⟩,
-    ⟨26, 2048000000, some 1, false⟩,
-    ⟨27, 2048000000, some 1, false⟩,
-    ⟨28, 2048000000, some 1, false⟩,
-    ⟨30, 2048000000, some 1, false⟩,
-    ⟨31, 2048000000, some 1, false⟩,
-    ⟨32, 2048000000, some 1, false⟩,
-    ⟨34, 2048000000, some 1, false⟩,
-    ⟨35, 2304000000, some 2, false⟩,
-    ⟨38, 2304000000, some 2, false⟩,
-    ⟨39, 2304000000, some 2, false⟩,
-    ⟨40, 2304000000, some 2, false⟩,
-    ⟨41, 2304000000, some 2, false⟩,
-    ⟨42, 2432000000, some 2, false⟩,
-    ⟨43, 2432000000, some 2, false⟩,
-    ⟨44, 2432000000, some 2, false⟩,
-    ⟨45, 2432000000, some 2, false⟩,
-    ⟨47, 2432000000, some 2, false⟩,
-    ⟨48, 2432000000, some 2, false⟩,
-    ⟨51, 2432000000, some 1, false⟩,
-    ⟨49, 2560000000, some 2, false⟩,
-    ⟨50, 2560000000, some 2, false⟩,
-    ⟨99, 2560000000, none, false⟩,
-    ⟨101, 2560000000, none, false⟩,
-    ⟨93, 2688000000, none, false⟩,
+    ⟨26, 2304000000, some 2, false⟩,
+    ⟨29, 2304000000, some 2, false⟩,
+    ⟨30, 2304000000, some 2, false⟩,
+    ⟨31, 2304000000, some 2, false⟩,
+    ⟨32, 2304000000, some 2, false⟩,
+    ⟨33, 2432000000, some 2, false⟩,
+    ⟨34, 2432000000, some 2, false⟩,
+    ⟨35, 2432000000, some 2, false⟩,
+    ⟨36, 2432000000, some 2, false⟩,
+    ⟨38, 2432000000, some 2, false⟩,
+    ⟨39, 2432000000, some 2, false⟩,
+    ⟨42, 2432000000, some 1, false⟩,
+    ⟨40, 2560000000, some 2, false⟩,
+    ⟨41, 2560000000, some 2, false⟩,
+    ⟨89, 2560000000, none, false⟩,
+    ⟨91, 2560000000, none, false⟩,
+    ⟨83, 2688000000, none, false⟩,
     ⟨5, 3072000000, none, false⟩,
     ⟨7, 3456000000, some 3, false⟩,
-    ⟨98, 3456000000, none, false⟩,
-    ⟨60, 3584000000, some 2, false⟩,
-    ⟨61, 3584000000, some 2, false⟩,
-    ⟨96, 3584000000, none, false⟩,
+    ⟨88, 3456000000, none, false⟩,
+    ⟨51, 3584000000, some 2, false⟩,
+    ⟨86, 3584000000, none, false⟩,
     ⟨8, 3712000000, none, false⟩,
-    ⟨94, 3712000000, none, false⟩,
+    ⟨84, 3712000000, none, false⟩,
     ⟨6, 3840000000, some 2, false⟩,
-    ⟨95, 3840000000, none, false⟩,
-    ⟨75, 5120000000, some 1, false⟩,
-    ⟨80, 5120000000, some 2, false⟩,
+    ⟨85, 3840000000, none, false⟩,
+    ⟨65, 5120000000, some 1, false⟩,
+    ⟨70, 5120000000, some 2, false⟩,
     ⟨9, 5248000000, none, false⟩,
     ⟨15, 5248000000, some 1, false⟩,
-    ⟨18, 5760000000, some 2, false⟩,
-    ⟨19, 5760000000, some 2, false⟩,
-    ⟨36, 5760000000, some 2, false⟩,
-    ⟨37, 5760000000, some 2, false⟩,
-    ⟨52, 5760000000, none, false⟩,
-    ⟨65, 5760000000, some 2, false⟩,
+    ⟨16, 5760000000, some 2, false⟩,
+    ⟨17, 5760000000, some 2, false⟩,
+    ⟨27, 5760000000, some 2, false⟩,
+    ⟨28, 5760000000, some 2, false⟩,
+    ⟨43, 5760000000, none, false⟩,
+    ⟨55, 5760000000, some 2, false⟩,
     ⟨3, 6656000000, none, false⟩,
-    ⟨20, 6656000000, none, false⟩,
-    ⟨21, 6656000000, none, false⟩,
-    ⟨29, 6656000000, none, false⟩,
-    ⟨33, 6656000000, none, false⟩,
-    ⟨66, 6656000000, none, false⟩,
-    ⟨67, 6784000000, none, false⟩,
+    ⟨18, 6656000000, none, false⟩,
+    ⟨19, 6656000000, none, false⟩,
+    ⟨23, 6656000000, none, false⟩,
+    ⟨25, 6656000000, none, false⟩,
+    ⟨56, 6656000000, none, false⟩,
+    ⟨57, 6784000000, none, false⟩,
     ⟨10, 7168000000, some 1, false⟩,
-    ⟨53, 7168000000, some 1, false⟩,
-    ⟨54, 7296000000, none, false⟩,
+    ⟨44, 7168000000, some 1, false⟩,
+    ⟨45, 7296000000, none, false⟩,
     ⟨0, 7936000000, none, false⟩,
     ⟨1, 8064000000, some 2, false⟩,
-    ⟨55, 8192000000, none, false⟩,
-    ⟨58, 8448000000, none, false⟩,
-    ⟨63, 8448000000, none, false⟩,
-    ⟨25, 8576000000, some 2, false⟩,
-    ⟨64, 8576000000, none, false⟩,
-    ⟨62, 8832000000, none, false⟩,
+    ⟨46, 8192000000, none, false⟩,
+    ⟨49, 8448000000, none, false⟩,
+    ⟨53, 8448000000, none, false⟩,
+    ⟨21, 8576000000, some 2, false⟩,
+    ⟨54, 8576000000, none, false⟩,
+    ⟨52, 8832000000, none, false⟩,
     ⟨2, 9216000000, some 2, false⟩,
-    ⟨74, 9216000000, none, false⟩,
-    ⟨76, 9216000000, none, false⟩,
-    ⟨77, 9216000000, none, false⟩,
-    ⟨78, 9216000000, none, false⟩,
-    ⟨79, 9344000000, none, false⟩,
-    ⟨81, 9344000000, none, false⟩,
-    ⟨82, 9344000000, none, false⟩,
-    ⟨70, 11136000000, none, false⟩,
-    ⟨71, 11136000000, none, false⟩,
-    ⟨56, 11392000000, none, false⟩,
-    ⟨57, 11392000000, none, false⟩,
-    ⟨87, 11392000000, none, false⟩,
-    ⟨100, 11392000000, none, false⟩,
-    ⟨102, 11392000000, none, false⟩,
-    ⟨72, 11520000000, none, false⟩,
-    ⟨73, 11520000000, some 3, false⟩,
-    ⟨69, 12928000000, none, false⟩,
-    ⟨83, 15232000000, none, false⟩,
-    ⟨84, 15488000000, none, false⟩,
-    ⟨85, 15488000000, none, false⟩,
-    ⟨91, 17664000000, none, false⟩,
-    ⟨92, 17664000000, none, false⟩,
-    ⟨103, 17792000000, none, false⟩,
-    ⟨68, 67712000192, none, false⟩]
+    ⟨64, 9216000000, none, false⟩,
+    ⟨66, 9216000000, none, false⟩,
+    ⟨67, 9216000000, none, false⟩,
+    ⟨68, 9216000000, none, false⟩,
+    ⟨69, 9344000000, none, false⟩,
+    ⟨71, 9344000000, none, false⟩,
+    ⟨72, 9344000000, none, false⟩,
+    ⟨60, 11136000000, none, false⟩,
+    ⟨61, 11136000000, none, false⟩,
+    ⟨47, 11392000000, none, false⟩,
+    ⟨48, 11392000000, none, false⟩,
+    ⟨77, 11392000000, none, false⟩,
+    ⟨90, 11392000000, none, false⟩,
+    ⟨92, 11392000000, none, false⟩,
+    ⟨62, 11520000000, none, false⟩,
+    ⟨63, 11520000000, some 3, false⟩,
+    ⟨59, 12928000000, none, false⟩,
+    ⟨73, 15232000000, none, false⟩,
+    ⟨74, 15488000000, none, false⟩,
+    ⟨75, 15488000000, none, false⟩,
+    ⟨81, 17664000000, none, false⟩,
+    ⟨82, 17664000000, none, false⟩,
+    ⟨93, 17792000000, none, false⟩,
+    ⟨58, 67712000192, none, false⟩]
 
 /-- Real Decreto 2/2021, de 12 de enero, por el que se aprueba el Reglamento de desarrollo de la Ley 22/2015, de 20 de julio, de Auditoría de Cuentas.
 
-104 remisiones internas, 1 no resuelven:
-* cita 68: Artículo 81 → «artículo 529 quater» (implícita): `articuloNoExiste` -/
+94 remisiones internas, 1 no resuelven:
+* cita 58: Artículo 81 → «artículo 529 quater» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2021-1351».remisiones : bienFormada «BOE-A-2021-1351» = true ∧ fallos «BOE-A-2021-1351» = [
-      ⟨68, .articuloNoExiste⟩] := by
+      ⟨58, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Resolución de 21 de enero de 2021, de la Secretaría General de Transportes y Movilidad, por la que se aprueba la actualización de la parte pública del Programa Nacional de Seguridad para la Aviación Civil. (Resolución; texto consolidado actualizado el 20/12/2025) -/
@@ -9620,7 +9075,7 @@ def «BOE-A-2021-14977» : Norma where
     ⟨2048000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨2176000000, [1, 2, 3, 4], false, true⟩,
     ⟨2304000000, [1, 2], false, true⟩,
-    ⟨2432000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨2432000000, [1, 2, 3, 4, 5, 7], false, true⟩,
     ⟨2560000000, [1, 2, 3], false, true⟩,
     ⟨2688000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨2816000000, [1, 2], false, true⟩,
@@ -10174,7 +9629,7 @@ def «BOE-A-2021-15781» : Norma where
     ⟨2432000000, [1, 2, 3, 4], false, true⟩,
     ⟨2560000000, [], false, true⟩,
     ⟨2688000000, [1, 2, 3], false, true⟩,
-    ⟨2816000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨2816000000, [1, 2, 3, 5], false, true⟩,
     ⟨2944000000, [1, 2, 3, 4], false, true⟩,
     ⟨3072000000, [1, 2, 3, 4], false, true⟩,
     ⟨3200000000, [1, 2, 3, 4], false, true⟩,
@@ -10600,43 +10055,42 @@ def «BOE-A-2021-16233» : Norma where
     ⟨9216000000, [1, 2, 3], false, true⟩,
     ⟨9344000000, [], false, true⟩]
   citas := [
-    ⟨32, 640000000, none, true⟩,
+    ⟨31, 640000000, none, true⟩,
     ⟨0, 896000000, none, false⟩,
     ⟨1, 896000000, none, false⟩,
     ⟨2, 896000000, none, false⟩,
     ⟨3, 896000000, none, false⟩,
     ⟨8, 896000000, none, false⟩,
-    ⟨12, 896000000, none, false⟩,
-    ⟨16, 896000000, none, false⟩,
-    ⟨17, 896000000, none, true⟩,
-    ⟨22, 896000000, none, false⟩,
-    ⟨23, 896000000, none, true⟩,
-    ⟨28, 896000000, none, false⟩,
-    ⟨29, 896000000, none, true⟩,
-    ⟨30, 896000000, none, false⟩,
+    ⟨11, 896000000, none, false⟩,
+    ⟨15, 896000000, none, false⟩,
+    ⟨16, 896000000, none, true⟩,
+    ⟨21, 896000000, none, false⟩,
+    ⟨22, 896000000, none, true⟩,
+    ⟨27, 896000000, none, false⟩,
+    ⟨28, 896000000, none, true⟩,
+    ⟨29, 896000000, none, false⟩,
     ⟨5, 1024000000, some 3, true⟩,
-    ⟨13, 1024000000, some 3, true⟩,
-    ⟨20, 1024000000, some 3, true⟩,
-    ⟨27, 1024000000, some 3, true⟩,
+    ⟨12, 1024000000, some 3, true⟩,
+    ⟨19, 1024000000, some 3, true⟩,
+    ⟨26, 1024000000, some 3, true⟩,
     ⟨7, 1408000000, none, false⟩,
     ⟨4, 1664000000, none, false⟩,
     ⟨9, 1792000000, some 1, true⟩,
-    ⟨24, 1920000000, none, true⟩,
+    ⟨23, 1920000000, none, true⟩,
     ⟨6, 2816000000, some 2, false⟩,
-    ⟨11, 2816000000, some 2, false⟩,
     ⟨10, 2944000000, none, true⟩,
-    ⟨14, 4224000000, none, true⟩,
-    ⟨15, 4224000000, none, false⟩,
-    ⟨19, 4224000000, none, true⟩,
-    ⟨26, 4224000000, none, true⟩,
-    ⟨18, 4352000000, some 2, true⟩,
-    ⟨25, 4352000000, none, true⟩,
-    ⟨21, 5504000000, none, true⟩,
-    ⟨31, 7680000000, none, true⟩]
+    ⟨13, 4224000000, none, true⟩,
+    ⟨14, 4224000000, none, false⟩,
+    ⟨18, 4224000000, none, true⟩,
+    ⟨25, 4224000000, none, true⟩,
+    ⟨17, 4352000000, some 2, true⟩,
+    ⟨24, 4352000000, none, true⟩,
+    ⟨20, 5504000000, none, true⟩,
+    ⟨30, 7680000000, none, true⟩]
 
 /-- Real Decreto 853/2021, de 5 de octubre, por el que se regulan los programas de ayuda en materia de rehabilitación residencial y vivienda social del Plan de Recuperación, Transformación y Resiliencia.
 
-33 remisiones internas, 0 no resuelven. -/
+32 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2021-16233».remisiones : bienFormada «BOE-A-2021-16233» = true ∧ fallos «BOE-A-2021-16233» = [] := by
   decide +kernel
 
@@ -10822,7 +10276,7 @@ def «BOE-A-2021-16407» : Norma where
     ⟨27, 1408000000, none, true⟩,
     ⟨59, 1408000000, none, true⟩,
     ⟨13, 1536000000, none, true⟩,
-    ⟨44, 1536000000, none, false⟩,
+    ⟨44, 1536000000, none, true⟩,
     ⟨45, 1536000000, none, true⟩,
     ⟨57, 1536000000, none, true⟩,
     ⟨58, 1536000000, none, false⟩,
@@ -11366,6 +10820,431 @@ theorem «BOE-A-2021-17910».remisiones : bienFormada «BOE-A-2021-17910» = tru
       ⟨145, .articuloNoExiste⟩,
       ⟨146, .articuloNoExiste⟩,
       ⟨147, .articuloNoExiste⟩] := by
+  decide +kernel
+
+/-- Real Decreto 948/2021, de 2 de noviembre, por el que se establecen las bases reguladoras para la concesión de ayudas estatales destinadas a la ejecución de proyectos de inversión dentro del Plan de impulso de la sostenibilidad y competitividad de la agricultura y la ganadería (III) en el marco del Plan de Recuperación, Transformación y Resiliencia. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-17911» : Norma where
+  articulos := [
+    ⟨128000000, [1, 2, 3], false, true⟩,
+    ⟨256000000, [1, 2], false, true⟩,
+    ⟨384000000, [1, 2], false, true⟩,
+    ⟨512000000, [1, 2], false, true⟩,
+    ⟨640000000, [1, 2], false, true⟩,
+    ⟨768000000, [1, 2, 3, 4], false, true⟩,
+    ⟨896000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨1024000000, [1, 2], false, true⟩,
+    ⟨1152000000, [1, 2], false, true⟩,
+    ⟨1280000000, [1, 2, 3], false, true⟩,
+    ⟨1408000000, [1, 2, 3], false, true⟩,
+    ⟨1536000000, [], false, true⟩,
+    ⟨1664000000, [1, 2, 3], false, true⟩,
+    ⟨1792000000, [1, 2, 3], false, true⟩,
+    ⟨1920000000, [1, 2, 3], false, true⟩,
+    ⟨2048000000, [1, 2, 3, 4], false, true⟩,
+    ⟨2176000000, [], false, true⟩,
+    ⟨2304000000, [], false, true⟩,
+    ⟨2432000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨2560000000, [1, 2], false, true⟩,
+    ⟨2688000000, [1, 2, 3], false, true⟩,
+    ⟨2816000000, [1, 2, 3], false, true⟩,
+    ⟨2944000000, [1, 2, 3], false, true⟩,
+    ⟨3072000000, [1, 2, 3], false, true⟩,
+    ⟨3200000000, [], false, true⟩,
+    ⟨3328000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨3456000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨3584000000, [], false, true⟩,
+    ⟨3712000000, [], false, true⟩,
+    ⟨3840000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨3968000000, [1, 2, 3], false, true⟩,
+    ⟨4096000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨4224000000, [1, 2], false, true⟩,
+    ⟨4352000000, [1, 2], false, true⟩,
+    ⟨4480000000, [1, 2, 3, 4], false, true⟩,
+    ⟨4608000000, [1, 2], false, true⟩,
+    ⟨4736000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨4864000000, [1, 2, 3, 4, 5], false, true⟩]
+  citas := [
+    ⟨0, 640000000, some 1, false⟩,
+    ⟨32, 640000000, some 2, false⟩,
+    ⟨34, 640000000, none, false⟩,
+    ⟨19, 896000000, some 3, false⟩,
+    ⟨6, 1024000000, some 2, false⟩,
+    ⟨7, 1024000000, some 1, false⟩,
+    ⟨8, 1024000000, some 1, false⟩,
+    ⟨9, 1024000000, some 1, false⟩,
+    ⟨10, 1024000000, some 1, false⟩,
+    ⟨11, 1024000000, some 1, false⟩,
+    ⟨12, 1024000000, some 1, false⟩,
+    ⟨13, 1024000000, some 1, false⟩,
+    ⟨14, 1024000000, some 1, false⟩,
+    ⟨1, 1280000000, none, false⟩,
+    ⟨2, 1280000000, none, false⟩,
+    ⟨3, 1280000000, some 1, false⟩,
+    ⟨4, 1280000000, some 2, false⟩,
+    ⟨5, 1280000000, some 2, false⟩,
+    ⟨17, 1664000000, some 1, false⟩,
+    ⟨18, 1664000000, some 1, false⟩,
+    ⟨15, 2048000000, none, false⟩,
+    ⟨16, 2048000000, none, false⟩,
+    ⟨23, 2304000000, some 1, false⟩,
+    ⟨24, 2304000000, some 1, false⟩,
+    ⟨25, 2304000000, some 1, false⟩,
+    ⟨26, 2304000000, some 1, false⟩,
+    ⟨20, 2560000000, none, false⟩,
+    ⟨21, 2560000000, none, false⟩,
+    ⟨28, 2816000000, some 1, false⟩,
+    ⟨29, 2816000000, some 3, false⟩,
+    ⟨30, 2816000000, some 1, false⟩,
+    ⟨31, 2816000000, some 1, false⟩,
+    ⟨27, 2944000000, none, false⟩,
+    ⟨36, 4352000000, none, false⟩,
+    ⟨37, 4480000000, none, false⟩,
+    ⟨33, 4608000000, some 1, false⟩,
+    ⟨35, 4608000000, some 1, false⟩,
+    ⟨22, 4864000000, none, false⟩]
+
+/-- Real Decreto 948/2021, de 2 de noviembre, por el que se establecen las bases reguladoras para la concesión de ayudas estatales destinadas a la ejecución de proyectos de inversión dentro del Plan de impulso de la sostenibilidad y competitividad de la agricultura y la ganadería (III) en el marco del Plan de Recuperación, Transformación y Resiliencia.
+
+38 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2021-17911».remisiones : bienFormada «BOE-A-2021-17911» = true ∧ fallos «BOE-A-2021-17911» = [] := by
+  decide +kernel
+
+/-- Real Decreto 949/2021, de 2 de noviembre, por el que se establecen las bases reguladoras para la concesión de subvenciones destinadas a inversiones en materia de bioseguridad para la mejora o construcción de centros de limpieza y desinfección de vehículos de transporte por carretera de ganado, así como para inversiones en bioseguridad en viveros, acometidas por determinados productores de materiales vegetales de reproducción, en el marco del Plan de Recuperación, Transformación y Resiliencia. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-17912» : Norma where
+  articulos := [
+    ⟨128000000, [1, 2, 3, 4], false, true⟩,
+    ⟨256000000, [1, 2, 3], false, true⟩,
+    ⟨384000000, [1, 2], false, true⟩,
+    ⟨512000000, [1, 2], false, true⟩,
+    ⟨640000000, [1, 2], false, true⟩,
+    ⟨768000000, [], false, true⟩,
+    ⟨896000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨1024000000, [1, 2, 3], false, true⟩,
+    ⟨1152000000, [1, 2, 3], false, true⟩,
+    ⟨1280000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1408000000, [1, 2], false, true⟩,
+    ⟨1536000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1664000000, [1, 2], false, true⟩,
+    ⟨1792000000, [1, 2], false, true⟩,
+    ⟨1920000000, [1, 2, 3, 4], false, true⟩,
+    ⟨2048000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨2176000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨2304000000, [], false, true⟩,
+    ⟨2432000000, [1, 2, 3, 4], false, true⟩,
+    ⟨2560000000, [1, 2, 3], false, true⟩,
+    ⟨2688000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨2816000000, [1, 2], false, true⟩,
+    ⟨2944000000, [], false, true⟩,
+    ⟨3072000000, [], false, true⟩,
+    ⟨3200000000, [1, 2, 3], false, true⟩,
+    ⟨3328000000, [1, 2, 3], false, true⟩,
+    ⟨3456000000, [1, 2, 3, 4], false, true⟩]
+  citas := [
+    ⟨1, 128000000, none, false⟩,
+    ⟨2, 128000000, none, false⟩,
+    ⟨7, 128000000, some 2, false⟩,
+    ⟨10, 640000000, some 1, false⟩,
+    ⟨0, 768000000, none, false⟩,
+    ⟨9, 1024000000, none, false⟩,
+    ⟨5, 1408000000, some 1, true⟩,
+    ⟨6, 1408000000, some 1, true⟩,
+    ⟨8, 1408000000, none, false⟩,
+    ⟨15, 1408000000, some 1, false⟩,
+    ⟨4, 2048000000, none, false⟩,
+    ⟨14, 2048000000, none, false⟩,
+    ⟨12, 2688000000, none, false⟩,
+    ⟨11, 3072000000, none, false⟩,
+    ⟨13, 3072000000, none, false⟩,
+    ⟨3, 3456000000, none, true⟩]
+
+/-- Real Decreto 949/2021, de 2 de noviembre, por el que se establecen las bases reguladoras para la concesión de subvenciones destinadas a inversiones en materia de bioseguridad para la mejora o construcción de centros de limpieza y desinfección de vehículos de transporte por carretera de ganado, así como para inversiones en bioseguridad en viveros, acometidas por determinados productores de materiales vegetales de reproducción, en el marco del Plan de Recuperación, Transformación y Resiliencia.
+
+16 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2021-17912».remisiones : bienFormada «BOE-A-2021-17912» = true ∧ fallos «BOE-A-2021-17912» = [] := by
+  decide +kernel
+
+/-- Real Decreto 950/2021, de 2 de noviembre, por el que se crea la Comisión Interministerial para la Ordenación Alimentaria y se determinan su composición y funciones. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-17913» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [1, 2], false, true⟩,
+    ⟨384000000, [1, 2], false, true⟩,
+    ⟨512000000, [], false, true⟩,
+    ⟨640000000, [1, 2], false, true⟩,
+    ⟨768000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨896000000, [1, 2], false, true⟩,
+    ⟨1024000000, [1, 2], false, true⟩]
+  citas := [
+    ⟨0, 384000000, some 1, true⟩]
+
+/-- Real Decreto 950/2021, de 2 de noviembre, por el que se crea la Comisión Interministerial para la Ordenación Alimentaria y se determinan su composición y funciones.
+
+1 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2021-17913».remisiones : bienFormada «BOE-A-2021-17913» = true ∧ fallos «BOE-A-2021-17913» = [] := by
+  decide +kernel
+
+/-- Real Decreto 900/2021, de 19 de octubre, por el que se establece el título de Técnico Deportivo en Balonmano y se fijan su currículo básico y los requisitos de acceso. (Real Decreto; texto consolidado actualizado el 11/09/2026) -/
+def «BOE-A-2021-18141» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [], false, true⟩,
+    ⟨384000000, [], false, true⟩,
+    ⟨512000000, [1, 2], false, true⟩,
+    ⟨640000000, [], false, true⟩,
+    ⟨768000000, [], false, true⟩,
+    ⟨896000000, [], false, true⟩,
+    ⟨1024000000, [], false, true⟩,
+    ⟨1152000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1280000000, [], false, true⟩,
+    ⟨1408000000, [], false, true⟩,
+    ⟨1536000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1664000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨1792000000, [1, 2], false, true⟩,
+    ⟨1920000000, [], false, true⟩,
+    ⟨2048000000, [], false, true⟩,
+    ⟨2176000000, [], false, true⟩,
+    ⟨2304000000, [1, 2], false, true⟩,
+    ⟨2432000000, [], false, true⟩,
+    ⟨2560000000, [1, 2, 3, 4], false, true⟩,
+    ⟨2688000000, [1, 2], false, true⟩,
+    ⟨2816000000, [], false, true⟩,
+    ⟨2944000000, [], false, true⟩,
+    ⟨3072000000, [1, 2], false, true⟩,
+    ⟨3200000000, [1, 2, 3], false, true⟩,
+    ⟨3328000000, [1, 2, 3], false, true⟩,
+    ⟨3456000000, [], false, true⟩,
+    ⟨3584000000, [], false, true⟩,
+    ⟨3712000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨3840000000, [], false, true⟩]
+  citas := [
+    ⟨0, 896000000, none, true⟩,
+    ⟨1, 2560000000, some 1, false⟩,
+    ⟨2, 2560000000, some 1, false⟩]
+
+/-- Real Decreto 900/2021, de 19 de octubre, por el que se establece el título de Técnico Deportivo en Balonmano y se fijan su currículo básico y los requisitos de acceso.
+
+3 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2021-18141».remisiones : bienFormada «BOE-A-2021-18141» = true ∧ fallos «BOE-A-2021-18141» = [] := by
+  decide +kernel
+
+/-- Real Decreto 901/2021, de 19 de octubre, por el que se establece el título de Técnico Deportivo Superior en Balonmano y se fijan su currículo básico y los requisitos de acceso. (Real Decreto; texto consolidado actualizado el 22/10/2026) -/
+def «BOE-A-2021-18142» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [], false, true⟩,
+    ⟨384000000, [], false, true⟩,
+    ⟨512000000, [1, 2], false, true⟩,
+    ⟨640000000, [], false, true⟩,
+    ⟨768000000, [], false, true⟩,
+    ⟨896000000, [], false, true⟩,
+    ⟨1024000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1152000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨1280000000, [1, 2], false, true⟩,
+    ⟨1408000000, [], false, true⟩,
+    ⟨1536000000, [], false, true⟩,
+    ⟨1664000000, [], false, true⟩,
+    ⟨1792000000, [1, 2], false, true⟩,
+    ⟨1920000000, [], false, true⟩,
+    ⟨2048000000, [1, 2, 3], false, true⟩,
+    ⟨2176000000, [], false, true⟩,
+    ⟨2304000000, [1, 2, 3], false, true⟩,
+    ⟨2432000000, [1, 2, 3, 4], false, true⟩,
+    ⟨2560000000, [], false, true⟩]
+  citas := []
+
+/-- Real Decreto 901/2021, de 19 de octubre, por el que se establece el título de Técnico Deportivo Superior en Balonmano y se fijan su currículo básico y los requisitos de acceso.
+
+0 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2021-18142».remisiones : bienFormada «BOE-A-2021-18142» = true ∧ fallos «BOE-A-2021-18142» = [] := by
+  decide +kernel
+
+/-- Orden EFP/1210/2021, de 2 de noviembre, por la que se establece la equivalencia, a los efectos de acceso a enseñanzas de formación profesional, de determinados estudios y títulos anteriores al actual sistema educativo. (Orden; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-18189» : Norma where
+  articulos := [
+    ⟨128000000, [1, 2], false, true⟩]
+  citas := []
+
+/-- Orden EFP/1210/2021, de 2 de noviembre, por la que se establece la equivalencia, a los efectos de acceso a enseñanzas de formación profesional, de determinados estudios y títulos anteriores al actual sistema educativo.
+
+0 remisiones internas, 0 no resuelven (norma modificadora). -/
+theorem «BOE-A-2021-18189».remisiones : bienFormada «BOE-A-2021-18189» = true ∧ fallos «BOE-A-2021-18189» = [] := by
+  decide +kernel
+
+/-- Real Decreto-ley 25/2021, de 8 de noviembre, de medidas en materia de Seguridad Social y otras medidas fiscales de apoyo social. (Real Decreto-ley; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-18275» : Norma where
+  articulos := [
+    ⟨128000000, [1, 2], false, true⟩,
+    ⟨256000000, [], false, true⟩,
+    ⟨384000000, [], false, true⟩,
+    ⟨512000000, [1, 2], false, true⟩]
+  citas := []
+
+/-- Real Decreto-ley 25/2021, de 8 de noviembre, de medidas en materia de Seguridad Social y otras medidas fiscales de apoyo social.
+
+0 remisiones internas, 0 no resuelven (norma modificadora). -/
+theorem «BOE-A-2021-18275».remisiones : bienFormada «BOE-A-2021-18275» = true ∧ fallos «BOE-A-2021-18275» = [] := by
+  decide +kernel
+
+/-- Real Decreto-ley 26/2021, de 8 de noviembre, por el que se adapta el texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por el Real Decreto Legislativo 2/2004, de 5 de marzo, a la reciente jurisprudencia del Tribunal Constitucional respecto del Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana. (Real Decreto-ley; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-18276» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩]
+  citas := []
+
+/-- Real Decreto-ley 26/2021, de 8 de noviembre, por el que se adapta el texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por el Real Decreto Legislativo 2/2004, de 5 de marzo, a la reciente jurisprudencia del Tribunal Constitucional respecto del Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana.
+
+0 remisiones internas, 0 no resuelven (norma modificadora). -/
+theorem «BOE-A-2021-18276».remisiones : bienFormada «BOE-A-2021-18276» = true ∧ fallos «BOE-A-2021-18276» = [] := by
+  decide +kernel
+
+/-- Orden TES/1214/2021, de 29 de octubre, por la que se crea la Comisión Ministerial de Administración Digital y se regula su composición y funciones. (Orden; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-18281» : Norma where
+  articulos := [
+    ⟨128000000, [1, 2, 3], false, true⟩,
+    ⟨256000000, [1, 2, 3], false, true⟩,
+    ⟨384000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
+    ⟨512000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
+    ⟨640000000, [1, 2, 3], false, true⟩,
+    ⟨768000000, [1, 2], false, true⟩]
+  citas := [
+    ⟨0, 256000000, none, false⟩,
+    ⟨1, 256000000, none, false⟩]
+
+/-- Orden TES/1214/2021, de 29 de octubre, por la que se crea la Comisión Ministerial de Administración Digital y se regula su composición y funciones.
+
+2 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2021-18281».remisiones : bienFormada «BOE-A-2021-18281» = true ∧ fallos «BOE-A-2021-18281» = [] := by
+  decide +kernel
+
+/-- Real Decreto 967/2021, de 8 de noviembre, por el que se regula el uso general del uniforme de la Guardia Civil. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-18282» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [], false, true⟩,
+    ⟨384000000, [1, 2, 3, 4], false, true⟩,
+    ⟨512000000, [1, 2, 3, 4], false, true⟩,
+    ⟨640000000, [1, 2, 3, 4], false, true⟩,
+    ⟨768000000, [], false, true⟩,
+    ⟨896000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1024000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1152000000, [1, 2, 3], false, true⟩,
+    ⟨1280000000, [1, 2, 3], false, true⟩,
+    ⟨1408000000, [], false, true⟩,
+    ⟨1536000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨1664000000, [1, 2], false, true⟩,
+    ⟨1792000000, [], false, true⟩,
+    ⟨1920000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨2048000000, [1, 2, 3, 4], false, true⟩,
+    ⟨2176000000, [], false, true⟩]
+  citas := [
+    ⟨1, 512000000, some 2, false⟩,
+    ⟨2, 512000000, some 3, false⟩,
+    ⟨4, 512000000, some 3, false⟩,
+    ⟨6, 512000000, some 3, false⟩,
+    ⟨8, 512000000, some 2, false⟩,
+    ⟨10, 512000000, none, false⟩,
+    ⟨11, 640000000, none, false⟩,
+    ⟨12, 896000000, none, false⟩,
+    ⟨9, 1280000000, none, true⟩,
+    ⟨14, 1280000000, none, false⟩,
+    ⟨15, 1280000000, some 2, false⟩,
+    ⟨16, 1536000000, none, true⟩,
+    ⟨17, 1536000000, some 3, true⟩,
+    ⟨13, 1920000000, some 2, false⟩,
+    ⟨0, 2048000000, none, false⟩,
+    ⟨3, 2048000000, none, false⟩,
+    ⟨5, 2048000000, none, false⟩,
+    ⟨7, 2048000000, none, false⟩]
+
+/-- Real Decreto 967/2021, de 8 de noviembre, por el que se regula el uso general del uniforme de la Guardia Civil.
+
+18 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2021-18282».remisiones : bienFormada «BOE-A-2021-18282» = true ∧ fallos «BOE-A-2021-18282» = [] := by
+  decide +kernel
+
+/-- Real Decreto 970/2021, de 8 de noviembre, por el que se modifican el Real Decreto 1644/1997, de 31 de octubre, relativo a las normas de autorización administrativa y requisitos de solvencia de las sociedades de reafianzamiento, el Real Decreto 2660/1998, de 14 de diciembre, sobre el cambio de moneda extranjera en establecimientos abiertos al público distintos de las entidades de crédito, y el Real Decreto 84/2015, de 13 de febrero, por el que se desarrolla la Ley 10/2014, de 26 de junio, de ordenación, supervisión y solvencia de entidades de crédito. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-18286» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [], false, true⟩,
+    ⟨384000000, [], false, true⟩]
+  citas := []
+
+/-- Real Decreto 970/2021, de 8 de noviembre, por el que se modifican el Real Decreto 1644/1997, de 31 de octubre, relativo a las normas de autorización administrativa y requisitos de solvencia de las sociedades de reafianzamiento, el Real Decreto 2660/1998, de 14 de diciembre, sobre el cambio de moneda extranjera en establecimientos abiertos al público distintos de las entidades de crédito, y el Real Decreto 84/2015, de 13 de febrero, por el que se desarrolla la Ley 10/2014, de 26 de junio, de ordenación, supervisión y solvencia de entidades de crédito.
+
+0 remisiones internas, 0 no resuelven (norma modificadora). -/
+theorem «BOE-A-2021-18286».remisiones : bienFormada «BOE-A-2021-18286» = true ∧ fallos «BOE-A-2021-18286» = [] := by
+  decide +kernel
+
+/-- Orden ETD/1251/2021, de 3 de noviembre, por la que se crea la Comisión técnica de análisis de las hipótesis en las que se basa la elaboración de tablas biométricas en el sector asegurador. (Orden; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-18800» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [1, 2], false, true⟩,
+    ⟨384000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨512000000, [1, 2], false, true⟩,
+    ⟨640000000, [1, 2, 3, 4], false, true⟩]
+  citas := []
+
+/-- Orden ETD/1251/2021, de 3 de noviembre, por la que se crea la Comisión técnica de análisis de las hipótesis en las que se basa la elaboración de tablas biométricas en el sector asegurador.
+
+0 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2021-18800».remisiones : bienFormada «BOE-A-2021-18800» = true ∧ fallos «BOE-A-2021-18800» = [] := by
+  decide +kernel
+
+/-- Orden DEF/1252/2021, de 11 de noviembre, por la que se determinan los supuestos y se establece el procedimiento para resarcir económicamente al Estado en caso de renuncia a la condición de militar, pase a determinadas situaciones administrativas o baja en las enseñanzas de formación, perfeccionamiento o Altos Estudios de la Defensa Nacional. (Orden; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-18810» : Norma where
+  articulos := [
+    ⟨128000000, [1, 2], false, true⟩,
+    ⟨256000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨384000000, [1, 2, 3, 4], false, true⟩,
+    ⟨512000000, [1, 2, 3], false, true⟩,
+    ⟨640000000, [1, 2, 3], false, true⟩,
+    ⟨768000000, [1, 2], false, true⟩,
+    ⟨896000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1024000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1152000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1280000000, [1, 2], false, true⟩,
+    ⟨1408000000, [1, 2], false, true⟩,
+    ⟨1536000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1664000000, [1, 2, 3, 4, 5], false, true⟩]
+  citas := [
+    ⟨3, 1536000000, none, false⟩,
+    ⟨4, 1536000000, none, false⟩,
+    ⟨0, 3328000000, none, false⟩,
+    ⟨1, 3456000000, none, false⟩,
+    ⟨2, 4608000000, none, false⟩]
+
+/-- Orden DEF/1252/2021, de 11 de noviembre, por la que se determinan los supuestos y se establece el procedimiento para resarcir económicamente al Estado en caso de renuncia a la condición de militar, pase a determinadas situaciones administrativas o baja en las enseñanzas de formación, perfeccionamiento o Altos Estudios de la Defensa Nacional.
+
+5 remisiones internas, 3 no resuelven:
+* cita 0: Artículo 4 → «artículo 26» (implícita): `articuloNoExiste`
+* cita 1: Artículo 5 → «artículo 27» (implícita): `articuloNoExiste`
+* cita 2: Artículo 6 → «artículo 36» (implícita): `articuloNoExiste` -/
+theorem «BOE-A-2021-18810».remisiones : bienFormada «BOE-A-2021-18810» = true ∧ fallos «BOE-A-2021-18810» = [
+      ⟨0, .articuloNoExiste⟩,
+      ⟨1, .articuloNoExiste⟩,
+      ⟨2, .articuloNoExiste⟩] := by
+  decide +kernel
+
+/-- Real Decreto-ley 27/2021, de 23 de noviembre, por el que se prorrogan determinadas medidas económicas para apoyar la recuperación. (Real Decreto-ley; texto consolidado actualizado el 20/12/2025) -/
+def «BOE-A-2021-19305» : Norma where
+  articulos := [
+    ⟨128000000, [], false, true⟩,
+    ⟨256000000, [], false, true⟩,
+    ⟨384000000, [], false, true⟩,
+    ⟨512000000, [], false, true⟩,
+    ⟨640000000, [], false, true⟩,
+    ⟨768000000, [], false, true⟩,
+    ⟨896000000, [], false, true⟩,
+    ⟨1024000000, [], false, true⟩,
+    ⟨1152000000, [], false, true⟩]
+  citas := []
+
+/-- Real Decreto-ley 27/2021, de 23 de noviembre, por el que se prorrogan determinadas medidas económicas para apoyar la recuperación.
+
+0 remisiones internas, 0 no resuelven (norma modificadora). -/
+theorem «BOE-A-2021-19305».remisiones : bienFormada «BOE-A-2021-19305» = true ∧ fallos «BOE-A-2021-19305» = [] := by
   decide +kernel
 
 end EsLaw.Normas

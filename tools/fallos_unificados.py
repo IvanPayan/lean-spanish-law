@@ -1,0 +1,131 @@
+"""Un solo fichero con todos los fallos, en CSV, JSON Lines y SQLite, y un explorador HTML para buscarlos.
+
+Junta las remisiones internas, las externas a artículo y los enlaces que Lean comprueba como fallidos,
+la numeración duplicada y lo que cambiará con reformas ya publicadas, con una taxonomía común
+(columnas en results/SCHEMA.md):
+
+- familia:      interna | externa_articulo | enlace | numeracion | futuro
+- como_se_sabe: demostrado_en_lean (el kernel comprueba el estado a partir de los datos extraídos)
+                | mecanico (comprobación ejecutable fuera de Lean) | revisado_a_mano
+- formula_deliberada: la frase que sugiere que la remisión a lo derogado es intencionada («en su redacción
+                anterior», «régimen transitorio»...), o vacío. No quita el fallo: lo matiza.
+
+Escribe results/fallos_todos.csv.gz, results/fallos_todos.jsonl.gz, results/fallos_todos.sqlite y
+results/explorador.html. Solo usa la biblioteca estándar.
+Uso: python3 -I tools/fallos_unificados.py RAIZ   (después de resultados.py y futuro.py)
+"""
+import os, sys, re, csv, gzip, json, sqlite3, collections, hashlib
+
+raiz = sys.argv[1]
+R = lambda *p: os.path.join(raiz, *p)
+def leer(p):
+    op = gzip.open if p.endswith('.gz') else open
+    return list(csv.DictReader(op(p, 'rt', encoding='utf-8'))) if os.path.exists(p) else []
+ACT = 'https://www.boe.es/buscar/act.php?id='
+cat = {n['identificador']: n for f in ('estatal_vigente.json', 'autonomico_vigente.json') for n in json.load(open(R('data', f)))}
+autonom = {n['identificador'] for n in json.load(open(R('data', 'autonomico_vigente.json')))}
+
+DELIBERADA = re.compile(
+    r'en (?:su|la) redacci[óo]n,? (?:vigente|anterior|original|originaria|dada|aplicable|en vigor)[^.;]{0,60}|'
+    r'(?:ahora|hoy|actualmente) (?:suprimid|derogad)[oa]s?|'
+    r'vigente (?:hasta|en el momento|a la fecha|con anterioridad)[^.;]{0,40}|'
+    r'(?:ya )?derogad[oa]s?\b|anterior(?:es)? a la (?:entrada en vigor|reforma|modificaci[óo]n)|'
+    r'r[ée]gimen transitorio|transitoriamente|que se mantienen? en vigor|'
+    r'(?:seguir|continuar)[áa]n? (?:siendo de aplicaci[óo]n|aplic[áa]ndose|rigi[ée]ndose|en vigor)|'
+    r'a los solos efectos|normativa anterior|legislaci[óo]n anterior|hasta (?:la|su) entrada en vigor', re.I)
+def deliberada(ctx, desde):
+    m = DELIBERADA.search(ctx or '')
+    return m.group(0)[:80] if m else ''
+
+LEAN2PY = dict(articuloNoExiste='ARTICULO_NO_EXISTE', apartadoNoExiste='APARTADO_NO_EXISTE', sinContenido='ARTICULO_SIN_CONTENIDO',
+               caducado='ARTICULO_CADUCADO', numeroAntiguo='REMITE_A_NUMERO_ANTIGUO')
+ref = {}
+for x in leer(R('results', 'reformas.csv.gz')):
+    ref[(x['tipo'], x['origen'], x['desde'], x['destino'], x['estado'])] = x
+
+# contexto de las internas: citas_lean no lo trae, sí results/*citas.csv.gz
+ctx = {}
+for p in ('citas.csv.gz', 'auton_citas.csv.gz'):
+    for r in leer(R('results', p)):
+        ctx.setdefault((r['norma'], r['desde'], r['cita'], r['art'], r['apt']), r['contexto'])
+
+filas = []
+def fila(**k):
+    base = dict(id='', familia='', tipo='', como_se_sabe='', norma='', titulo_norma='', ambito='', desde='', cita='',
+                destino='', ancla='', titulo_destino='', origen_del_fallo='', reforma='', vigencia_reforma='',
+                formula_deliberada='', en_transitoria='', fecha='', url='', url_destino='', contexto='')
+    base.update(k)
+    base['titulo_norma'] = base['titulo_norma'] or cat.get(base['norma'], {}).get('titulo', '')
+    if base['destino'] and not base['titulo_destino']: base['titulo_destino'] = cat.get(base['destino'], {}).get('titulo', '')
+    base['ambito'] = base['ambito'] or ('autonomico' if base['norma'] in autonom else 'estatal')
+    base['url'] = ACT + base['norma']
+    if base['destino']: base['url_destino'] = ACT + base['destino'] + (f"#{base['ancla']}" if base['ancla'] else '')
+    base['en_transitoria'] = 'si' if re.match(r'Disposici[óo]n transitoria', base['desde'] or '', re.I) else ''
+    base['formula_deliberada'] = deliberada(base['contexto'], base['desde'])
+    x = ref.get((k.get('_tipo_ref', ''), base['norma'], base['desde'], base['destino'] or base['norma'], k.get('_estado_ref', '')))
+    if x: base.update(origen_del_fallo=x['origen_del_fallo'], reforma=x['reforma'], vigencia_reforma=x['vigencia_reforma'])
+    for z in [z for z in base if z.startswith('_')]: del base[z]
+    base['contexto'] = re.sub(r'\s+', ' ', base['contexto'] or '').strip()
+    base['id'] = hashlib.sha1('|'.join(base[c] for c in ('familia', 'tipo', 'norma', 'desde', 'cita', 'destino', 'ancla')).encode()).hexdigest()[:12]
+    filas.append(base)
+
+for r in leer(R('lean', 'citas_lean.csv.gz')):
+    if r['estado_lean'] == 'ok': continue
+    est = LEAN2PY.get(r['estado_lean'], r['estado_lean'])
+    fila(familia='interna', tipo=r['estado_lean'], como_se_sabe='demostrado_en_lean', norma=r['norma'], desde=r['desde'],
+         cita=r['texto'], destino='', contexto=ctx.get((r['norma'], r['desde'], r['texto'], r['art'], r['apt']), ''),
+         _tipo_ref='interna', _estado_ref=est, ancla=f"{r['art']}" + (f".{r['apt']}" if r['apt'] else ''))
+    filas[-1]['tipo'] += '|' + ('explicita' if r['ambito'] == 'interna_explicita' else 'implicita')
+for r in leer(R('lean', 'citas_externas_lean.csv.gz')):
+    if r['estado_lean'] == 'ok': continue
+    est = LEAN2PY.get(r['estado_lean'], r['estado_lean'])
+    fila(familia='externa_articulo', tipo=r['estado_lean'], como_se_sabe='demostrado_en_lean', norma=r['origen'], desde=r['desde'],
+         cita=f"artículo {r['art']}" + (f".{r['apt']}" if r['apt'] else ''), destino=r['destino'], contexto=r['contexto'],
+         _tipo_ref='externa', _estado_ref=est)
+for r in leer(R('lean', 'enlaces_lean.csv.gz')):
+    if r['estado_lean'] == 'ok': continue
+    fila(familia='enlace', tipo=r['estado_lean'], como_se_sabe='demostrado_en_lean', norma=r['origen'], desde=r['desde'],
+         cita=r['texto_enlace'], destino=r['destino'], ancla=r['ancla'], fecha=r['version'])
+for r in leer(R('results', 'duplicados.csv')):
+    fila(familia='numeracion', tipo='numero_duplicado:' + r['revision'].split(' (')[0].split(',')[0], como_se_sabe='mecanico+revisado_a_mano',
+         norma=r['norma'], desde=f"Artículo {r['articulo']}", cita='', contexto=r['texto_1'] + ' ‖ ' + r['texto_2'])
+for r in leer(R('results', 'futuro.csv')):
+    d = r['destino'].split('#')
+    fila(familia='futuro', tipo=r['cambio'] + ':' + r['estado_futuro'].split(';')[0], como_se_sabe='mecanico', norma=r['norma'],
+         desde=r['desde'], cita=r['cita'], destino=d[0] if d[0] != r['norma'] else '', ancla=d[1] if len(d) > 1 else '',
+         fecha=r['fecha'], contexto=r['contexto'])
+
+campos = list(filas[0])
+with gzip.open(R('results', 'fallos_todos.csv.gz'), 'wt', newline='', encoding='utf-8') as f:
+    w = csv.DictWriter(f, campos); w.writeheader(); w.writerows(filas)
+with gzip.open(R('results', 'fallos_todos.jsonl.gz'), 'wt', encoding='utf-8') as f:
+    for x in filas: f.write(json.dumps(x, ensure_ascii=False) + '\n')
+db = R('results', 'fallos_todos.sqlite')
+if os.path.exists(db): os.remove(db)
+con = sqlite3.connect(db)
+con.execute(f"create table fallos ({', '.join(c + ' text' for c in campos)}, primary key (id))")
+vistos = set(); unicos = []
+for x in filas:
+    if x['id'] in vistos: continue      # la misma remisión repetida en el mismo precepto
+    vistos.add(x['id']); unicos.append(x)
+con.executemany(f"insert into fallos values ({', '.join('?' * len(campos))})", [tuple(x[c] for c in campos) for x in unicos])
+for c in ('familia', 'tipo', 'norma', 'destino', 'reforma'): con.execute(f'create index i_{c} on fallos({c})')
+con.commit(); con.execute('vacuum'); con.close()
+
+# ---------- explorador ----------
+CORTOS = ('id', 'familia', 'tipo', 'norma', 'ambito', 'desde', 'cita', 'destino', 'ancla', 'origen_del_fallo', 'reforma',
+          'formula_deliberada', 'en_transitoria', 'fecha', 'contexto')
+datos = [[x[c][:220] if c == 'contexto' else x[c] for c in CORTOS] for x in unicos if x['tipo'] != 'derogadaDespues']
+plantilla = open(R('tools', 'explorador.plantilla.html'), encoding='utf-8').read()
+html = plantilla.replace('/*DATOS*/[]', json.dumps(dict(campos=CORTOS, filas=datos), ensure_ascii=False, separators=(',', ':')))
+html = html.replace('$total', str(len(datos)))
+open(R('results', 'explorador.html'), 'w', encoding='utf-8').write(html)
+
+c = collections.Counter((x['familia'], x['tipo'].split('|')[0].split(':')[0]) for x in unicos)
+resumen = dict(total=len(unicos), por_familia=dict(collections.Counter(x['familia'] for x in unicos)),
+               por_familia_y_tipo={f'{a}|{b}': v for (a, b), v in sorted(c.items())},
+               con_formula_deliberada=sum(1 for x in unicos if x['formula_deliberada']),
+               en_transitoria=sum(1 for x in unicos if x['en_transitoria']),
+               en_explorador=len(datos))
+json.dump(resumen, open(R('results', 'fallos_todos.json'), 'w'), ensure_ascii=False, indent=1)
+print(json.dumps(resumen, ensure_ascii=False, indent=1))

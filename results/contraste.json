@@ -1,0 +1,219 @@
+{
+ "fuente": "https://github.com/PabloPC05/lean-ley-espanola/blob/main/redaccion/INFORME.md",
+ "errores": 8,
+ "errores_detectados": 7,
+ "intencionadas": 11,
+ "intencionadas_marcadas_como_fallo": 4,
+ "intencionadas_con_marca": 3,
+ "casos": [
+  {
+   "clase": "error",
+   "caso": "LOTC 73.1 → art. 59.3",
+   "norma": "BOE-A-1979-23709",
+   "detectado": true,
+   "tipo": "apartadoNoExiste|explicita",
+   "familia": "interna",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": ""
+  },
+  {
+   "clase": "error",
+   "caso": "LOTC 46.1.a → art. 45 (en letras)",
+   "norma": "BOE-A-1979-23709",
+   "detectado": true,
+   "tipo": "sinContenido|implicita",
+   "familia": "interna",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": ""
+  },
+  {
+   "clase": "error",
+   "caso": "EOMF 20.1.b → LOPJ art. 87 ter.2",
+   "norma": "BOE-A-1982-837",
+   "detectado": true,
+   "tipo": "sinContenido",
+   "familia": "externa_articulo",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": ""
+  },
+  {
+   "clase": "error",
+   "caso": "RS 160.2.e → art. 20.2",
+   "norma": "BOE-A-1994-10830",
+   "detectado": true,
+   "tipo": "apartadoNoExiste|explicita",
+   "familia": "interna",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": ""
+  },
+  {
+   "clase": "error",
+   "caso": "LOPJ 349.2 → art. 118.2 y 3",
+   "norma": "BOE-A-1985-12666",
+   "detectado": true,
+   "tipo": "sinContenido|implicita",
+   "familia": "interna",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": ""
+  },
+  {
+   "clase": "error",
+   "caso": "LOPJ 424.2 → arts. 142 y 143",
+   "norma": "BOE-A-1985-12666",
+   "detectado": true,
+   "tipo": "sinContenido|explicita",
+   "familia": "interna",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": ""
+  },
+  {
+   "clase": "error",
+   "caso": "LOPJ DA 1.ª.2 → art. 110",
+   "norma": "BOE-A-1985-12666",
+   "detectado": true,
+   "tipo": "sinContenido|implicita",
+   "familia": "interna",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": ""
+  },
+  {
+   "clase": "error",
+   "caso": "RIRPF 72.2 → LIRPF art. 20.3",
+   "norma": "BOE-A-2007-6820",
+   "detectado": false,
+   "tipo": "",
+   "familia": "",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": "se detecta, pero como cita a otra norma sin enlace del BOE: no se comprueba"
+  },
+  {
+   "clase": "intencionada",
+   "caso": "LOTC 50.1.a → arts. 41 a 46 (pasa por el 45)",
+   "norma": "BOE-A-1979-23709",
+   "detectado": false,
+   "tipo": "",
+   "familia": "",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": "la cita no se detecta (sin enlace del BOE y fuera de los patrones)"
+  },
+  {
+   "clase": "intencionada",
+   "caso": "LIRPF DT 6.ª → art. 20.2.b",
+   "norma": "BOE-A-2006-20764",
+   "detectado": false,
+   "tipo": "",
+   "familia": "",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": "se detecta y resuelve: ok"
+  },
+  {
+   "clase": "intencionada",
+   "caso": "LIRPF DT 16.ª → arts. 3, 63… 78",
+   "norma": "BOE-A-2006-20764",
+   "detectado": true,
+   "tipo": "sinContenido|explicita",
+   "familia": "interna",
+   "deliberada": "en su redacción vigente a 31 de diciembre de 2009",
+   "transitoria": "si",
+   "por_que_no": ""
+  },
+  {
+   "clase": "intencionada",
+   "caso": "LIRPF DT 24.ª → art. 43.1.a",
+   "norma": "BOE-A-2006-20764",
+   "detectado": false,
+   "tipo": "",
+   "familia": "",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": "se detecta y resuelve: ok"
+  },
+  {
+   "clase": "intencionada",
+   "caso": "LIRPF DT 25.ª.4 → art. 18.2.b",
+   "norma": "BOE-A-2006-20764",
+   "detectado": false,
+   "tipo": "",
+   "familia": "",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": "se detecta y resuelve: ok"
+  },
+  {
+   "clase": "intencionada",
+   "caso": "LIRPF DA 29.ª.2 → art. 68.7",
+   "norma": "BOE-A-2006-20764",
+   "detectado": true,
+   "tipo": "apartadoNoExiste|explicita",
+   "familia": "interna",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": ""
+  },
+  {
+   "clase": "intencionada",
+   "caso": "LOPJ DT 8.ª.5 → art. 357.3",
+   "norma": "BOE-A-1985-12666",
+   "detectado": false,
+   "tipo": "",
+   "familia": "",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": "se detecta y resuelve: ok"
+  },
+  {
+   "clase": "intencionada",
+   "caso": "RIRPF DT 9.ª → art. 54.4",
+   "norma": "BOE-A-2007-6820",
+   "detectado": true,
+   "tipo": "sinContenido|explicita",
+   "familia": "interna",
+   "deliberada": "",
+   "transitoria": "si",
+   "por_que_no": ""
+  },
+  {
+   "clase": "intencionada",
+   "caso": "RIRPF DT 10.ª.1 → art. 56",
+   "norma": "BOE-A-2007-6820",
+   "detectado": true,
+   "tipo": "sinContenido|explicita",
+   "familia": "interna",
+   "deliberada": "",
+   "transitoria": "si",
+   "por_que_no": ""
+  },
+  {
+   "clase": "intencionada",
+   "caso": "RIRPF DT 14.ª → LIRPF art. 20.1",
+   "norma": "BOE-A-2007-6820",
+   "detectado": false,
+   "tipo": "",
+   "familia": "",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": "se detecta, pero como cita a otra norma sin enlace del BOE: no se comprueba"
+  },
+  {
+   "clase": "intencionada",
+   "caso": "RIRPF DT 16.ª → LIRPF art. 18.2.b",
+   "norma": "BOE-A-2007-6820",
+   "detectado": false,
+   "tipo": "",
+   "familia": "",
+   "deliberada": "",
+   "transitoria": "",
+   "por_que_no": "se detecta, pero como cita a otra norma sin enlace del BOE: no se comprueba"
+  }
+ ]
+}

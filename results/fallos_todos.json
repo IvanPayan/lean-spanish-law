@@ -1,0 +1,33 @@
+{
+ "total": 20024,
+ "por_familia": {
+  "interna": 3640,
+  "externa_articulo": 1197,
+  "enlace": 15138,
+  "numeracion": 15,
+  "futuro": 34
+ },
+ "por_familia_y_tipo": {
+  "enlace|anulada": 14,
+  "enlace|caducado": 50,
+  "enlace|derogadaAntesDeLaRedaccion": 1080,
+  "enlace|derogadaDespues": 12725,
+  "enlace|sinContenido": 944,
+  "enlace|vigenciaAgotada": 325,
+  "externa_articulo|apartadoNoExiste": 155,
+  "externa_articulo|articuloNoExiste": 75,
+  "externa_articulo|caducado": 23,
+  "externa_articulo|sinContenido": 944,
+  "futuro|nace_rota": 10,
+  "futuro|se_arreglara": 9,
+  "futuro|se_rompera": 15,
+  "interna|apartadoNoExiste": 521,
+  "interna|articuloNoExiste": 2241,
+  "interna|caducado": 18,
+  "interna|sinContenido": 860,
+  "numeracion|numero_duplicado": 15
+ },
+ "con_formula_deliberada": 65,
+ "en_transitoria": 1708,
+ "en_explorador": 7299
+}

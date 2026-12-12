@@ -9,6 +9,12 @@ Uso: python3 -I tools/corpus.py RAIZ [ID ...]
 """
 import re, sys, os, json, gzip, html, csv, collections
 
+# Fecha de corte del corpus: la única que hay que cambiar para analizar otro día. FECHA elige la versión de
+# cada precepto: la vigente a esa fecha (por defecto, el corte) o, con FECHA=99999999, la última publicada,
+# aunque aún no esté en vigor (el estado en que dejarán la norma las reformas ya publicadas).
+CORTE = os.environ.get('CORTE', '20261211')
+FECHA = os.environ.get('FECHA', CORTE)
+
 SUF = r'(?:bis|ter|quater|quarter|quinquies|sexies|septies|octies|nonies|decies)'
 SUFS = rf'(?:\s{SUF})+'
 SUFS = rf'(?:\s(?:bis|ter|qu[aá]r?ter|quinquies|sexies|septies|octies|nonies|decies))+'
@@ -36,7 +42,8 @@ CARD = {'uno': 1, 'un': 1, 'dos': 2, 'tres': 3, 'cuatro': 4, 'cinco': 5, 'seis':
         'dieciocho': 18, 'diecinueve': 19, 'veinte': 20, 'veintiuno': 21, 'veintiún': 21, 'veintidós': 22, 'veintitrés': 23,
         'veinticuatro': 24, 'veinticinco': 25, 'veintiséis': 26, 'veintisiete': 27, 'veintiocho': 28, 'veintinueve': 29,
         'treinta': 30, 'cuarenta': 40, 'cincuenta': 50, 'sesenta': 60, 'setenta': 70, 'ochenta': 80, 'noventa': 90,
-        'cien': 100, 'ciento': 100, 'doscientos': 200, 'trescientos': 300, 'cuatrocientos': 400, 'quinientos': 500}
+        'cien': 100, 'ciento': 100, 'doscientos': 200, 'trescientos': 300, 'cuatrocientos': 400, 'quinientos': 500,
+        'seiscientos': 600, 'setecientos': 700, 'ochocientos': 800, 'novecientos': 900}
 
 UNID0, DEC0, ESP0 = UNID, DEC, ESP
 
@@ -93,13 +100,23 @@ def claves_titulo(tit):
     return []
 
 def texto(p):
-    return html.unescape(re.sub(r'<[^>]+>', '', p))
+    # el guion blando (U+00AD) parte palabras como «artícu\xadlo» sin verse: fuera
+    return html.unescape(re.sub(r'<[^>]+>', '', p)).replace('\xad', '')
 
 def ver_attrs(v):
     a = dict(re.findall(r'(\w+)="([^"]*)"', v[:300]))
     return a.get('id_norma', ''), a.get('fecha_vigencia', '')
 
-HOY = __import__('time').strftime('%Y%m%d')
+HOY = CORTE   # las caducidades se miden siempre en la fecha de corte
+
+def hasta(vers, fecha=None):
+    """Las versiones de un bloque en vigor hasta `fecha` (por defecto FECHA)."""
+    f = fecha or FECHA
+    return [v for v in vers if ver_attrs(v)[1] <= f]
+
+APT_VACIO = re.compile(r'^\s*(\d+)\.\s*\(?\s*(?:Sin contenido|Derogad[oa]|Suprimid[oa]|Anulad[oa])\s*\)?\.?\s*$', re.I)
+def vacios(paras):
+    return {m.group(1) for p in paras for m in [APT_VACIO.match(p)] if m}
 
 def cargar(xml):
     bloques = []
@@ -111,9 +128,9 @@ def cargar(xml):
     for bid, tipo, tit, cad, cont in bloques:
         if tipo != 'precepto':
             continue
-        vers = cont.split('<version')[1:]
+        vers = hasta(cont.split('<version')[1:])
         if not vers:
-            continue
+            continue   # aún no ha entrado en vigor
         ult = vers[-1]
         for viejo in re.findall(r'Anteriormente (?:era|fue) el (?:art[íi]culo|art\.)\s+(\d+(?:\s[a-z]+)?)', texto(cont)):
             renumerados[norm_art(viejo)] = tit
@@ -136,7 +153,9 @@ def cargar(xml):
         for k in ks:
             unidades[-1][k] = {
                 'bid': bid, 'tit': tit, 'id_mod': id_mod, 'fvig': fvig, 'nver': len(vers),
-                'apartados': {a for p in paras for a in re.findall(r'^\s*(\d+)\.(?:\s|[A-Za-z]|\d+\.)', p)},
+                # un apartado «2. (Suprimido)» no tiene contenido: cuenta como inexistente (con su marca aparte)
+                'apartados': {a for p in paras for a in re.findall(r'^\s*(\d+)\.(?:\s|[A-Za-z]|\d+\.)', p)} - vacios(paras),
+                'apartados_vacios': vacios(paras),
                 'sin_contenido': (not todo.strip()) or bool(re.match(r'^\s*\(?\s*(Sin contenido|Derogad[oa]|Suprimid[oa]|Anulad[oa])', todo, re.I))}
         if re.match(r'Disposici[óo]n derogatoria', tit or '') or MODIFICA.search(todo[:600]):
             excluidos += 1
@@ -162,8 +181,22 @@ def items(lst):
         prev = (art, apt, bool(re.search(r'[ºª]\s*$', it)))
     return out
 
+_U = r'(?:uno|un|dos|tres|cuatro|cinco|seis|siete|ocho|nueve)'
+_N = (r'(?:(?:cien|ciento|doscientos|trescientos|cuatrocientos|quinientos|seiscientos|setecientos|ochocientos|novecientos)(?:\s+)?)?'
+      r'(?:(?:treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa)(?:\s+y\s+' + _U + r')?|veinti\w+|veinte|diez|once|doce|trece|catorce|quince|dieci\w+|' + _U + r')?')
+CIT_LETRAS = re.compile(r'\b[Aa]rt[íi]culos\s+(?P<lst>(?:' + _N + r')(?:(?:\s*,\s*|\s+y\s+)(?:' + _N + r'))+)(?=[\s,.;:)])')
+def numeros_letras(lst):
+    """«cuarenta y dos y cuarenta y cinco» → [42, 45]. Solo listas de dos o más artículos en plural, para no
+    confundir «el artículo primero» de una norma con su artículo 1 si se numera de otra forma."""
+    out = []
+    for parte in re.split(r'\s*,\s*|\s+y\s+(?!' + _U + r'\b)', lst):
+        n = cardinal(parte.replace('cien ', 'ciento ').strip()) if parte.strip() else None
+        if n: out.append(n)
+    return out if len(out) >= 2 else []
+
 def ambito(p, ini, fin):
-    pre, post = p[max(0, ini - 25):ini], p[fin:fin + 160]
+    pre, post = p[max(0, ini - 25):ini], re.sub(r'^\s*\(\*+\)', '', p[fin:fin + 160])   # «59.3(*) de esta Ley»: llamada editorial
+    post = re.sub(r'^(?:\)?\.(?:\d+|[a-zñ])\)?\.?\s?[ªº]?)+', '', post)   # resto de la cita que el patrón no se comió: «14.5.b de la Ley», «35.c).4.ª de la Ley»
     if EXTERNA.match(post): return 'externa_o_ambigua'
     if INTERNA.match(post): return 'interna_explicita'
     if EXTERNA.match(post) or PRE_AMBIG.search(pre): return 'externa_o_ambigua'
@@ -175,9 +208,10 @@ def ambito(p, ini, fin):
     return 'interna_implicita'
 
 def analizar(nid, xml, rango=''):
-    reg_ajeno = not re.match(r'(Real Decreto|Decreto)$', rango)
+    reg_ajeno = not re.match(r'(Real Decreto|Decreto|Reglamento)$', rango)   # «de este Reglamento» en el Reglamento del Senado es propio
     es_ley = bool(re.search(r'\bLey\b|Decreto-ley|Decreto Legislativo|Decreto Foral Legislativo', rango))
     def ajena(post):   # "de esta ley" en un reglamento, "de este real decreto" en una ley: habla de otra norma
+        post = re.sub(r'^\s*\(\*+\)', '', post)
         if not es_ley and re.match(r'\W*(?:de|del)\s+(?:esta|la presente)\s+ley\b', post, re.I): return True
         if es_ley and re.match(r'\W*(?:de|del)\s+(?:este|el presente)\s+(?:real\s+)?decreto\b(?!\s+legislativo)', post, re.I) and 'Decreto' not in rango: return True
         return reg_ajeno and bool(re.match(r'\W*(?:de|del)\s+(?:este|el presente)\s+reglamento', post, re.I))
@@ -197,6 +231,11 @@ def analizar(nid, xml, rango=''):
                 if art not in todas and re.search(r' [a-z]$', art) and art[:-2] in todas: art = art[:-2]
                 if apt and len(apt) == 3 and art.isdigit() and len(art) <= 2 and (art + apt) in todas: art, apt = art + apt, None
                 cits.append((m, art, apt, amb))
+        for m in CIT_LETRAS.finditer(p):   # «los artículos cuarenta y dos y cuarenta y cinco»
+            amb = ambito(p, m.start(), m.end())
+            if amb == 'interna_explicita' and ajena(p[m.end():m.end() + 40]): amb = 'externa_o_ambigua'
+            for n in numeros_letras(m.group('lst')):
+                cits.append((m, str(n), None, amb))
         for m in APT.finditer(p):
             amb = ambito(p, m.start(), m.end())
             if amb == 'interna_explicita' and ajena(p[m.end():m.end() + 40]): amb = 'externa_o_ambigua'
@@ -227,6 +266,7 @@ def analizar(nid, xml, rango=''):
                 r['estado'] = 'ARTICULO_SIN_CONTENIDO'
             elif apt and len(dest) == 1 and dest[0]['apartados'] and apt not in dest[0]['apartados']:
                 r['estado'] = 'APARTADO_NO_EXISTE'
+                if apt in dest[0].get('apartados_vacios', ()): r['destino_version'] += ' (apartado suprimido)'
             else:
                 r['estado'] = 'ok'
             if dest and len(dest) == 1:

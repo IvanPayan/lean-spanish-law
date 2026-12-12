@@ -1,0 +1,234 @@
+{
+ "_nota": "Muestra aleatoria estratificada (tools/muestra.py, 10 por familia, semilla 20261212) de results/fallos_todos.csv.gz, revisada el 12/12/2026 contra el XML del BOE sin ver veredictos anteriores. La revisión la hizo el asistente de IA (Claude). «Real» quiere decir que el destino está vacío, derogado o no existe como dice el fallo; «deliberada», que el texto parece citarlo a propósito.",
+ "semilla": 20261212,
+ "por_familia": {
+  "enlace": {
+   "muestra": 10,
+   "reales": 10,
+   "deliberadas": 2,
+   "casos": [
+    {
+     "id": "699ab6dfb0a3",
+     "veredicto": "real",
+     "nota": "art. 13 de la Ley 33/1987 derogado en 1994; la cita de 1992 quedó desfasada"
+    },
+    {
+     "id": "774ceb46f7e5",
+     "veredicto": "real",
+     "nota": "el RD 463/2020 (estado de alarma) tiene la vigencia agotada"
+    },
+    {
+     "id": "6f9448d5d9a4",
+     "veredicto": "real",
+     "nota": "redacción de 2024 que enlaza al RD 889/2006, ya derogado"
+    },
+    {
+     "id": "280a0048c61e",
+     "veredicto": "real, quizá deliberada",
+     "nota": "disposición transitoria de 2024 que cita la Ley 3/1990, ya derogada"
+    },
+    {
+     "id": "3d54acda9ac4",
+     "veredicto": "real",
+     "nota": "art. 3 de la Ley 25/1998 derogado en 2025"
+    },
+    {
+     "id": "fb951a00a0a0",
+     "veredicto": "real, quizá deliberada",
+     "nota": "transitoria que cita la DA 12.ª de la Ley 34/1998, derogada en 2013"
+    },
+    {
+     "id": "be454d8f8006",
+     "veredicto": "real",
+     "nota": "art. 49 de la LODE derogado en 2003"
+    },
+    {
+     "id": "f86f3850054a",
+     "veredicto": "real",
+     "nota": "redacción de 2023 que remite al art. 38.4 de la Ley 30/1992, derogada en 2016"
+    },
+    {
+     "id": "d1cef8d870ee",
+     "veredicto": "real",
+     "nota": "redacción de 2024 que enlaza al texto refundido de la Ley del Mercado de Valores, derogado en 2023"
+    },
+    {
+     "id": "f122d9830b02",
+     "veredicto": "real",
+     "nota": "DA 14.ª de la Ley 4/1990 derogada en 1994"
+    }
+   ]
+  },
+  "externa_articulo": {
+   "muestra": 10,
+   "reales": 8,
+   "deliberadas": 2,
+   "casos": [
+    {
+     "id": "060b6931f6bd",
+     "veredicto": "falso positivo",
+     "nota": "el BOE enlaza al texto refundido concursal de 2020, pero la disposición habla de la Ley Concursal de 2003, que sí tenía art. 5 bis"
+    },
+    {
+     "id": "2568caa7bdf0",
+     "veredicto": "real",
+     "nota": "art. 2 del RD 1192/2012 derogado en 2018"
+    },
+    {
+     "id": "37bfff42d19c",
+     "veredicto": "real, deliberada",
+     "nota": "cita requisitos que debían cumplirse antes de 2012"
+    },
+    {
+     "id": "9196a60f4a62",
+     "veredicto": "real",
+     "nota": "art. 5 de la Ley 8/1972 derogado en 2003"
+    },
+    {
+     "id": "bff8046e637a",
+     "veredicto": "real, deliberada",
+     "nota": "«mientras tenga vigencia lo dispuesto en el artículo 1»"
+    },
+    {
+     "id": "60e4a0bcca78",
+     "veredicto": "real",
+     "nota": "art. 34 de la Ley 8/1972 derogado en 2003"
+    },
+    {
+     "id": "ce43963ad235",
+     "veredicto": "falso positivo",
+     "nota": "el art. 35 de la Ley riojana 7/2012 conserva texto en el XML; además la cita es la que suprime el impuesto"
+    },
+    {
+     "id": "980220041ec1",
+     "veredicto": "real",
+     "nota": "art. 110 de la LOPJ dentro de los arts. 107 a 148, derogados en 2013 (mismo caso que lean-ley-espanola)"
+    },
+    {
+     "id": "779c3a74692f",
+     "veredicto": "real",
+     "nota": "la reforma de 2026 del art. 4 de la Ley 40/2003 dejó sin apartado 3"
+    },
+    {
+     "id": "f1aed3764534",
+     "veredicto": "real",
+     "nota": "art. 555 del Código Penal suprimido en 2015"
+    }
+   ]
+  },
+  "interna_explicita": {
+   "muestra": 10,
+   "reales": 8,
+   "deliberadas": 1,
+   "casos": [
+    {
+     "id": "188241031980",
+     "veredicto": "real",
+     "nota": "art. 13 derogado en 2008"
+    },
+    {
+     "id": "8841b9dc210a",
+     "veredicto": "real",
+     "nota": "art. 52 derogado en 1994"
+    },
+    {
+     "id": "731842a5bbd7",
+     "veredicto": "real",
+     "nota": "arts. 10 a 18 derogados en 2016"
+    },
+    {
+     "id": "91bcd62809d9",
+     "veredicto": "real",
+     "nota": "el art. 20 tiene 10 apartados"
+    },
+    {
+     "id": "db113e5df197",
+     "veredicto": "real",
+     "nota": "art. 2 derogado en 2003"
+    },
+    {
+     "id": "86c28c912ede",
+     "veredicto": "falso positivo",
+     "nota": "ley modificadora (Ley 17/2007): «la presente Ley» es la Ley 54/1997 que modifica"
+    },
+    {
+     "id": "b3d0ca33d4fa",
+     "veredicto": "real",
+     "nota": "art. 20 suprimido"
+    },
+    {
+     "id": "467c13c88f0b",
+     "veredicto": "falso positivo",
+     "nota": "el art. 7 es un artículo modificador; su texto vive en la norma modificada"
+    },
+    {
+     "id": "f2f8f570137c",
+     "veredicto": "real",
+     "nota": "art. 34 anulado por el Tribunal Constitucional"
+    },
+    {
+     "id": "5b5ec01185af",
+     "veredicto": "real, transitoria agotada",
+     "nota": "la reforma de 2024 del art. 60 dejó sin apartado 7"
+    }
+   ]
+  },
+  "interna_implicita": {
+   "muestra": 10,
+   "reales": 0,
+   "deliberadas": 0,
+   "casos": [
+    {
+     "id": "5b4ea64d9ee4",
+     "veredicto": "falso positivo",
+     "nota": "cita a la Ley de Haciendas Locales, dentro de un texto entrecomillado"
+    },
+    {
+     "id": "ab9256f75760",
+     "veredicto": "falso positivo",
+     "nota": "«del Texto articulado»: otra norma"
+    },
+    {
+     "id": "1e0b23225045",
+     "veredicto": "falso positivo",
+     "nota": "Código Penal"
+    },
+    {
+     "id": "1cf1223dd062",
+     "veredicto": "falso positivo",
+     "nota": "«el citado artículo 26.2»: de la Ley 21/2013"
+    },
+    {
+     "id": "ea0b6511a834",
+     "veredicto": "falso positivo",
+     "nota": "«9.bis 2» mal leído"
+    },
+    {
+     "id": "c7b4c903a08a",
+     "veredicto": "falso positivo",
+     "nota": "disposición que modifica otra norma"
+    },
+    {
+     "id": "a4fc8540d3ff",
+     "veredicto": "falso positivo",
+     "nota": "cita a otra norma"
+    },
+    {
+     "id": "e4add812383c",
+     "veredicto": "falso positivo",
+     "nota": "«35-A-3.ª de la Ley General de Sanidad»"
+    },
+    {
+     "id": "d7d400bcbd7d",
+     "veredicto": "falso positivo",
+     "nota": "disposición que modifica otra norma"
+    },
+    {
+     "id": "dc3582ad791d",
+     "veredicto": "falso positivo",
+     "nota": "corrección de errores de otra norma («donde dice… debe decir»)"
+    }
+   ]
+  }
+ }
+}

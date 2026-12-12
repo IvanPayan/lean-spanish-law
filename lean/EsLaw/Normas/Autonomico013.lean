@@ -92,7 +92,7 @@ def «BOE-A-2017-2421» : Norma where
     ⟨1152000000, [1, 2, 3], false, true⟩,
     ⟨1280000000, [], false, true⟩,
     ⟨1408000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨1536000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1536000000, [1, 2, 3], false, true⟩,
     ⟨1664000000, [], true, true⟩,
     ⟨1792000000, [1, 2, 3, 4], false, true⟩,
     ⟨1920000000, [1, 2, 3], false, true⟩,
@@ -302,20 +302,19 @@ def «BOE-A-2017-2424» : Norma where
     ⟨13184000000, [1, 2], false, true⟩,
     ⟨13312000000, [1, 2], false, true⟩]
   citas := [
-    ⟨0, 256000000, none, false⟩,
-    ⟨1, 4608000000, none, false⟩,
-    ⟨9, 4736000000, none, true⟩,
-    ⟨7, 5504000000, none, false⟩,
-    ⟨8, 7168000000, none, false⟩,
-    ⟨2, 7424000000, none, true⟩,
-    ⟨3, 7424000000, some 3, true⟩,
-    ⟨4, 7424000000, none, true⟩,
-    ⟨5, 9984000000, some 3, false⟩,
-    ⟨6, 12928000000, none, false⟩]
+    ⟨0, 4608000000, none, false⟩,
+    ⟨8, 4736000000, none, true⟩,
+    ⟨6, 5504000000, none, false⟩,
+    ⟨7, 7168000000, none, false⟩,
+    ⟨1, 7424000000, none, true⟩,
+    ⟨2, 7424000000, some 3, true⟩,
+    ⟨3, 7424000000, none, true⟩,
+    ⟨4, 9984000000, some 3, false⟩,
+    ⟨5, 12928000000, none, false⟩]
 
 /-- Ley 5/2017, de 10 de febrero, de pesca marítima y acuicultura de la Comunitat Valenciana.
 
-10 remisiones internas, 0 no resuelven. -/
+9 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2017-2424».remisiones : bienFormada «BOE-A-2017-2424» = true ∧ fallos «BOE-A-2017-2424» = [] := by
   decide +kernel
 
@@ -374,7 +373,7 @@ def «BOE-A-2017-2466» : Norma where
     ⟨79494528000, [1, 2, 3], false, true⟩,
     ⟨79494656000, [1, 2], false, true⟩,
     ⟨79494784000, [1, 2, 3, 4], false, true⟩,
-    ⟨79494912000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨79494912000, [1, 2, 4, 5, 6], false, true⟩,
     ⟨79495040000, [1, 2], false, true⟩,
     ⟨79495168000, [1, 2], false, true⟩,
     ⟨79495296000, [], false, true⟩,
@@ -411,7 +410,7 @@ def «BOE-A-2017-2466» : Norma where
     ⟨79619840000, [], false, true⟩,
     ⟨79619968000, [1, 2, 3, 4], false, true⟩,
     ⟨79620096000, [1, 2], false, true⟩,
-    ⟨79620224000, [], false, true⟩,
+    ⟨79620224000, [1, 2], false, true⟩,
     ⟨79620352000, [1, 2], false, true⟩,
     ⟨79620480000, [1, 2, 3], false, true⟩,
     ⟨79620608000, [1, 2, 3, 4], false, true⟩,
@@ -668,15 +667,12 @@ theorem «BOE-A-2017-3069».remisiones : bienFormada «BOE-A-2017-3069» = true 
 def «BOE-A-2017-3481» : Norma where
   articulos := [
     ⟨128000000, [1, 2, 3], false, true⟩]
-  citas := [
-    ⟨0, 384000000, some 1, false⟩]
+  citas := []
 
 /-- Decreto-ley 1/2017, de 14 de febrero, por el que se crea y se regula el Registro de grupos de interés de Cataluña.
 
-1 remisiones internas, 1 no resuelven (norma modificadora):
-* cita 0: Artículo único → «artículo 3.1» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2017-3481».remisiones : bienFormada «BOE-A-2017-3481» = true ∧ fallos «BOE-A-2017-3481» = [
-      ⟨0, .articuloNoExiste⟩] := by
+0 remisiones internas, 0 no resuelven (norma modificadora). -/
+theorem «BOE-A-2017-3481».remisiones : bienFormada «BOE-A-2017-3481» = true ∧ fallos «BOE-A-2017-3481» = [] := by
   decide +kernel
 
 /-- Ley 2/2017, de 8 de febrero, de medidas fiscales, administrativas y de ordenación. (Ley; texto consolidado actualizado el 19/02/2026) -/
@@ -1010,7 +1006,7 @@ def «BOE-A-2017-490» : Norma where
     ⟨256000000, [], false, true⟩,
     ⟨384000000, [1, 2], false, true⟩,
     ⟨512000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨640000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨640000000, [5], false, true⟩,
     ⟨768000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨896000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1024000000, [], false, true⟩,
@@ -1443,29 +1439,20 @@ def «BOE-A-2017-522» : Norma where
     ⟨2176000000, [1, 2], false, true⟩,
     ⟨2304000000, [1, 2], false, true⟩]
   citas := [
-    ⟨1, 512000000, none, false⟩,
-    ⟨2, 640000000, some 7, false⟩,
-    ⟨4, 640000000, none, true⟩,
-    ⟨6, 768000000, some 3, false⟩,
-    ⟨3, 1280000000, none, false⟩,
-    ⟨7, 2048000000, none, false⟩,
-    ⟨0, 14208000000, none, false⟩,
-    ⟨5, 16768000000, some 1, false⟩]
+    ⟨0, 512000000, none, false⟩,
+    ⟨2, 640000000, none, true⟩,
+    ⟨3, 768000000, some 3, false⟩,
+    ⟨1, 1280000000, none, false⟩,
+    ⟨4, 2048000000, none, false⟩]
 
 /-- Ley 4/2016, de 23 de diciembre, de medidas de protección del derecho a la vivienda de las personas en riesgo de exclusión residencial.
 
-8 remisiones internas, 5 no resuelven:
-* cita 2: Artículo 16 → «artículo 5.7» (implícita): `sinContenido`
-* cita 4: Disposición adicional quinta → «artículo 5» (explícita): `sinContenido`
-* cita 6: Disposición adicional octava → «artículo 6.3» (implícita): `sinContenido`
-* cita 0: Artículo 4 → «artículo 111-2» (implícita): `articuloNoExiste`
-* cita 5: Disposición adicional séptima → «artículo 131.1» (implícita): `articuloNoExiste` -/
+5 remisiones internas, 2 no resuelven:
+* cita 2: Disposición adicional quinta → «artículo 5» (explícita): `sinContenido`
+* cita 3: Disposición adicional octava → «artículo 6.3» (implícita): `sinContenido` -/
 theorem «BOE-A-2017-522».remisiones : bienFormada «BOE-A-2017-522» = true ∧ fallos «BOE-A-2017-522» = [
       ⟨2, .sinContenido⟩,
-      ⟨4, .sinContenido⟩,
-      ⟨6, .sinContenido⟩,
-      ⟨0, .articuloNoExiste⟩,
-      ⟨5, .articuloNoExiste⟩] := by
+      ⟨3, .sinContenido⟩] := by
   decide +kernel
 
 /-- Ley 5/2016, de 23 de diciembre, del Plan estadístico de Cataluña 2017-2020 y de modificación de la Ley 23/1998, de estadística de Cataluña. (Ley; texto consolidado actualizado el 19/12/2025) -/
@@ -1499,16 +1486,13 @@ def «BOE-A-2017-523» : Norma where
     ⟨3328000000, [], false, true⟩,
     ⟨3456000000, [], false, true⟩]
   citas := [
-    ⟨4, 256000000, none, false⟩,
     ⟨0, 512000000, none, false⟩,
     ⟨1, 512000000, none, false⟩,
-    ⟨2, 512000000, none, false⟩,
-    ⟨3, 512000000, none, false⟩,
-    ⟨5, 1280000000, none, false⟩]
+    ⟨2, 512000000, none, false⟩]
 
 /-- Ley 5/2016, de 23 de diciembre, del Plan estadístico de Cataluña 2017-2020 y de modificación de la Ley 23/1998, de estadística de Cataluña.
 
-6 remisiones internas, 0 no resuelven. -/
+3 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2017-523».remisiones : bienFormada «BOE-A-2017-523» = true ∧ fallos «BOE-A-2017-523» = [] := by
   decide +kernel
 
@@ -1549,21 +1533,20 @@ def «BOE-A-2017-5627» : Norma where
     ⟨2, 896000000, none, false⟩,
     ⟨3, 896000000, none, false⟩,
     ⟨4, 896000000, none, false⟩,
-    ⟨5, 896000000, none, false⟩,
+    ⟨9, 896000000, none, false⟩,
     ⟨10, 896000000, none, false⟩,
-    ⟨11, 896000000, none, false⟩,
     ⟨0, 1024000000, some 3, true⟩,
-    ⟨12, 1280000000, none, false⟩,
-    ⟨13, 1408000000, some 2, true⟩,
-    ⟨6, 1536000000, none, false⟩,
-    ⟨7, 1664000000, some 3, false⟩,
-    ⟨14, 1664000000, none, true⟩,
-    ⟨8, 1792000000, none, false⟩,
-    ⟨9, 2176000000, none, false⟩]
+    ⟨11, 1280000000, none, false⟩,
+    ⟨12, 1408000000, some 2, true⟩,
+    ⟨5, 1536000000, none, false⟩,
+    ⟨6, 1664000000, some 3, false⟩,
+    ⟨13, 1664000000, none, true⟩,
+    ⟨7, 1792000000, none, false⟩,
+    ⟨8, 2176000000, none, false⟩]
 
 /-- Ley 4/2017, de 28 de abril, por la que se regula la Renta de Ciudadanía de La Rioja.
 
-15 remisiones internas, 0 no resuelven. -/
+14 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2017-5627».remisiones : bienFormada «BOE-A-2017-5627» = true ∧ fallos «BOE-A-2017-5627» = [] := by
   decide +kernel
 
@@ -1723,12 +1706,11 @@ def «BOE-A-2017-6070» : Norma where
     ⟨384000000, [], false, true⟩,
     ⟨512000000, [], false, true⟩,
     ⟨640000000, [], false, true⟩]
-  citas := [
-    ⟨0, 512000000, none, false⟩]
+  citas := []
 
 /-- Ley 3/2017, de 2 de mayo, de regulación de los senderos de la Comunidad Autónoma de Andalucía.
 
-1 remisiones internas, 0 no resuelven. -/
+0 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2017-6070».remisiones : bienFormada «BOE-A-2017-6070» = true ∧ fallos «BOE-A-2017-6070» = [] := by
   decide +kernel
 
@@ -1906,7 +1888,7 @@ def «BOE-A-2017-657» : Norma where
     ⟨10240000000, [1, 2, 3], false, true⟩,
     ⟨10368000000, [1, 2, 3], false, true⟩,
     ⟨10496000000, [1, 2], false, true⟩,
-    ⟨10624000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨10624000000, [1, 3, 4, 5], false, true⟩,
     ⟨10752000000, [1, 2, 3], false, true⟩,
     ⟨10880000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨10880000064, [], false, true⟩,
@@ -3000,7 +2982,6 @@ def «BOE-A-2017-9799» : Norma where
     ⟨7, 512000000, none, false⟩,
     ⟨5, 896000000, some 1, false⟩,
     ⟨12, 896000000, none, false⟩,
-    ⟨21, 896000000, some 1, false⟩,
     ⟨8, 1280000000, some 5, false⟩,
     ⟨18, 1280000000, some 2, false⟩,
     ⟨9, 1408000000, none, false⟩,
@@ -3019,7 +3000,7 @@ def «BOE-A-2017-9799» : Norma where
 
 /-- Ley 14/2017, de 20 de julio, de la renta garantizada de ciudadanía.
 
-22 remisiones internas, 0 no resuelven. -/
+21 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2017-9799».remisiones : bienFormada «BOE-A-2017-9799» = true ∧ fallos «BOE-A-2017-9799» = [] := by
   decide +kernel
 
@@ -3027,7 +3008,7 @@ theorem «BOE-A-2017-9799».remisiones : bienFormada «BOE-A-2017-9799» = true 
 def «BOE-A-2017-9800» : Norma where
   articulos := [
     ⟨128000000, [1, 2, 3, 4], false, true⟩,
-    ⟨256000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨256000000, [2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨384000000, [], false, true⟩,
     ⟨512000000, [], false, true⟩,
     ⟨640000000, [1, 2], false, true⟩,
@@ -3909,12 +3890,12 @@ def «BOE-A-2018-11933» : Norma where
     ⟨1024000000, [], false, true⟩,
     ⟨1152000000, [], true, true⟩,
     ⟨1280000000, [3], false, true⟩,
-    ⟨1408000000, [1, 2], false, true⟩,
+    ⟨1408000000, [2], false, true⟩,
     ⟨1536000000, [1, 2], false, true⟩,
     ⟨1664000000, [1, 2], false, true⟩,
     ⟨1792000000, [4], false, true⟩,
     ⟨1920000000, [], true, true⟩,
-    ⟨2048000000, [1, 2, 3], false, true⟩,
+    ⟨2048000000, [1, 2], false, true⟩,
     ⟨2176000000, [1, 2, 3], false, true⟩,
     ⟨2304000000, [1, 2, 3, 4], false, true⟩,
     ⟨2432000000, [1, 2], false, true⟩,
@@ -3931,7 +3912,7 @@ def «BOE-A-2018-11933» : Norma where
     ⟨3840000000, [], false, true⟩,
     ⟨3968000000, [], true, true⟩,
     ⟨4096000000, [], false, true⟩,
-    ⟨4224000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨4224000000, [1, 2, 4], false, true⟩,
     ⟨4352000000, [1, 2], false, true⟩]
   citas := []
 
@@ -3974,13 +3955,12 @@ def «BOE-A-2018-12401» : Norma where
     ⟨2048000000, [1, 2], false, true⟩,
     ⟨2176000000, [1, 2], false, true⟩]
   citas := [
-    ⟨0, 128000000, none, false⟩,
-    ⟨2, 768000000, some 1, false⟩,
-    ⟨1, 1024000000, some 2, false⟩]
+    ⟨1, 768000000, some 1, false⟩,
+    ⟨0, 1024000000, some 2, false⟩]
 
 /-- Decreto-ley 4/2018, de 17 de julio, por el que se asume la gestión directa del servicio de abastecimiento de agua a poblaciones por medio de las instalaciones de la red de abastecimiento Ter-Llobregat de titularidad de la Generalidad y se crea el Ente de Abastecimiento de Agua Ter-Llobregat.
 
-3 remisiones internas, 0 no resuelven. -/
+2 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2018-12401».remisiones : bienFormada «BOE-A-2018-12401» = true ∧ fallos «BOE-A-2018-12401» = [] := by
   decide +kernel
 
@@ -4561,7 +4541,7 @@ def «BOE-A-2018-15240» : Norma where
     ⟨6144000000, [1, 2], false, true⟩,
     ⟨6272000000, [1, 2], false, true⟩,
     ⟨6400000000, [1, 2, 3], false, true⟩,
-    ⟨6528000000, [1, 2, 3, 4], false, true⟩,
+    ⟨6528000000, [1, 2, 4], false, true⟩,
     ⟨6656000000, [1, 2], false, true⟩,
     ⟨6784000000, [1, 2], false, true⟩,
     ⟨6912000000, [1, 2, 3], false, true⟩,
@@ -4654,7 +4634,7 @@ theorem «BOE-A-2018-15240».remisiones : bienFormada «BOE-A-2018-15240» = tru
 /-- Ley 5/2018, de 19 de octubre, de gratuidad de los libros de texto y material curricular. (Ley; texto consolidado actualizado el 20/12/2025) -/
 def «BOE-A-2018-15241» : Norma where
   articulos := [
-    ⟨128000000, [1, 2], false, true⟩,
+    ⟨128000000, [1], false, true⟩,
     ⟨256000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨384000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨512000000, [1, 2, 3], false, true⟩,
@@ -4958,12 +4938,12 @@ def «BOE-A-2018-16341» : Norma where
     ⟨3584000000, [1, 2], false, true⟩,
     ⟨3712000000, [1, 2, 3], false, true⟩,
     ⟨3840000000, [], false, true⟩,
-    ⟨3968000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
+    ⟨3968000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨4096000000, [1, 2, 3, 4], false, true⟩,
     ⟨4224000000, [1, 2, 3], false, true⟩,
     ⟨4352000000, [], false, true⟩,
     ⟨4480000000, [1, 2, 3, 4], false, true⟩,
-    ⟨4608000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨4608000000, [1, 2, 4, 5, 7], false, true⟩,
     ⟨4736000000, [1, 2, 3], false, true⟩,
     ⟨4864000000, [], true, true⟩,
     ⟨4992000000, [], false, true⟩,
@@ -4977,7 +4957,7 @@ def «BOE-A-2018-16341» : Norma where
     ⟨6016000000, [], false, true⟩,
     ⟨6144000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨6272000000, [], true, true⟩,
-    ⟨6400000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨6400000000, [1, 4, 5, 6], false, true⟩,
     ⟨6528000000, [1, 2], false, true⟩]
   citas := [
     ⟨2, 4096000000, none, false⟩,
@@ -5044,7 +5024,6 @@ def «BOE-A-2018-16342» : Norma where
     ⟨21, 256000000, none, false⟩,
     ⟨2, 640000000, none, false⟩,
     ⟨3, 640000000, some 2, false⟩,
-    ⟨22, 768000000, some 1, false⟩,
     ⟨15, 1152000000, none, false⟩,
     ⟨17, 1152000000, none, true⟩,
     ⟨11, 1536000000, none, true⟩,
@@ -5064,7 +5043,7 @@ def «BOE-A-2018-16342» : Norma where
 
 /-- Ley 22/2018, de 6 de noviembre, de Inspección General de Servicios y del sistema de alertas para la prevención de malas prácticas en la Administración de la Generalitat y su sector público instrumental.
 
-23 remisiones internas, 0 no resuelven. -/
+22 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2018-16342».remisiones : bienFormada «BOE-A-2018-16342» = true ∧ fallos «BOE-A-2018-16342» = [] := by
   decide +kernel
 
@@ -5449,7 +5428,7 @@ def «BOE-A-2018-16533» : Norma where
     ⟨1024000000, [1, 2], false, true⟩,
     ⟨1152000000, [1, 2], false, true⟩,
     ⟨1280000000, [1, 2], false, true⟩,
-    ⟨1408000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨1408000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨1536000000, [1, 2, 3], false, true⟩,
     ⟨1664000000, [1, 2, 3, 4], false, true⟩,
     ⟨1792000000, [1, 2, 3, 4], false, true⟩,
@@ -6371,8 +6350,7 @@ def «BOE-A-2018-1870» : Norma where
     ⟨6, 256000000, some 1, false⟩,
     ⟨7, 256000000, some 1, false⟩,
     ⟨8, 256000000, some 1, false⟩,
-    ⟨165, 256000000, some 3, false⟩,
-    ⟨182, 256000000, some 1, false⟩,
+    ⟨181, 256000000, some 1, false⟩,
     ⟨9, 384000000, some 7, false⟩,
     ⟨10, 384000000, some 7, false⟩,
     ⟨11, 384000000, some 7, false⟩,
@@ -6529,28 +6507,28 @@ def «BOE-A-2018-1870» : Norma where
     ⟨162, 3712000000, some 4, false⟩,
     ⟨163, 3712000000, some 4, false⟩,
     ⟨164, 3712000000, some 4, false⟩,
+    ⟨182, 3712000000, some 1, false⟩,
     ⟨183, 3712000000, some 1, false⟩,
-    ⟨184, 3712000000, some 1, false⟩,
-    ⟨166, 3968000000, some 2, false⟩,
-    ⟨167, 3968000000, some 3, false⟩,
-    ⟨168, 4224000000, some 1, false⟩,
-    ⟨169, 4224000000, some 4, false⟩,
-    ⟨170, 4224000000, some 1, false⟩,
-    ⟨171, 4224000000, some 4, false⟩,
-    ⟨172, 4224000000, some 1, false⟩,
-    ⟨173, 4224000000, some 4, false⟩,
-    ⟨174, 4224000000, some 1, false⟩,
-    ⟨175, 4224000000, some 4, false⟩,
-    ⟨176, 4224000000, some 1, false⟩,
-    ⟨177, 4224000000, some 4, false⟩,
-    ⟨178, 4224000000, some 1, false⟩,
-    ⟨179, 4224000000, some 4, false⟩,
-    ⟨180, 4224000000, some 1, false⟩,
-    ⟨181, 4352000000, some 1, false⟩]
+    ⟨165, 3968000000, some 2, false⟩,
+    ⟨166, 3968000000, some 3, false⟩,
+    ⟨167, 4224000000, some 1, false⟩,
+    ⟨168, 4224000000, some 4, false⟩,
+    ⟨169, 4224000000, some 1, false⟩,
+    ⟨170, 4224000000, some 4, false⟩,
+    ⟨171, 4224000000, some 1, false⟩,
+    ⟨172, 4224000000, some 4, false⟩,
+    ⟨173, 4224000000, some 1, false⟩,
+    ⟨174, 4224000000, some 4, false⟩,
+    ⟨175, 4224000000, some 1, false⟩,
+    ⟨176, 4224000000, some 4, false⟩,
+    ⟨177, 4224000000, some 1, false⟩,
+    ⟨178, 4224000000, some 4, false⟩,
+    ⟨179, 4224000000, some 1, false⟩,
+    ⟨180, 4352000000, some 1, false⟩]
 
 /-- Ley 20/2017, de 28 de diciembre, de tasas.
 
-185 remisiones internas, 0 no resuelven. -/
+184 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2018-1870».remisiones : bienFormada «BOE-A-2018-1870» = true ∧ fallos «BOE-A-2018-1870» = [] := by
   decide +kernel
 
@@ -6623,7 +6601,7 @@ def «BOE-A-2018-3361» : Norma where
     ⟨3584000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨3712000000, [1, 2, 3, 4], false, true⟩,
     ⟨3840000000, [1, 2, 3, 4], false, true⟩,
-    ⟨3968000000, [1, 2, 3], false, true⟩,
+    ⟨3968000000, [1, 3], false, true⟩,
     ⟨4096000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨4224000000, [], false, true⟩,
     ⟨4352000000, [1, 2, 3], false, true⟩,
@@ -6946,18 +6924,17 @@ def «BOE-A-2018-5394» : Norma where
     ⟨6016000000, [], true, true⟩]
   citas := [
     ⟨0, 3072000000, some 1, true⟩,
-    ⟨4, 3072000000, some 1, false⟩,
     ⟨1, 3584000000, none, false⟩,
     ⟨3, 4224000000, some 4, true⟩,
     ⟨2, 4480000000, none, true⟩,
-    ⟨5, 5248000000, none, false⟩]
+    ⟨4, 5248000000, none, false⟩]
 
 /-- Ley 5/2018, de 6 de marzo, de la Huerta de València.
 
-6 remisiones internas, 1 no resuelven:
-* cita 5: Disposición transitoria cuarta → «artículo 41» (implícita): `sinContenido` -/
+5 remisiones internas, 1 no resuelven:
+* cita 4: Disposición transitoria cuarta → «artículo 41» (implícita): `sinContenido` -/
 theorem «BOE-A-2018-5394».remisiones : bienFormada «BOE-A-2018-5394» = true ∧ fallos «BOE-A-2018-5394» = [
-      ⟨5, .sinContenido⟩] := by
+      ⟨4, .sinContenido⟩] := by
   decide +kernel
 
 /-- Ley 7/2018, de 26 de marzo, de Seguridad Ferroviaria. (Ley; texto consolidado actualizado el 21/07/2026) -/
@@ -7136,7 +7113,7 @@ def «BOE-A-2018-6001» : Norma where
     ⟨5376000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], false, true⟩,
     ⟨5504000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
     ⟨5632000000, [1, 2], false, true⟩,
-    ⟨5760000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨5760000000, [1, 2, 3, 5, 6], false, true⟩,
     ⟨5888000000, [1, 2, 3], false, true⟩,
     ⟨6016000000, [1, 2], false, true⟩,
     ⟨6144000000, [1, 2, 3, 4], false, true⟩,
@@ -8054,7 +8031,7 @@ def «BOE-A-2018-7642» : Norma where
     ⟨2432000000, [1, 2, 3, 4], false, true⟩,
     ⟨2560000000, [1, 2], false, true⟩,
     ⟨2688000000, [1, 2], false, true⟩,
-    ⟨2816000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], false, true⟩,
+    ⟨2816000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14], false, true⟩,
     ⟨2944000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], false, true⟩,
     ⟨3072000000, [1, 2, 3], false, true⟩,
     ⟨3200000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
@@ -8278,7 +8255,7 @@ def «BOE-A-2018-806» : Norma where
     ⟨2944000000, [1, 2, 3], false, true⟩,
     ⟨3072000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨3200000000, [1, 2], false, true⟩,
-    ⟨3328000000, [1, 2], false, true⟩,
+    ⟨3328000000, [1], false, true⟩,
     ⟨3456000000, [1, 2], false, true⟩,
     ⟨3584000000, [1, 2, 3], false, true⟩,
     ⟨3712000000, [1, 2, 3, 4, 5], false, true⟩,
@@ -8546,7 +8523,7 @@ def «BOE-A-2018-806» : Norma where
     ⟨34, 4736000000, none, true⟩,
     ⟨38, 4736000000, none, true⟩,
     ⟨45, 4736000000, none, true⟩,
-    ⟨103, 4736000000, none, false⟩,
+    ⟨103, 4736000000, none, true⟩,
     ⟨241, 4736000000, none, true⟩,
     ⟨49, 4992000000, none, true⟩,
     ⟨239, 5120000000, none, true⟩,
@@ -8944,10 +8921,10 @@ def «BOE-A-2018-8159» : Norma where
     ⟨4, 512000000, none, false⟩,
     ⟨17, 512000000, none, false⟩,
     ⟨19, 512000000, none, false⟩,
-    ⟨23, 512000000, none, false⟩,
+    ⟨22, 512000000, none, false⟩,
+    ⟨25, 512000000, none, false⟩,
     ⟨26, 512000000, none, false⟩,
-    ⟨27, 512000000, none, false⟩,
-    ⟨38, 512000000, none, false⟩,
+    ⟨37, 512000000, none, false⟩,
     ⟨9, 640000000, none, false⟩,
     ⟨10, 768000000, none, false⟩,
     ⟨11, 896000000, none, false⟩,
@@ -8959,44 +8936,43 @@ def «BOE-A-2018-8159» : Norma where
     ⟨15, 1408000000, none, false⟩,
     ⟨7, 1408000064, none, true⟩,
     ⟨6, 1408000192, none, false⟩,
-    ⟨30, 1408000320, none, true⟩,
-    ⟨31, 1408000320, some 2, true⟩,
+    ⟨29, 1408000320, none, true⟩,
+    ⟨30, 1408000320, some 2, true⟩,
     ⟨2, 2560000000, none, false⟩,
-    ⟨22, 2560000000, some 2, false⟩,
-    ⟨39, 2560000000, none, false⟩,
-    ⟨32, 3200000000, none, true⟩,
-    ⟨34, 3200000000, none, false⟩,
-    ⟨33, 3584000000, none, true⟩,
-    ⟨35, 3584000000, none, false⟩,
-    ⟨24, 3840000000, none, true⟩,
+    ⟨38, 2560000000, none, false⟩,
+    ⟨31, 3200000000, none, true⟩,
+    ⟨33, 3200000000, none, false⟩,
+    ⟨32, 3584000000, none, true⟩,
+    ⟨34, 3584000000, none, false⟩,
+    ⟨23, 3840000000, none, true⟩,
     ⟨16, 3968000000, none, true⟩,
     ⟨18, 3968000000, none, true⟩,
     ⟨20, 3968000000, none, true⟩,
     ⟨21, 3968000000, none, true⟩,
-    ⟨25, 3968000000, none, true⟩,
+    ⟨24, 3968000000, none, true⟩,
+    ⟨27, 3968000000, none, true⟩,
     ⟨28, 3968000000, none, true⟩,
-    ⟨29, 3968000000, none, true⟩,
+    ⟨44, 7168000000, some 3, true⟩,
     ⟨45, 7168000000, some 3, true⟩,
-    ⟨46, 7168000000, some 3, true⟩,
-    ⟨43, 7424000000, none, true⟩,
-    ⟨44, 7424000000, some 2, true⟩,
-    ⟨41, 7552000000, none, true⟩,
-    ⟨42, 7552000000, some 2, true⟩,
-    ⟨47, 7680000000, none, true⟩,
-    ⟨48, 7680000000, some 1, true⟩,
-    ⟨49, 7680000000, none, true⟩,
-    ⟨50, 7680000000, some 1, true⟩,
-    ⟨36, 8832000000, some 2, false⟩,
-    ⟨37, 8832000000, some 2, true⟩,
-    ⟨40, 8832000000, some 2, true⟩,
-    ⟨52, 9216000000, some 2, true⟩,
-    ⟨54, 9216000000, none, false⟩,
-    ⟨53, 9856000000, none, true⟩,
-    ⟨51, 12160000000, none, true⟩]
+    ⟨42, 7424000000, none, true⟩,
+    ⟨43, 7424000000, some 2, true⟩,
+    ⟨40, 7552000000, none, true⟩,
+    ⟨41, 7552000000, some 2, true⟩,
+    ⟨46, 7680000000, none, true⟩,
+    ⟨47, 7680000000, some 1, true⟩,
+    ⟨48, 7680000000, none, true⟩,
+    ⟨49, 7680000000, some 1, true⟩,
+    ⟨35, 8832000000, some 2, false⟩,
+    ⟨36, 8832000000, some 2, true⟩,
+    ⟨39, 8832000000, some 2, true⟩,
+    ⟨51, 9216000000, some 2, true⟩,
+    ⟨53, 9216000000, none, false⟩,
+    ⟨52, 9856000000, none, true⟩,
+    ⟨50, 12160000000, none, true⟩]
 
 /-- Decreto Legislativo 1/2018, de 10 de abril, por el que se aprueba el texto refundido de las disposiciones legales de la Comunidad Autónoma de Extremadura en materia de tributos cedidos por el Estado.
 
-55 remisiones internas, 0 no resuelven. -/
+54 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2018-8159».remisiones : bienFormada «BOE-A-2018-8159» = true ∧ fallos «BOE-A-2018-8159» = [] := by
   decide +kernel
 
@@ -9327,7 +9303,7 @@ def «BOE-A-2018-8950» : Norma where
     ⟨1280000000, [1, 2, 3, 4], false, true⟩,
     ⟨1408000000, [], true, true⟩,
     ⟨1536000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
-    ⟨1664000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
+    ⟨1664000000, [1, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
     ⟨1792000000, [1, 2, 3], false, true⟩,
     ⟨1920000000, [1, 2], false, true⟩,
     ⟨2048000000, [], false, true⟩,
@@ -9406,8 +9382,8 @@ def «BOE-A-2018-8950» : Norma where
     ⟨11264000000, [1, 2, 3, 4], false, true⟩,
     ⟨11392000000, [1, 2, 3, 4], false, true⟩,
     ⟨11520000000, [], false, true⟩,
-    ⟨11648000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
-    ⟨11776000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20], false, true⟩,
+    ⟨11648000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
+    ⟨11776000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20], false, true⟩,
     ⟨11904000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨12032000000, [1, 2, 3], false, true⟩,
     ⟨12160000000, [1, 2, 3], false, true⟩,
@@ -9420,21 +9396,20 @@ def «BOE-A-2018-8950» : Norma where
     ⟨13056000000, [1, 2], false, true⟩]
   citas := [
     ⟨0, 256000000, some 3, false⟩,
-    ⟨1, 384000000, some 1, false⟩,
-    ⟨9, 1152000000, none, false⟩,
-    ⟨10, 1536000000, none, false⟩,
-    ⟨11, 1664000000, none, false⟩,
-    ⟨6, 2560000000, some 2, true⟩,
-    ⟨7, 5760000000, none, true⟩,
-    ⟨8, 5760000000, some 3, true⟩,
-    ⟨4, 6656000000, none, true⟩,
-    ⟨2, 6784000000, none, true⟩,
-    ⟨3, 6784000000, some 5, true⟩,
-    ⟨5, 8192000000, some 1, false⟩]
+    ⟨8, 1152000000, none, false⟩,
+    ⟨9, 1536000000, none, false⟩,
+    ⟨10, 1664000000, none, false⟩,
+    ⟨5, 2560000000, some 2, true⟩,
+    ⟨6, 5760000000, none, true⟩,
+    ⟨7, 5760000000, some 3, true⟩,
+    ⟨3, 6656000000, none, true⟩,
+    ⟨1, 6784000000, none, true⟩,
+    ⟨2, 6784000000, some 5, true⟩,
+    ⟨4, 8192000000, some 1, false⟩]
 
 /-- Ley 15/2018, de 7 de junio, de turismo, ocio y hospitalidad de la Comunitat Valenciana.
 
-12 remisiones internas, 0 no resuelven. -/
+11 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2018-8950».remisiones : bienFormada «BOE-A-2018-8950» = true ∧ fallos «BOE-A-2018-8950» = [] := by
   decide +kernel
 
@@ -9590,23 +9565,21 @@ def «BOE-A-2018-8953» : Norma where
     ⟨9856000000, [1, 2], false, true⟩,
     ⟨9984000000, [1, 2], false, true⟩]
   citas := [
-    ⟨2, 256000000, none, false⟩,
-    ⟨3, 256000000, none, false⟩,
     ⟨0, 1280000000, none, true⟩,
-    ⟨7, 1920000000, none, true⟩,
+    ⟨5, 1920000000, none, true⟩,
     ⟨1, 2048000000, some 2, true⟩,
-    ⟨10, 2560000000, none, false⟩,
-    ⟨11, 3072000000, none, false⟩,
-    ⟨6, 3328000000, none, false⟩,
-    ⟨12, 3456000000, none, false⟩,
-    ⟨8, 4352000000, some 1, false⟩,
-    ⟨9, 4864000000, some 1, false⟩,
-    ⟨5, 5248000000, none, true⟩,
-    ⟨4, 6528000000, none, false⟩]
+    ⟨8, 2560000000, none, false⟩,
+    ⟨9, 3072000000, none, false⟩,
+    ⟨4, 3328000000, none, false⟩,
+    ⟨10, 3456000000, none, false⟩,
+    ⟨6, 4352000000, some 1, false⟩,
+    ⟨7, 4864000000, some 1, false⟩,
+    ⟨3, 5248000000, none, true⟩,
+    ⟨2, 6528000000, none, false⟩]
 
 /-- Ley Foral 14/2018, de 18 de junio, de Residuos y su Fiscalidad.
 
-13 remisiones internas, 0 no resuelven. -/
+11 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2018-8953».remisiones : bienFormada «BOE-A-2018-8953» = true ∧ fallos «BOE-A-2018-8953» = [] := by
   decide +kernel
 
@@ -9830,7 +9803,7 @@ def «BOE-A-2018-98» : Norma where
     ⟨1664000000, [1, 2, 3], false, true⟩,
     ⟨1792000000, [1, 2], false, true⟩,
     ⟨1920000000, [], false, true⟩,
-    ⟨2048000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨2048000000, [2, 3, 4, 5], false, true⟩,
     ⟨2176000000, [], false, true⟩,
     ⟨2304000000, [], false, true⟩,
     ⟨2432000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], false, true⟩,
@@ -9929,24 +9902,22 @@ def «BOE-A-2018-98» : Norma where
   citas := [
     ⟨0, 384000000, none, true⟩,
     ⟨7, 384000000, none, true⟩,
-    ⟨9, 1280000000, some 1, false⟩,
-    ⟨10, 2048000000, some 2, false⟩,
-    ⟨12, 4480000000, some 5, true⟩,
-    ⟨13, 4480000000, some 6, true⟩,
+    ⟨10, 4480000000, some 5, true⟩,
+    ⟨11, 4480000000, some 6, true⟩,
     ⟨6, 4864000000, none, true⟩,
     ⟨2, 5760000000, none, true⟩,
     ⟨1, 6528000000, none, true⟩,
     ⟨5, 7296000000, some 2, true⟩,
-    ⟨11, 7296000000, some 2, false⟩,
-    ⟨15, 7424000000, none, false⟩,
-    ⟨14, 8192000000, some 3, false⟩,
+    ⟨9, 7296000000, some 2, false⟩,
+    ⟨13, 7424000000, none, false⟩,
+    ⟨12, 8192000000, some 3, false⟩,
     ⟨8, 10240000000, some 6, false⟩,
     ⟨3, 12416000000, none, false⟩,
     ⟨4, 12544000000, none, true⟩]
 
 /-- Ley 17/2017, de 13 de diciembre, de coordinación de policías locales de la Comunitat Valenciana.
 
-16 remisiones internas, 0 no resuelven. -/
+14 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2018-98».remisiones : bienFormada «BOE-A-2018-98» = true ∧ fallos «BOE-A-2018-98» = [] := by
   decide +kernel
 
@@ -10119,7 +10090,7 @@ def «BOE-A-2018-99» : Norma where
     ⟨2048000000, [], false, true⟩,
     ⟨2176000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨2304000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2432000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨2432000000, [1, 2, 4, 5, 6, 7, 8], false, true⟩,
     ⟨2560000000, [1, 2], false, true⟩,
     ⟨2688000000, [1, 2, 3, 4], false, true⟩,
     ⟨2816000000, [], false, true⟩,
@@ -10530,7 +10501,7 @@ def «BOE-A-2019-13518» : Norma where
     ⟨5888000000, [1, 2, 3, 4], false, true⟩,
     ⟨6016000000, [1, 2, 3], false, true⟩,
     ⟨6144000000, [1, 2, 3], false, true⟩,
-    ⟨6272000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨6272000000, [1, 2, 3, 5], false, true⟩,
     ⟨6400000000, [], false, true⟩,
     ⟨6528000000, [1, 2, 3], false, true⟩,
     ⟨6656000000, [1, 2], false, true⟩,
@@ -11245,7 +11216,7 @@ def «BOE-A-2019-1697» : Norma where
     ⟨9088000000, [], false, true⟩,
     ⟨9216000000, [], false, true⟩,
     ⟨9344000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨9472000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨9472000000, [1, 2, 3, 4, 6], false, true⟩,
     ⟨9600000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨9728000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨9856000000, [1, 2, 3, 4], false, true⟩,
@@ -11557,7 +11528,7 @@ def «BOE-A-2019-1790» : Norma where
     ⟨17, 7552000000, none, true⟩,
     ⟨45, 8320000000, none, false⟩,
     ⟨46, 8448000000, none, false⟩,
-    ⟨10, 8576000000, some 3, false⟩,
+    ⟨10, 8576000000, some 3, true⟩,
     ⟨43, 8576000000, none, false⟩,
     ⟨44, 8576000000, none, false⟩,
     ⟨26, 8960000000, some 4, true⟩,

@@ -189,7 +189,7 @@ def «BOE-A-1964-2140» : Norma where
     ⟨256000000, [1, 2, 3], false, true⟩,
     ⟨384000000, [1, 2, 3], false, true⟩,
     ⟨512000000, [], false, true⟩,
-    ⟨640000000, [1, 2], false, true⟩,
+    ⟨640000000, [2], false, true⟩,
     ⟨768000000, [], true, true⟩,
     ⟨896000000, [1, 2], false, true⟩,
     ⟨1024000000, [1, 2], false, true⟩,
@@ -223,7 +223,7 @@ def «BOE-A-1964-2140» : Norma where
     ⟨4608000000, [], false, true⟩,
     ⟨4736000000, [1, 2, 3, 4], false, true⟩,
     ⟨4864000000, [1, 2, 3], false, true⟩,
-    ⟨4992000000, [1, 2, 3, 4], false, true⟩,
+    ⟨4992000000, [2, 4], false, true⟩,
     ⟨5120000000, [], false, true⟩,
     ⟨5248000000, [1, 2, 3], false, true⟩,
     ⟨5376000000, [], false, true⟩,
@@ -252,7 +252,7 @@ def «BOE-A-1964-2140» : Norma where
     ⟨8320000000, [], false, true⟩,
     ⟨8448000000, [1, 2, 3], false, true⟩,
     ⟨8576000000, [1, 2], false, true⟩,
-    ⟨8704000000, [1, 2, 3], false, true⟩,
+    ⟨8704000000, [1, 3], false, true⟩,
     ⟨8832000000, [], true, true⟩,
     ⟨8960000000, [], true, true⟩,
     ⟨9088000000, [1, 2, 3], false, true⟩,
@@ -722,18 +722,20 @@ def «BOE-A-1964-7544» : Norma where
     ⟨12288000000, [], true, true⟩,
     ⟨12416000000, [], true, true⟩]
   citas := [
-    ⟨5, 256000000, none, true⟩,
-    ⟨0, 3584000000, none, false⟩,
-    ⟨1, 5888000000, none, true⟩,
-    ⟨2, 7040000000, none, true⟩,
-    ⟨6, 7296000000, none, true⟩,
-    ⟨7, 7296000000, none, true⟩,
-    ⟨3, 11008000000, none, false⟩,
-    ⟨4, 11008000000, some 15, false⟩]
+    ⟨7, 256000000, none, true⟩,
+    ⟨0, 3584000000, none, true⟩,
+    ⟨2, 3584000000, none, false⟩,
+    ⟨1, 3712000000, none, true⟩,
+    ⟨3, 5888000000, none, true⟩,
+    ⟨4, 7040000000, none, true⟩,
+    ⟨8, 7296000000, none, true⟩,
+    ⟨9, 7296000000, none, true⟩,
+    ⟨5, 11008000000, none, false⟩,
+    ⟨6, 11008000000, some 15, false⟩]
 
 /-- Ley 25/1964, de 29 de abril, sobre energía nuclear.
 
-8 remisiones internas, 0 no resuelven. -/
+10 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1964-7544».remisiones : bienFormada «BOE-A-1964-7544» = true ∧ fallos «BOE-A-1964-7544» = [] := by
   decide +kernel
 
@@ -901,48 +903,52 @@ def «BOE-A-1966-14917» : Norma where
     ⟨10368000000, [], false, true⟩,
     ⟨10496000000, [], false, true⟩]
   citas := [
-    ⟨37, 512000000, none, false⟩,
-    ⟨36, 1024000000, none, false⟩,
+    ⟨41, 512000000, none, false⟩,
+    ⟨40, 1024000000, none, false⟩,
     ⟨0, 1152000000, none, false⟩,
     ⟨2, 1152000000, none, false⟩,
-    ⟨6, 1152000000, none, false⟩,
-    ⟨10, 1152000000, none, false⟩,
-    ⟨13, 1152000000, none, false⟩,
-    ⟨15, 1152000000, none, false⟩,
-    ⟨24, 1152000000, none, false⟩,
-    ⟨29, 1152000000, none, false⟩,
-    ⟨31, 1152000000, none, false⟩,
+    ⟨7, 1152000000, none, false⟩,
+    ⟨11, 1152000000, none, false⟩,
+    ⟨14, 1152000000, none, false⟩,
+    ⟨17, 1152000000, none, false⟩,
+    ⟨28, 1152000000, none, false⟩,
+    ⟨33, 1152000000, none, false⟩,
+    ⟨35, 1152000000, none, false⟩,
     ⟨1, 1280000000, none, false⟩,
-    ⟨7, 1280000000, none, false⟩,
-    ⟨11, 1280000000, none, false⟩,
-    ⟨14, 1280000000, none, false⟩,
-    ⟨16, 1280000000, none, false⟩,
-    ⟨25, 1280000000, none, false⟩,
-    ⟨30, 1280000000, none, false⟩,
-    ⟨32, 1280000000, none, false⟩,
-    ⟨35, 1408000000, none, false⟩,
+    ⟨8, 1280000000, none, false⟩,
+    ⟨12, 1280000000, none, false⟩,
+    ⟨15, 1280000000, none, false⟩,
+    ⟨18, 1280000000, none, false⟩,
+    ⟨29, 1280000000, none, false⟩,
+    ⟨34, 1280000000, none, false⟩,
+    ⟨36, 1280000000, none, false⟩,
+    ⟨39, 1408000000, none, false⟩,
     ⟨3, 2176000000, none, false⟩,
-    ⟨5, 2176000000, none, false⟩,
-    ⟨8, 2176000000, none, false⟩,
-    ⟨23, 2176000000, none, false⟩,
-    ⟨28, 2176000000, none, false⟩,
+    ⟨6, 2176000000, none, false⟩,
+    ⟨9, 2176000000, none, false⟩,
+    ⟨27, 2176000000, none, false⟩,
+    ⟨32, 2176000000, none, false⟩,
     ⟨4, 2432000000, none, false⟩,
-    ⟨18, 2432000000, none, false⟩,
-    ⟨19, 2432000000, none, false⟩,
-    ⟨9, 2688000000, none, false⟩,
-    ⟨21, 2688000000, none, true⟩,
-    ⟨26, 2688000000, none, true⟩,
-    ⟨33, 2688000000, none, false⟩,
-    ⟨12, 2816000000, none, false⟩,
-    ⟨17, 2816000000, none, false⟩,
-    ⟨22, 3456000000, none, true⟩,
-    ⟨27, 3456000000, none, true⟩,
-    ⟨34, 3456000000, none, false⟩,
-    ⟨20, 5376000000, none, false⟩]
+    ⟨5, 2432000000, none, false⟩,
+    ⟨20, 2432000000, none, false⟩,
+    ⟨21, 2432000000, none, false⟩,
+    ⟨25, 2432000000, none, true⟩,
+    ⟨26, 2560000000, none, true⟩,
+    ⟨10, 2688000000, none, false⟩,
+    ⟨23, 2688000000, none, true⟩,
+    ⟨30, 2688000000, none, true⟩,
+    ⟨37, 2688000000, none, false⟩,
+    ⟨13, 2816000000, none, false⟩,
+    ⟨16, 2816000000, none, false⟩,
+    ⟨19, 2816000000, none, false⟩,
+    ⟨24, 3456000000, none, true⟩,
+    ⟨31, 3456000000, none, true⟩,
+    ⟨38, 3456000000, none, false⟩,
+    ⟨22, 5376000000, none, false⟩]
 
 /-- Decreto 2427/1966, de 13 de agosto, por el que se aprueba el Reglamento para la aplicación del Decreto número 1120/1966, de 21 de abril, texto refundido de la Ley de Derechos Pasivos de los Funcionarios de la Administración Civil del Estado.
 
-38 remisiones internas, 0 no resuelven. -/
+42 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1966-14917».remisiones : bienFormada «BOE-A-1966-14917» = true ∧ fallos «BOE-A-1966-14917» = [] := by
   decide +kernel
 
@@ -1025,7 +1031,7 @@ def «BOE-A-1966-21078» : Norma where
     ⟨1920000064, [1, 2, 3, 4], false, true⟩,
     ⟨1920000128, [1, 2], false, true⟩,
     ⟨1920000192, [], false, true⟩,
-    ⟨2048000000, [1, 2, 3, 4], false, true⟩,
+    ⟨2048000000, [1, 2, 4], false, true⟩,
     ⟨2176000000, [1, 2], false, true⟩,
     ⟨2304000000, [], false, true⟩,
     ⟨2432000000, [], false, true⟩,
@@ -1471,7 +1477,7 @@ def «BOE-A-1967-19566» : Norma where
     ⟨768000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨896000000, [1, 2, 3, 4], false, true⟩,
     ⟨1024000000, [], false, true⟩,
-    ⟨1152000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1152000000, [1, 2, 4], false, true⟩,
     ⟨1280000000, [1, 2], false, true⟩,
     ⟨1408000000, [1, 2], false, true⟩,
     ⟨1536000000, [], true, true⟩,
@@ -1482,9 +1488,9 @@ def «BOE-A-1967-19566» : Norma where
     ⟨2176000000, [], true, true⟩,
     ⟨2304000000, [], true, true⟩,
     ⟨2432000000, [], false, true⟩,
-    ⟨2560000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨2560000000, [1, 2, 6, 7], false, true⟩,
     ⟨2688000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2816000000, [1, 2, 3], false, true⟩]
+    ⟨2816000000, [3], false, true⟩]
   caducados := [1536000000, 1664000000, 1792000000]
   citas := [
     ⟨0, 128000000, none, false⟩,
@@ -2104,7 +2110,7 @@ def «BOE-A-1968-1060» : Norma where
     ⟨1, 768000000, none, true⟩,
     ⟨10, 768000000, none, true⟩,
     ⟨23, 768000000, none, true⟩,
-    ⟨27, 768000000, none, false⟩,
+    ⟨27, 768000000, none, true⟩,
     ⟨43, 768000000, none, true⟩,
     ⟨0, 896000000, none, true⟩,
     ⟨14, 896000000, none, false⟩,
@@ -2499,8 +2505,8 @@ def «BOE-A-1968-963» : Norma where
     ⟨9344000000, [1, 2, 3], false, true⟩,
     ⟨9472000000, [1, 2], false, true⟩,
     ⟨9600000000, [1, 2, 3], false, true⟩,
-    ⟨9728000000, [1, 2, 3, 4], false, true⟩,
-    ⟨9856000000, [1, 2, 3], false, true⟩,
+    ⟨9728000000, [1, 2, 3], false, true⟩,
+    ⟨9856000000, [1], false, true⟩,
     ⟨9984000000, [1, 2, 3], false, true⟩,
     ⟨10112000000, [], false, true⟩,
     ⟨10240000000, [], false, true⟩,
@@ -2787,7 +2793,7 @@ def «BOE-A-1969-575» : Norma where
     ⟨384000000, [], false, true⟩,
     ⟨512000000, [1, 2], false, true⟩,
     ⟨640000000, [], false, true⟩,
-    ⟨768000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨768000000, [1, 2, 5, 6], false, true⟩,
     ⟨896000000, [1, 2], false, true⟩,
     ⟨1024000000, [1, 2], false, true⟩,
     ⟨1152000000, [1, 2, 3, 4], false, true⟩,
@@ -2934,23 +2940,16 @@ def «BOE-A-1969-689» : Norma where
     ⟨5248000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨5376000000, [1, 2, 3, 4, 5, 6], false, true⟩]
   citas := [
-    ⟨0, 128000000, none, false⟩,
-    ⟨12, 128000000, none, false⟩,
-    ⟨1, 384000000, none, false⟩,
-    ⟨2, 384000000, none, false⟩,
-    ⟨4, 512000000, none, false⟩,
-    ⟨3, 1024000000, none, false⟩,
-    ⟨5, 1152000000, none, false⟩,
-    ⟨6, 1280000000, none, false⟩,
-    ⟨8, 2560000000, none, false⟩,
-    ⟨9, 2560000000, none, false⟩,
-    ⟨10, 2560000000, some 10, false⟩,
-    ⟨7, 2688000000, none, false⟩,
-    ⟨11, 2688000000, none, false⟩]
+    ⟨0, 1280000000, none, false⟩,
+    ⟨2, 2560000000, none, false⟩,
+    ⟨3, 2560000000, none, false⟩,
+    ⟨4, 2560000000, some 10, false⟩,
+    ⟨1, 2688000000, none, false⟩,
+    ⟨5, 2688000000, none, false⟩]
 
 /-- Resolución por la que se aprueban los Estatutos del Colegio Nacional Sindical de Administradores de Fincas.
 
-13 remisiones internas, 0 no resuelven. -/
+6 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1969-689».remisiones : bienFormada «BOE-A-1969-689» = true ∧ fallos «BOE-A-1969-689» = [] := by
   decide +kernel
 
@@ -3653,10 +3652,10 @@ def «BOE-A-1970-369» : Norma where
     ⟨1536000000, [1, 2], false, true⟩,
     ⟨1664000000, [1, 2, 3], false, true⟩,
     ⟨1792000000, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨1920000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
+    ⟨1920000000, [1, 2, 3, 4, 6, 7, 8, 9, 10], false, true⟩,
     ⟨2048000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨2176000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
-    ⟨2304000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨2304000000, [1, 2, 4, 5, 7], false, true⟩,
     ⟨2432000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨2560000000, [1, 2, 3, 4], false, true⟩,
     ⟨2688000000, [1, 2, 3], false, true⟩,
@@ -3669,10 +3668,10 @@ def «BOE-A-1970-369» : Norma where
     ⟨3584000000, [1, 2], false, true⟩,
     ⟨3712000000, [], false, true⟩,
     ⟨3840000000, [], false, true⟩,
-    ⟨3968000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22], false, true⟩,
+    ⟨3968000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22], false, true⟩,
     ⟨4096000000, [1, 2, 3, 4], false, true⟩,
     ⟨4224000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨4352000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨4352000000, [1, 2, 3, 4, 6, 7, 8], false, true⟩,
     ⟨4480000000, [1, 2, 3], false, true⟩,
     ⟨4608000000, [], true, true⟩,
     ⟨4736000000, [], false, true⟩,
@@ -4115,7 +4114,7 @@ def «BOE-A-1971-444» : Norma where
     ⟨5248000000, [1, 2, 3], false, true⟩,
     ⟨5376000000, [1, 2, 3], false, true⟩,
     ⟨5504000000, [1, 2], false, true⟩,
-    ⟨5632000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨5632000000, [1, 5, 6], false, true⟩,
     ⟨5760000000, [], false, true⟩,
     ⟨5888000000, [1, 2], false, true⟩,
     ⟨6016000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
@@ -4351,12 +4350,17 @@ def «BOE-A-1972-1094» : Norma where
     ⟨4096000000, [], false, true⟩,
     ⟨4224000000, [], false, true⟩,
     ⟨4352000000, [], false, true⟩]
-  citas := []
+  citas := [
+    ⟨0, 2816000000, none, true⟩,
+    ⟨1, 2944000000, none, true⟩,
+    ⟨2, 3072000000, none, true⟩]
 
 /-- Ley 30/1972, de 22 de julio, sobre Régimen Económico-fiscal de Canarias.
 
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1972-1094».remisiones : bienFormada «BOE-A-1972-1094» = true ∧ fallos «BOE-A-1972-1094» = [] := by
+3 remisiones internas, 1 no resuelven:
+* cita 2: Artículo diez → «artículos veintidós, veintitrés y veinticuatro» (explícita): `sinContenido` -/
+theorem «BOE-A-1972-1094».remisiones : bienFormada «BOE-A-1972-1094» = true ∧ fallos «BOE-A-1972-1094» = [
+      ⟨2, .sinContenido⟩] := by
   decide +kernel
 
 /-- Orden de 27 de julio de 1972 por la que se reglamentan los vinos espumosos naturales y los vinos gasificados. (Orden; texto consolidado actualizado el 16/12/2025) -/
@@ -4688,7 +4692,7 @@ def «BOE-A-1972-693» : Norma where
     ⟨2816000000, [], false, true⟩,
     ⟨2944000000, [1, 2, 3], false, true⟩,
     ⟨3072000000, [1, 2, 3], false, true⟩,
-    ⟨3200000000, [1, 2, 3], false, true⟩,
+    ⟨3200000000, [1, 3], false, true⟩,
     ⟨3200000064, [], true, true⟩,
     ⟨3328000000, [], true, true⟩,
     ⟨3456000000, [], false, true⟩,
@@ -4704,12 +4708,22 @@ def «BOE-A-1972-693» : Norma where
     ⟨4608000000, [1, 2, 3], false, true⟩]
   citas := [
     ⟨0, 128000000, none, false⟩,
-    ⟨1, 3200000000, some 2, false⟩]
+    ⟨1, 1536000000, none, true⟩,
+    ⟨3, 1536000000, none, false⟩,
+    ⟨2, 1664000000, none, true⟩,
+    ⟨4, 1664000000, none, false⟩,
+    ⟨5, 3200000000, some 2, false⟩]
 
 /-- Ley 8/1972, de 10 de mayo, de construcción, conservación y explotación de autopistas en régimen de concesión.
 
-2 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1972-693».remisiones : bienFormada «BOE-A-1972-693» = true ∧ fallos «BOE-A-1972-693» = [] := by
+6 remisiones internas, 3 no resuelven:
+* cita 2: Artículo once → «artículos doce y trece» (explícita): `sinContenido`
+* cita 4: Artículo once → «artículos doce y trece,» (implícita): `sinContenido`
+* cita 5: Artículo veinticinco → «artículo 25.2» (implícita): `apartadoNoExiste` -/
+theorem «BOE-A-1972-693».remisiones : bienFormada «BOE-A-1972-693» = true ∧ fallos «BOE-A-1972-693» = [
+      ⟨2, .sinContenido⟩,
+      ⟨4, .sinContenido⟩,
+      ⟨5, .apartadoNoExiste⟩] := by
   decide +kernel
 
 /-- Decreto 1211/1972, de 13 de abril, por el que se aprueba el Texto Refundido de Ley de Derechos Pasivos del Personal Militar y Asimilado de las Fuerzas Armadas, Guardia Civil y Policía Armada. (Decreto; texto consolidado actualizado el 16/12/2025) -/
@@ -5157,11 +5171,36 @@ def «BOE-A-1973-1018» : Norma where
     ⟨15488000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨15616000000, [], false, true⟩]
   citas := [
-    ⟨0, 14976000000, none, false⟩]
+    ⟨3, 1536000000, none, true⟩,
+    ⟨8, 2560000000, none, false⟩,
+    ⟨10, 2560000000, none, true⟩,
+    ⟨9, 2688000000, none, false⟩,
+    ⟨11, 2688000000, none, true⟩,
+    ⟨23, 3328000000, none, false⟩,
+    ⟨24, 4352000000, none, false⟩,
+    ⟨0, 5120000000, none, true⟩,
+    ⟨1, 5760000000, none, true⟩,
+    ⟨14, 6016000000, none, false⟩,
+    ⟨19, 6016000000, none, true⟩,
+    ⟨15, 6144000000, none, false⟩,
+    ⟨20, 6144000000, none, true⟩,
+    ⟨4, 7424000000, none, true⟩,
+    ⟨6, 7424000000, none, true⟩,
+    ⟨2, 7936000000, none, true⟩,
+    ⟨5, 7936000000, none, true⟩,
+    ⟨21, 8704000000, none, false⟩,
+    ⟨12, 8960000000, none, false⟩,
+    ⟨22, 8960000000, none, false⟩,
+    ⟨13, 9088000000, none, false⟩,
+    ⟨7, 9344000000, none, true⟩,
+    ⟨16, 12032000000, none, true⟩,
+    ⟨17, 12160000000, none, true⟩,
+    ⟨18, 12416000000, none, true⟩,
+    ⟨25, 14976000000, none, false⟩]
 
 /-- Ley 22/1973, de 21 de julio, de Minas.
 
-1 remisiones internas, 0 no resuelven. -/
+26 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1973-1018».remisiones : bienFormada «BOE-A-1973-1018» = true ∧ fallos «BOE-A-1973-1018» = [] := by
   decide +kernel
 
@@ -5215,11 +5254,13 @@ def «BOE-A-1973-1159» : Norma where
     ⟨3328000000, [], false, true⟩,
     ⟨3456000000, [], false, true⟩,
     ⟨3584000000, [], false, true⟩]
-  citas := []
+  citas := [
+    ⟨0, 3072000000, none, true⟩,
+    ⟨1, 3200000000, none, true⟩]
 
 /-- Decreto 1951/1973, de 26 de julio, por el que se desarrolla el Reglamento General de la Ley 29/1972, de 22 de julio, de Agrupaciones de Productores Agrarios.
 
-0 remisiones internas, 0 no resuelven. -/
+2 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1973-1159».remisiones : bienFormada «BOE-A-1973-1159» = true ∧ fallos «BOE-A-1973-1159» = [] := by
   decide +kernel
 
@@ -5392,7 +5433,7 @@ def «BOE-A-1973-167» : Norma where
     ⟨2816000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨2944000000, [1, 2, 3, 4], false, true⟩,
     ⟨3072000000, [1, 2], false, true⟩,
-    ⟨3200000000, [1, 2, 3], false, true⟩,
+    ⟨3200000000, [2, 3], false, true⟩,
     ⟨3328000000, [1, 2, 3, 4], false, true⟩,
     ⟨3456000000, [], false, true⟩,
     ⟨3584000000, [1, 2, 3, 4], false, true⟩,
@@ -5416,7 +5457,7 @@ def «BOE-A-1973-167» : Norma where
     ⟨5888000000, [], true, true⟩,
     ⟨6016000000, [], true, true⟩,
     ⟨6144000000, [], true, true⟩,
-    ⟨6272000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨6272000000, [1, 2, 3, 5], false, true⟩,
     ⟨6400000000, [], false, true⟩,
     ⟨6528000000, [1, 2], false, true⟩,
     ⟨6656000000, [], false, true⟩,
@@ -6388,12 +6429,17 @@ def «BOE-A-1974-1154» : Norma where
     ⟨768000000, [], false, true⟩,
     ⟨896000000, [], false, true⟩,
     ⟨1024000000, [], false, true⟩]
-  citas := []
+  citas := [
+    ⟨0, 384000000, none, false⟩,
+    ⟨1, 512000000, none, false⟩,
+    ⟨2, 1408000000, none, false⟩]
 
 /-- Decreto 2059/1974, de 27 de junio, por el que se regula provisionalmente el procedimiento de concentración parcelaria de carácter privado establecido en el artículo 240, apartado II, de la Ley de Reforma y Desarrollo Agrario.
 
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1974-1154».remisiones : bienFormada «BOE-A-1974-1154» = true ∧ fallos «BOE-A-1974-1154» = [] := by
+3 remisiones internas, 1 no resuelven:
+* cita 2: Artículo séptimo → «artículos tres, cuatro, cinco y seis,» (implícita): `articuloNoExiste` -/
+theorem «BOE-A-1974-1154».remisiones : bienFormada «BOE-A-1974-1154» = true ∧ fallos «BOE-A-1974-1154» = [
+      ⟨2, .articuloNoExiste⟩] := by
   decide +kernel
 
 /-- Decreto 2065/1974, de 30 de mayo, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social. (Decreto; texto consolidado actualizado el 16/12/2025) -/
@@ -6442,7 +6488,7 @@ def «BOE-A-1974-1165» : Norma where
     ⟨5376000000, [], true, true⟩,
     ⟨5504000000, [], true, true⟩,
     ⟨5632000000, [], true, true⟩,
-    ⟨5760000000, [1, 2, 3], false, true⟩,
+    ⟨5760000000, [1, 2], false, true⟩,
     ⟨5888000000, [], true, true⟩,
     ⟨6144000000, [], true, true⟩,
     ⟨6272000000, [], true, true⟩,
@@ -6510,7 +6556,7 @@ def «BOE-A-1974-1165» : Norma where
     ⟨14336000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨14464000000, [], true, true⟩,
     ⟨14592000000, [], true, true⟩,
-    ⟨14720000000, [1, 2, 3], false, true⟩,
+    ⟨14720000000, [2], false, true⟩,
     ⟨14848000000, [1, 2], false, true⟩,
     ⟨14976000000, [1, 2], false, true⟩,
     ⟨15104000000, [], false, true⟩,
@@ -6875,13 +6921,13 @@ theorem «BOE-A-1974-204».remisiones : bienFormada «BOE-A-1974-204» = true �
 /-- Ley 2/1974, de 13 de febrero, sobre Colegios Profesionales. (Ley; texto consolidado actualizado el 08/06/2026) -/
 def «BOE-A-1974-289» : Norma where
   articulos := [
-    ⟨128000000, [1, 2, 3], false, true⟩,
+    ⟨128000000, [1, 3], false, true⟩,
     ⟨256000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨384000000, [1, 2, 3, 4], false, true⟩,
     ⟨512000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨640000000, [], false, true⟩,
     ⟨768000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨896000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨896000000, [1, 2, 3, 4, 6], false, true⟩,
     ⟨1024000000, [], false, true⟩,
     ⟨1152000000, [], false, true⟩,
     ⟨1280000000, [1, 2, 3, 4], false, true⟩,
@@ -7595,7 +7641,7 @@ def «BOE-A-1975-19200» : Norma where
     ⟨1152000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨1280000000, [1, 2, 3, 4], false, true⟩,
     ⟨1408000000, [], true, true⟩,
-    ⟨1536000000, [1, 2, 3], false, true⟩,
+    ⟨1536000000, [2], false, true⟩,
     ⟨1664000000, [], true, true⟩,
     ⟨1792000000, [], true, true⟩,
     ⟨1920000000, [], false, true⟩,
@@ -7786,11 +7832,13 @@ def «BOE-A-1975-5292» : Norma where
     ⟨3840000000, [], false, true⟩,
     ⟨3968000000, [], false, true⟩]
   citas := [
-    ⟨0, 3072000000, none, false⟩]
+    ⟨0, 2048000000, none, false⟩,
+    ⟨1, 2176000000, none, false⟩,
+    ⟨2, 3072000000, none, false⟩]
 
 /-- Ley 8/1975, de 12 de marzo, de zonas e instalaciones de interés para la Defensa Nacional.
 
-1 remisiones internas, 0 no resuelven. -/
+3 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1975-5292».remisiones : bienFormada «BOE-A-1975-5292» = true ∧ fallos «BOE-A-1975-5292» = [] := by
   decide +kernel
 
@@ -8327,11 +8375,25 @@ def «BOE-A-1976-11506» : Norma where
     ⟨30080000000, [], false, true⟩,
     ⟨30208000000, [], false, true⟩,
     ⟨30336000000, [], false, true⟩]
-  citas := []
+  citas := [
+    ⟨13, 128000000, none, false⟩,
+    ⟨12, 1536000000, none, false⟩,
+    ⟨10, 4224000000, none, false⟩,
+    ⟨0, 4608000000, none, false⟩,
+    ⟨11, 4608000000, none, false⟩,
+    ⟨1, 4736000000, none, false⟩,
+    ⟨4, 19712000000, none, false⟩,
+    ⟨5, 19840000000, none, false⟩,
+    ⟨2, 20224000000, none, false⟩,
+    ⟨3, 20352000000, none, false⟩,
+    ⟨6, 21248000000, none, false⟩,
+    ⟨7, 21632000000, none, false⟩,
+    ⟨8, 25856000000, none, false⟩,
+    ⟨9, 25984000000, none, false⟩]
 
 /-- Real Decreto 1346/1976, de 9 de abril, por el que se aprueba el texto refundido de la Ley sobre Régimen del Suelo y Ordenación Urbana.
 
-0 remisiones internas, 0 no resuelven. -/
+14 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1976-11506».remisiones : bienFormada «BOE-A-1976-11506» = true ∧ fallos «BOE-A-1976-11506» = [] := by
   decide +kernel
 
@@ -8348,7 +8410,7 @@ def «BOE-A-1976-13502» : Norma where
     ⟨1024000000, [], false, true⟩,
     ⟨1152000000, [], false, true⟩,
     ⟨1280000000, [], false, true⟩,
-    ⟨1408000000, [1, 2], false, true⟩,
+    ⟨1408000000, [2], false, true⟩,
     ⟨1536000000, [], false, true⟩,
     ⟨1664000000, [], false, true⟩,
     ⟨1792000000, [], false, true⟩,
@@ -9860,15 +9922,12 @@ def «BOE-A-1977-5883» : Norma where
     ⟨384000000, [], false, true⟩,
     ⟨512000000, [], false, true⟩,
     ⟨640000000, [], false, true⟩]
-  citas := [
-    ⟨0, 1664000000, none, false⟩]
+  citas := []
 
 /-- Real Decreto-ley 16/1977, de 25 de febrero, por el que se regulan los aspectos penales, administrativos y fiscales de los juegos de suerte, envite o azar y apuestas.
 
-1 remisiones internas, 1 no resuelven:
-* cita 0: Artículo tercero → «artículo 13» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-1977-5883».remisiones : bienFormada «BOE-A-1977-5883» = true ∧ fallos «BOE-A-1977-5883» = [
-      ⟨0, .articuloNoExiste⟩] := by
+0 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-1977-5883».remisiones : bienFormada «BOE-A-1977-5883» = true ∧ fallos «BOE-A-1977-5883» = [] := by
   decide +kernel
 
 /-- Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo. (Real Decreto-ley; texto consolidado actualizado el 16/12/2025) -/
@@ -10466,11 +10525,14 @@ def «BOE-A-1978-20828» : Norma where
     ⟨1920000000, [], false, true⟩,
     ⟨2048000000, [], false, true⟩,
     ⟨2176000000, [], false, true⟩]
-  citas := []
+  citas := [
+    ⟨0, 1408000000, none, true⟩,
+    ⟨1, 1792000000, none, true⟩,
+    ⟨2, 1920000000, none, true⟩]
 
 /-- Real Decreto 1882/1978, de 26 de julio, sobre canales de comercialización de productos agropecuarios y pesqueros para la alimentación.
 
-0 remisiones internas, 0 no resuelven. -/
+3 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1978-20828».remisiones : bienFormada «BOE-A-1978-20828» = true ∧ fallos «BOE-A-1978-20828» = [] := by
   decide +kernel
 
@@ -10673,7 +10735,7 @@ def «BOE-A-1978-23729» : Norma where
     ⟨17664000000, [1, 2, 3], false, true⟩,
     ⟨17792000000, [], false, true⟩,
     ⟨17920000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨18048000000, [1, 2, 3, 4], false, true⟩,
+    ⟨18048000000, [1, 2, 4], false, true⟩,
     ⟨18176000000, [1], false, true⟩,
     ⟨18304000000, [1, 2, 3], false, true⟩,
     ⟨18432000000, [1, 2, 3], false, true⟩,
@@ -10687,7 +10749,7 @@ def «BOE-A-1978-23729» : Norma where
     ⟨19456000000, [], false, true⟩,
     ⟨19584000000, [1, 2, 3, 4], false, true⟩,
     ⟨19712000000, [1, 2, 3, 4], false, true⟩,
-    ⟨19840000000, [1, 2], false, true⟩,
+    ⟨19840000000, [2], false, true⟩,
     ⟨19968000000, [], false, true⟩,
     ⟨20096000000, [1, 2, 3], false, true⟩,
     ⟨20224000000, [1, 2], false, true⟩,
@@ -10828,7 +10890,7 @@ def «BOE-A-1978-23852» : Norma where
     ⟨3968000000, [1, 2, 3, 4], false, true⟩,
     ⟨4096000000, [1, 2], false, true⟩,
     ⟨4224000000, [], false, true⟩,
-    ⟨4352000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨4352000000, [1, 2, 4, 5], false, true⟩,
     ⟨4480000000, [1, 2, 3], false, true⟩,
     ⟨4608000000, [1], false, true⟩,
     ⟨4736000000, [], true, true⟩,
@@ -10848,7 +10910,7 @@ def «BOE-A-1978-23852» : Norma where
     ⟨6528000000, [1, 2], false, true⟩,
     ⟨6656000000, [], false, true⟩,
     ⟨6784000000, [], true, true⟩,
-    ⟨6912000000, [1, 2, 3], false, true⟩,
+    ⟨6912000000, [1, 3], false, true⟩,
     ⟨7040000000, [1, 2, 3], false, true⟩,
     ⟨7168000000, [], true, true⟩,
     ⟨7296000000, [1, 2], false, true⟩,
@@ -10859,7 +10921,7 @@ def «BOE-A-1978-23852» : Norma where
     ⟨7936000000, [1, 2], false, true⟩,
     ⟨8064000000, [1, 2], false, true⟩,
     ⟨8192000000, [], true, true⟩,
-    ⟨8320000000, [1, 2, 3], false, true⟩,
+    ⟨8320000000, [1, 3], false, true⟩,
     ⟨8448000000, [1, 2, 3], false, true⟩,
     ⟨8576000000, [], false, true⟩,
     ⟨8704000000, [1, 2], false, true⟩,
@@ -10886,7 +10948,7 @@ def «BOE-A-1978-23852» : Norma where
     ⟨11392000000, [], false, true⟩,
     ⟨11520000000, [1, 2], false, true⟩,
     ⟨11648000000, [1, 2], false, true⟩,
-    ⟨11776000000, [1, 2], false, true⟩,
+    ⟨11776000000, [2], false, true⟩,
     ⟨11904000000, [], false, true⟩,
     ⟨12032000000, [], true, true⟩]
   citas := [
@@ -11017,7 +11079,7 @@ def «BOE-A-1978-25634» : Norma where
     ⟨1920000000, [], false, true⟩,
     ⟨2048000000, [], true, true⟩,
     ⟨2176000000, [], true, true⟩,
-    ⟨2304000000, [1, 2], false, true⟩,
+    ⟨2304000000, [2], false, true⟩,
     ⟨2432000000, [], true, true⟩,
     ⟨2560000000, [], true, true⟩,
     ⟨2688000000, [], false, true⟩,
@@ -11059,13 +11121,12 @@ def «BOE-A-1978-25659» : Norma where
     ⟨1664000000, [], false, true⟩,
     ⟨1792000000, [], false, true⟩]
   citas := [
-    ⟨1, 640000000, none, false⟩,
-    ⟨2, 1024000000, none, false⟩,
-    ⟨0, 1152000000, none, false⟩]
+    ⟨0, 640000000, none, false⟩,
+    ⟨1, 1024000000, none, false⟩]
 
 /-- Real Decreto 2421/1978, de 2 de junio, por el que se aprueba el Reglamento de la Ley 11/1975, de 12 de marzo, sobre señales geodésicas y geofísicas.
 
-3 remisiones internas, 0 no resuelven (norma modificadora). -/
+2 remisiones internas, 0 no resuelven (norma modificadora). -/
 theorem «BOE-A-1978-25659».remisiones : bienFormada «BOE-A-1978-25659» = true ∧ fallos «BOE-A-1978-25659» = [] := by
   decide +kernel
 
@@ -12331,11 +12392,17 @@ def «BOE-A-1979-1217» : Norma where
     ⟨7424000000, [], false, true⟩,
     ⟨7552000000, [], false, true⟩]
   citas := [
+    ⟨3, 1664000000, none, true⟩,
+    ⟨4, 1792000000, none, true⟩,
+    ⟨1, 3072000000, none, true⟩,
+    ⟨5, 3072000000, none, true⟩,
+    ⟨2, 3584000000, none, true⟩,
+    ⟨6, 3584000000, none, true⟩,
     ⟨0, 5376000000, none, false⟩]
 
 /-- Real Decreto 3148/1978, de 10 de noviembre, por el que se desarrolla el Real Decreto-ley 31/1978, de 31 de octubre, sobre Política de Vivienda.
 
-1 remisiones internas, 0 no resuelven. -/
+7 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1979-1217».remisiones : bienFormada «BOE-A-1979-1217» = true ∧ fallos «BOE-A-1979-1217» = [] := by
   decide +kernel
 
@@ -12875,32 +12942,40 @@ def «BOE-A-1979-23709» : Norma where
   citas := [
     ⟨0, 512000000, some 3, false⟩,
     ⟨2, 1152000000, none, false⟩,
+    ⟨24, 1280000000, none, true⟩,
+    ⟨25, 1408000000, none, true⟩,
     ⟨1, 2944000000, none, false⟩,
     ⟨3, 4096000000, none, false⟩,
-    ⟨18, 4352000000, none, false⟩,
-    ⟨8, 4480000000, none, false⟩,
-    ⟨10, 4736000000, none, false⟩,
-    ⟨19, 4736000000, none, false⟩,
-    ⟨11, 4864000000, none, false⟩,
-    ⟨4, 5248000000, none, false⟩,
-    ⟨5, 5888000000, none, false⟩,
-    ⟨6, 6272000000, none, false⟩,
-    ⟨7, 6272000000, some 4, false⟩,
-    ⟨9, 7552000000, some 3, false⟩,
-    ⟨20, 8064000000, none, false⟩,
-    ⟨17, 9600000064, none, true⟩,
-    ⟨16, 9600000128, some 1, false⟩,
-    ⟨14, 10368000000, some 3, false⟩,
-    ⟨12, 11776000000, none, false⟩,
-    ⟨13, 11776000000, some 4, false⟩,
-    ⟨15, 12416000000, some 1, false⟩]
+    ⟨22, 4352000000, none, false⟩,
+    ⟨12, 4480000000, none, false⟩,
+    ⟨14, 4736000000, none, false⟩,
+    ⟨23, 4736000000, none, false⟩,
+    ⟨15, 4864000000, none, false⟩,
+    ⟨8, 5248000000, none, false⟩,
+    ⟨4, 5376000000, none, false⟩,
+    ⟨6, 5504000000, none, false⟩,
+    ⟨7, 5632000000, none, false⟩,
+    ⟨5, 5760000000, none, false⟩,
+    ⟨9, 5888000000, none, false⟩,
+    ⟨10, 6272000000, none, false⟩,
+    ⟨11, 6272000000, some 4, false⟩,
+    ⟨13, 7552000000, some 3, true⟩,
+    ⟨26, 8064000000, none, false⟩,
+    ⟨21, 9600000064, none, true⟩,
+    ⟨20, 9600000128, some 1, false⟩,
+    ⟨18, 10368000000, some 3, false⟩,
+    ⟨16, 11776000000, none, false⟩,
+    ⟨17, 11776000000, some 4, false⟩,
+    ⟨19, 12416000000, some 1, false⟩]
 
 /-- Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.
 
-21 remisiones internas, 1 no resuelven:
-* cita 9: Artículo setenta y tres → «artículo 59.3» (implícita): `apartadoNoExiste` -/
+27 remisiones internas, 2 no resuelven:
+* cita 5: Artículo cuarenta y seis → «artículos cuarenta y dos y cuarenta y cinco,» (implícita): `sinContenido`
+* cita 13: Artículo setenta y tres → «artículo 59.3» (explícita): `apartadoNoExiste` -/
 theorem «BOE-A-1979-23709».remisiones : bienFormada «BOE-A-1979-23709» = true ∧ fallos «BOE-A-1979-23709» = [
-      ⟨9, .apartadoNoExiste⟩] := by
+      ⟨5, .sinContenido⟩,
+      ⟨13, .apartadoNoExiste⟩] := by
   decide +kernel
 
 /-- Real Decreto 2298/1979, de 20 de julio, sobre naturaleza y derecho de asociación de los funcionarios de Instituciones Penitenciarias. (Real Decreto; texto consolidado actualizado el 16/12/2025) -/
@@ -12974,7 +13049,7 @@ def «BOE-A-1979-23945» : Norma where
     ⟨3072000000, [], false, true⟩,
     ⟨3200000000, [1, 2, 3, 4], false, true⟩,
     ⟨3328000000, [], false, true⟩,
-    ⟨3456000000, [1, 2, 3], false, true⟩,
+    ⟨3456000000, [2, 3], false, true⟩,
     ⟨3584000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨3712000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨3840000000, [1, 2, 3, 4], false, true⟩,
@@ -12991,7 +13066,7 @@ def «BOE-A-1979-23945» : Norma where
     ⟨5248000000, [1, 2, 3], false, true⟩,
     ⟨5376000000, [1, 2], false, true⟩,
     ⟨5504000000, [1, 2, 3], false, true⟩,
-    ⟨5632000000, [1, 2, 3, 4], false, true⟩,
+    ⟨5632000000, [1, 2, 4], false, true⟩,
     ⟨5760000000, [], false, true⟩,
     ⟨5888000000, [1, 2], false, true⟩,
     ⟨6016000000, [], false, true⟩,
@@ -13038,475 +13113,6 @@ def «BOE-A-1979-23945» : Norma where
 
 24 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-1979-23945».remisiones : bienFormada «BOE-A-1979-23945» = true ∧ fallos «BOE-A-1979-23945» = [] := by
-  decide +kernel
-
-/-- Ley 27/1979, de 19 de octubre, por la que se regula la composición de la Comisión Provincial de Urbanismo de Barcelona. (Ley; texto consolidado actualizado el 12/11/2026) -/
-def «BOE-A-1979-25084» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [], false, true⟩,
-    ⟨512000000, [], false, true⟩,
-    ⟨640000000, [], false, true⟩,
-    ⟨768000000, [], false, true⟩]
-  citas := [
-    ⟨0, 640000000, none, false⟩]
-
-/-- Ley 27/1979, de 19 de octubre, por la que se regula la composición de la Comisión Provincial de Urbanismo de Barcelona.
-
-1 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1979-25084».remisiones : bienFormada «BOE-A-1979-25084» = true ∧ fallos «BOE-A-1979-25084» = [] := by
-  decide +kernel
-
-/-- Orden de 9 de octubre de 1979 por la que se aprueba la versión definitiva del Catálogo de Juegos. (Orden; texto consolidado actualizado el 16/12/2025) -/
-def «BOE-A-1979-25744» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨1280000000, [], false, true⟩,
-    ⟨1000000000000000, [1, 2, 3], false, true⟩,
-    ⟨1000000000000001, [], false, true⟩,
-    ⟨1000000000000002, [1, 2, 3], false, true⟩,
-    ⟨1000000000000003, [], false, true⟩,
-    ⟨1000000000000004, [1, 2, 3], false, true⟩,
-    ⟨1000000000000005, [1, 2, 3], false, true⟩,
-    ⟨1000000000000006, [1, 2, 3], false, true⟩,
-    ⟨1000000000000007, [1, 2, 3, 4], false, true⟩,
-    ⟨1000000000000008, [1, 2, 3, 4, 5], false, true⟩]
-  citas := []
-
-/-- Orden de 9 de octubre de 1979 por la que se aprueba la versión definitiva del Catálogo de Juegos.
-
-0 remisiones internas, 0 no resuelven (norma modificadora). -/
-theorem «BOE-A-1979-25744».remisiones : bienFormada «BOE-A-1979-25744» = true ∧ fallos «BOE-A-1979-25744» = [] := by
-  decide +kernel
-
-/-- Real Decreto 2528/1979, de 7 de septiembre, sobre el Plan integral de abastecimiento y saneamiento de la provincia de Madrid. (Real Decreto; texto consolidado actualizado el 16/12/2025) -/
-def «BOE-A-1979-26305» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [], false, true⟩,
-    ⟨512000000, [], false, true⟩,
-    ⟨640000000, [], false, true⟩,
-    ⟨768000000, [], false, true⟩,
-    ⟨896000000, [], false, true⟩]
-  citas := []
-
-/-- Real Decreto 2528/1979, de 7 de septiembre, sobre el Plan integral de abastecimiento y saneamiento de la provincia de Madrid.
-
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1979-26305».remisiones : bienFormada «BOE-A-1979-26305» = true ∧ fallos «BOE-A-1979-26305» = [] := by
-  decide +kernel
-
-/-- Ley 30/1979, de 27 de octubre, sobre extracción y trasplante de órganos. (Ley; texto consolidado actualizado el 16/12/2025) -/
-def «BOE-A-1979-26445» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [], false, true⟩,
-    ⟨512000000, [], false, true⟩,
-    ⟨640000000, [], false, true⟩,
-    ⟨768000000, [], false, true⟩,
-    ⟨896000000, [], false, true⟩]
-  citas := []
-
-/-- Ley 30/1979, de 27 de octubre, sobre extracción y trasplante de órganos.
-
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1979-26445».remisiones : bienFormada «BOE-A-1979-26445» = true ∧ fallos «BOE-A-1979-26445» = [] := by
-  decide +kernel
-
-/-- Ley 32/1979, de 8 de noviembre, sobre el ferrocarril metropolitano de Madrid. (Ley; texto consolidado actualizado el 16/12/2025) -/
-def «BOE-A-1979-27191» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [], false, true⟩,
-    ⟨512000000, [], false, true⟩,
-    ⟨640000000, [], false, true⟩,
-    ⟨768000000, [], false, true⟩,
-    ⟨896000000, [], false, true⟩,
-    ⟨1024000000, [], false, true⟩,
-    ⟨1152000000, [], false, true⟩,
-    ⟨1280000000, [], false, true⟩]
-  citas := []
-
-/-- Ley 32/1979, de 8 de noviembre, sobre el ferrocarril metropolitano de Madrid.
-
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1979-27191».remisiones : bienFormada «BOE-A-1979-27191» = true ∧ fallos «BOE-A-1979-27191» = [] := by
-  decide +kernel
-
-/-- Real Decreto 2650/1979, de 11 de octubre, por el que se crea y estructura el Organismo autónomo Entidad Estatal de Seguros Agrarios. (Real Decreto; texto consolidado actualizado el 17/06/2026) -/
-def «BOE-A-1979-27761» : Norma where
-  articulos := [
-    ⟨128000000, [], false, false⟩,
-    ⟨256000000, [1, 2, 3], false, true⟩,
-    ⟨256000064, [], false, true⟩,
-    ⟨384000000, [], false, true⟩,
-    ⟨512000000, [], false, true⟩,
-    ⟨640000000, [1, 2, 3], false, true⟩,
-    ⟨768000000, [1, 2, 3], false, true⟩,
-    ⟨768000064, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨768000128, [1, 2], false, true⟩,
-    ⟨768000192, [1, 2], false, true⟩,
-    ⟨896000000, [1, 2, 3, 4], false, true⟩,
-    ⟨1024000000, [1], false, true⟩,
-    ⟨1152000000, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨1280000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨1408000000, [1, 2, 3, 4], false, true⟩,
-    ⟨1536000000, [], true, true⟩,
-    ⟨1664000000, [], true, true⟩,
-    ⟨1792000000, [], true, true⟩,
-    ⟨1920000000, [], true, true⟩,
-    ⟨2048000000, [], true, true⟩]
-  citas := []
-
-/-- Real Decreto 2650/1979, de 11 de octubre, por el que se crea y estructura el Organismo autónomo Entidad Estatal de Seguros Agrarios.
-
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1979-27761».remisiones : bienFormada «BOE-A-1979-27761» = true ∧ fallos «BOE-A-1979-27761» = [] := by
-  decide +kernel
-
-/-- Ley 34/1979, de 16 de noviembre, sobre fincas manifiestamente mejorables. (Ley; texto consolidado actualizado el 16/12/2025) -/
-def «BOE-A-1979-27854» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [], false, true⟩,
-    ⟨512000000, [], false, true⟩,
-    ⟨640000000, [], false, true⟩,
-    ⟨768000000, [], false, true⟩,
-    ⟨896000000, [], false, true⟩,
-    ⟨1024000000, [], false, true⟩,
-    ⟨1152000000, [], false, true⟩,
-    ⟨1280000000, [], false, true⟩,
-    ⟨1408000000, [], false, true⟩,
-    ⟨1536000000, [], false, true⟩,
-    ⟨1664000000, [], false, true⟩]
-  citas := []
-
-/-- Ley 34/1979, de 16 de noviembre, sobre fincas manifiestamente mejorables.
-
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1979-27854».remisiones : bienFormada «BOE-A-1979-27854» = true ∧ fallos «BOE-A-1979-27854» = [] := by
-  decide +kernel
-
-/-- Real Decreto 2721/1979, de 5 de octubre, sobre los libros del Registro Civil Central. (Real Decreto; texto consolidado actualizado el 16/12/2025) -/
-def «BOE-A-1979-28529» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [], false, true⟩,
-    ⟨512000000, [], false, true⟩,
-    ⟨640000000, [], false, true⟩,
-    ⟨768000000, [], false, true⟩]
-  citas := []
-
-/-- Real Decreto 2721/1979, de 5 de octubre, sobre los libros del Registro Civil Central.
-
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1979-28529».remisiones : bienFormada «BOE-A-1979-28529» = true ∧ fallos «BOE-A-1979-28529» = [] := by
-  decide +kernel
-
-/-- Real Decreto 2756/1979, de 23 de noviembre, por el que el Instituto de Mediación, Arbitraje y Conciliación asume parte de las funciones que tiene encomendadas. (Real Decreto; texto consolidado actualizado el 16/12/2025) -/
-def «BOE-A-1979-28715» : Norma where
-  articulos := [
-    ⟨128000000, [], false, true⟩,
-    ⟨256000000, [], false, true⟩,
-    ⟨384000000, [], false, true⟩,
-    ⟨512000000, [], false, true⟩,
-    ⟨640000000, [], false, true⟩,
-    ⟨768000000, [], false, true⟩,
-    ⟨896000000, [], false, true⟩,
-    ⟨1024000000, [], false, true⟩,
-    ⟨1152000000, [], false, true⟩,
-    ⟨1280000000, [], false, true⟩,
-    ⟨1408000000, [], false, true⟩]
-  citas := []
-
-/-- Real Decreto 2756/1979, de 23 de noviembre, por el que el Instituto de Mediación, Arbitraje y Conciliación asume parte de las funciones que tiene encomendadas.
-
-0 remisiones internas, 0 no resuelven. -/
-theorem «BOE-A-1979-28715».remisiones : bienFormada «BOE-A-1979-28715» = true ∧ fallos «BOE-A-1979-28715» = [] := by
-  decide +kernel
-
-/-- Real Decreto 3288/1978, de 25 de agosto, por el que se aprueba el Reglamento de Gestión Urbanística para el desarrollo y aplicación de la Ley sobre Régimen del Suelo y Ordenación Urbana. (Real Decreto; texto consolidado actualizado el 19/11/2026) -/
-def «BOE-A-1979-2886» : Norma where
-  articulos := [
-    ⟨128000000, [], false, false⟩,
-    ⟨256000000, [1, 2], false, true⟩,
-    ⟨384000000, [1], false, true⟩,
-    ⟨512000000, [1, 2], false, true⟩,
-    ⟨640000000, [], false, true⟩,
-    ⟨768000000, [1, 2], false, true⟩,
-    ⟨896000000, [1, 2, 3], false, true⟩,
-    ⟨1024000000, [1, 2, 3], false, true⟩,
-    ⟨1152000000, [1, 2], false, true⟩,
-    ⟨1280000000, [1, 2], false, true⟩,
-    ⟨1408000000, [1, 2, 3], false, true⟩,
-    ⟨1536000000, [1, 2, 3], false, true⟩,
-    ⟨1664000000, [], false, true⟩,
-    ⟨1792000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨1920000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2048000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2176000000, [1, 2], false, true⟩,
-    ⟨2304000000, [1, 2, 3], false, true⟩,
-    ⟨2432000000, [], false, true⟩,
-    ⟨2560000000, [1, 2, 3], false, true⟩,
-    ⟨2688000000, [1, 2], false, true⟩,
-    ⟨2816000000, [1, 2], false, true⟩,
-    ⟨2944000000, [], false, true⟩,
-    ⟨3072000000, [1, 2, 3], false, true⟩,
-    ⟨3200000000, [1, 2, 3], false, true⟩,
-    ⟨3328000000, [1, 2], false, true⟩,
-    ⟨3456000000, [1, 2, 3, 4], false, true⟩,
-    ⟨3584000000, [], false, true⟩,
-    ⟨3712000000, [], false, true⟩,
-    ⟨3840000000, [1, 2], false, true⟩,
-    ⟨3968000000, [1, 2, 3, 4], false, true⟩,
-    ⟨4096000000, [1, 2], false, true⟩,
-    ⟨4224000000, [1, 2], false, true⟩,
-    ⟨4352000000, [], false, true⟩,
-    ⟨4480000000, [1, 2, 3], false, true⟩,
-    ⟨4608000000, [1, 2], false, true⟩,
-    ⟨4736000000, [], true, true⟩,
-    ⟨4864000000, [1, 2, 3, 4], false, true⟩,
-    ⟨4992000000, [1], false, true⟩,
-    ⟨5120000000, [1, 2, 3], false, true⟩,
-    ⟨5248000000, [1, 2, 3], false, true⟩,
-    ⟨5376000000, [1, 2], false, true⟩,
-    ⟨5504000000, [], false, true⟩,
-    ⟨5632000000, [1, 2, 3, 4], false, true⟩,
-    ⟨5760000000, [1, 2], false, true⟩,
-    ⟨5888000000, [1, 2, 3], false, true⟩,
-    ⟨6016000000, [1, 2, 3], false, true⟩,
-    ⟨6144000000, [], true, true⟩,
-    ⟨6272000000, [], true, true⟩,
-    ⟨6400000000, [], true, true⟩,
-    ⟨6528000000, [], true, true⟩,
-    ⟨6656000000, [1, 2], false, true⟩,
-    ⟨6784000000, [1, 2, 3], false, true⟩,
-    ⟨6912000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨7040000000, [], false, true⟩,
-    ⟨7168000000, [], true, true⟩,
-    ⟨7296000000, [], true, true⟩,
-    ⟨7424000000, [], false, true⟩,
-    ⟨7552000000, [1, 2], false, true⟩,
-    ⟨7680000000, [], false, true⟩,
-    ⟨7808000000, [], false, true⟩,
-    ⟨7936000000, [], false, true⟩,
-    ⟨8064000000, [], false, true⟩,
-    ⟨8192000000, [], false, true⟩,
-    ⟨8320000000, [], false, true⟩,
-    ⟨8448000000, [], false, true⟩,
-    ⟨8576000000, [], false, true⟩,
-    ⟨8704000000, [1, 2], false, true⟩,
-    ⟨8832000000, [1, 2], false, true⟩,
-    ⟨8960000000, [1, 2], false, true⟩,
-    ⟨9088000000, [1, 2, 3, 4], false, true⟩,
-    ⟨9216000000, [1, 2, 3], false, true⟩,
-    ⟨9344000000, [], false, true⟩,
-    ⟨9472000000, [], true, true⟩,
-    ⟨9600000000, [1], false, true⟩,
-    ⟨9728000000, [1, 2, 3], false, true⟩,
-    ⟨9856000000, [1, 2, 3], false, true⟩,
-    ⟨9984000000, [1, 2, 3], false, true⟩,
-    ⟨10112000000, [], false, true⟩,
-    ⟨10240000000, [1, 2], false, true⟩,
-    ⟨10368000000, [], false, true⟩,
-    ⟨10496000000, [1, 2, 3], false, true⟩,
-    ⟨10624000000, [], false, true⟩,
-    ⟨10752000000, [1, 2], false, true⟩,
-    ⟨10880000000, [1, 2, 3], false, true⟩,
-    ⟨11008000000, [1, 2, 3], false, true⟩,
-    ⟨11136000000, [], false, true⟩,
-    ⟨11264000000, [1], false, true⟩,
-    ⟨11392000000, [1, 2], false, true⟩,
-    ⟨11520000000, [], false, true⟩,
-    ⟨11648000000, [], false, true⟩,
-    ⟨11776000000, [1, 2], false, true⟩,
-    ⟨11904000000, [1, 2, 3, 4], false, true⟩,
-    ⟨12032000000, [1, 2], false, true⟩,
-    ⟨12160000000, [1, 2], false, true⟩,
-    ⟨12288000000, [1, 2, 3], false, true⟩,
-    ⟨12416000000, [], false, true⟩,
-    ⟨12544000000, [1, 2, 3, 4], false, true⟩,
-    ⟨12672000000, [], false, true⟩,
-    ⟨12800000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨12928000000, [1, 2, 3], false, true⟩,
-    ⟨13056000000, [1, 2, 3], false, true⟩,
-    ⟨13184000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨13312000000, [1, 2, 3], false, true⟩,
-    ⟨13440000000, [], true, true⟩,
-    ⟨13568000000, [1, 2], false, true⟩,
-    ⟨13696000000, [1, 2, 3], false, true⟩,
-    ⟨13824000000, [1], false, true⟩,
-    ⟨13952000000, [1, 2, 3], false, true⟩,
-    ⟨14080000000, [1, 2, 3, 4], false, true⟩,
-    ⟨14208000000, [1, 2], false, true⟩,
-    ⟨14336000000, [], true, true⟩,
-    ⟨14464000000, [1, 2, 3], false, true⟩,
-    ⟨14592000000, [], true, true⟩,
-    ⟨14720000000, [1, 2], false, true⟩,
-    ⟨14848000000, [], false, true⟩,
-    ⟨14976000000, [1, 2, 3], false, true⟩,
-    ⟨15104000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨15232000000, [1, 2], false, true⟩,
-    ⟨15360000000, [1, 2, 3], false, true⟩,
-    ⟨15488000000, [1, 2], false, true⟩,
-    ⟨15616000000, [1, 2, 3, 4], false, true⟩,
-    ⟨15744000000, [1, 2, 3], false, true⟩,
-    ⟨15872000000, [1, 2], false, true⟩,
-    ⟨16000000000, [], false, true⟩,
-    ⟨16128000000, [1, 2, 3], false, true⟩,
-    ⟨16256000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨16384000000, [1, 2, 3, 4], false, true⟩,
-    ⟨16512000000, [], false, true⟩,
-    ⟨16640000000, [], false, true⟩,
-    ⟨16768000000, [], true, true⟩,
-    ⟨16896000000, [], true, true⟩,
-    ⟨17024000000, [], true, true⟩,
-    ⟨17152000000, [], true, true⟩,
-    ⟨17280000000, [], true, true⟩,
-    ⟨17408000000, [], true, true⟩,
-    ⟨17536000000, [], true, true⟩,
-    ⟨17664000000, [], true, true⟩,
-    ⟨17792000000, [], true, true⟩,
-    ⟨17920000000, [], true, true⟩,
-    ⟨18048000000, [], true, true⟩,
-    ⟨18176000000, [], true, true⟩,
-    ⟨18304000000, [], true, true⟩,
-    ⟨18432000000, [], true, true⟩,
-    ⟨18560000000, [], true, true⟩,
-    ⟨18688000000, [], true, true⟩,
-    ⟨18816000000, [], true, true⟩,
-    ⟨18944000000, [], true, true⟩,
-    ⟨19072000000, [], true, true⟩,
-    ⟨19200000000, [], true, true⟩,
-    ⟨19328000000, [], true, true⟩,
-    ⟨19456000000, [1, 2, 3], false, true⟩,
-    ⟨19584000000, [], false, true⟩,
-    ⟨19712000000, [], false, true⟩,
-    ⟨19840000000, [1, 2], false, true⟩,
-    ⟨19968000000, [], false, true⟩,
-    ⟨20096000000, [1, 2, 3], false, true⟩,
-    ⟨20224000000, [1, 2], false, true⟩,
-    ⟨20352000000, [], true, true⟩,
-    ⟨20480000000, [], true, true⟩,
-    ⟨20608000000, [1, 2, 3], false, true⟩,
-    ⟨20736000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨20864000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
-    ⟨20992000000, [], false, true⟩,
-    ⟨21120000000, [1, 2], false, true⟩,
-    ⟨21248000000, [], false, true⟩,
-    ⟨21376000000, [1, 2], false, true⟩,
-    ⟨21504000000, [1, 2], false, true⟩,
-    ⟨21632000000, [1, 2, 3], false, true⟩,
-    ⟨21760000000, [], false, true⟩,
-    ⟨21888000000, [], false, true⟩,
-    ⟨22016000000, [], false, true⟩,
-    ⟨22144000000, [], false, true⟩,
-    ⟨22272000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨22400000000, [1, 2, 3], false, true⟩,
-    ⟨22528000000, [1, 2, 3, 4], false, true⟩,
-    ⟨22656000000, [1, 2, 3, 4], false, true⟩,
-    ⟨22784000000, [1, 2], false, true⟩,
-    ⟨22912000000, [1, 2], false, true⟩,
-    ⟨23040000000, [1, 2, 3], false, true⟩,
-    ⟨23168000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨23296000000, [1, 2], false, true⟩,
-    ⟨23424000000, [1, 2, 3], false, true⟩,
-    ⟨23552000000, [], false, true⟩,
-    ⟨23680000000, [], false, true⟩,
-    ⟨23808000000, [1, 2, 3, 4], false, true⟩,
-    ⟨23936000000, [1, 2], false, true⟩,
-    ⟨24064000000, [1, 2, 3], false, true⟩,
-    ⟨24192000000, [1, 2], false, true⟩,
-    ⟨24320000000, [1, 2, 3, 4], false, true⟩,
-    ⟨24448000000, [1, 2], false, true⟩,
-    ⟨24576000000, [1, 2, 3, 4], false, true⟩,
-    ⟨24704000000, [], false, true⟩,
-    ⟨24832000000, [], false, true⟩,
-    ⟨24960000000, [], false, true⟩,
-    ⟨25088000000, [1, 2, 3], false, true⟩,
-    ⟨25216000000, [1, 2], false, true⟩,
-    ⟨25344000000, [1, 2], false, true⟩,
-    ⟨25472000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨25600000000, [1, 2], false, true⟩,
-    ⟨25728000000, [1, 2, 3], false, true⟩,
-    ⟨25856000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
-    ⟨25984000000, [1, 2], false, true⟩,
-    ⟨26112000000, [], false, true⟩,
-    ⟨26240000000, [1, 2], false, true⟩,
-    ⟨26368000000, [1, 2], false, true⟩,
-    ⟨26496000000, [1, 2], false, true⟩,
-    ⟨26624000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
-    ⟨26752000000, [1, 2, 3], false, true⟩,
-    ⟨26880000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨27008000000, [], false, true⟩,
-    ⟨27136000000, [1, 2], false, true⟩,
-    ⟨27264000000, [], false, true⟩,
-    ⟨27392000000, [1, 2, 3], false, true⟩,
-    ⟨27520000000, [1, 2, 3, 4], false, true⟩,
-    ⟨27648000000, [1, 2, 3], false, true⟩,
-    ⟨27776000000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨27904000000, [1, 2, 3, 4], false, true⟩,
-    ⟨28032000000, [1, 2, 3], false, true⟩,
-    ⟨28160000000, [1], false, true⟩,
-    ⟨28288000000, [1, 2, 3, 4], false, true⟩,
-    ⟨28416000000, [1, 2, 3, 4], false, true⟩,
-    ⟨28544000000, [1, 2], false, true⟩,
-    ⟨28672000000, [1, 2, 3], false, true⟩,
-    ⟨28800000000, [1, 2], false, true⟩,
-    ⟨28928000000, [1, 2], false, true⟩,
-    ⟨29056000000, [1, 2, 3, 4, 5], false, true⟩]
-  caducados := [6144000000, 6272000000, 6400000000, 6528000000, 16768000000, 16896000000, 17024000000, 17152000000, 17280000000, 17408000000, 17536000000, 17664000000, 17792000000, 17920000000, 18048000000, 18176000000, 18304000000, 18432000000, 18560000000, 18688000000, 18816000000, 18944000000, 19072000000, 19200000000, 19328000000]
-  citas := [
-    ⟨27, 128000000, none, true⟩,
-    ⟨32, 128000000, none, true⟩,
-    ⟨1, 256000000, none, true⟩,
-    ⟨24, 256000000, none, true⟩,
-    ⟨0, 2688000000, none, true⟩,
-    ⟨4, 6784000000, none, true⟩,
-    ⟨5, 7424000000, none, false⟩,
-    ⟨6, 7552000000, none, true⟩,
-    ⟨7, 7808000000, none, true⟩,
-    ⟨8, 9088000000, none, true⟩,
-    ⟨9, 9088000000, none, true⟩,
-    ⟨15, 10496000000, none, true⟩,
-    ⟨17, 10496000000, none, true⟩,
-    ⟨11, 11392000000, none, true⟩,
-    ⟨13, 11392000000, none, true⟩,
-    ⟨10, 11520000000, none, true⟩,
-    ⟨12, 11520000000, none, true⟩,
-    ⟨14, 11520000000, none, true⟩,
-    ⟨20, 13056000000, none, true⟩,
-    ⟨25, 13056000000, none, true⟩,
-    ⟨16, 13824000000, none, true⟩,
-    ⟨21, 13824000000, none, true⟩,
-    ⟨18, 14464000000, none, true⟩,
-    ⟨26, 14464000000, none, true⟩,
-    ⟨3, 14592000000, none, true⟩,
-    ⟨19, 14592000000, none, true⟩,
-    ⟨28, 14592000000, none, true⟩,
-    ⟨29, 16128000000, none, true⟩,
-    ⟨22, 19840000000, none, false⟩,
-    ⟨23, 20864000000, none, true⟩,
-    ⟨2, 21248000000, none, false⟩,
-    ⟨30, 25856000000, none, false⟩,
-    ⟨31, 29056000000, none, true⟩]
-
-/-- Real Decreto 3288/1978, de 25 de agosto, por el que se aprueba el Reglamento de Gestión Urbanística para el desarrollo y aplicación de la Ley sobre Régimen del Suelo y Ordenación Urbana.
-
-33 remisiones internas, 3 no resuelven:
-* cita 3: Artículo 54 → «artículo 114» (explícita): `sinContenido`
-* cita 19: Artículo 116 → «artículos 113 y 114» (explícita): `sinContenido`
-* cita 28: Artículo 174 → «artículo 114» (explícita): `sinContenido` -/
-theorem «BOE-A-1979-2886».remisiones : bienFormada «BOE-A-1979-2886» = true ∧ fallos «BOE-A-1979-2886» = [
-      ⟨3, .sinContenido⟩,
-      ⟨19, .sinContenido⟩,
-      ⟨28, .sinContenido⟩] := by
   decide +kernel
 
 end EsLaw.Normas

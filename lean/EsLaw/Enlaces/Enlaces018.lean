@@ -8,967 +8,6 @@ set_option maxHeartbeats 0
 namespace EsLaw.Enlaces
 open EsLaw
 
-def «BOE-A-2022-8187».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1130, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨2334, [], false, true⟩,
-    ⟨2340, [], false, true⟩,
-    ⟨2396, [], false, true⟩,
-    ⟨2410, [], false, true⟩,
-    ⟨2422, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1328566, [], false, true⟩,
-    ⟨1328568, [], false, true⟩,
-    ⟨1328570, [], false, true⟩,
-    ⟨1328572, [], false, true⟩,
-    ⟨1328574, [], false, true⟩,
-    ⟨1328576, [], false, true⟩,
-    ⟨1328578, [], false, true⟩,
-    ⟨1331452, [], false, true⟩,
-    ⟨1331454, [], false, true⟩,
-    ⟨1331456, [], false, true⟩,
-    ⟨1331458, [], false, true⟩,
-    ⟨1331460, [], false, true⟩,
-    ⟨1331462, [], false, true⟩,
-    ⟨1331464, [], false, true⟩,
-    ⟨1331466, [], false, true⟩,
-    ⟨1334340, [], false, true⟩,
-    ⟨1334342, [], false, true⟩,
-    ⟨1334344, [], false, true⟩,
-    ⟨1334346, [], false, true⟩,
-    ⟨1334348, [], false, true⟩,
-    ⟨1334350, [], false, true⟩,
-    ⟨1334352, [], false, true⟩,
-    ⟨1334354, [], false, true⟩,
-    ⟨1337228, [], false, true⟩,
-    ⟨1337230, [], false, true⟩,
-    ⟨1337232, [], false, true⟩,
-    ⟨1337234, [], false, true⟩,
-    ⟨1337236, [], false, true⟩,
-    ⟨1337238, [], false, true⟩,
-    ⟨1337240, [], false, true⟩,
-    ⟨1337242, [], false, true⟩,
-    ⟨1340116, [], false, true⟩,
-    ⟨1340118, [], true, true⟩,
-    ⟨1340120, [], false, true⟩,
-    ⟨1340122, [], false, true⟩,
-    ⟨1340124, [], false, true⟩,
-    ⟨1340126, [], false, true⟩,
-    ⟨1340128, [], false, true⟩,
-    ⟨1340130, [], false, true⟩,
-    ⟨1343004, [], false, true⟩,
-    ⟨1343006, [], false, true⟩,
-    ⟨1343008, [], false, true⟩,
-    ⟨1343010, [], false, true⟩,
-    ⟨1343012, [], false, true⟩,
-    ⟨1343014, [], false, true⟩,
-    ⟨1343016, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1594266, [], false, true⟩,
-    ⟨1594268, [], false, true⟩,
-    ⟨1594270, [], false, true⟩,
-    ⟨1631804, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1680902, [], false, true⟩,
-    ⟨1680904, [], false, true⟩,
-    ⟨1680906, [], false, true⟩,
-    ⟨1680908, [], false, true⟩,
-    ⟨1680910, [], false, true⟩,
-    ⟨1680912, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1735772, [], false, true⟩,
-    ⟨1735774, [], false, true⟩,
-    ⟨3370380, [], false, true⟩,
-    ⟨3379044, [], false, true⟩,
-    ⟨3459908, [], false, true⟩,
-    ⟨3459910, [], false, true⟩,
-    ⟨3459912, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩,
-    ⟨50485360, [], false, true⟩,
-    ⟨50485362, [], false, true⟩,
-    ⟨50595104, [], false, true⟩,
-    ⟨50595106, [], false, true⟩,
-    ⟨50704848, [], false, true⟩,
-    ⟨50704850, [], false, true⟩,
-    ⟨50814592, [], true, true⟩,
-    ⟨50814594, [], false, true⟩,
-    ⟨50924336, [], false, true⟩,
-    ⟨50924338, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨84308, 1325684, none, true⟩,
-    ⟨125496, 1334348, none, true⟩,
-    ⟨125497, 1334350, none, true⟩,
-    ⟨125495, 1334352, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2022-8187 con ancla: 4, 0 no resuelven. -/
-theorem «BOE-A-2022-8187».enlaces : bienFormada «BOE-A-2022-8187».bloques = true ∧ fallos «BOE-A-2022-8187».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2022-860».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1331452, [], false, true⟩,
-    ⟨1334340, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1695344, [], false, true⟩,
-    ⟨1695346, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨130509, 932, none, true⟩,
-    ⟨130529, 932, none, true⟩,
-    ⟨130559, 932, none, true⟩,
-    ⟨130662, 932, none, true⟩,
-    ⟨130663, 932, none, true⟩,
-    ⟨130683, 932, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2022-860 con ancla: 6, 0 no resuelven. -/
-theorem «BOE-A-2022-860».enlaces : bienFormada «BOE-A-2022-860».bloques = true ∧ fallos «BOE-A-2022-860».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2022-8832».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨962, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨2286, [], false, true⟩,
-    ⟨2288, [], false, true⟩,
-    ⟨2290, [], false, true⟩,
-    ⟨2396, [], false, true⟩,
-    ⟨2410, [], false, true⟩,
-    ⟨2422, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1328566, [], false, true⟩,
-    ⟨1328568, [], false, true⟩,
-    ⟨1328570, [], false, true⟩,
-    ⟨1328572, [], false, true⟩,
-    ⟨1328574, [], false, true⟩,
-    ⟨1328576, [], false, true⟩,
-    ⟨1328578, [], false, true⟩,
-    ⟨1331452, [], false, true⟩,
-    ⟨1331454, [], false, true⟩,
-    ⟨1331456, [], false, true⟩,
-    ⟨1331458, [], false, true⟩,
-    ⟨1331460, [], false, true⟩,
-    ⟨1331462, [], false, true⟩,
-    ⟨1331464, [], false, true⟩,
-    ⟨1331466, [], false, true⟩,
-    ⟨1334340, [], false, true⟩,
-    ⟨1334342, [], false, true⟩,
-    ⟨1334344, [], false, true⟩,
-    ⟨1334346, [], false, true⟩,
-    ⟨1334348, [], false, true⟩,
-    ⟨1334350, [], false, true⟩,
-    ⟨1334352, [], false, true⟩,
-    ⟨1334354, [], false, true⟩,
-    ⟨1337228, [], false, true⟩,
-    ⟨1337230, [], false, true⟩,
-    ⟨1337232, [], false, true⟩,
-    ⟨1337234, [], false, true⟩,
-    ⟨1337236, [], false, true⟩,
-    ⟨1337238, [], false, true⟩,
-    ⟨1337240, [], false, true⟩,
-    ⟨1337242, [], false, true⟩,
-    ⟨1340116, [], false, true⟩,
-    ⟨1340118, [], false, true⟩,
-    ⟨1340120, [], false, true⟩,
-    ⟨1340122, [], false, true⟩,
-    ⟨1340124, [], false, true⟩,
-    ⟨1340126, [], false, true⟩,
-    ⟨1340128, [], false, true⟩,
-    ⟨1340130, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1594266, [], false, true⟩,
-    ⟨1594268, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1680902, [], false, true⟩,
-    ⟨1680904, [], false, true⟩,
-    ⟨1680906, [], false, true⟩,
-    ⟨1689564, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨3459908, [], false, true⟩,
-    ⟨3459910, [], false, true⟩,
-    ⟨3459912, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩,
-    ⟨50485360, [], false, true⟩,
-    ⟨50485362, [], false, true⟩,
-    ⟨50595104, [], false, true⟩,
-    ⟨50595106, [], false, true⟩,
-    ⟨50704848, [], false, true⟩,
-    ⟨50704850, [], false, true⟩,
-    ⟨50814592, [], false, true⟩,
-    ⟨50814594, [], false, true⟩,
-    ⟨50924336, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨138879, 1328564, none, true⟩,
-    ⟨138880, 50375616, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2022-8832 con ancla: 2, 0 no resuelven. -/
-theorem «BOE-A-2022-8832».enlaces : bienFormada «BOE-A-2022-8832».bloques = true ∧ fallos «BOE-A-2022-8832».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2022-8833».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨2396, [], false, true⟩,
-    ⟨2422, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1328566, [], false, true⟩,
-    ⟨1328568, [], false, true⟩,
-    ⟨1328570, [], false, true⟩,
-    ⟨1328572, [], false, true⟩,
-    ⟨1328574, [], false, true⟩,
-    ⟨1328576, [], false, true⟩,
-    ⟨1328578, [], false, true⟩,
-    ⟨1331452, [], false, true⟩,
-    ⟨1331454, [], false, true⟩,
-    ⟨1331456, [], false, true⟩,
-    ⟨1331458, [], false, true⟩,
-    ⟨1331460, [], false, true⟩,
-    ⟨1331462, [], false, true⟩,
-    ⟨1331464, [], false, true⟩,
-    ⟨1331466, [], false, true⟩,
-    ⟨1334340, [], false, true⟩,
-    ⟨1334342, [], false, true⟩,
-    ⟨1334344, [], false, true⟩,
-    ⟨1334346, [], false, true⟩,
-    ⟨1334348, [], false, true⟩,
-    ⟨1334350, [], false, true⟩,
-    ⟨1334352, [], false, true⟩,
-    ⟨1334354, [], false, true⟩,
-    ⟨1337228, [], false, true⟩,
-    ⟨1337230, [], false, true⟩,
-    ⟨1337232, [], false, true⟩,
-    ⟨1337234, [], false, true⟩,
-    ⟨1337236, [], false, true⟩,
-    ⟨1337238, [], false, true⟩,
-    ⟨1337240, [], false, true⟩,
-    ⟨1337242, [], false, true⟩,
-    ⟨1340116, [], false, true⟩,
-    ⟨1340118, [], false, true⟩,
-    ⟨1340120, [], false, true⟩,
-    ⟨1340122, [], false, true⟩,
-    ⟨1340124, [], false, true⟩,
-    ⟨1340126, [], false, true⟩,
-    ⟨1340128, [], false, true⟩,
-    ⟨1340130, [], false, true⟩,
-    ⟨1343004, [], false, true⟩,
-    ⟨1343006, [], false, true⟩,
-    ⟨1343008, [], false, true⟩,
-    ⟨1343010, [], false, true⟩,
-    ⟨1343012, [], false, true⟩,
-    ⟨1343014, [], false, true⟩,
-    ⟨1343016, [], false, true⟩,
-    ⟨1343018, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1594266, [], false, true⟩,
-    ⟨1594268, [], false, true⟩,
-    ⟨1594270, [], false, true⟩,
-    ⟨1594272, [], false, true⟩,
-    ⟨1594274, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨3459908, [], false, true⟩,
-    ⟨3459910, [], false, true⟩,
-    ⟨3459912, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩,
-    ⟨50485360, [], false, true⟩,
-    ⟨50485362, [], false, true⟩,
-    ⟨50595104, [], false, true⟩,
-    ⟨50595106, [], false, true⟩,
-    ⟨50704848, [], false, true⟩,
-    ⟨50704850, [], false, true⟩,
-    ⟨50814592, [], false, true⟩,
-    ⟨50814594, [], false, true⟩,
-    ⟨50924336, [], false, true⟩,
-    ⟨50924338, [], false, true⟩,
-    ⟨51034080, [], false, true⟩,
-    ⟨51034082, [], false, true⟩,
-    ⟨60581808, [], false, true⟩,
-    ⟨60581810, [], false, true⟩,
-    ⟨60581812, [], false, true⟩,
-    ⟨60581814, [], false, true⟩,
-    ⟨60581816, [], false, true⟩,
-    ⟨60581818, [], false, true⟩,
-    ⟨60581820, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨138948, 924, none, true⟩,
-    ⟨143170, 924, none, true⟩,
-    ⟨143172, 924, none, true⟩,
-    ⟨137651, 926, none, true⟩,
-    ⟨138940, 1334348, none, true⟩,
-    ⟨143180, 1343014, none, true⟩,
-    ⟨143176, 1343016, none, true⟩,
-    ⟨137782, 50375616, none, true⟩,
-    ⟨137809, 50375616, none, true⟩,
-    ⟨137810, 50375616, none, true⟩,
-    ⟨137811, 50375616, none, true⟩,
-    ⟨137658, 50375618, none, true⟩,
-    ⟨138896, 50924338, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2022-8833 con ancla: 13, 0 no resuelven. -/
-theorem «BOE-A-2022-8833».enlaces : bienFormada «BOE-A-2022-8833».bloques = true ∧ fallos «BOE-A-2022-8833».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2022-9389».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1130, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨1578, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1680902, [], false, true⟩,
-    ⟨1680904, [], false, true⟩,
-    ⟨1680906, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1695344, [], false, true⟩,
-    ⟨1695346, [], false, true⟩,
-    ⟨1695348, [], false, true⟩,
-    ⟨1695350, [], false, true⟩,
-    ⟨1695352, [], false, true⟩,
-    ⟨1695354, [], false, true⟩,
-    ⟨1735772, [], false, true⟩,
-    ⟨1735774, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩,
-    ⟨64422848, [], false, true⟩,
-    ⟨64422850, [], false, true⟩,
-    ⟨64422852, [], false, true⟩,
-    ⟨64422854, [], false, true⟩,
-    ⟨64422856, [], false, true⟩,
-    ⟨64422858, [], false, true⟩,
-    ⟨64422860, [], false, true⟩,
-    ⟨64422862, [], false, true⟩,
-    ⟨64422864, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨118384, 1695348, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2022-9389 con ancla: 1, 0 no resuelven. -/
-theorem «BOE-A-2022-9389».enlaces : bienFormada «BOE-A-2022-9389».bloques = true ∧ fallos «BOE-A-2022-9389».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2022-951».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨952, [], false, true⟩,
-    ⟨962, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1130, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨1952, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨2384, [], false, true⟩,
-    ⟨2406, [], false, true⟩,
-    ⟨2408, [], false, true⟩,
-    ⟨2410, [], false, true⟩,
-    ⟨2412, [], false, true⟩,
-    ⟨2416, [], false, true⟩,
-    ⟨2418, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1328566, [], false, true⟩,
-    ⟨1328568, [], false, true⟩,
-    ⟨1328570, [], false, true⟩,
-    ⟨1328572, [], false, true⟩,
-    ⟨1328574, [], false, true⟩,
-    ⟨1328576, [], false, true⟩,
-    ⟨1328578, [], false, true⟩,
-    ⟨1331452, [], false, true⟩,
-    ⟨1331454, [], false, true⟩,
-    ⟨1331456, [], false, true⟩,
-    ⟨1331458, [], false, true⟩,
-    ⟨1331460, [], false, true⟩,
-    ⟨1331462, [], false, true⟩,
-    ⟨1331464, [], false, true⟩,
-    ⟨1331466, [], false, true⟩,
-    ⟨1334340, [], false, true⟩,
-    ⟨1334342, [], false, true⟩,
-    ⟨1334344, [], false, true⟩,
-    ⟨1334346, [], false, true⟩,
-    ⟨1334348, [], false, true⟩,
-    ⟨1334350, [], false, true⟩,
-    ⟨1334352, [], false, true⟩,
-    ⟨1334354, [], false, true⟩,
-    ⟨1337228, [], false, true⟩,
-    ⟨1337230, [], false, true⟩,
-    ⟨1337232, [], false, true⟩,
-    ⟨1337234, [], false, true⟩,
-    ⟨1337236, [], false, true⟩,
-    ⟨1337238, [], false, true⟩,
-    ⟨1337240, [], false, true⟩,
-    ⟨1337242, [], false, true⟩,
-    ⟨1340116, [], false, true⟩,
-    ⟨1340118, [], false, true⟩,
-    ⟨1340120, [], false, true⟩,
-    ⟨1340122, [], false, true⟩,
-    ⟨1340124, [], false, true⟩,
-    ⟨1340126, [], false, true⟩,
-    ⟨1340128, [], false, true⟩,
-    ⟨1340130, [], false, true⟩,
-    ⟨1343004, [], false, true⟩,
-    ⟨1343006, [], false, true⟩,
-    ⟨1343008, [], false, true⟩,
-    ⟨1343010, [], false, true⟩,
-    ⟨1343012, [], false, true⟩,
-    ⟨1343014, [], false, true⟩,
-    ⟨1343016, [], false, true⟩,
-    ⟨1343018, [], false, true⟩,
-    ⟨1345892, [], false, true⟩,
-    ⟨1345894, [], false, true⟩,
-    ⟨1345896, [], false, true⟩,
-    ⟨1345898, [], false, true⟩,
-    ⟨1345900, [], false, true⟩,
-    ⟨1345902, [], false, true⟩,
-    ⟨1345904, [], false, true⟩,
-    ⟨1345906, [], false, true⟩,
-    ⟨1348780, [], false, true⟩,
-    ⟨1348782, [], false, true⟩,
-    ⟨1348784, [], false, true⟩,
-    ⟨1348786, [], false, true⟩,
-    ⟨1348788, [], false, true⟩,
-    ⟨1348790, [], false, true⟩,
-    ⟨1348792, [], false, true⟩,
-    ⟨1348794, [], false, true⟩,
-    ⟨1374772, [], false, true⟩,
-    ⟨1374774, [], false, true⟩,
-    ⟨1374776, [], false, true⟩,
-    ⟨1374778, [], false, true⟩,
-    ⟨1374780, [], false, true⟩,
-    ⟨1374782, [], false, true⟩,
-    ⟨1374784, [], false, true⟩,
-    ⟨1374786, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1594266, [], false, true⟩,
-    ⟨1594268, [], false, true⟩,
-    ⟨1594270, [], false, true⟩,
-    ⟨1594272, [], false, true⟩,
-    ⟨1594274, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1680902, [], false, true⟩,
-    ⟨1680904, [], false, true⟩,
-    ⟨1680906, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1695344, [], false, true⟩,
-    ⟨1695346, [], false, true⟩,
-    ⟨1695348, [], false, true⟩,
-    ⟨1695350, [], false, true⟩,
-    ⟨1695352, [], false, true⟩,
-    ⟨1695354, [], false, true⟩,
-    ⟨1735772, [], false, true⟩,
-    ⟨1735774, [], false, true⟩,
-    ⟨3488788, [], false, true⟩,
-    ⟨3488790, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩,
-    ⟨50375620, [], false, true⟩,
-    ⟨50375622, [], false, true⟩,
-    ⟨50375624, [], false, true⟩,
-    ⟨50375626, [], false, true⟩,
-    ⟨50375628, [], false, true⟩,
-    ⟨50375630, [], false, true⟩,
-    ⟨50375632, [], false, true⟩,
-    ⟨50375634, [], false, true⟩,
-    ⟨50375692, [], false, true⟩,
-    ⟨50375694, [], false, true⟩,
-    ⟨50375696, [], false, true⟩,
-    ⟨50375698, [], false, true⟩,
-    ⟨50375700, [], false, true⟩,
-    ⟨50375702, [], false, true⟩,
-    ⟨50375704, [], false, true⟩,
-    ⟨50375706, [], false, true⟩,
-    ⟨50375708, [], false, true⟩,
-    ⟨50375710, [], false, true⟩,
-    ⟨50375768, [], false, true⟩,
-    ⟨50375770, [], false, true⟩,
-    ⟨50375772, [], false, true⟩,
-    ⟨50485360, [], false, true⟩,
-    ⟨50485362, [], false, true⟩,
-    ⟨50595104, [], false, true⟩,
-    ⟨50595106, [], false, true⟩,
-    ⟨50704848, [], false, true⟩,
-    ⟨50704850, [], false, true⟩,
-    ⟨50814592, [], false, true⟩,
-    ⟨50814594, [], false, true⟩,
-    ⟨50924336, [], false, true⟩,
-    ⟨50924338, [], false, true⟩,
-    ⟨51034080, [], false, true⟩,
-    ⟨51034082, [], false, true⟩,
-    ⟨51034084, [], false, true⟩,
-    ⟨51143824, [], false, true⟩,
-    ⟨51143826, [], false, true⟩,
-    ⟨51253568, [], false, true⟩,
-    ⟨51253570, [], false, true⟩,
-    ⟨52241264, [], false, true⟩,
-    ⟨52241266, [], false, true⟩,
-    ⟨52241268, [], false, true⟩,
-    ⟨60581808, [], false, true⟩,
-    ⟨60581810, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨137663, 2412, none, true⟩,
-    ⟨137665, 1345902, none, true⟩,
-    ⟨137666, 1345904, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2022-951 con ancla: 3, 0 no resuelven. -/
-theorem «BOE-A-2022-951».enlaces : bienFormada «BOE-A-2022-951».bloques = true ∧ fallos «BOE-A-2022-951».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2022-9837».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1695344, [], false, true⟩,
-    ⟨1695346, [], false, true⟩,
-    ⟨1695348, [], false, true⟩,
-    ⟨1695350, [], false, true⟩,
-    ⟨1735772, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨149470, 924, none, true⟩,
-    ⟨149471, 924, none, true⟩,
-    ⟨129473, 930, none, true⟩,
-    ⟨129470, 1695346, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2022-9837 con ancla: 4, 0 no resuelven. -/
-theorem «BOE-A-2022-9837».enlaces : bienFormada «BOE-A-2022-9837».bloques = true ∧ fallos «BOE-A-2022-9837».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2023-10051».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨134502, 918, none, true⟩,
-    ⟨134503, 922, none, true⟩,
-    ⟨134505, 922, none, true⟩,
-    ⟨134506, 922, none, true⟩,
-    ⟨134511, 922, none, true⟩,
-    ⟨134504, 926, none, true⟩,
-    ⟨134507, 926, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2023-10051 con ancla: 7, 0 no resuelven. -/
-theorem «BOE-A-2023-10051».enlaces : bienFormada «BOE-A-2023-10051».bloques = true ∧ fallos «BOE-A-2023-10051».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2023-10640».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨2308, [], false, true⟩,
-    ⟨2334, [], false, true⟩,
-    ⟨2336, [], false, true⟩,
-    ⟨2340, [], false, true⟩,
-    ⟨2342, [], false, true⟩,
-    ⟨2396, [], false, true⟩,
-    ⟨2410, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1328566, [], false, true⟩,
-    ⟨1328568, [], false, true⟩,
-    ⟨1328570, [], false, true⟩,
-    ⟨1328572, [], false, true⟩,
-    ⟨1328574, [], false, true⟩,
-    ⟨1328576, [], false, true⟩,
-    ⟨1328578, [], false, true⟩,
-    ⟨1331452, [], false, true⟩,
-    ⟨1331454, [], false, true⟩,
-    ⟨1331456, [], false, true⟩,
-    ⟨1331458, [], false, true⟩,
-    ⟨1331460, [], false, true⟩,
-    ⟨1331462, [], false, true⟩,
-    ⟨1331464, [], false, true⟩,
-    ⟨1331466, [], false, true⟩,
-    ⟨1334340, [], false, true⟩,
-    ⟨1334342, [], false, true⟩,
-    ⟨1334344, [], false, true⟩,
-    ⟨1334346, [], false, true⟩,
-    ⟨1334348, [], false, true⟩,
-    ⟨1334350, [], false, true⟩,
-    ⟨1334352, [], false, true⟩,
-    ⟨1334354, [], false, true⟩,
-    ⟨1337228, [], false, true⟩,
-    ⟨1337230, [], false, true⟩,
-    ⟨1337232, [], false, true⟩,
-    ⟨1337234, [], false, true⟩,
-    ⟨1337236, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1594266, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1680902, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1735772, [], false, true⟩,
-    ⟨1735774, [], false, true⟩,
-    ⟨3370380, [], false, true⟩,
-    ⟨3379044, [], false, true⟩,
-    ⟨3379046, [], false, true⟩,
-    ⟨3379048, [], false, true⟩,
-    ⟨3381932, [], false, true⟩,
-    ⟨3459908, [], false, true⟩,
-    ⟨3459910, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩,
-    ⟨50485360, [], false, true⟩,
-    ⟨50485362, [], false, true⟩,
-    ⟨50595104, [], false, true⟩,
-    ⟨50595106, [], false, true⟩,
-    ⟨50704848, [], false, true⟩,
-    ⟨50704850, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨124831, 1325684, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2023-10640 con ancla: 1, 0 no resuelven. -/
-theorem «BOE-A-2023-10640».enlaces : bienFormada «BOE-A-2023-10640».bloques = true ∧ fallos «BOE-A-2023-10640».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2023-10707».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨952, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨1374772, [], false, true⟩,
-    ⟨1374774, [], false, true⟩,
-    ⟨1374776, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1735772, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨133773, 928, none, true⟩,
-    ⟨143999, 952, none, true⟩,
-    ⟨66161, 1374774, none, true⟩,
-    ⟨133772, 1374774, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2023-10707 con ancla: 4, 0 no resuelven. -/
-theorem «BOE-A-2023-10707».enlaces : bienFormada «BOE-A-2023-10707».bloques = true ∧ fallos «BOE-A-2023-10707».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2023-11022».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨952, [], false, true⟩,
-    ⟨978, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1130, [], false, true⟩,
-    ⟨1134, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨2396, [], false, true⟩,
-    ⟨2422, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1328566, [], false, true⟩,
-    ⟨1328568, [], false, true⟩,
-    ⟨1328570, [], false, true⟩,
-    ⟨1328572, [], false, true⟩,
-    ⟨1328574, [], false, true⟩,
-    ⟨1328576, [], false, true⟩,
-    ⟨1328578, [], false, true⟩,
-    ⟨1331452, [], false, true⟩,
-    ⟨1331454, [], false, true⟩,
-    ⟨1331456, [], false, true⟩,
-    ⟨1331458, [], false, true⟩,
-    ⟨1331460, [], false, true⟩,
-    ⟨1331462, [], false, true⟩,
-    ⟨1331464, [], false, true⟩,
-    ⟨1331466, [], false, true⟩,
-    ⟨1334340, [], false, true⟩,
-    ⟨1334342, [], false, true⟩,
-    ⟨1334344, [], false, true⟩,
-    ⟨1374772, [], false, true⟩,
-    ⟨1374774, [], false, true⟩,
-    ⟨1374776, [], false, true⟩,
-    ⟨1412316, [], false, true⟩,
-    ⟨1412318, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1594266, [], false, true⟩,
-    ⟨1631804, [], false, true⟩,
-    ⟨1631806, [], false, true⟩,
-    ⟨1631808, [], false, true⟩,
-    ⟨1637580, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1680902, [], false, true⟩,
-    ⟨1680904, [], false, true⟩,
-    ⟨1680906, [], false, true⟩,
-    ⟨1680908, [], false, true⟩,
-    ⟨1680910, [], false, true⟩,
-    ⟨1680912, [], false, true⟩,
-    ⟨1680914, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1695344, [], false, true⟩,
-    ⟨1695346, [], false, true⟩,
-    ⟨1695348, [], false, true⟩,
-    ⟨1695350, [], false, true⟩,
-    ⟨1695352, [], false, true⟩,
-    ⟨1695354, [], false, true⟩,
-    ⟨3459908, [], false, true⟩,
-    ⟨3459910, [], false, true⟩,
-    ⟨3459912, [], false, true⟩,
-    ⟨3497452, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩,
-    ⟨50485360, [], false, true⟩,
-    ⟨50485362, [], false, true⟩,
-    ⟨50595104, [], false, true⟩,
-    ⟨50595106, [], false, true⟩,
-    ⟨63874128, [], false, true⟩,
-    ⟨63874130, [], false, true⟩,
-    ⟨63874132, [], false, true⟩,
-    ⟨64422848, [], false, true⟩,
-    ⟨64422850, [], false, true⟩,
-    ⟨64422852, [], false, true⟩,
-    ⟨64422854, [], false, true⟩,
-    ⟨64422856, [], false, true⟩,
-    ⟨64422858, [], false, true⟩,
-    ⟨64422860, [], false, true⟩,
-    ⟨64422862, [], false, true⟩,
-    ⟨64422864, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨148161, 2396, none, true⟩,
-    ⟨148162, 2396, none, true⟩,
-    ⟨148163, 2396, none, true⟩,
-    ⟨148164, 2396, none, true⟩,
-    ⟨148165, 2396, none, true⟩,
-    ⟨148160, 1328578, none, true⟩,
-    ⟨149314, 63874132, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2023-11022 con ancla: 7, 0 no resuelven. -/
-theorem «BOE-A-2023-11022».enlaces : bienFormada «BOE-A-2023-11022».bloques = true ∧ fallos «BOE-A-2023-11022».bloques = [] := by
-  decide +kernel
-
 def «BOE-A-2023-11187».bloques : Norma where
   articulos := [
     ⟨918, [], false, true⟩,
@@ -1041,15 +80,15 @@ def «BOE-A-2023-11187».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨126766, 932, none, true⟩,
-    ⟨135680, 932, none, true⟩,
-    ⟨147746, 932, none, true⟩,
-    ⟨148588, 932, none, true⟩,
-    ⟨126770, 934, none, true⟩,
-    ⟨126771, 934, none, true⟩,
-    ⟨135152, 1202, none, true⟩,
-    ⟨135154, 1202, none, true⟩,
-    ⟨129782, 1328572, none, true⟩]
+    ⟨126426, 932, none, true⟩,
+    ⟨135318, 932, none, true⟩,
+    ⟨146428, 932, none, true⟩,
+    ⟨147270, 932, none, true⟩,
+    ⟨126430, 934, none, true⟩,
+    ⟨126431, 934, none, true⟩,
+    ⟨134790, 1202, none, true⟩,
+    ⟨134792, 1202, none, true⟩,
+    ⟨129420, 1328572, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-11187 con ancla: 9, 0 no resuelven. -/
 theorem «BOE-A-2023-11187».enlaces : bienFormada «BOE-A-2023-11187».bloques = true ∧ fallos «BOE-A-2023-11187».bloques = [] := by
@@ -1129,55 +168,55 @@ def «BOE-A-2023-12203».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨17716, 922, none, true⟩,
-    ⟨21034, 922, none, true⟩,
-    ⟨35080, 922, none, true⟩,
-    ⟨35083, 922, none, true⟩,
-    ⟨35087, 922, none, true⟩,
-    ⟨46708, 922, none, true⟩,
-    ⟨123538, 922, none, true⟩,
-    ⟨123540, 922, none, true⟩,
-    ⟨149494, 922, none, true⟩,
-    ⟨137417, 932, none, true⟩,
-    ⟨11054, 1164, none, true⟩,
-    ⟨149532, 1164, none, true⟩,
-    ⟨50384, 1202, none, true⟩,
-    ⟨60568, 1202, none, true⟩,
-    ⟨149527, 1328566, none, true⟩,
-    ⟨149449, 1328570, none, true⟩,
-    ⟨149452, 1328572, none, true⟩,
-    ⟨137419, 1331458, none, true⟩,
-    ⟨41565, 1735774, none, true⟩,
-    ⟨126803, 1735774, none, true⟩,
-    ⟨129869, 1735774, none, true⟩,
-    ⟨139778, 1735774, none, true⟩,
-    ⟨60561, 50375616, none, true⟩,
-    ⟨60562, 50375616, none, true⟩,
-    ⟨60563, 50375616, none, true⟩,
-    ⟨60564, 50375616, none, true⟩,
-    ⟨60565, 50375616, none, true⟩,
-    ⟨60566, 50375616, none, true⟩,
-    ⟨60567, 50375616, none, true⟩,
-    ⟨133894, 50375616, none, true⟩,
-    ⟨133895, 50375616, none, true⟩,
-    ⟨149475, 50375616, none, true⟩,
-    ⟨149477, 50375616, none, true⟩,
-    ⟨149478, 50375616, none, true⟩,
-    ⟨149480, 50375616, none, true⟩,
-    ⟨149481, 50375616, none, true⟩,
-    ⟨149483, 50375616, none, true⟩,
-    ⟨149485, 50375616, none, true⟩,
-    ⟨149486, 50375616, none, true⟩,
-    ⟨149490, 50375616, none, true⟩,
-    ⟨149491, 50375616, none, true⟩,
-    ⟨149533, 50375616, none, true⟩]
+    ⟨17648, 922, none, true⟩,
+    ⟨20963, 922, none, true⟩,
+    ⟨34956, 922, none, true⟩,
+    ⟨34959, 922, none, true⟩,
+    ⟨34963, 922, none, true⟩,
+    ⟨46558, 922, none, true⟩,
+    ⟨123198, 922, none, true⟩,
+    ⟨123200, 922, none, true⟩,
+    ⟨148176, 922, none, true⟩,
+    ⟨137055, 932, none, true⟩,
+    ⟨10986, 1164, none, true⟩,
+    ⟨148214, 1164, none, true⟩,
+    ⟨50192, 1202, none, true⟩,
+    ⟨60361, 1202, none, true⟩,
+    ⟨148209, 1328566, none, true⟩,
+    ⟨148131, 1328570, none, true⟩,
+    ⟨148134, 1328572, none, true⟩,
+    ⟨137057, 1331458, none, true⟩,
+    ⟨41422, 1735774, none, true⟩,
+    ⟨126463, 1735774, none, true⟩,
+    ⟨129507, 1735774, none, true⟩,
+    ⟨139416, 1735774, none, true⟩,
+    ⟨60354, 50375616, none, true⟩,
+    ⟨60355, 50375616, none, true⟩,
+    ⟨60356, 50375616, none, true⟩,
+    ⟨60357, 50375616, none, true⟩,
+    ⟨60358, 50375616, none, true⟩,
+    ⟨60359, 50375616, none, true⟩,
+    ⟨60360, 50375616, none, true⟩,
+    ⟨133532, 50375616, none, true⟩,
+    ⟨133533, 50375616, none, true⟩,
+    ⟨148157, 50375616, none, true⟩,
+    ⟨148159, 50375616, none, true⟩,
+    ⟨148160, 50375616, none, true⟩,
+    ⟨148162, 50375616, none, true⟩,
+    ⟨148163, 50375616, none, true⟩,
+    ⟨148165, 50375616, none, true⟩,
+    ⟨148167, 50375616, none, true⟩,
+    ⟨148168, 50375616, none, true⟩,
+    ⟨148172, 50375616, none, true⟩,
+    ⟨148173, 50375616, none, true⟩,
+    ⟨148215, 50375616, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-12203 con ancla: 42, 2 no resuelven:
-* enlace 50384: BOE-A-2010-14849 (Disposición adicional cuarta. Régimen de la vivienda de protección pública a los efectos de lo dispuesto en la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda.) → #dt: `sinContenido`
-* enlace 60568: BOE-A-2012-11415 (Disposición adicional vigesimoquinta. Régimen de la vivienda protegida a los efectos de lo previsto en la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda.) → #dt: `sinContenido` -/
+* enlace 50192: BOE-A-2010-14849 (Disposición adicional cuarta. Régimen de la vivienda de protección pública a los efectos de lo dispuesto en la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda.) → #dt: `sinContenido`
+* enlace 60361: BOE-A-2012-11415 (Disposición adicional vigesimoquinta. Régimen de la vivienda protegida a los efectos de lo previsto en la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda.) → #dt: `sinContenido` -/
 theorem «BOE-A-2023-12203».enlaces : bienFormada «BOE-A-2023-12203».bloques = true ∧ fallos «BOE-A-2023-12203».bloques = [
-      ⟨50384, .sinContenido⟩,
-      ⟨60568, .sinContenido⟩] := by
+      ⟨50192, .sinContenido⟩,
+      ⟨60361, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2023-12918».bloques : Norma where
@@ -1396,7 +435,7 @@ def «BOE-A-2023-12918».bloques : Norma where
     ⟨63874218, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨28090, 934, none, true⟩]
+    ⟨27995, 934, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-12918 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-12918».enlaces : bienFormada «BOE-A-2023-12918».bloques = true ∧ fallos «BOE-A-2023-12918».bloques = [] := by
@@ -1687,7 +726,7 @@ def «BOE-A-2023-13669».bloques : Norma where
     ⟨1914273490, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨31456, 932, none, true⟩]
+    ⟨31361, 932, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-13669 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-13669».enlaces : bienFormada «BOE-A-2023-13669».bloques = true ∧ fallos «BOE-A-2023-13669».bloques = [] := by
@@ -1738,7 +777,7 @@ def «BOE-A-2023-14679».bloques : Norma where
     ⟨50375618, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨100141, 930, none, true⟩]
+    ⟨99857, 930, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-14679 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-14679».enlaces : bienFormada «BOE-A-2023-14679».bloques = true ∧ fallos «BOE-A-2023-14679».bloques = [] := by
@@ -2090,25 +1129,24 @@ def «BOE-A-2023-15135».bloques : Norma where
     ⟨1914273490, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨49038, 1802, none, true⟩,
-    ⟨49044, 1802, none, true⟩,
-    ⟨49045, 1802, none, true⟩,
-    ⟨81162, 1802, none, true⟩,
-    ⟨105493, 1802, none, true⟩,
-    ⟨105562, 1802, none, true⟩,
-    ⟨128179, 1735782, none, true⟩,
-    ⟨71016, 50376000, none, true⟩,
-    ⟨129808, 50376162, none, true⟩,
-    ⟨129814, 50376162, none, true⟩,
-    ⟨133749, 50376162, none, true⟩,
-    ⟨133756, 50376162, none, true⟩,
-    ⟨139786, 50376162, none, true⟩,
-    ⟨139794, 50376162, none, true⟩,
-    ⟨129815, 50376164, none, true⟩,
-    ⟨133760, 50376164, none, true⟩,
-    ⟨133761, 50376164, none, true⟩]
+    ⟨48846, 1802, none, true⟩,
+    ⟨48852, 1802, none, true⟩,
+    ⟨48853, 1802, none, true⟩,
+    ⟨105208, 1802, none, true⟩,
+    ⟨105253, 1802, none, true⟩,
+    ⟨127817, 1735782, none, true⟩,
+    ⟨70809, 50376000, none, true⟩,
+    ⟨129446, 50376162, none, true⟩,
+    ⟨129452, 50376162, none, true⟩,
+    ⟨133387, 50376162, none, true⟩,
+    ⟨133394, 50376162, none, true⟩,
+    ⟨139424, 50376162, none, true⟩,
+    ⟨139432, 50376162, none, true⟩,
+    ⟨129453, 50376164, none, true⟩,
+    ⟨133398, 50376164, none, true⟩,
+    ⟨133399, 50376164, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2023-15135 con ancla: 17, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2023-15135 con ancla: 16, 0 no resuelven. -/
 theorem «BOE-A-2023-15135».enlaces : bienFormada «BOE-A-2023-15135».bloques = true ∧ fallos «BOE-A-2023-15135».bloques = [] := by
   decide +kernel
 
@@ -2161,37 +1199,37 @@ def «BOE-A-2023-15549».bloques : Norma where
     ⟨50375618, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨134712, 920, none, true⟩,
-    ⟨134715, 924, none, true⟩,
-    ⟨134716, 924, none, true⟩,
-    ⟨134717, 924, none, true⟩,
-    ⟨134718, 924, none, true⟩,
-    ⟨134722, 924, none, true⟩,
-    ⟨134723, 924, none, true⟩,
-    ⟨134724, 924, none, true⟩,
-    ⟨134719, 926, none, true⟩,
-    ⟨134720, 926, none, true⟩,
-    ⟨134721, 926, none, true⟩,
-    ⟨134726, 926, none, true⟩,
-    ⟨134727, 926, none, true⟩,
-    ⟨134728, 926, none, true⟩,
-    ⟨134729, 926, none, true⟩,
-    ⟨134730, 926, none, true⟩,
-    ⟨134731, 930, none, true⟩,
-    ⟨134733, 930, none, true⟩,
-    ⟨134734, 930, none, true⟩,
-    ⟨134735, 930, none, true⟩,
-    ⟨134736, 930, none, true⟩,
-    ⟨134738, 930, none, true⟩,
-    ⟨134739, 930, none, true⟩,
-    ⟨134740, 930, none, true⟩,
-    ⟨134741, 930, none, true⟩,
-    ⟨134732, 932, none, true⟩,
-    ⟨134737, 932, none, true⟩,
-    ⟨134742, 932, none, true⟩,
-    ⟨134705, 1328570, none, true⟩,
-    ⟨134707, 1328576, none, true⟩,
-    ⟨134713, 1594264, none, true⟩]
+    ⟨134350, 920, none, true⟩,
+    ⟨134353, 924, none, true⟩,
+    ⟨134354, 924, none, true⟩,
+    ⟨134355, 924, none, true⟩,
+    ⟨134356, 924, none, true⟩,
+    ⟨134360, 924, none, true⟩,
+    ⟨134361, 924, none, true⟩,
+    ⟨134362, 924, none, true⟩,
+    ⟨134357, 926, none, true⟩,
+    ⟨134358, 926, none, true⟩,
+    ⟨134359, 926, none, true⟩,
+    ⟨134364, 926, none, true⟩,
+    ⟨134365, 926, none, true⟩,
+    ⟨134366, 926, none, true⟩,
+    ⟨134367, 926, none, true⟩,
+    ⟨134368, 926, none, true⟩,
+    ⟨134369, 930, none, true⟩,
+    ⟨134371, 930, none, true⟩,
+    ⟨134372, 930, none, true⟩,
+    ⟨134373, 930, none, true⟩,
+    ⟨134374, 930, none, true⟩,
+    ⟨134376, 930, none, true⟩,
+    ⟨134377, 930, none, true⟩,
+    ⟨134378, 930, none, true⟩,
+    ⟨134379, 930, none, true⟩,
+    ⟨134370, 932, none, true⟩,
+    ⟨134375, 932, none, true⟩,
+    ⟨134380, 932, none, true⟩,
+    ⟨134343, 1328570, none, true⟩,
+    ⟨134345, 1328576, none, true⟩,
+    ⟨134351, 1594264, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-15549 con ancla: 31, 0 no resuelven. -/
 theorem «BOE-A-2023-15549».enlaces : bienFormada «BOE-A-2023-15549».bloques = true ∧ fallos «BOE-A-2023-15549».bloques = [] := by
@@ -2501,22 +1539,22 @@ def «BOE-A-2023-16066».bloques : Norma where
     ⟨65959274, [], false, true⟩]
   caducados := [60581810, 60581812]
   citas := [
-    ⟨133851, 920, none, true⟩,
-    ⟨133855, 920, none, true⟩,
-    ⟨149702, 920, none, true⟩,
-    ⟨133854, 922, none, true⟩,
-    ⟨148723, 2422, none, true⟩,
-    ⟨149660, 1325684, none, true⟩,
-    ⟨149116, 1325686, none, true⟩,
-    ⟨149704, 1340128, none, true⟩,
-    ⟨149662, 1340130, none, true⟩,
-    ⟨148699, 1343004, none, true⟩,
-    ⟨149666, 1343010, none, true⟩,
-    ⟨149673, 1348782, none, true⟩,
-    ⟨149687, 3497452, none, true⟩,
-    ⟨148752, 63874216, none, true⟩,
-    ⟨133856, 63874288, none, true⟩,
-    ⟨149664, 65959266, none, true⟩]
+    ⟨133489, 920, none, true⟩,
+    ⟨133493, 920, none, true⟩,
+    ⟨148384, 920, none, true⟩,
+    ⟨133492, 922, none, true⟩,
+    ⟨147405, 2422, none, true⟩,
+    ⟨148342, 1325684, none, true⟩,
+    ⟨147798, 1325686, none, true⟩,
+    ⟨148386, 1340128, none, true⟩,
+    ⟨148344, 1340130, none, true⟩,
+    ⟨147381, 1343004, none, true⟩,
+    ⟨148348, 1343010, none, true⟩,
+    ⟨148355, 1348782, none, true⟩,
+    ⟨148369, 3497452, none, true⟩,
+    ⟨147434, 63874216, none, true⟩,
+    ⟨133494, 63874288, none, true⟩,
+    ⟨148346, 65959266, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-16066 con ancla: 16, 0 no resuelven. -/
 theorem «BOE-A-2023-16066».enlaces : bienFormada «BOE-A-2023-16066».bloques = true ∧ fallos «BOE-A-2023-16066».bloques = [] := by
@@ -2615,12 +1653,12 @@ def «BOE-A-2023-16401».bloques : Norma where
     ⟨50704850, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨88715, 2396, none, true⟩,
-    ⟨88757, 2396, none, true⟩,
-    ⟨88764, 2396, none, true⟩,
-    ⟨151778, 2396, none, true⟩,
-    ⟨151910, 2396, none, true⟩,
-    ⟨151712, 1325678, none, true⟩]
+    ⟨88452, 2396, none, true⟩,
+    ⟨88494, 2396, none, true⟩,
+    ⟨88501, 2396, none, true⟩,
+    ⟨150425, 2396, none, true⟩,
+    ⟨150557, 2396, none, true⟩,
+    ⟨150359, 1325678, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-16401 con ancla: 6, 0 no resuelven. -/
 theorem «BOE-A-2023-16401».enlaces : bienFormada «BOE-A-2023-16401».bloques = true ∧ fallos «BOE-A-2023-16401».bloques = [] := by
@@ -2669,7 +1707,7 @@ def «BOE-A-2023-16734».bloques : Norma where
     ⟨50375618, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨143626, 1325684, none, true⟩]
+    ⟨143251, 1325684, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-16734 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-16734».enlaces : bienFormada «BOE-A-2023-16734».bloques = true ∧ fallos «BOE-A-2023-16734».bloques = [] := by
@@ -2747,7 +1785,7 @@ def «BOE-A-2023-16814».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145854, 926, none, true⟩]
+    ⟨145162, 926, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-16814 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-16814».enlaces : bienFormada «BOE-A-2023-16814».bloques = true ∧ fallos «BOE-A-2023-16814».bloques = [] := by
@@ -2806,8 +1844,8 @@ def «BOE-A-2023-16816».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145855, 924, none, true⟩,
-    ⟨145856, 924, none, true⟩]
+    ⟨145163, 924, none, true⟩,
+    ⟨145164, 924, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-16816 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2023-16816».enlaces : bienFormada «BOE-A-2023-16816».bloques = true ∧ fallos «BOE-A-2023-16816».bloques = [] := by
@@ -3187,242 +2225,234 @@ def «BOE-A-2023-16889».bloques : Norma where
     ⟨1914273490, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨43578, 930, none, true⟩,
-    ⟨45722, 930, none, true⟩,
-    ⟨46975, 930, none, true⟩,
-    ⟨47101, 930, none, true⟩,
-    ⟨50435, 930, none, true⟩,
-    ⟨53239, 930, none, true⟩,
-    ⟨53279, 930, none, true⟩,
-    ⟨53706, 930, none, true⟩,
-    ⟨53746, 930, none, true⟩,
-    ⟨57494, 930, none, true⟩,
-    ⟨57538, 930, none, true⟩,
-    ⟨58783, 930, none, true⟩,
-    ⟨58821, 930, none, true⟩,
-    ⟨58872, 930, none, true⟩,
-    ⟨60113, 930, none, true⟩,
-    ⟨60158, 930, none, true⟩,
-    ⟨60212, 930, none, true⟩,
-    ⟨60255, 930, none, true⟩,
-    ⟨60310, 930, none, true⟩,
-    ⟨66578, 930, none, true⟩,
-    ⟨88555, 930, none, true⟩,
-    ⟨91097, 930, none, true⟩,
-    ⟨94304, 930, none, true⟩,
-    ⟨104290, 930, none, true⟩,
-    ⟨146722, 2422, none, true⟩,
-    ⟨146746, 2422, none, true⟩,
-    ⟨43580, 1325680, none, true⟩,
-    ⟨45724, 1325680, none, true⟩,
-    ⟨46977, 1325680, none, true⟩,
-    ⟨47103, 1325680, none, true⟩,
-    ⟨50437, 1325680, none, true⟩,
-    ⟨53241, 1325680, none, true⟩,
-    ⟨53281, 1325680, none, true⟩,
-    ⟨53708, 1325680, none, true⟩,
-    ⟨53748, 1325680, none, true⟩,
-    ⟨57496, 1325680, none, true⟩,
-    ⟨57540, 1325680, none, true⟩,
-    ⟨58785, 1325680, none, true⟩,
-    ⟨58823, 1325680, none, true⟩,
-    ⟨58874, 1325680, none, true⟩,
-    ⟨60115, 1325680, none, true⟩,
-    ⟨60160, 1325680, none, true⟩,
-    ⟨60214, 1325680, none, true⟩,
-    ⟨60257, 1325680, none, true⟩,
-    ⟨60312, 1325680, none, true⟩,
-    ⟨66580, 1325680, none, true⟩,
-    ⟨88557, 1325680, none, true⟩,
-    ⟨91099, 1325680, none, true⟩,
-    ⟨94306, 1325680, none, true⟩,
-    ⟨104292, 1325680, none, true⟩,
-    ⟨146732, 1328570, none, true⟩,
-    ⟨146726, 1328574, none, true⟩,
-    ⟨116822, 1345892, none, true⟩,
-    ⟨116846, 1345892, none, true⟩,
-    ⟨116848, 1345892, none, true⟩,
-    ⟨43579, 1348792, none, true⟩,
-    ⟨45723, 1348792, none, true⟩,
-    ⟨46976, 1348792, none, true⟩,
-    ⟨47102, 1348792, none, true⟩,
-    ⟨50436, 1348792, none, true⟩,
-    ⟨53240, 1348792, none, true⟩,
-    ⟨53280, 1348792, none, true⟩,
-    ⟨53707, 1348792, none, true⟩,
-    ⟨53747, 1348792, none, true⟩,
-    ⟨57495, 1348792, none, true⟩,
-    ⟨57539, 1348792, none, true⟩,
-    ⟨58784, 1348792, none, true⟩,
-    ⟨58822, 1348792, none, true⟩,
-    ⟨58873, 1348792, none, true⟩,
-    ⟨60114, 1348792, none, true⟩,
-    ⟨60159, 1348792, none, true⟩,
-    ⟨60213, 1348792, none, true⟩,
-    ⟨60256, 1348792, none, true⟩,
-    ⟨60311, 1348792, none, true⟩,
-    ⟨66579, 1348792, none, true⟩,
-    ⟨88556, 1348792, none, true⟩,
-    ⟨91098, 1348792, none, true⟩,
-    ⟨94305, 1348792, none, true⟩,
-    ⟨104291, 1348792, none, true⟩,
-    ⟨47358, 1418094, none, true⟩,
-    ⟨137126, 1594264, none, true⟩,
-    ⟨142077, 1594264, none, true⟩,
-    ⟨146748, 1594264, none, true⟩,
-    ⟨148228, 1594264, none, true⟩,
-    ⟨146757, 1680910, none, true⟩,
-    ⟨43582, 3459912, none, true⟩,
-    ⟨45726, 3459912, none, true⟩,
-    ⟨46979, 3459912, none, true⟩,
-    ⟨47105, 3459912, none, true⟩,
-    ⟨50439, 3459912, none, true⟩,
-    ⟨53243, 3459912, none, true⟩,
-    ⟨53283, 3459912, none, true⟩,
-    ⟨53710, 3459912, none, true⟩,
-    ⟨53750, 3459912, none, true⟩,
-    ⟨57498, 3459912, none, true⟩,
-    ⟨57542, 3459912, none, true⟩,
-    ⟨58787, 3459912, none, true⟩,
-    ⟨58825, 3459912, none, true⟩,
-    ⟨58876, 3459912, none, true⟩,
-    ⟨60117, 3459912, none, true⟩,
-    ⟨60162, 3459912, none, true⟩,
-    ⟨60216, 3459912, none, true⟩,
-    ⟨60259, 3459912, none, true⟩,
-    ⟨60314, 3459912, none, true⟩,
-    ⟨66582, 3459912, none, true⟩,
-    ⟨88559, 3459912, none, true⟩,
-    ⟨91101, 3459912, none, true⟩,
-    ⟨94308, 3459912, none, true⟩,
-    ⟨104294, 3459912, none, true⟩,
-    ⟨146716, 50375618, none, true⟩,
-    ⟨43596, 50375784, none, true⟩,
-    ⟨45731, 50375784, none, true⟩,
-    ⟨46993, 50375784, none, true⟩,
-    ⟨47119, 50375784, none, true⟩,
-    ⟨50452, 50375784, none, true⟩,
-    ⟨53248, 50375784, none, true⟩,
-    ⟨53296, 50375784, none, true⟩,
-    ⟨53715, 50375784, none, true⟩,
-    ⟨53755, 50375784, none, true⟩,
-    ⟨57503, 50375784, none, true⟩,
-    ⟨57547, 50375784, none, true⟩,
-    ⟨58800, 50375784, none, true⟩,
-    ⟨58830, 50375784, none, true⟩,
-    ⟨58881, 50375784, none, true⟩,
-    ⟨60130, 50375784, none, true⟩,
-    ⟨60175, 50375784, none, true⟩,
-    ⟨60229, 50375784, none, true⟩,
-    ⟨60264, 50375784, none, true⟩,
-    ⟨60327, 50375784, none, true⟩,
-    ⟨66587, 50375784, none, true⟩,
-    ⟨88566, 50375784, none, true⟩,
-    ⟨91112, 50375784, none, true⟩,
-    ⟨94322, 50375784, none, true⟩,
-    ⟨104304, 50375784, none, true⟩,
-    ⟨43597, 50375786, none, true⟩,
-    ⟨45732, 50375786, none, true⟩,
-    ⟨46994, 50375786, none, true⟩,
-    ⟨47120, 50375786, none, true⟩,
-    ⟨50453, 50375786, none, true⟩,
-    ⟨53249, 50375786, none, true⟩,
-    ⟨53297, 50375786, none, true⟩,
-    ⟨53716, 50375786, none, true⟩,
-    ⟨53756, 50375786, none, true⟩,
-    ⟨57504, 50375786, none, true⟩,
-    ⟨57548, 50375786, none, true⟩,
-    ⟨58801, 50375786, none, true⟩,
-    ⟨58831, 50375786, none, true⟩,
-    ⟨58882, 50375786, none, true⟩,
-    ⟨60131, 50375786, none, true⟩,
-    ⟨60176, 50375786, none, true⟩,
-    ⟨60230, 50375786, none, true⟩,
-    ⟨60265, 50375786, none, true⟩,
-    ⟨60328, 50375786, none, true⟩,
-    ⟨66588, 50375786, none, true⟩,
-    ⟨88567, 50375786, none, true⟩,
-    ⟨91113, 50375786, none, true⟩,
-    ⟨94323, 50375786, none, true⟩,
-    ⟨104305, 50375786, none, true⟩,
-    ⟨43601, 50375844, none, true⟩,
-    ⟨45736, 50375844, none, true⟩,
-    ⟨46998, 50375844, none, true⟩,
-    ⟨47124, 50375844, none, true⟩,
-    ⟨50457, 50375844, none, true⟩,
-    ⟨53253, 50375844, none, true⟩,
-    ⟨53301, 50375844, none, true⟩,
-    ⟨53720, 50375844, none, true⟩,
-    ⟨53760, 50375844, none, true⟩,
-    ⟨57508, 50375844, none, true⟩,
-    ⟨57552, 50375844, none, true⟩,
-    ⟨58805, 50375844, none, true⟩,
-    ⟨58835, 50375844, none, true⟩,
-    ⟨58886, 50375844, none, true⟩,
-    ⟨60135, 50375844, none, true⟩,
-    ⟨60180, 50375844, none, true⟩,
-    ⟨60234, 50375844, none, true⟩,
-    ⟨60269, 50375844, none, true⟩,
-    ⟨60332, 50375844, none, true⟩,
-    ⟨66592, 50375844, none, true⟩,
-    ⟨88571, 50375844, none, true⟩,
-    ⟨91117, 50375844, none, true⟩,
-    ⟨94327, 50375844, none, true⟩,
-    ⟨104309, 50375844, none, true⟩,
-    ⟨146771, 50375848, none, true⟩,
-    ⟨43603, 50375850, none, true⟩,
-    ⟨45738, 50375850, none, true⟩,
-    ⟨47000, 50375850, none, true⟩,
-    ⟨47126, 50375850, none, true⟩,
-    ⟨50459, 50375850, none, true⟩,
-    ⟨53255, 50375850, none, true⟩,
-    ⟨53303, 50375850, none, true⟩,
-    ⟨53722, 50375850, none, true⟩,
-    ⟨53762, 50375850, none, true⟩,
-    ⟨57510, 50375850, none, true⟩,
-    ⟨57554, 50375850, none, true⟩,
-    ⟨58807, 50375850, none, true⟩,
-    ⟨58837, 50375850, none, true⟩,
-    ⟨58888, 50375850, none, true⟩,
-    ⟨60137, 50375850, none, true⟩,
-    ⟨60182, 50375850, none, true⟩,
-    ⟨60236, 50375850, none, true⟩,
-    ⟨60271, 50375850, none, true⟩,
-    ⟨60334, 50375850, none, true⟩,
-    ⟨66594, 50375850, none, true⟩,
-    ⟨88573, 50375850, none, true⟩,
-    ⟨91119, 50375850, none, true⟩,
-    ⟨94329, 50375850, none, true⟩,
-    ⟨104311, 50375850, none, true⟩,
-    ⟨135752, 50376076, none, true⟩,
-    ⟨145872, 50485378, none, true⟩,
-    ⟨146749, 50485522, none, true⟩,
-    ⟨43586, 60581820, none, true⟩,
-    ⟨45730, 60581820, none, true⟩,
-    ⟨46983, 60581820, none, true⟩,
-    ⟨47109, 60581820, none, true⟩,
-    ⟨50443, 60581820, none, true⟩,
-    ⟨53247, 60581820, none, true⟩,
-    ⟨53287, 60581820, none, true⟩,
-    ⟨53714, 60581820, none, true⟩,
-    ⟨53754, 60581820, none, true⟩,
-    ⟨57502, 60581820, none, true⟩,
-    ⟨57546, 60581820, none, true⟩,
-    ⟨58791, 60581820, none, true⟩,
-    ⟨58829, 60581820, none, true⟩,
-    ⟨58880, 60581820, none, true⟩,
-    ⟨60121, 60581820, none, true⟩,
-    ⟨60166, 60581820, none, true⟩,
-    ⟨60220, 60581820, none, true⟩,
-    ⟨60263, 60581820, none, true⟩,
-    ⟨60318, 60581820, none, true⟩,
-    ⟨66586, 60581820, none, true⟩,
-    ⟨88563, 60581820, none, true⟩,
-    ⟨91105, 60581820, none, true⟩,
-    ⟨94312, 60581820, none, true⟩,
-    ⟨104298, 60581820, none, true⟩]
+    ⟨43430, 930, none, true⟩,
+    ⟨45572, 930, none, true⟩,
+    ⟨46825, 930, none, true⟩,
+    ⟨46951, 930, none, true⟩,
+    ⟨50243, 930, none, true⟩,
+    ⟨53040, 930, none, true⟩,
+    ⟨53080, 930, none, true⟩,
+    ⟨53507, 930, none, true⟩,
+    ⟨53547, 930, none, true⟩,
+    ⟨57290, 930, none, true⟩,
+    ⟨57334, 930, none, true⟩,
+    ⟨58576, 930, none, true⟩,
+    ⟨58614, 930, none, true⟩,
+    ⟨58665, 930, none, true⟩,
+    ⟨59906, 930, none, true⟩,
+    ⟨59951, 930, none, true⟩,
+    ⟨60005, 930, none, true⟩,
+    ⟨60048, 930, none, true⟩,
+    ⟨60103, 930, none, true⟩,
+    ⟨66371, 930, none, true⟩,
+    ⟨88292, 930, none, true⟩,
+    ⟨90834, 930, none, true⟩,
+    ⟨94041, 930, none, true⟩,
+    ⟨104005, 930, none, true⟩,
+    ⟨43432, 1325680, none, true⟩,
+    ⟨45574, 1325680, none, true⟩,
+    ⟨46827, 1325680, none, true⟩,
+    ⟨46953, 1325680, none, true⟩,
+    ⟨50245, 1325680, none, true⟩,
+    ⟨53042, 1325680, none, true⟩,
+    ⟨53082, 1325680, none, true⟩,
+    ⟨53509, 1325680, none, true⟩,
+    ⟨53549, 1325680, none, true⟩,
+    ⟨57292, 1325680, none, true⟩,
+    ⟨57336, 1325680, none, true⟩,
+    ⟨58578, 1325680, none, true⟩,
+    ⟨58616, 1325680, none, true⟩,
+    ⟨58667, 1325680, none, true⟩,
+    ⟨59908, 1325680, none, true⟩,
+    ⟨59953, 1325680, none, true⟩,
+    ⟨60007, 1325680, none, true⟩,
+    ⟨60050, 1325680, none, true⟩,
+    ⟨60105, 1325680, none, true⟩,
+    ⟨66373, 1325680, none, true⟩,
+    ⟨88294, 1325680, none, true⟩,
+    ⟨90836, 1325680, none, true⟩,
+    ⟨94043, 1325680, none, true⟩,
+    ⟨104007, 1325680, none, true⟩,
+    ⟨116513, 1345892, none, true⟩,
+    ⟨116537, 1345892, none, true⟩,
+    ⟨116539, 1345892, none, true⟩,
+    ⟨43431, 1348792, none, true⟩,
+    ⟨45573, 1348792, none, true⟩,
+    ⟨46826, 1348792, none, true⟩,
+    ⟨46952, 1348792, none, true⟩,
+    ⟨50244, 1348792, none, true⟩,
+    ⟨53041, 1348792, none, true⟩,
+    ⟨53081, 1348792, none, true⟩,
+    ⟨53508, 1348792, none, true⟩,
+    ⟨53548, 1348792, none, true⟩,
+    ⟨57291, 1348792, none, true⟩,
+    ⟨57335, 1348792, none, true⟩,
+    ⟨58577, 1348792, none, true⟩,
+    ⟨58615, 1348792, none, true⟩,
+    ⟨58666, 1348792, none, true⟩,
+    ⟨59907, 1348792, none, true⟩,
+    ⟨59952, 1348792, none, true⟩,
+    ⟨60006, 1348792, none, true⟩,
+    ⟨60049, 1348792, none, true⟩,
+    ⟨60104, 1348792, none, true⟩,
+    ⟨66372, 1348792, none, true⟩,
+    ⟨88293, 1348792, none, true⟩,
+    ⟨90835, 1348792, none, true⟩,
+    ⟨94042, 1348792, none, true⟩,
+    ⟨104006, 1348792, none, true⟩,
+    ⟨47200, 1418094, none, true⟩,
+    ⟨136764, 1594264, none, true⟩,
+    ⟨141715, 1594264, none, true⟩,
+    ⟨146910, 1594264, none, true⟩,
+    ⟨43434, 3459912, none, true⟩,
+    ⟨45576, 3459912, none, true⟩,
+    ⟨46829, 3459912, none, true⟩,
+    ⟨46955, 3459912, none, true⟩,
+    ⟨50247, 3459912, none, true⟩,
+    ⟨53044, 3459912, none, true⟩,
+    ⟨53084, 3459912, none, true⟩,
+    ⟨53511, 3459912, none, true⟩,
+    ⟨53551, 3459912, none, true⟩,
+    ⟨57294, 3459912, none, true⟩,
+    ⟨57338, 3459912, none, true⟩,
+    ⟨58580, 3459912, none, true⟩,
+    ⟨58618, 3459912, none, true⟩,
+    ⟨58669, 3459912, none, true⟩,
+    ⟨59910, 3459912, none, true⟩,
+    ⟨59955, 3459912, none, true⟩,
+    ⟨60009, 3459912, none, true⟩,
+    ⟨60052, 3459912, none, true⟩,
+    ⟨60107, 3459912, none, true⟩,
+    ⟨66375, 3459912, none, true⟩,
+    ⟨88296, 3459912, none, true⟩,
+    ⟨90838, 3459912, none, true⟩,
+    ⟨94045, 3459912, none, true⟩,
+    ⟨104009, 3459912, none, true⟩,
+    ⟨43448, 50375784, none, true⟩,
+    ⟨45581, 50375784, none, true⟩,
+    ⟨46843, 50375784, none, true⟩,
+    ⟨46969, 50375784, none, true⟩,
+    ⟨50260, 50375784, none, true⟩,
+    ⟨53049, 50375784, none, true⟩,
+    ⟨53097, 50375784, none, true⟩,
+    ⟨53516, 50375784, none, true⟩,
+    ⟨53556, 50375784, none, true⟩,
+    ⟨57299, 50375784, none, true⟩,
+    ⟨57343, 50375784, none, true⟩,
+    ⟨58593, 50375784, none, true⟩,
+    ⟨58623, 50375784, none, true⟩,
+    ⟨58674, 50375784, none, true⟩,
+    ⟨59923, 50375784, none, true⟩,
+    ⟨59968, 50375784, none, true⟩,
+    ⟨60022, 50375784, none, true⟩,
+    ⟨60057, 50375784, none, true⟩,
+    ⟨60120, 50375784, none, true⟩,
+    ⟨66380, 50375784, none, true⟩,
+    ⟨88303, 50375784, none, true⟩,
+    ⟨90849, 50375784, none, true⟩,
+    ⟨94059, 50375784, none, true⟩,
+    ⟨104019, 50375784, none, true⟩,
+    ⟨43449, 50375786, none, true⟩,
+    ⟨45582, 50375786, none, true⟩,
+    ⟨46844, 50375786, none, true⟩,
+    ⟨46970, 50375786, none, true⟩,
+    ⟨50261, 50375786, none, true⟩,
+    ⟨53050, 50375786, none, true⟩,
+    ⟨53098, 50375786, none, true⟩,
+    ⟨53517, 50375786, none, true⟩,
+    ⟨53557, 50375786, none, true⟩,
+    ⟨57300, 50375786, none, true⟩,
+    ⟨57344, 50375786, none, true⟩,
+    ⟨58594, 50375786, none, true⟩,
+    ⟨58624, 50375786, none, true⟩,
+    ⟨58675, 50375786, none, true⟩,
+    ⟨59924, 50375786, none, true⟩,
+    ⟨59969, 50375786, none, true⟩,
+    ⟨60023, 50375786, none, true⟩,
+    ⟨60058, 50375786, none, true⟩,
+    ⟨60121, 50375786, none, true⟩,
+    ⟨66381, 50375786, none, true⟩,
+    ⟨88304, 50375786, none, true⟩,
+    ⟨90850, 50375786, none, true⟩,
+    ⟨94060, 50375786, none, true⟩,
+    ⟨104020, 50375786, none, true⟩,
+    ⟨43453, 50375844, none, true⟩,
+    ⟨45586, 50375844, none, true⟩,
+    ⟨46848, 50375844, none, true⟩,
+    ⟨46974, 50375844, none, true⟩,
+    ⟨50265, 50375844, none, true⟩,
+    ⟨53054, 50375844, none, true⟩,
+    ⟨53102, 50375844, none, true⟩,
+    ⟨53521, 50375844, none, true⟩,
+    ⟨53561, 50375844, none, true⟩,
+    ⟨57304, 50375844, none, true⟩,
+    ⟨57348, 50375844, none, true⟩,
+    ⟨58598, 50375844, none, true⟩,
+    ⟨58628, 50375844, none, true⟩,
+    ⟨58679, 50375844, none, true⟩,
+    ⟨59928, 50375844, none, true⟩,
+    ⟨59973, 50375844, none, true⟩,
+    ⟨60027, 50375844, none, true⟩,
+    ⟨60062, 50375844, none, true⟩,
+    ⟨60125, 50375844, none, true⟩,
+    ⟨66385, 50375844, none, true⟩,
+    ⟨88308, 50375844, none, true⟩,
+    ⟨90854, 50375844, none, true⟩,
+    ⟨94064, 50375844, none, true⟩,
+    ⟨104024, 50375844, none, true⟩,
+    ⟨145747, 50375848, none, true⟩,
+    ⟨43455, 50375850, none, true⟩,
+    ⟨45588, 50375850, none, true⟩,
+    ⟨46850, 50375850, none, true⟩,
+    ⟨46976, 50375850, none, true⟩,
+    ⟨50267, 50375850, none, true⟩,
+    ⟨53056, 50375850, none, true⟩,
+    ⟨53104, 50375850, none, true⟩,
+    ⟨53523, 50375850, none, true⟩,
+    ⟨53563, 50375850, none, true⟩,
+    ⟨57306, 50375850, none, true⟩,
+    ⟨57350, 50375850, none, true⟩,
+    ⟨58600, 50375850, none, true⟩,
+    ⟨58630, 50375850, none, true⟩,
+    ⟨58681, 50375850, none, true⟩,
+    ⟨59930, 50375850, none, true⟩,
+    ⟨59975, 50375850, none, true⟩,
+    ⟨60029, 50375850, none, true⟩,
+    ⟨60064, 50375850, none, true⟩,
+    ⟨60127, 50375850, none, true⟩,
+    ⟨66387, 50375850, none, true⟩,
+    ⟨88310, 50375850, none, true⟩,
+    ⟨90856, 50375850, none, true⟩,
+    ⟨94066, 50375850, none, true⟩,
+    ⟨104026, 50375850, none, true⟩,
+    ⟨135390, 50376076, none, true⟩,
+    ⟨145180, 50485378, none, true⟩,
+    ⟨43438, 60581820, none, true⟩,
+    ⟨45580, 60581820, none, true⟩,
+    ⟨46833, 60581820, none, true⟩,
+    ⟨46959, 60581820, none, true⟩,
+    ⟨50251, 60581820, none, true⟩,
+    ⟨53048, 60581820, none, true⟩,
+    ⟨53088, 60581820, none, true⟩,
+    ⟨53515, 60581820, none, true⟩,
+    ⟨53555, 60581820, none, true⟩,
+    ⟨57298, 60581820, none, true⟩,
+    ⟨57342, 60581820, none, true⟩,
+    ⟨58584, 60581820, none, true⟩,
+    ⟨58622, 60581820, none, true⟩,
+    ⟨58673, 60581820, none, true⟩,
+    ⟨59914, 60581820, none, true⟩,
+    ⟨59959, 60581820, none, true⟩,
+    ⟨60013, 60581820, none, true⟩,
+    ⟨60056, 60581820, none, true⟩,
+    ⟨60111, 60581820, none, true⟩,
+    ⟨66379, 60581820, none, true⟩,
+    ⟨88300, 60581820, none, true⟩,
+    ⟨90842, 60581820, none, true⟩,
+    ⟨94049, 60581820, none, true⟩,
+    ⟨104013, 60581820, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2023-16889 con ancla: 234, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2023-16889 con ancla: 226, 0 no resuelven. -/
 theorem «BOE-A-2023-16889».enlaces : bienFormada «BOE-A-2023-16889».bloques = true ∧ fallos «BOE-A-2023-16889».bloques = [] := by
   decide +kernel
 
@@ -3447,9 +2477,9 @@ def «BOE-A-2023-16892».bloques : Norma where
     ⟨1695340, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨134667, 926, none, true⟩,
-    ⟨142000, 926, none, true⟩,
-    ⟨149080, 926, none, true⟩]
+    ⟨134305, 926, none, true⟩,
+    ⟨141638, 926, none, true⟩,
+    ⟨147762, 926, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-16892 con ancla: 3, 0 no resuelven. -/
 theorem «BOE-A-2023-16892».enlaces : bienFormada «BOE-A-2023-16892».bloques = true ∧ fallos «BOE-A-2023-16892».bloques = [] := by
@@ -3589,7 +2619,7 @@ def «BOE-A-2023-17647».bloques : Norma where
     ⟨60581810, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨124613, 1334346, none, true⟩]
+    ⟨124273, 1334346, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-17647 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-17647».enlaces : bienFormada «BOE-A-2023-17647».bloques = true ∧ fallos «BOE-A-2023-17647».bloques = [] := by
@@ -3753,7 +2783,7 @@ def «BOE-A-2023-18316».bloques : Norma where
     ⟨60581818, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨147613, 1348794, none, true⟩]
+    ⟨146295, 1348794, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-18316 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-18316».enlaces : bienFormada «BOE-A-2023-18316».bloques = true ∧ fallos «BOE-A-2023-18316».bloques = [] := by
@@ -3828,16 +2858,14 @@ def «BOE-A-2023-19027».bloques : Norma where
     ⟨63874128, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨146157, 928, none, true⟩,
-    ⟨136746, 930, none, true⟩,
-    ⟨129284, 932, none, true⟩,
-    ⟨129285, 1164, none, true⟩,
-    ⟨129287, 1164, none, true⟩,
-    ⟨136741, 1328572, none, true⟩,
-    ⟨136742, 1328572, none, true⟩,
-    ⟨146160, 1328574, none, true⟩]
+    ⟨136384, 930, none, true⟩,
+    ⟨128922, 932, none, true⟩,
+    ⟨128923, 1164, none, true⟩,
+    ⟨128925, 1164, none, true⟩,
+    ⟨136379, 1328572, none, true⟩,
+    ⟨136380, 1328572, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2023-19027 con ancla: 8, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2023-19027 con ancla: 6, 0 no resuelven. -/
 theorem «BOE-A-2023-19027».enlaces : bienFormada «BOE-A-2023-19027».bloques = true ∧ fallos «BOE-A-2023-19027».bloques = [] := by
   decide +kernel
 
@@ -3963,7 +2991,7 @@ def «BOE-A-2023-19356».bloques : Norma where
     ⟨63874128, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨140724, 1325680, none, true⟩]
+    ⟨140362, 1325680, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-19356 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-19356».enlaces : bienFormada «BOE-A-2023-19356».bloques = true ∧ fallos «BOE-A-2023-19356».bloques = [] := by
@@ -4013,26 +3041,26 @@ def «BOE-A-2023-2027».bloques : Norma where
     ⟨50375618, [], false, true⟩]
   caducados := [1202]
   citas := [
-    ⟨127493, 920, none, true⟩,
-    ⟨127492, 932, none, true⟩,
-    ⟨132699, 1202, none, true⟩,
-    ⟨127521, 1325678, none, true⟩,
-    ⟨127509, 1325680, none, true⟩,
-    ⟨127518, 1325682, none, true⟩,
-    ⟨127520, 1325682, none, true⟩,
-    ⟨127528, 1325682, none, true⟩,
-    ⟨127527, 1325686, none, true⟩,
-    ⟨127522, 1328564, none, true⟩,
-    ⟨127536, 1328564, none, true⟩,
-    ⟨127538, 1328564, none, true⟩,
-    ⟨127523, 1680900, none, true⟩,
-    ⟨127537, 1680900, none, true⟩,
-    ⟨127540, 1680900, none, true⟩]
+    ⟨127151, 920, none, true⟩,
+    ⟨127150, 932, none, true⟩,
+    ⟨132337, 1202, none, true⟩,
+    ⟨127179, 1325678, none, true⟩,
+    ⟨127167, 1325680, none, true⟩,
+    ⟨127176, 1325682, none, true⟩,
+    ⟨127178, 1325682, none, true⟩,
+    ⟨127186, 1325682, none, true⟩,
+    ⟨127185, 1325686, none, true⟩,
+    ⟨127180, 1328564, none, true⟩,
+    ⟨127194, 1328564, none, true⟩,
+    ⟨127196, 1328564, none, true⟩,
+    ⟨127181, 1680900, none, true⟩,
+    ⟨127195, 1680900, none, true⟩,
+    ⟨127198, 1680900, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-2027 con ancla: 15, 1 no resuelven:
-* enlace 132699: BOE-A-2023-8052 (Segundo. Sistema de Certificados de Ahorro Energético.) → #dt: `caducado` -/
+* enlace 132337: BOE-A-2023-8052 (Segundo. Sistema de Certificados de Ahorro Energético.) → #dt: `caducado` -/
 theorem «BOE-A-2023-2027».enlaces : bienFormada «BOE-A-2023-2027».bloques = true ∧ fallos «BOE-A-2023-2027».bloques = [
-      ⟨132699, .caducado⟩] := by
+      ⟨132337, .caducado⟩] := by
   decide +kernel
 
 def «BOE-A-2023-2074».bloques : Norma where
@@ -4055,11 +3083,11 @@ def «BOE-A-2023-2074».bloques : Norma where
     ⟨1695340, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨137288, 932, none, true⟩,
-    ⟨108506, 952, none, true⟩,
-    ⟨108535, 952, none, true⟩,
-    ⟨109003, 952, none, true⟩,
-    ⟨109028, 952, none, true⟩]
+    ⟨136926, 932, none, true⟩,
+    ⟨108197, 952, none, true⟩,
+    ⟨108226, 952, none, true⟩,
+    ⟨108694, 952, none, true⟩,
+    ⟨108719, 952, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-2074 con ancla: 5, 0 no resuelven. -/
 theorem «BOE-A-2023-2074».enlaces : bienFormada «BOE-A-2023-2074».bloques = true ∧ fallos «BOE-A-2023-2074».bloques = [] := by
@@ -4128,14 +3156,10 @@ def «BOE-A-2023-22499».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145941, 930, none, true⟩,
-    ⟨145942, 930, none, true⟩,
-    ⟨145943, 1374772, none, true⟩,
-    ⟨145948, 1374772, none, true⟩,
-    ⟨37623, 1412316, none, true⟩,
-    ⟨31130, 50375618, none, true⟩]
+    ⟨37498, 1412316, none, true⟩,
+    ⟨31035, 50375618, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2023-22499 con ancla: 6, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2023-22499 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2023-22499».enlaces : bienFormada «BOE-A-2023-22499».bloques = true ∧ fallos «BOE-A-2023-22499».bloques = [] := by
   decide +kernel
 
@@ -4354,10 +3378,10 @@ def «BOE-A-2023-22763».bloques : Norma where
     ⟨60581820, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨129136, 2422, none, true⟩,
-    ⟨82803, 1343004, none, true⟩,
-    ⟨129142, 1343016, none, true⟩,
-    ⟨129140, 50375628, none, true⟩]
+    ⟨128774, 2422, none, true⟩,
+    ⟨82540, 1343004, none, true⟩,
+    ⟨128780, 1343016, none, true⟩,
+    ⟨128778, 50375628, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-22763 con ancla: 4, 0 no resuelven. -/
 theorem «BOE-A-2023-22763».enlaces : bienFormada «BOE-A-2023-22763».bloques = true ∧ fallos «BOE-A-2023-22763».bloques = [] := by
@@ -4403,85 +3427,85 @@ def «BOE-A-2023-23537».bloques : Norma where
     ⟨50375618, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨129355, 1174, none, true⟩,
-    ⟨137211, 1174, none, true⟩]
+    ⟨128993, 1174, none, true⟩,
+    ⟨136849, 1174, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-23537 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2023-23537».enlaces : bienFormada «BOE-A-2023-23537».bloques = true ∧ fallos «BOE-A-2023-23537».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2023-23732».destino : Destino := ⟨(.derogada 20240110), [
-    ⟨129349, 20231207⟩,
-    ⟨129351, 20231207⟩,
-    ⟨129357, 20231207⟩,
-    ⟨129364, 20231207⟩,
-    ⟨137217, 20240228⟩,
-    ⟨137561, 20240229⟩]⟩
+    ⟨128987, 20231207⟩,
+    ⟨128989, 20231207⟩,
+    ⟨128995, 20231207⟩,
+    ⟨129002, 20231207⟩,
+    ⟨136855, 20240228⟩,
+    ⟨137199, 20240229⟩]⟩
 
 /-- Real Decreto 837/2023, de 22 de noviembre, por el que se crean Subsecretarías en los departamentos ministeriales.: derogada 20240110; 6 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 137217: BOE-A-2024-3790 (Disposición adicional tercera. Delegación de competencias., redacción de 20240228)
-* enlace 137561: BOE-A-2024-3797 (Disposición adicional segunda. Delegación de competencias., redacción de 20240229) -/
+* enlace 136855: BOE-A-2024-3790 (Disposición adicional tercera. Delegación de competencias., redacción de 20240228)
+* enlace 137199: BOE-A-2024-3797 (Disposición adicional segunda. Delegación de competencias., redacción de 20240229) -/
 theorem «BOE-A-2023-23732».enlaces : fallosDestino «BOE-A-2023-23732».destino = [
-      (129349, .derogadaDespues),
-      (129351, .derogadaDespues),
-      (129357, .derogadaDespues),
-      (129364, .derogadaDespues),
-      (137217, .derogadaAntesDeLaRedaccion),
-      (137561, .derogadaAntesDeLaRedaccion)] := by
+      (128987, .derogadaDespues),
+      (128989, .derogadaDespues),
+      (128995, .derogadaDespues),
+      (129002, .derogadaDespues),
+      (136855, .derogadaAntesDeLaRedaccion),
+      (137199, .derogadaAntesDeLaRedaccion)] := by
   decide +kernel
 
 def «BOE-A-2023-24122».destino : Destino := ⟨(.derogada 20251231), [
-    ⟨137226, 20240228⟩,
-    ⟨137228, 20240228⟩,
-    ⟨137231, 20240228⟩,
-    ⟨139857, 20250729⟩]⟩
+    ⟨136864, 20240228⟩,
+    ⟨136866, 20240228⟩,
+    ⟨136869, 20240228⟩,
+    ⟨139495, 20250729⟩]⟩
 
 /-- Real Decreto 890/2023, de 27 de noviembre, por el que se aprueba la estructura de la Presidencia del Gobierno.: derogada 20251231; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2023-24122».enlaces : fallosDestino «BOE-A-2023-24122».destino = [
-      (137226, .derogadaDespues),
-      (137228, .derogadaDespues),
-      (137231, .derogadaDespues),
-      (139857, .derogadaDespues)] := by
+      (136864, .derogadaDespues),
+      (136866, .derogadaDespues),
+      (136869, .derogadaDespues),
+      (139495, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2023-24418».destino : Destino := ⟨(.derogada 20240510), [
-    ⟨95013, 20260614⟩,
-    ⟨95015, 20260614⟩,
-    ⟨95017, 20241214⟩,
-    ⟨95019, 20241214⟩,
-    ⟨95020, 20240510⟩,
-    ⟨95021, 20241214⟩,
-    ⟨95022, 20241214⟩,
-    ⟨95024, 20241214⟩,
-    ⟨95025, 20241214⟩,
-    ⟨95026, 20241214⟩,
-    ⟨95028, 20241214⟩,
-    ⟨134352, 20240510⟩]⟩
+    ⟨94750, 20260614⟩,
+    ⟨94752, 20260614⟩,
+    ⟨94754, 20241214⟩,
+    ⟨94756, 20241214⟩,
+    ⟨94757, 20240510⟩,
+    ⟨94758, 20241214⟩,
+    ⟨94759, 20241214⟩,
+    ⟨94761, 20241214⟩,
+    ⟨94762, 20241214⟩,
+    ⟨94763, 20241214⟩,
+    ⟨94765, 20241214⟩,
+    ⟨133990, 20240510⟩]⟩
 
 /-- Decreto-ley 6/2023, de 2 de octubre, de medidas urgentes en materia de vivienda.: derogada 20240510; 12 enlaces, 10 en redacciones posteriores a la derogación:
-* enlace 95013: BOE-A-2018-806 (Disposición adicional decimoséptima. Norma temporal para facilitar la reconversión de locales existentes en viviendas., redacción de 20260614)
-* enlace 95015: BOE-A-2018-806 (Disposición adicional decimoséptima. Norma temporal para facilitar la reconversión de locales existentes en viviendas., redacción de 20260614)
-* enlace 95017: BOE-A-2018-806 (Disposición adicional decimoctava. Norma temporal para modificar la densidad de viviendas y para facilitar la división de viviendas unifamiliares entre medianeras., redacción de 20241214)
-* enlace 95019: BOE-A-2018-806 (Disposición adicional decimoctava. Norma temporal para modificar la densidad de viviendas y para facilitar la división de viviendas unifamiliares entre medianeras., redacción de 20241214)
-* enlace 95021: BOE-A-2018-806 (Disposición adicional vigésima. Norma temporal de cambio de uso y de aprovechamiento en los terrenos calificados como equipamientos públicos y privados., redacción de 20241214)
-* enlace 95022: BOE-A-2018-806 (Disposición adicional vigésima. Norma temporal de cambio de uso y de aprovechamiento en los terrenos calificados como equipamientos públicos y privados., redacción de 20241214)
-* enlace 95024: BOE-A-2018-806 (Disposición adicional vigésima. Norma temporal de cambio de uso y de aprovechamiento en los terrenos calificados como equipamientos públicos y privados., redacción de 20241214)
-* enlace 95025: BOE-A-2018-806 (Disposición adicional vigesimoprimera. Actuaciones para permitir el crecimiento en altura., redacción de 20241214)
-* enlace 95026: BOE-A-2018-806 (Disposición adicional vigesimoprimera. Actuaciones para permitir el crecimiento en altura., redacción de 20241214)
-* enlace 95028: BOE-A-2018-806 (Disposición adicional vigesimoprimera. Actuaciones para permitir el crecimiento en altura., redacción de 20241214) -/
+* enlace 94750: BOE-A-2018-806 (Disposición adicional decimoséptima. Norma temporal para facilitar la reconversión de locales existentes en viviendas., redacción de 20260614)
+* enlace 94752: BOE-A-2018-806 (Disposición adicional decimoséptima. Norma temporal para facilitar la reconversión de locales existentes en viviendas., redacción de 20260614)
+* enlace 94754: BOE-A-2018-806 (Disposición adicional decimoctava. Norma temporal para modificar la densidad de viviendas y para facilitar la división de viviendas unifamiliares entre medianeras., redacción de 20241214)
+* enlace 94756: BOE-A-2018-806 (Disposición adicional decimoctava. Norma temporal para modificar la densidad de viviendas y para facilitar la división de viviendas unifamiliares entre medianeras., redacción de 20241214)
+* enlace 94758: BOE-A-2018-806 (Disposición adicional vigésima. Norma temporal de cambio de uso y de aprovechamiento en los terrenos calificados como equipamientos públicos y privados., redacción de 20241214)
+* enlace 94759: BOE-A-2018-806 (Disposición adicional vigésima. Norma temporal de cambio de uso y de aprovechamiento en los terrenos calificados como equipamientos públicos y privados., redacción de 20241214)
+* enlace 94761: BOE-A-2018-806 (Disposición adicional vigésima. Norma temporal de cambio de uso y de aprovechamiento en los terrenos calificados como equipamientos públicos y privados., redacción de 20241214)
+* enlace 94762: BOE-A-2018-806 (Disposición adicional vigesimoprimera. Actuaciones para permitir el crecimiento en altura., redacción de 20241214)
+* enlace 94763: BOE-A-2018-806 (Disposición adicional vigesimoprimera. Actuaciones para permitir el crecimiento en altura., redacción de 20241214)
+* enlace 94765: BOE-A-2018-806 (Disposición adicional vigesimoprimera. Actuaciones para permitir el crecimiento en altura., redacción de 20241214) -/
 theorem «BOE-A-2023-24418».enlaces : fallosDestino «BOE-A-2023-24418».destino = [
-      (95013, .derogadaAntesDeLaRedaccion),
-      (95015, .derogadaAntesDeLaRedaccion),
-      (95017, .derogadaAntesDeLaRedaccion),
-      (95019, .derogadaAntesDeLaRedaccion),
-      (95020, .derogadaDespues),
-      (95021, .derogadaAntesDeLaRedaccion),
-      (95022, .derogadaAntesDeLaRedaccion),
-      (95024, .derogadaAntesDeLaRedaccion),
-      (95025, .derogadaAntesDeLaRedaccion),
-      (95026, .derogadaAntesDeLaRedaccion),
-      (95028, .derogadaAntesDeLaRedaccion),
-      (134352, .derogadaDespues)] := by
+      (94750, .derogadaAntesDeLaRedaccion),
+      (94752, .derogadaAntesDeLaRedaccion),
+      (94754, .derogadaAntesDeLaRedaccion),
+      (94756, .derogadaAntesDeLaRedaccion),
+      (94757, .derogadaDespues),
+      (94758, .derogadaAntesDeLaRedaccion),
+      (94759, .derogadaAntesDeLaRedaccion),
+      (94761, .derogadaAntesDeLaRedaccion),
+      (94762, .derogadaAntesDeLaRedaccion),
+      (94763, .derogadaAntesDeLaRedaccion),
+      (94765, .derogadaAntesDeLaRedaccion),
+      (133990, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2023-24840».bloques : Norma where
@@ -4524,8 +3548,8 @@ def «BOE-A-2023-24840».bloques : Norma where
     ⟨1695344, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨135216, 1164, none, true⟩,
-    ⟨135222, 1695344, none, true⟩]
+    ⟨134854, 1164, none, true⟩,
+    ⟨134860, 1695344, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-24840 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2023-24840».enlaces : bienFormada «BOE-A-2023-24840».bloques = true ∧ fallos «BOE-A-2023-24840».bloques = [] := by
@@ -4578,68 +3602,68 @@ def «BOE-A-2023-24842».bloques : Norma where
     ⟨50375618, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨137239, 922, none, true⟩,
-    ⟨133190, 1328570, none, true⟩,
-    ⟨133193, 1328570, none, true⟩,
-    ⟨133217, 1328570, none, true⟩,
-    ⟨133219, 1328570, none, true⟩,
-    ⟨133221, 1328570, none, true⟩,
-    ⟨133243, 1328570, none, true⟩,
-    ⟨133246, 1328570, none, true⟩,
-    ⟨133253, 1328570, none, true⟩,
-    ⟨134228, 1328570, none, true⟩,
-    ⟨134266, 1328570, none, true⟩,
-    ⟨134267, 1328570, none, true⟩,
-    ⟨136499, 1328570, none, true⟩,
-    ⟨136501, 1328570, none, true⟩,
-    ⟨136506, 1328570, none, true⟩,
-    ⟨136508, 1328570, none, true⟩,
-    ⟨136511, 1328570, none, true⟩,
-    ⟨137184, 1328570, none, true⟩,
-    ⟨137185, 1328570, none, true⟩,
-    ⟨137194, 1328570, none, true⟩,
-    ⟨137241, 1328570, none, true⟩,
-    ⟨137245, 1328570, none, true⟩,
-    ⟨137263, 1328570, none, true⟩,
-    ⟨137267, 1328570, none, true⟩,
-    ⟨137275, 1328570, none, true⟩,
-    ⟨137360, 1328570, none, true⟩,
-    ⟨137363, 1328570, none, true⟩,
-    ⟨137402, 1328570, none, true⟩,
-    ⟨137404, 1328570, none, true⟩,
-    ⟨137443, 1328570, none, true⟩,
-    ⟨137446, 1328570, none, true⟩,
-    ⟨137484, 1328570, none, true⟩,
-    ⟨137489, 1328570, none, true⟩,
-    ⟨137494, 1328570, none, true⟩,
-    ⟨137508, 1328570, none, true⟩,
-    ⟨137539, 1328570, none, true⟩,
-    ⟨137541, 1328570, none, true⟩,
-    ⟨137617, 1328570, none, true⟩,
-    ⟨137627, 1328570, none, true⟩,
-    ⟨137844, 1328570, none, true⟩,
-    ⟨137848, 1328570, none, true⟩,
-    ⟨137959, 1328570, none, true⟩,
-    ⟨137962, 1328570, none, true⟩,
-    ⟨137984, 1328570, none, true⟩,
-    ⟨138018, 1328570, none, true⟩,
-    ⟨138020, 1328570, none, true⟩,
-    ⟨138083, 1328570, none, true⟩,
-    ⟨138090, 1328570, none, true⟩,
-    ⟨138528, 1328570, none, true⟩,
-    ⟨138533, 1328570, none, true⟩,
-    ⟨138548, 1328570, none, true⟩,
-    ⟨138578, 1328570, none, true⟩,
-    ⟨138581, 1328570, none, true⟩,
-    ⟨138599, 1328570, none, true⟩,
-    ⟨139022, 1328570, none, true⟩,
-    ⟨139032, 1328570, none, true⟩,
-    ⟨139850, 1328570, none, true⟩,
-    ⟨139851, 1328570, none, true⟩,
-    ⟨139853, 1328570, none, true⟩,
-    ⟨137440, 1735774, none, true⟩,
-    ⟨137563, 1735774, none, true⟩,
-    ⟨137352, 1735776, none, true⟩]
+    ⟨136877, 922, none, true⟩,
+    ⟨132828, 1328570, none, true⟩,
+    ⟨132831, 1328570, none, true⟩,
+    ⟨132855, 1328570, none, true⟩,
+    ⟨132857, 1328570, none, true⟩,
+    ⟨132859, 1328570, none, true⟩,
+    ⟨132881, 1328570, none, true⟩,
+    ⟨132884, 1328570, none, true⟩,
+    ⟨132891, 1328570, none, true⟩,
+    ⟨133866, 1328570, none, true⟩,
+    ⟨133904, 1328570, none, true⟩,
+    ⟨133905, 1328570, none, true⟩,
+    ⟨136137, 1328570, none, true⟩,
+    ⟨136139, 1328570, none, true⟩,
+    ⟨136144, 1328570, none, true⟩,
+    ⟨136146, 1328570, none, true⟩,
+    ⟨136149, 1328570, none, true⟩,
+    ⟨136822, 1328570, none, true⟩,
+    ⟨136823, 1328570, none, true⟩,
+    ⟨136832, 1328570, none, true⟩,
+    ⟨136879, 1328570, none, true⟩,
+    ⟨136883, 1328570, none, true⟩,
+    ⟨136901, 1328570, none, true⟩,
+    ⟨136905, 1328570, none, true⟩,
+    ⟨136913, 1328570, none, true⟩,
+    ⟨136998, 1328570, none, true⟩,
+    ⟨137001, 1328570, none, true⟩,
+    ⟨137040, 1328570, none, true⟩,
+    ⟨137042, 1328570, none, true⟩,
+    ⟨137081, 1328570, none, true⟩,
+    ⟨137084, 1328570, none, true⟩,
+    ⟨137122, 1328570, none, true⟩,
+    ⟨137127, 1328570, none, true⟩,
+    ⟨137132, 1328570, none, true⟩,
+    ⟨137146, 1328570, none, true⟩,
+    ⟨137177, 1328570, none, true⟩,
+    ⟨137179, 1328570, none, true⟩,
+    ⟨137255, 1328570, none, true⟩,
+    ⟨137265, 1328570, none, true⟩,
+    ⟨137482, 1328570, none, true⟩,
+    ⟨137486, 1328570, none, true⟩,
+    ⟨137597, 1328570, none, true⟩,
+    ⟨137600, 1328570, none, true⟩,
+    ⟨137622, 1328570, none, true⟩,
+    ⟨137656, 1328570, none, true⟩,
+    ⟨137658, 1328570, none, true⟩,
+    ⟨137721, 1328570, none, true⟩,
+    ⟨137728, 1328570, none, true⟩,
+    ⟨138166, 1328570, none, true⟩,
+    ⟨138171, 1328570, none, true⟩,
+    ⟨138186, 1328570, none, true⟩,
+    ⟨138216, 1328570, none, true⟩,
+    ⟨138219, 1328570, none, true⟩,
+    ⟨138237, 1328570, none, true⟩,
+    ⟨138660, 1328570, none, true⟩,
+    ⟨138670, 1328570, none, true⟩,
+    ⟨139488, 1328570, none, true⟩,
+    ⟨139489, 1328570, none, true⟩,
+    ⟨139491, 1328570, none, true⟩,
+    ⟨137078, 1735774, none, true⟩,
+    ⟨137201, 1735774, none, true⟩,
+    ⟨136990, 1735776, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-24842 con ancla: 62, 0 no resuelven. -/
 theorem «BOE-A-2023-24842».enlaces : bienFormada «BOE-A-2023-24842».bloques = true ∧ fallos «BOE-A-2023-24842».bloques = [] := by
@@ -4867,47 +3891,47 @@ def «BOE-A-2023-25758».bloques : Norma where
     ⟨65959266, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨21044, 928, none, true⟩,
-    ⟨144179, 3459918, none, true⟩,
-    ⟨6267, 3459920, none, true⟩,
-    ⟨78470, 3459920, none, true⟩,
-    ⟨148120, 3459920, none, true⟩,
-    ⟨137532, 50375634, none, true⟩,
-    ⟨138682, 50375634, none, true⟩,
-    ⟨138683, 50375634, none, true⟩,
-    ⟨148122, 50375634, none, true⟩,
-    ⟨147360, 50375692, none, true⟩,
-    ⟨149338, 50375694, none, true⟩,
-    ⟨139711, 50375702, none, true⟩,
-    ⟨144171, 50375702, none, true⟩,
-    ⟨17207, 50375768, none, true⟩,
-    ⟨141668, 50375778, none, true⟩,
-    ⟨143528, 50375778, none, true⟩,
-    ⟨144173, 50375778, none, true⟩,
-    ⟨148115, 50375778, none, true⟩,
-    ⟨141013, 50375780, none, true⟩,
-    ⟨138676, 50375782, none, true⟩,
-    ⟨138677, 50375782, none, true⟩,
-    ⟨141669, 50375782, none, true⟩,
-    ⟨138681, 50375786, none, true⟩,
-    ⟨148112, 50375786, none, true⟩,
-    ⟨149343, 50375786, none, true⟩,
-    ⟨133199, 63874138, none, true⟩,
-    ⟨133227, 63874138, none, true⟩,
-    ⟨133298, 63874138, none, true⟩,
-    ⟨134282, 63874138, none, true⟩,
-    ⟨137212, 63874138, none, true⟩,
-    ⟨137550, 63874138, none, true⟩,
-    ⟨137633, 63874138, none, true⟩,
-    ⟨137872, 63874138, none, true⟩,
-    ⟨137999, 63874138, none, true⟩,
-    ⟨138028, 63874138, none, true⟩,
-    ⟨138099, 63874138, none, true⟩,
-    ⟨138554, 63874138, none, true⟩,
-    ⟨138626, 63874138, none, true⟩,
-    ⟨139052, 63874138, none, true⟩,
-    ⟨139713, 63874138, none, true⟩,
-    ⟨148101, 63874138, none, true⟩]
+    ⟨20973, 928, none, true⟩,
+    ⟨143774, 3459918, none, true⟩,
+    ⟨6265, 3459920, none, true⟩,
+    ⟨78254, 3459920, none, true⟩,
+    ⟨146802, 3459920, none, true⟩,
+    ⟨137170, 50375634, none, true⟩,
+    ⟨138320, 50375634, none, true⟩,
+    ⟨138321, 50375634, none, true⟩,
+    ⟨146804, 50375634, none, true⟩,
+    ⟨146042, 50375692, none, true⟩,
+    ⟨148020, 50375694, none, true⟩,
+    ⟨139349, 50375702, none, true⟩,
+    ⟨143766, 50375702, none, true⟩,
+    ⟨17139, 50375768, none, true⟩,
+    ⟨141306, 50375778, none, true⟩,
+    ⟨143153, 50375778, none, true⟩,
+    ⟨143768, 50375778, none, true⟩,
+    ⟨146797, 50375778, none, true⟩,
+    ⟨140651, 50375780, none, true⟩,
+    ⟨138314, 50375782, none, true⟩,
+    ⟨138315, 50375782, none, true⟩,
+    ⟨141307, 50375782, none, true⟩,
+    ⟨138319, 50375786, none, true⟩,
+    ⟨146794, 50375786, none, true⟩,
+    ⟨148025, 50375786, none, true⟩,
+    ⟨132837, 63874138, none, true⟩,
+    ⟨132865, 63874138, none, true⟩,
+    ⟨132936, 63874138, none, true⟩,
+    ⟨133920, 63874138, none, true⟩,
+    ⟨136850, 63874138, none, true⟩,
+    ⟨137188, 63874138, none, true⟩,
+    ⟨137271, 63874138, none, true⟩,
+    ⟨137510, 63874138, none, true⟩,
+    ⟨137637, 63874138, none, true⟩,
+    ⟨137666, 63874138, none, true⟩,
+    ⟨137737, 63874138, none, true⟩,
+    ⟨138192, 63874138, none, true⟩,
+    ⟨138264, 63874138, none, true⟩,
+    ⟨138690, 63874138, none, true⟩,
+    ⟨139351, 63874138, none, true⟩,
+    ⟨146783, 63874138, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-25758 con ancla: 41, 0 no resuelven. -/
 theorem «BOE-A-2023-25758».enlaces : bienFormada «BOE-A-2023-25758».bloques = true ∧ fallos «BOE-A-2023-25758».bloques = [] := by
@@ -4936,8 +3960,8 @@ def «BOE-A-2023-25882».bloques : Norma where
     ⟨1680908, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨135639, 1164, none, true⟩,
-    ⟨136554, 1164, none, true⟩]
+    ⟨135277, 1164, none, true⟩,
+    ⟨136192, 1164, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-25882 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2023-25882».enlaces : bienFormada «BOE-A-2023-25882».bloques = true ∧ fallos «BOE-A-2023-25882».bloques = [] := by
@@ -5001,8 +4025,8 @@ def «BOE-A-2023-25886».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨138853, 934, none, true⟩,
-    ⟨138856, 1202, none, true⟩]
+    ⟨138491, 934, none, true⟩,
+    ⟨138494, 1202, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-25886 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2023-25886».enlaces : bienFormada «BOE-A-2023-25886».bloques = true ∧ fallos «BOE-A-2023-25886».bloques = [] := by
@@ -5173,39 +4197,39 @@ def «BOE-A-2023-26452».bloques : Norma where
     ⟨65959266, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨133691, 1328574, none, true⟩,
-    ⟨133358, 1334348, none, true⟩,
-    ⟨133363, 1334348, none, true⟩,
-    ⟨133369, 1334348, none, true⟩,
-    ⟨133370, 1334348, none, true⟩,
-    ⟨133374, 1334348, none, true⟩,
-    ⟨133375, 1334348, none, true⟩,
-    ⟨139756, 1343006, none, true⟩,
-    ⟨139742, 1343010, none, true⟩,
-    ⟨139757, 1343010, none, true⟩,
-    ⟨139758, 1343010, none, true⟩,
-    ⟨139759, 1343010, none, true⟩,
-    ⟨139760, 1343010, none, true⟩,
-    ⟨139761, 1343010, none, true⟩,
-    ⟨133750, 1343014, none, true⟩,
-    ⟨133757, 1343014, none, true⟩,
-    ⟨139787, 1343014, none, true⟩,
-    ⟨139795, 1343014, none, true⟩,
-    ⟨133758, 1343016, none, true⟩,
-    ⟨133676, 1680902, none, true⟩,
-    ⟨146229, 1735774, none, true⟩,
-    ⟨134582, 1735784, none, true⟩,
-    ⟨141915, 1735784, none, true⟩,
-    ⟨149001, 1735784, none, true⟩,
-    ⟨134563, 1735786, none, true⟩,
-    ⟨134564, 1735786, none, true⟩,
-    ⟨134591, 1735786, none, true⟩,
-    ⟨50726, 50485360, none, true⟩,
-    ⟨106315, 50485360, none, true⟩,
-    ⟨148528, 50485360, none, true⟩,
-    ⟨148530, 50485360, none, true⟩,
-    ⟨133769, 50595106, none, true⟩,
-    ⟨135384, 51034080, none, true⟩]
+    ⟨133329, 1328574, none, true⟩,
+    ⟨132996, 1334348, none, true⟩,
+    ⟨133001, 1334348, none, true⟩,
+    ⟨133007, 1334348, none, true⟩,
+    ⟨133008, 1334348, none, true⟩,
+    ⟨133012, 1334348, none, true⟩,
+    ⟨133013, 1334348, none, true⟩,
+    ⟨139394, 1343006, none, true⟩,
+    ⟨139380, 1343010, none, true⟩,
+    ⟨139395, 1343010, none, true⟩,
+    ⟨139396, 1343010, none, true⟩,
+    ⟨139397, 1343010, none, true⟩,
+    ⟨139398, 1343010, none, true⟩,
+    ⟨139399, 1343010, none, true⟩,
+    ⟨133388, 1343014, none, true⟩,
+    ⟨133395, 1343014, none, true⟩,
+    ⟨139425, 1343014, none, true⟩,
+    ⟨139433, 1343014, none, true⟩,
+    ⟨133396, 1343016, none, true⟩,
+    ⟨133314, 1680902, none, true⟩,
+    ⟨145459, 1735774, none, true⟩,
+    ⟨134220, 1735784, none, true⟩,
+    ⟨141553, 1735784, none, true⟩,
+    ⟨147683, 1735784, none, true⟩,
+    ⟨134201, 1735786, none, true⟩,
+    ⟨134202, 1735786, none, true⟩,
+    ⟨134229, 1735786, none, true⟩,
+    ⟨50534, 50485360, none, true⟩,
+    ⟨106006, 50485360, none, true⟩,
+    ⟨147210, 50485360, none, true⟩,
+    ⟨147212, 50485360, none, true⟩,
+    ⟨133407, 50595106, none, true⟩,
+    ⟨135022, 51034080, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-26452 con ancla: 33, 0 no resuelven. -/
 theorem «BOE-A-2023-26452».enlaces : bienFormada «BOE-A-2023-26452».bloques = true ∧ fallos «BOE-A-2023-26452».bloques = [] := by
@@ -6267,7 +5291,7 @@ def «BOE-A-2023-3511».bloques : Norma where
     ⟨1926784230, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨149379, 1174, none, true⟩]
+    ⟨148061, 1174, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-3511 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-3511».enlaces : bienFormada «BOE-A-2023-3511».bloques = true ∧ fallos «BOE-A-2023-3511».bloques = [] := by
@@ -6586,24 +5610,24 @@ def «BOE-A-2023-353».bloques : Norma where
     ⟨1914273490, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨62560, 1343008, none, true⟩,
-    ⟨143196, 50375920, none, true⟩,
-    ⟨143197, 50375920, none, true⟩,
-    ⟨143198, 50375920, none, true⟩,
-    ⟨132944, 50376224, none, true⟩,
-    ⟨138938, 50595106, none, true⟩,
-    ⟨138942, 65959266, none, true⟩]
+    ⟨62353, 1343008, none, true⟩,
+    ⟨142821, 50375920, none, true⟩,
+    ⟨142822, 50375920, none, true⟩,
+    ⟨142823, 50375920, none, true⟩,
+    ⟨132582, 50376224, none, true⟩,
+    ⟨138576, 50595106, none, true⟩,
+    ⟨138580, 65959266, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-353 con ancla: 7, 0 no resuelven. -/
 theorem «BOE-A-2023-353».enlaces : bienFormada «BOE-A-2023-353».bloques = true ∧ fallos «BOE-A-2023-353».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2023-3982».destino : Destino := ⟨.vigenciaAgotada, [
-    ⟨129858, 20231229⟩]⟩
+    ⟨129496, 20231229⟩]⟩
 
 /-- Real Decreto 99/2023, de 14 de febrero, por el que se fija el salario mínimo interprofesional para 2023.: vigenciaAgotada; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2023-3982».enlaces : fallosDestino «BOE-A-2023-3982».destino = [
-      (129858, .vigenciaAgotada)] := by
+      (129496, .vigenciaAgotada)] := by
   decide +kernel
 
 def «BOE-A-2023-4512».bloques : Norma where
@@ -6692,39 +5716,39 @@ def «BOE-A-2023-4512».bloques : Norma where
     ⟨50595106, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨136788, 920, none, true⟩,
-    ⟨136779, 924, none, true⟩,
-    ⟨136819, 928, none, true⟩,
-    ⟨136824, 930, none, true⟩,
-    ⟨136825, 932, none, true⟩,
-    ⟨136826, 934, none, true⟩,
-    ⟨136781, 1325676, none, true⟩,
-    ⟨136786, 1325676, none, true⟩,
-    ⟨136783, 1325686, none, true⟩,
-    ⟨136510, 1328574, none, true⟩,
-    ⟨136515, 1328578, none, true⟩,
-    ⟨136772, 1331454, none, true⟩,
-    ⟨136778, 1331454, none, true⟩,
-    ⟨136810, 1331456, none, true⟩,
-    ⟨136818, 1331456, none, true⟩,
-    ⟨136815, 1331462, none, true⟩,
-    ⟨136767, 1334346, none, true⟩,
-    ⟨134093, 1334348, none, true⟩,
-    ⟨134094, 1334348, none, true⟩,
-    ⟨134095, 1334348, none, true⟩,
-    ⟨134100, 1334348, none, true⟩,
-    ⟨134088, 1334350, none, true⟩,
-    ⟨134101, 1334350, none, true⟩,
-    ⟨136812, 1334350, none, true⟩,
-    ⟨134103, 1334352, none, true⟩,
-    ⟨134105, 1334352, none, true⟩,
-    ⟨134115, 1334352, none, true⟩,
-    ⟨136787, 1334352, none, true⟩,
-    ⟨136820, 1334352, none, true⟩,
-    ⟨136771, 1680904, none, true⟩,
-    ⟨80646, 50595104, none, true⟩,
-    ⟨136785, 50595104, none, true⟩,
-    ⟨136844, 50595106, none, true⟩]
+    ⟨136426, 920, none, true⟩,
+    ⟨136417, 924, none, true⟩,
+    ⟨136457, 928, none, true⟩,
+    ⟨136462, 930, none, true⟩,
+    ⟨136463, 932, none, true⟩,
+    ⟨136464, 934, none, true⟩,
+    ⟨136419, 1325676, none, true⟩,
+    ⟨136424, 1325676, none, true⟩,
+    ⟨136421, 1325686, none, true⟩,
+    ⟨136148, 1328574, none, true⟩,
+    ⟨136153, 1328578, none, true⟩,
+    ⟨136410, 1331454, none, true⟩,
+    ⟨136416, 1331454, none, true⟩,
+    ⟨136448, 1331456, none, true⟩,
+    ⟨136456, 1331456, none, true⟩,
+    ⟨136453, 1331462, none, true⟩,
+    ⟨136405, 1334346, none, true⟩,
+    ⟨133731, 1334348, none, true⟩,
+    ⟨133732, 1334348, none, true⟩,
+    ⟨133733, 1334348, none, true⟩,
+    ⟨133738, 1334348, none, true⟩,
+    ⟨133726, 1334350, none, true⟩,
+    ⟨133739, 1334350, none, true⟩,
+    ⟨136450, 1334350, none, true⟩,
+    ⟨133741, 1334352, none, true⟩,
+    ⟨133743, 1334352, none, true⟩,
+    ⟨133753, 1334352, none, true⟩,
+    ⟨136425, 1334352, none, true⟩,
+    ⟨136458, 1334352, none, true⟩,
+    ⟨136409, 1680904, none, true⟩,
+    ⟨80430, 50595104, none, true⟩,
+    ⟨136423, 50595104, none, true⟩,
+    ⟨136482, 50595106, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-4512 con ancla: 33, 0 no resuelven. -/
 theorem «BOE-A-2023-4512».enlaces : bienFormada «BOE-A-2023-4512».bloques = true ∧ fallos «BOE-A-2023-4512».bloques = [] := by
@@ -6846,32 +5870,32 @@ def «BOE-A-2023-4513».bloques : Norma where
     ⟨813, 920, none, true⟩,
     ⟨814, 920, none, true⟩,
     ⟨815, 920, none, true⟩,
-    ⟨85266, 920, none, true⟩,
-    ⟨85267, 920, none, true⟩,
+    ⟨85003, 920, none, true⟩,
+    ⟨85004, 920, none, true⟩,
     ⟨811, 922, none, true⟩,
-    ⟨148080, 926, none, true⟩,
+    ⟨146762, 926, none, true⟩,
     ⟨808, 932, none, true⟩,
     ⟨810, 934, none, true⟩,
-    ⟨129306, 1325690, none, true⟩,
-    ⟨143183, 1328564, none, true⟩,
-    ⟨143171, 1328572, none, true⟩,
-    ⟨143195, 1328574, none, true⟩,
-    ⟨143189, 1331460, none, true⟩,
-    ⟨135257, 1334340, none, true⟩,
-    ⟨135240, 1337230, none, true⟩,
-    ⟨135249, 1337236, none, true⟩,
-    ⟨135235, 1680902, none, true⟩,
-    ⟨135258, 1680902, none, true⟩,
-    ⟨135231, 3459910, none, true⟩,
-    ⟨135255, 3459910, none, true⟩,
-    ⟨135233, 3459914, none, true⟩,
-    ⟨135241, 3459914, none, true⟩,
-    ⟨135246, 3459914, none, true⟩,
-    ⟨135256, 3459914, none, true⟩,
-    ⟨135259, 3459914, none, true⟩,
-    ⟨135232, 3497454, none, true⟩,
-    ⟨135239, 50814592, none, true⟩,
-    ⟨135223, 64422850, none, true⟩]
+    ⟨128944, 1325690, none, true⟩,
+    ⟨142808, 1328564, none, true⟩,
+    ⟨142796, 1328572, none, true⟩,
+    ⟨142820, 1328574, none, true⟩,
+    ⟨142814, 1331460, none, true⟩,
+    ⟨134895, 1334340, none, true⟩,
+    ⟨134878, 1337230, none, true⟩,
+    ⟨134887, 1337236, none, true⟩,
+    ⟨134873, 1680902, none, true⟩,
+    ⟨134896, 1680902, none, true⟩,
+    ⟨134869, 3459910, none, true⟩,
+    ⟨134893, 3459910, none, true⟩,
+    ⟨134871, 3459914, none, true⟩,
+    ⟨134879, 3459914, none, true⟩,
+    ⟨134884, 3459914, none, true⟩,
+    ⟨134894, 3459914, none, true⟩,
+    ⟨134897, 3459914, none, true⟩,
+    ⟨134870, 3497454, none, true⟩,
+    ⟨134877, 50814592, none, true⟩,
+    ⟨134861, 64422850, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-4513 con ancla: 32, 0 no resuelven. -/
 theorem «BOE-A-2023-4513».enlaces : bienFormada «BOE-A-2023-4513».bloques = true ∧ fallos «BOE-A-2023-4513».bloques = [] := by
@@ -7038,7 +6062,7 @@ def «BOE-A-2023-467».bloques : Norma where
     ⟨63874206, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨50406, 1343014, none, true⟩]
+    ⟨50214, 1343014, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-467 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-467».enlaces : bienFormada «BOE-A-2023-467».bloques = true ∧ fallos «BOE-A-2023-467».bloques = [] := by
@@ -7174,55 +6198,55 @@ def «BOE-A-2023-5365».bloques : Norma where
     ⟨64422860, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨19994, 922, none, true⟩,
-    ⟨19995, 922, none, true⟩,
-    ⟨77155, 922, none, true⟩,
-    ⟨77172, 922, none, true⟩,
-    ⟨77181, 922, none, true⟩,
-    ⟨77182, 922, none, true⟩,
-    ⟨77184, 922, none, true⟩,
-    ⟨77197, 922, none, true⟩,
-    ⟨77201, 922, none, true⟩,
-    ⟨77202, 922, none, true⟩,
-    ⟨77203, 922, none, true⟩,
-    ⟨77219, 922, none, true⟩,
-    ⟨77297, 922, none, true⟩,
-    ⟨77299, 922, none, true⟩,
-    ⟨138726, 922, none, true⟩,
-    ⟨138728, 922, none, true⟩,
-    ⟨138750, 922, none, true⟩,
-    ⟨138884, 922, none, true⟩,
-    ⟨138741, 930, none, true⟩,
-    ⟨138754, 932, none, true⟩,
-    ⟨138725, 1202, none, true⟩,
-    ⟨141188, 1325682, none, true⟩,
-    ⟨138887, 1331456, none, true⟩,
-    ⟨138739, 1331458, none, true⟩,
-    ⟨144570, 1331458, none, true⟩,
-    ⟨138735, 1331464, none, true⟩,
-    ⟨138736, 1331466, none, true⟩,
-    ⟨138743, 1334344, none, true⟩,
-    ⟨138738, 1334348, none, true⟩,
-    ⟨35548, 1337228, none, true⟩,
-    ⟨36565, 1337228, none, true⟩,
-    ⟨91028, 1337228, none, true⟩,
-    ⟨99150, 1337228, none, true⟩,
-    ⟨135286, 1337228, none, true⟩,
-    ⟨138727, 1337228, none, true⟩,
-    ⟨138732, 1337228, none, true⟩,
-    ⟨138756, 1337228, none, true⟩,
-    ⟨145036, 1337228, none, true⟩,
-    ⟨20007, 1337240, none, true⟩,
-    ⟨77295, 1337240, none, true⟩,
-    ⟨138744, 1337240, none, true⟩,
-    ⟨138733, 1340118, none, true⟩,
-    ⟨138886, 1340118, none, true⟩,
-    ⟨141168, 1340120, none, true⟩,
-    ⟨138734, 1680900, none, true⟩,
-    ⟨77296, 3497452, none, true⟩,
-    ⟨138753, 3497452, none, true⟩,
-    ⟨138929, 3497452, none, true⟩,
-    ⟨138742, 50814592, none, true⟩]
+    ⟨19923, 922, none, true⟩,
+    ⟨19924, 922, none, true⟩,
+    ⟨76939, 922, none, true⟩,
+    ⟨76956, 922, none, true⟩,
+    ⟨76965, 922, none, true⟩,
+    ⟨76966, 922, none, true⟩,
+    ⟨76968, 922, none, true⟩,
+    ⟨76981, 922, none, true⟩,
+    ⟨76985, 922, none, true⟩,
+    ⟨76986, 922, none, true⟩,
+    ⟨76987, 922, none, true⟩,
+    ⟨77003, 922, none, true⟩,
+    ⟨77081, 922, none, true⟩,
+    ⟨77083, 922, none, true⟩,
+    ⟨138364, 922, none, true⟩,
+    ⟨138366, 922, none, true⟩,
+    ⟨138388, 922, none, true⟩,
+    ⟨138522, 922, none, true⟩,
+    ⟨138379, 930, none, true⟩,
+    ⟨138392, 932, none, true⟩,
+    ⟨138363, 1202, none, true⟩,
+    ⟨140826, 1325682, none, true⟩,
+    ⟨138525, 1331456, none, true⟩,
+    ⟨138377, 1331458, none, true⟩,
+    ⟨144124, 1331458, none, true⟩,
+    ⟨138373, 1331464, none, true⟩,
+    ⟨138374, 1331466, none, true⟩,
+    ⟨138381, 1334344, none, true⟩,
+    ⟨138376, 1334348, none, true⟩,
+    ⟨35423, 1337228, none, true⟩,
+    ⟨36440, 1337228, none, true⟩,
+    ⟨90765, 1337228, none, true⟩,
+    ⟨98866, 1337228, none, true⟩,
+    ⟨134924, 1337228, none, true⟩,
+    ⟨138365, 1337228, none, true⟩,
+    ⟨138370, 1337228, none, true⟩,
+    ⟨138394, 1337228, none, true⟩,
+    ⟨144538, 1337228, none, true⟩,
+    ⟨19936, 1337240, none, true⟩,
+    ⟨77079, 1337240, none, true⟩,
+    ⟨138382, 1337240, none, true⟩,
+    ⟨138371, 1340118, none, true⟩,
+    ⟨138524, 1340118, none, true⟩,
+    ⟨140806, 1340120, none, true⟩,
+    ⟨138372, 1680900, none, true⟩,
+    ⟨77080, 3497452, none, true⟩,
+    ⟨138391, 3497452, none, true⟩,
+    ⟨138567, 3497452, none, true⟩,
+    ⟨138380, 50814592, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-5365 con ancla: 49, 0 no resuelven. -/
 theorem «BOE-A-2023-5365».enlaces : bienFormada «BOE-A-2023-5365».bloques = true ∧ fallos «BOE-A-2023-5365».bloques = [] := by
@@ -7370,77 +6394,16 @@ def «BOE-A-2023-5366».bloques : Norma where
     ⟨64422924, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨134992, 1325686, none, true⟩,
-    ⟨134993, 1325686, none, true⟩,
-    ⟨134996, 1325686, none, true⟩,
-    ⟨143887, 1325686, none, true⟩,
-    ⟨145687, 1325686, none, true⟩,
-    ⟨145688, 1325686, none, true⟩,
-    ⟨126174, 1343012, none, true⟩,
-    ⟨126175, 1735772, none, true⟩,
-    ⟨145698, 3459912, none, true⟩,
-    ⟨126170, 50704848, none, true⟩,
-    ⟨126172, 50704848, none, true⟩]
+    ⟨134630, 1325686, none, true⟩,
+    ⟨134631, 1325686, none, true⟩,
+    ⟨134634, 1325686, none, true⟩,
+    ⟨125834, 1343012, none, true⟩,
+    ⟨125835, 1735772, none, true⟩,
+    ⟨125830, 50704848, none, true⟩,
+    ⟨125832, 50704848, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2023-5366 con ancla: 11, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2023-5366 con ancla: 7, 0 no resuelven. -/
 theorem «BOE-A-2023-5366».enlaces : bienFormada «BOE-A-2023-5366».bloques = true ∧ fallos «BOE-A-2023-5366».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2023-5368».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨976, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1130, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨2236, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1328566, [], false, true⟩,
-    ⟨1328568, [], false, true⟩,
-    ⟨1328570, [], false, true⟩,
-    ⟨1328572, [], false, true⟩,
-    ⟨1328574, [], false, true⟩,
-    ⟨1328576, [], false, true⟩,
-    ⟨1328578, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1631804, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1695344, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩,
-    ⟨50485360, [], false, true⟩,
-    ⟨50485362, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨145166, 918, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2023-5368 con ancla: 1, 0 no resuelven. -/
-theorem «BOE-A-2023-5368».enlaces : bienFormada «BOE-A-2023-5368».bloques = true ∧ fallos «BOE-A-2023-5368».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2023-5370».bloques : Norma where
@@ -7543,19 +6506,19 @@ def «BOE-A-2023-5370».bloques : Norma where
     ⟨64422854, [], false, true⟩]
   caducados := [962]
   citas := [
-    ⟨125819, 1680900, none, true⟩,
-    ⟨138387, 1680900, none, true⟩]
+    ⟨125479, 1680900, none, true⟩,
+    ⟨138025, 1680900, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-5370 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2023-5370».enlaces : bienFormada «BOE-A-2023-5370».bloques = true ∧ fallos «BOE-A-2023-5370».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2023-5750».destino : Destino := ⟨(.derogada 20260628), [
-    ⟨143639, 20260628⟩]⟩
+    ⟨143264, 20260628⟩]⟩
 
 /-- Orden INT/212/2023, de 1 de marzo, de regulación de la dieta de los miembros de las mesas electorales.: derogada 20260628; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2023-5750».enlaces : fallosDestino «BOE-A-2023-5750».destino = [
-      (143639, .derogadaDespues)] := by
+      (143264, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2023-6082».bloques : Norma where
@@ -7640,7 +6603,7 @@ def «BOE-A-2023-6082».bloques : Norma where
     ⟨50595106, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨129358, 1202, none, true⟩]
+    ⟨128996, 1202, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-6082 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-6082».enlaces : bienFormada «BOE-A-2023-6082».bloques = true ∧ fallos «BOE-A-2023-6082».bloques = [] := by
@@ -7749,14 +6712,14 @@ def «BOE-A-2023-625».bloques : Norma where
     ⟨64422854, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨40373, 1325678, none, true⟩,
-    ⟨141174, 1328576, none, true⟩,
-    ⟨141180, 1328576, none, true⟩,
-    ⟨141182, 1328576, none, true⟩,
-    ⟨98442, 1328578, none, true⟩,
-    ⟨144581, 1331454, none, true⟩,
-    ⟨136995, 1331464, none, true⟩,
-    ⟨118691, 63874144, none, true⟩]
+    ⟨40231, 1325678, none, true⟩,
+    ⟨140812, 1328576, none, true⟩,
+    ⟨140818, 1328576, none, true⟩,
+    ⟨140820, 1328576, none, true⟩,
+    ⟨98178, 1328578, none, true⟩,
+    ⟨144135, 1331454, none, true⟩,
+    ⟨136633, 1331464, none, true⟩,
+    ⟨118382, 63874144, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-625 con ancla: 8, 0 no resuelven. -/
 theorem «BOE-A-2023-625».enlaces : bienFormada «BOE-A-2023-625».bloques = true ∧ fallos «BOE-A-2023-625».bloques = [] := by
@@ -7893,15 +6856,14 @@ def «BOE-A-2023-628».bloques : Norma where
     ⟨63874136, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145542, 920, none, true⟩,
-    ⟨149828, 1334354, none, true⟩,
-    ⟨53978, 1374776, none, true⟩,
-    ⟨59813, 1374776, none, true⟩,
-    ⟨117076, 1418092, none, true⟩,
-    ⟨149832, 1418092, none, true⟩,
-    ⟨84175, 1631806, none, true⟩]
+    ⟨148475, 1334354, none, true⟩,
+    ⟨53779, 1374776, none, true⟩,
+    ⟨59606, 1374776, none, true⟩,
+    ⟨116767, 1418092, none, true⟩,
+    ⟨148479, 1418092, none, true⟩,
+    ⟨83912, 1631806, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2023-628 con ancla: 7, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2023-628 con ancla: 6, 0 no resuelven. -/
 theorem «BOE-A-2023-628».enlaces : bienFormada «BOE-A-2023-628».bloques = true ∧ fallos «BOE-A-2023-628».bloques = [] := by
   decide +kernel
 
@@ -7967,7 +6929,7 @@ def «BOE-A-2023-6378».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨119962, 920, none, true⟩]
+    ⟨119632, 920, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-6378 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-6378».enlaces : bienFormada «BOE-A-2023-6378».bloques = true ∧ fallos «BOE-A-2023-6378».bloques = [] := by
@@ -8039,8 +7001,8 @@ def «BOE-A-2023-6735».bloques : Norma where
     ⟨63874128, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145113, 934, none, true⟩,
-    ⟨68899, 1325682, none, true⟩]
+    ⟨144615, 934, none, true⟩,
+    ⟨68692, 1325682, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-6735 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2023-6735».enlaces : bienFormada «BOE-A-2023-6735».bloques = true ∧ fallos «BOE-A-2023-6735».bloques = [] := by
@@ -8077,10 +7039,10 @@ def «BOE-A-2023-6967».bloques : Norma where
     ⟨64422848, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨129822, 1202, none, true⟩,
-    ⟨139765, 1202, none, true⟩,
-    ⟨141828, 1680900, none, true⟩,
-    ⟨141850, 1680900, none, true⟩]
+    ⟨129460, 1202, none, true⟩,
+    ⟨139403, 1202, none, true⟩,
+    ⟨141466, 1680900, none, true⟩,
+    ⟨141488, 1680900, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-6967 con ancla: 4, 0 no resuelven. -/
 theorem «BOE-A-2023-6967».enlaces : bienFormada «BOE-A-2023-6967».bloques = true ∧ fallos «BOE-A-2023-6967».bloques = [] := by
@@ -8175,45 +7137,45 @@ def «BOE-A-2023-7052».bloques : Norma where
     ⟨50704850, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨146113, 918, none, true⟩,
-    ⟨146115, 930, none, true⟩,
-    ⟨146125, 1325678, none, true⟩,
-    ⟨146130, 1325678, none, true⟩,
-    ⟨146116, 1325682, none, true⟩,
-    ⟨146122, 1325686, none, true⟩,
-    ⟨148455, 1328574, none, true⟩,
-    ⟨129963, 1328576, none, true⟩,
-    ⟨139679, 1328576, none, true⟩,
-    ⟨140191, 1328576, none, true⟩,
-    ⟨116352, 1331456, none, true⟩,
-    ⟨116354, 1331456, none, true⟩,
-    ⟨116355, 1331456, none, true⟩,
-    ⟨116357, 1331456, none, true⟩,
-    ⟨116358, 1331456, none, true⟩,
-    ⟨116359, 1331456, none, true⟩,
-    ⟨146124, 1331458, none, true⟩,
-    ⟨146134, 1331458, none, true⟩,
-    ⟨146137, 1331458, none, true⟩,
-    ⟨127827, 1331466, none, true⟩,
-    ⟨127842, 1331466, none, true⟩,
-    ⟨146144, 1334344, none, true⟩,
-    ⟨58771, 1334348, none, true⟩,
-    ⟨78562, 1680900, none, true⟩,
-    ⟨116345, 1680900, none, true⟩,
-    ⟨125618, 1680900, none, true⟩,
-    ⟨127984, 1680900, none, true⟩,
-    ⟨143899, 1680900, none, true⟩,
-    ⟨143912, 1680900, none, true⟩,
-    ⟨146118, 1680900, none, true⟩,
-    ⟨146120, 1680900, none, true⟩,
-    ⟨146128, 1680900, none, true⟩,
-    ⟨146135, 1680900, none, true⟩,
-    ⟨146140, 1680900, none, true⟩,
-    ⟨146146, 1680900, none, true⟩,
-    ⟨146149, 1680900, none, true⟩,
-    ⟨134241, 3459912, none, true⟩,
-    ⟨127831, 50375618, none, true⟩,
-    ⟨134812, 50485362, none, true⟩]
+    ⟨145357, 918, none, true⟩,
+    ⟨145359, 930, none, true⟩,
+    ⟨145369, 1325678, none, true⟩,
+    ⟨145374, 1325678, none, true⟩,
+    ⟨145360, 1325682, none, true⟩,
+    ⟨145366, 1325686, none, true⟩,
+    ⟨147137, 1328574, none, true⟩,
+    ⟨129601, 1328576, none, true⟩,
+    ⟨139317, 1328576, none, true⟩,
+    ⟨139829, 1328576, none, true⟩,
+    ⟨116043, 1331456, none, true⟩,
+    ⟨116045, 1331456, none, true⟩,
+    ⟨116046, 1331456, none, true⟩,
+    ⟨116048, 1331456, none, true⟩,
+    ⟨116049, 1331456, none, true⟩,
+    ⟨116050, 1331456, none, true⟩,
+    ⟨145368, 1331458, none, true⟩,
+    ⟨145378, 1331458, none, true⟩,
+    ⟨145381, 1331458, none, true⟩,
+    ⟨127468, 1331466, none, true⟩,
+    ⟨127483, 1331466, none, true⟩,
+    ⟨145388, 1334344, none, true⟩,
+    ⟨58564, 1334348, none, true⟩,
+    ⟨78346, 1680900, none, true⟩,
+    ⟨116036, 1680900, none, true⟩,
+    ⟨125278, 1680900, none, true⟩,
+    ⟨127625, 1680900, none, true⟩,
+    ⟨143494, 1680900, none, true⟩,
+    ⟨143507, 1680900, none, true⟩,
+    ⟨145362, 1680900, none, true⟩,
+    ⟨145364, 1680900, none, true⟩,
+    ⟨145372, 1680900, none, true⟩,
+    ⟨145379, 1680900, none, true⟩,
+    ⟨145384, 1680900, none, true⟩,
+    ⟨145390, 1680900, none, true⟩,
+    ⟨145393, 1680900, none, true⟩,
+    ⟨133879, 3459912, none, true⟩,
+    ⟨127472, 50375618, none, true⟩,
+    ⟨134450, 50485362, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-7052 con ancla: 39, 0 no resuelven. -/
 theorem «BOE-A-2023-7052».enlaces : bienFormada «BOE-A-2023-7052».bloques = true ∧ fallos «BOE-A-2023-7052».bloques = [] := by
@@ -8686,389 +7648,382 @@ def «BOE-A-2023-7053».bloques : Norma where
     ⟨1918443762, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨128436, 920, none, true⟩,
-    ⟨128439, 920, none, true⟩,
-    ⟨128831, 920, none, true⟩,
-    ⟨128855, 920, none, true⟩,
-    ⟨128901, 920, none, true⟩,
-    ⟨128975, 920, none, true⟩,
-    ⟨140543, 920, none, true⟩,
-    ⟨146292, 920, none, true⟩,
-    ⟨64472, 930, none, true⟩,
-    ⟨128865, 930, none, true⟩,
-    ⟨128863, 932, none, true⟩,
-    ⟨128880, 932, none, true⟩,
-    ⟨128884, 932, none, true⟩,
-    ⟨128887, 932, none, true⟩,
-    ⟨128888, 1325678, none, true⟩,
-    ⟨26494, 1325684, none, true⟩,
-    ⟨142112, 1325688, none, true⟩,
-    ⟨143727, 1325688, none, true⟩,
-    ⟨64264, 1328576, none, true⟩,
-    ⟨128916, 1331462, none, true⟩,
-    ⟨128903, 1331466, none, true⟩,
-    ⟨128904, 1331466, none, true⟩,
-    ⟨128909, 1331466, none, true⟩,
-    ⟨128910, 1331466, none, true⟩,
-    ⟨128917, 1331466, none, true⟩,
-    ⟨128869, 1334340, none, true⟩,
-    ⟨128832, 1334344, none, true⟩,
-    ⟨151837, 1334346, none, true⟩,
-    ⟨128725, 1334350, none, true⟩,
-    ⟨128927, 1334352, none, true⟩,
-    ⟨128956, 1334352, none, true⟩,
-    ⟨128970, 1337232, none, true⟩,
-    ⟨128971, 1337232, none, true⟩,
-    ⟨128973, 1337232, none, true⟩,
-    ⟨128974, 1337232, none, true⟩,
-    ⟨128932, 1337242, none, true⟩,
-    ⟨128950, 1340116, none, true⟩,
-    ⟨128951, 1340116, none, true⟩,
-    ⟨128977, 1340116, none, true⟩,
-    ⟨128954, 1340120, none, true⟩,
-    ⟨128906, 1340122, none, true⟩,
-    ⟨128946, 1340122, none, true⟩,
-    ⟨128965, 1340122, none, true⟩,
-    ⟨129080, 1340122, none, true⟩,
-    ⟨129042, 1340128, none, true⟩,
-    ⟨128995, 1343016, none, true⟩,
-    ⟨128403, 1343018, none, true⟩,
-    ⟨128996, 1343018, none, true⟩,
-    ⟨129007, 1343018, none, true⟩,
-    ⟨129010, 1343018, none, true⟩,
-    ⟨129012, 1343018, none, true⟩,
-    ⟨129028, 1343018, none, true⟩,
-    ⟨129126, 1343018, none, true⟩,
-    ⟨129038, 1345892, none, true⟩,
-    ⟨128891, 1345896, none, true⟩,
-    ⟨129049, 1345896, none, true⟩,
-    ⟨129087, 1345898, none, true⟩,
-    ⟨129059, 1345902, none, true⟩,
-    ⟨129063, 1345904, none, true⟩,
-    ⟨129072, 1345904, none, true⟩,
-    ⟨129075, 1345904, none, true⟩,
-    ⟨129064, 1348784, none, true⟩,
-    ⟨129073, 1348794, none, true⟩,
-    ⟨128874, 1594260, none, true⟩,
-    ⟨128883, 1594260, none, true⟩,
-    ⟨128980, 1594270, none, true⟩,
-    ⟨128650, 1631806, none, true⟩,
-    ⟨128652, 1631806, none, true⟩,
-    ⟨128983, 1631808, none, true⟩,
-    ⟨128949, 1680906, none, true⟩,
-    ⟨128953, 1680906, none, true⟩,
-    ⟨49086, 3459914, none, true⟩,
-    ⟨49087, 3459914, none, true⟩,
-    ⟨128433, 3459914, none, true⟩,
-    ⟨128496, 3459914, none, true⟩,
-    ⟨128514, 3459914, none, true⟩,
-    ⟨128934, 3459914, none, true⟩,
-    ⟨129067, 3459914, none, true⟩,
-    ⟨128378, 3497452, none, true⟩,
-    ⟨40039, 3497454, none, true⟩,
-    ⟨128472, 3497454, none, true⟩,
-    ⟨128487, 3497454, none, true⟩,
-    ⟨128370, 3497456, none, true⟩,
-    ⟨128473, 3497456, none, true⟩,
-    ⟨128814, 3497456, none, true⟩,
-    ⟨35183, 3503228, none, true⟩,
-    ⟨128706, 50375616, none, true⟩,
-    ⟨128968, 50375620, none, true⟩,
-    ⟨133705, 50375692, none, true⟩,
-    ⟨142120, 50375768, none, true⟩,
-    ⟨128379, 50375776, none, true⟩,
-    ⟨146291, 50375776, none, true⟩,
-    ⟨128383, 50375778, none, true⟩,
-    ⟨128386, 50375778, none, true⟩,
-    ⟨128410, 50375778, none, true⟩,
-    ⟨128423, 50375778, none, true⟩,
-    ⟨128457, 50375780, none, true⟩,
-    ⟨128468, 50375780, none, true⟩,
-    ⟨128653, 50375780, none, true⟩,
-    ⟨128655, 50375780, none, true⟩,
-    ⟨128665, 50375780, none, true⟩,
-    ⟨129090, 50375780, none, true⟩,
-    ⟨47342, 50375782, none, true⟩,
-    ⟨47349, 50375782, none, true⟩,
-    ⟨73543, 50375782, none, true⟩,
-    ⟨128374, 50375782, none, true⟩,
-    ⟨128435, 50375782, none, true⟩,
-    ⟨128440, 50375782, none, true⟩,
-    ⟨128463, 50375782, none, true⟩,
-    ⟨128489, 50375782, none, true⟩,
-    ⟨128599, 50375782, none, true⟩,
-    ⟨128976, 50375782, none, true⟩,
-    ⟨128979, 50375782, none, true⟩,
-    ⟨30487, 50375784, none, true⟩,
-    ⟨47343, 50375784, none, true⟩,
-    ⟨82802, 50375784, none, true⟩,
-    ⟨128876, 50375784, none, true⟩,
-    ⟨128892, 50375784, none, true⟩,
-    ⟨128895, 50375784, none, true⟩,
-    ⟨128434, 50375786, none, true⟩,
-    ⟨128371, 50375844, none, true⟩,
-    ⟨128373, 50375844, none, true⟩,
-    ⟨128377, 50375844, none, true⟩,
-    ⟨128381, 50375844, none, true⟩,
-    ⟨128443, 50375844, none, true⟩,
-    ⟨128428, 50375846, none, true⟩,
-    ⟨128429, 50375846, none, true⟩,
-    ⟨128430, 50375846, none, true⟩,
-    ⟨128464, 50375846, none, true⟩,
-    ⟨128441, 50375848, none, true⟩,
-    ⟨128444, 50375848, none, true⟩,
-    ⟨128445, 50375848, none, true⟩,
-    ⟨128446, 50375848, none, true⟩,
-    ⟨128448, 50375848, none, true⟩,
-    ⟨128450, 50375848, none, true⟩,
-    ⟨128657, 50375848, none, true⟩,
-    ⟨128451, 50375850, none, true⟩,
-    ⟨128642, 50375850, none, true⟩,
-    ⟨128644, 50375850, none, true⟩,
-    ⟨128804, 50375850, none, true⟩,
-    ⟨128480, 50375856, none, true⟩,
-    ⟨128481, 50375856, none, true⟩,
-    ⟨128608, 50375856, none, true⟩,
-    ⟨128498, 50375860, none, true⟩,
-    ⟨128437, 50375862, none, true⟩,
-    ⟨128438, 50375862, none, true⟩,
-    ⟨128467, 50375920, none, true⟩,
-    ⟨128505, 50375920, none, true⟩,
-    ⟨128636, 50375920, none, true⟩,
-    ⟨128643, 50375920, none, true⟩,
-    ⟨128645, 50375920, none, true⟩,
-    ⟨128651, 50375920, none, true⟩,
-    ⟨128660, 50375920, none, true⟩,
-    ⟨128510, 50375924, none, true⟩,
-    ⟨128512, 50375924, none, true⟩,
-    ⟨128519, 50375924, none, true⟩,
-    ⟨128421, 50375930, none, true⟩,
-    ⟨128425, 50375930, none, true⟩,
-    ⟨128529, 50375930, none, true⟩,
-    ⟨128537, 50375930, none, true⟩,
-    ⟨128541, 50375930, none, true⟩,
-    ⟨128542, 50375932, none, true⟩,
-    ⟨128564, 50375932, none, true⟩,
-    ⟨128532, 50375934, none, true⟩,
-    ⟨128534, 50375934, none, true⟩,
-    ⟨128546, 50375934, none, true⟩,
-    ⟨128958, 50375934, none, true⟩,
-    ⟨128533, 50375936, none, true⟩,
-    ⟨128548, 50375936, none, true⟩,
-    ⟨128549, 50375936, none, true⟩,
-    ⟨128551, 50375936, none, true⟩,
-    ⟨128552, 50375936, none, true⟩,
-    ⟨128553, 50375996, none, true⟩,
-    ⟨128559, 50375996, none, true⟩,
-    ⟨84560, 50375998, none, true⟩,
-    ⟨128560, 50375998, none, true⟩,
-    ⟨128422, 50376000, none, true⟩,
-    ⟨128426, 50376000, none, true⟩,
-    ⟨128567, 50376000, none, true⟩,
-    ⟨128568, 50376000, none, true⟩,
-    ⟨128572, 50376000, none, true⟩,
-    ⟨128574, 50376000, none, true⟩,
-    ⟨128575, 50376000, none, true⟩,
-    ⟨128576, 50376000, none, true⟩,
-    ⟨128577, 50376002, none, true⟩,
-    ⟨128584, 50376002, none, true⟩,
-    ⟨128588, 50376002, none, true⟩,
-    ⟨69847, 50376004, none, true⟩,
-    ⟨128499, 50376004, none, true⟩,
-    ⟨128598, 50376004, none, true⟩,
-    ⟨128603, 50376004, none, true⟩,
-    ⟨128605, 50376004, none, true⟩,
-    ⟨128948, 50376004, none, true⟩,
-    ⟨128573, 50376006, none, true⟩,
-    ⟨128611, 50376006, none, true⟩,
-    ⟨128612, 50376006, none, true⟩,
-    ⟨128616, 50376006, none, true⟩,
-    ⟨128952, 50376006, none, true⟩,
-    ⟨128602, 50376008, none, true⟩,
-    ⟨128606, 50376008, none, true⟩,
-    ⟨128622, 50376008, none, true⟩,
-    ⟨128610, 50376010, none, true⟩,
-    ⟨128621, 50376010, none, true⟩,
-    ⟨128466, 50376078, none, true⟩,
-    ⟨128624, 50376078, none, true⟩,
-    ⟨128626, 50376078, none, true⟩,
-    ⟨128719, 50376078, none, true⟩,
-    ⟨128764, 50376078, none, true⟩,
-    ⟨128718, 50376080, none, true⟩,
-    ⟨128639, 50376082, none, true⟩,
-    ⟨128641, 50376082, none, true⟩,
-    ⟨128944, 50376082, none, true⟩,
-    ⟨128442, 50376084, none, true⟩,
-    ⟨128471, 50376084, none, true⟩,
-    ⟨128485, 50376084, none, true⟩,
-    ⟨128628, 50376084, none, true⟩,
-    ⟨128632, 50376084, none, true⟩,
-    ⟨128633, 50376084, none, true⟩,
-    ⟨128634, 50376084, none, true⟩,
-    ⟨128638, 50376084, none, true⟩,
-    ⟨128654, 50376084, none, true⟩,
-    ⟨128627, 50376086, none, true⟩,
-    ⟨47345, 50376088, none, true⟩,
-    ⟨128656, 50376088, none, true⟩,
-    ⟨128658, 50376088, none, true⟩,
-    ⟨128659, 50376088, none, true⟩,
-    ⟨128629, 50376090, none, true⟩,
-    ⟨128631, 50376090, none, true⟩,
-    ⟨128753, 50376152, none, true⟩,
-    ⟨128465, 50376154, none, true⟩,
-    ⟨128513, 50376154, none, true⟩,
-    ⟨128670, 50376154, none, true⟩,
-    ⟨129179, 50376154, none, true⟩,
-    ⟨129183, 50376154, none, true⟩,
-    ⟨129186, 50376154, none, true⟩,
-    ⟨128672, 50376156, none, true⟩,
-    ⟨128679, 50376156, none, true⟩,
-    ⟨128701, 50376162, none, true⟩,
-    ⟨128704, 50376162, none, true⟩,
-    ⟨128746, 50376162, none, true⟩,
-    ⟨128749, 50376162, none, true⟩,
-    ⟨128750, 50376162, none, true⟩,
-    ⟨26560, 50376164, none, true⟩,
-    ⟨128684, 50376164, none, true⟩,
-    ⟨128687, 50376164, none, true⟩,
-    ⟨128698, 50376164, none, true⟩,
-    ⟨128699, 50376164, none, true⟩,
-    ⟨128778, 50376164, none, true⟩,
-    ⟨128705, 50376166, none, true⟩,
-    ⟨128482, 50376224, none, true⟩,
-    ⟨128484, 50376224, none, true⟩,
-    ⟨128726, 50376224, none, true⟩,
-    ⟨128727, 50376224, none, true⟩,
-    ⟨128728, 50376224, none, true⟩,
-    ⟨128734, 50376224, none, true⟩,
-    ⟨128497, 50376228, none, true⟩,
-    ⟨128812, 50376234, none, true⟩,
-    ⟨128813, 50376236, none, true⟩,
-    ⟨128817, 50376238, none, true⟩,
-    ⟨128821, 50376238, none, true⟩,
-    ⟨128824, 50376240, none, true⟩,
-    ⟨128798, 50485364, none, true⟩,
-    ⟨128801, 50485364, none, true⟩,
-    ⟨128766, 50485372, none, true⟩,
-    ⟨128768, 50485374, none, true⟩,
-    ⟨128770, 50485440, none, true⟩,
-    ⟨128776, 50485448, none, true⟩,
-    ⟨128771, 50485452, none, true⟩,
-    ⟨128772, 50485452, none, true⟩,
-    ⟨128774, 50485452, none, true⟩,
-    ⟨128794, 50485512, none, true⟩,
-    ⟨128795, 50485512, none, true⟩,
-    ⟨128796, 50485512, none, true⟩,
-    ⟨128957, 50485512, none, true⟩,
-    ⟨128988, 50485512, none, true⟩,
-    ⟨128989, 50485512, none, true⟩,
-    ⟨129108, 50485596, none, true⟩,
-    ⟨129172, 50485596, none, true⟩,
-    ⟨129115, 50485598, none, true⟩,
-    ⟨129166, 50485598, none, true⟩,
-    ⟨129168, 50485598, none, true⟩,
-    ⟨129122, 50485600, none, true⟩,
-    ⟨129124, 50485600, none, true⟩,
-    ⟨129145, 50485600, none, true⟩,
-    ⟨129137, 50485668, none, true⟩,
-    ⟨26450, 50485676, none, true⟩,
-    ⟨128893, 50485676, none, true⟩,
-    ⟨128894, 50485676, none, true⟩,
-    ⟨128947, 50485740, none, true⟩,
-    ⟨128978, 50485740, none, true⟩,
-    ⟨129060, 50485740, none, true⟩,
-    ⟨128540, 50485748, none, true⟩,
-    ⟨128543, 50485748, none, true⟩,
-    ⟨129180, 50485754, none, true⟩,
-    ⟨128675, 50485758, none, true⟩,
-    ⟨129152, 50485758, none, true⟩,
-    ⟨129164, 50485758, none, true⟩,
-    ⟨129189, 50485758, none, true⟩,
-    ⟨129193, 50485758, none, true⟩,
-    ⟨129194, 50485758, none, true⟩,
-    ⟨129130, 50485816, none, true⟩,
-    ⟨129161, 50485822, none, true⟩,
-    ⟨129155, 50485824, none, true⟩,
-    ⟨129191, 50485824, none, true⟩,
-    ⟨129097, 50485828, none, true⟩,
-    ⟨129165, 50485828, none, true⟩,
-    ⟨129178, 50485830, none, true⟩,
-    ⟨129199, 50485832, none, true⟩,
-    ⟨128911, 50595104, none, true⟩,
-    ⟨128912, 50595104, none, true⟩,
-    ⟨128522, 50595188, none, true⟩,
-    ⟨128897, 50595188, none, true⟩,
-    ⟨128899, 50595188, none, true⟩,
-    ⟨128963, 50595188, none, true⟩,
-    ⟨128431, 50595334, none, true⟩,
-    ⟨129129, 50595336, none, true⟩,
-    ⟨129153, 50595340, none, true⟩,
-    ⟨129086, 50595344, none, true⟩,
+    ⟨128074, 920, none, true⟩,
+    ⟨128077, 920, none, true⟩,
+    ⟨128469, 920, none, true⟩,
+    ⟨128493, 920, none, true⟩,
+    ⟨128539, 920, none, true⟩,
+    ⟨128613, 920, none, true⟩,
+    ⟨140181, 920, none, true⟩,
+    ⟨64265, 930, none, true⟩,
+    ⟨128503, 930, none, true⟩,
+    ⟨128501, 932, none, true⟩,
+    ⟨128518, 932, none, true⟩,
+    ⟨128522, 932, none, true⟩,
+    ⟨128525, 932, none, true⟩,
+    ⟨128526, 1325678, none, true⟩,
+    ⟨26399, 1325684, none, true⟩,
+    ⟨141750, 1325688, none, true⟩,
+    ⟨143352, 1325688, none, true⟩,
+    ⟨64057, 1328576, none, true⟩,
+    ⟨128554, 1331462, none, true⟩,
+    ⟨128541, 1331466, none, true⟩,
+    ⟨128542, 1331466, none, true⟩,
+    ⟨128547, 1331466, none, true⟩,
+    ⟨128548, 1331466, none, true⟩,
+    ⟨128555, 1331466, none, true⟩,
+    ⟨128507, 1334340, none, true⟩,
+    ⟨128470, 1334344, none, true⟩,
+    ⟨150484, 1334346, none, true⟩,
+    ⟨128363, 1334350, none, true⟩,
+    ⟨128565, 1334352, none, true⟩,
+    ⟨128594, 1334352, none, true⟩,
+    ⟨128608, 1337232, none, true⟩,
+    ⟨128609, 1337232, none, true⟩,
+    ⟨128611, 1337232, none, true⟩,
+    ⟨128612, 1337232, none, true⟩,
+    ⟨128570, 1337242, none, true⟩,
+    ⟨128588, 1340116, none, true⟩,
+    ⟨128589, 1340116, none, true⟩,
+    ⟨128615, 1340116, none, true⟩,
+    ⟨128592, 1340120, none, true⟩,
+    ⟨128544, 1340122, none, true⟩,
+    ⟨128584, 1340122, none, true⟩,
+    ⟨128603, 1340122, none, true⟩,
+    ⟨128718, 1340122, none, true⟩,
+    ⟨128680, 1340128, none, true⟩,
+    ⟨128633, 1343016, none, true⟩,
+    ⟨128041, 1343018, none, true⟩,
+    ⟨128634, 1343018, none, true⟩,
+    ⟨128645, 1343018, none, true⟩,
+    ⟨128648, 1343018, none, true⟩,
+    ⟨128650, 1343018, none, true⟩,
+    ⟨128666, 1343018, none, true⟩,
+    ⟨128764, 1343018, none, true⟩,
+    ⟨128676, 1345892, none, true⟩,
+    ⟨128529, 1345896, none, true⟩,
+    ⟨128687, 1345896, none, true⟩,
+    ⟨128725, 1345898, none, true⟩,
+    ⟨128697, 1345902, none, true⟩,
+    ⟨128701, 1345904, none, true⟩,
+    ⟨128710, 1345904, none, true⟩,
+    ⟨128713, 1345904, none, true⟩,
+    ⟨128702, 1348784, none, true⟩,
+    ⟨128711, 1348794, none, true⟩,
+    ⟨128512, 1594260, none, true⟩,
+    ⟨128521, 1594260, none, true⟩,
+    ⟨128618, 1594270, none, true⟩,
+    ⟨128288, 1631806, none, true⟩,
+    ⟨128290, 1631806, none, true⟩,
+    ⟨128621, 1631808, none, true⟩,
+    ⟨128587, 1680906, none, true⟩,
+    ⟨128591, 1680906, none, true⟩,
+    ⟨48894, 3459914, none, true⟩,
+    ⟨48895, 3459914, none, true⟩,
+    ⟨128071, 3459914, none, true⟩,
+    ⟨128134, 3459914, none, true⟩,
+    ⟨128152, 3459914, none, true⟩,
+    ⟨128572, 3459914, none, true⟩,
+    ⟨128705, 3459914, none, true⟩,
+    ⟨128016, 3497452, none, true⟩,
+    ⟨128110, 3497454, none, true⟩,
+    ⟨128125, 3497454, none, true⟩,
+    ⟨128008, 3497456, none, true⟩,
+    ⟨128111, 3497456, none, true⟩,
+    ⟨128452, 3497456, none, true⟩,
+    ⟨35058, 3503228, none, true⟩,
+    ⟨128344, 50375616, none, true⟩,
+    ⟨128606, 50375620, none, true⟩,
+    ⟨133343, 50375692, none, true⟩,
+    ⟨141758, 50375768, none, true⟩,
+    ⟨128017, 50375776, none, true⟩,
+    ⟨128021, 50375778, none, true⟩,
+    ⟨128024, 50375778, none, true⟩,
+    ⟨128048, 50375778, none, true⟩,
+    ⟨128061, 50375778, none, true⟩,
+    ⟨128095, 50375780, none, true⟩,
+    ⟨128106, 50375780, none, true⟩,
+    ⟨128291, 50375780, none, true⟩,
+    ⟨128293, 50375780, none, true⟩,
+    ⟨128303, 50375780, none, true⟩,
+    ⟨128728, 50375780, none, true⟩,
+    ⟨73327, 50375782, none, true⟩,
+    ⟨128012, 50375782, none, true⟩,
+    ⟨128073, 50375782, none, true⟩,
+    ⟨128078, 50375782, none, true⟩,
+    ⟨128101, 50375782, none, true⟩,
+    ⟨128127, 50375782, none, true⟩,
+    ⟨128237, 50375782, none, true⟩,
+    ⟨128614, 50375782, none, true⟩,
+    ⟨128617, 50375782, none, true⟩,
+    ⟨30392, 50375784, none, true⟩,
+    ⟨82539, 50375784, none, true⟩,
+    ⟨128514, 50375784, none, true⟩,
+    ⟨128530, 50375784, none, true⟩,
+    ⟨128533, 50375784, none, true⟩,
+    ⟨128072, 50375786, none, true⟩,
+    ⟨128009, 50375844, none, true⟩,
+    ⟨128011, 50375844, none, true⟩,
+    ⟨128015, 50375844, none, true⟩,
+    ⟨128019, 50375844, none, true⟩,
+    ⟨128081, 50375844, none, true⟩,
+    ⟨128066, 50375846, none, true⟩,
+    ⟨128067, 50375846, none, true⟩,
+    ⟨128068, 50375846, none, true⟩,
+    ⟨128102, 50375846, none, true⟩,
+    ⟨128079, 50375848, none, true⟩,
+    ⟨128082, 50375848, none, true⟩,
+    ⟨128083, 50375848, none, true⟩,
+    ⟨128084, 50375848, none, true⟩,
+    ⟨128086, 50375848, none, true⟩,
+    ⟨128088, 50375848, none, true⟩,
+    ⟨128295, 50375848, none, true⟩,
+    ⟨128089, 50375850, none, true⟩,
+    ⟨128280, 50375850, none, true⟩,
+    ⟨128282, 50375850, none, true⟩,
+    ⟨128442, 50375850, none, true⟩,
+    ⟨128118, 50375856, none, true⟩,
+    ⟨128119, 50375856, none, true⟩,
+    ⟨128246, 50375856, none, true⟩,
+    ⟨128136, 50375860, none, true⟩,
+    ⟨128075, 50375862, none, true⟩,
+    ⟨128076, 50375862, none, true⟩,
+    ⟨128105, 50375920, none, true⟩,
+    ⟨128143, 50375920, none, true⟩,
+    ⟨128274, 50375920, none, true⟩,
+    ⟨128281, 50375920, none, true⟩,
+    ⟨128283, 50375920, none, true⟩,
+    ⟨128289, 50375920, none, true⟩,
+    ⟨128298, 50375920, none, true⟩,
+    ⟨128148, 50375924, none, true⟩,
+    ⟨128150, 50375924, none, true⟩,
+    ⟨128157, 50375924, none, true⟩,
+    ⟨128059, 50375930, none, true⟩,
+    ⟨128063, 50375930, none, true⟩,
+    ⟨128167, 50375930, none, true⟩,
+    ⟨128175, 50375930, none, true⟩,
+    ⟨128179, 50375930, none, true⟩,
+    ⟨128180, 50375932, none, true⟩,
+    ⟨128202, 50375932, none, true⟩,
+    ⟨128170, 50375934, none, true⟩,
+    ⟨128172, 50375934, none, true⟩,
+    ⟨128184, 50375934, none, true⟩,
+    ⟨128596, 50375934, none, true⟩,
+    ⟨128171, 50375936, none, true⟩,
+    ⟨128186, 50375936, none, true⟩,
+    ⟨128187, 50375936, none, true⟩,
+    ⟨128189, 50375936, none, true⟩,
+    ⟨128190, 50375936, none, true⟩,
+    ⟨128191, 50375996, none, true⟩,
+    ⟨128197, 50375996, none, true⟩,
+    ⟨84297, 50375998, none, true⟩,
+    ⟨128198, 50375998, none, true⟩,
+    ⟨128060, 50376000, none, true⟩,
+    ⟨128064, 50376000, none, true⟩,
+    ⟨128205, 50376000, none, true⟩,
+    ⟨128206, 50376000, none, true⟩,
+    ⟨128210, 50376000, none, true⟩,
+    ⟨128212, 50376000, none, true⟩,
+    ⟨128213, 50376000, none, true⟩,
+    ⟨128214, 50376000, none, true⟩,
+    ⟨128215, 50376002, none, true⟩,
+    ⟨128222, 50376002, none, true⟩,
+    ⟨128226, 50376002, none, true⟩,
+    ⟨69640, 50376004, none, true⟩,
+    ⟨128137, 50376004, none, true⟩,
+    ⟨128236, 50376004, none, true⟩,
+    ⟨128241, 50376004, none, true⟩,
+    ⟨128243, 50376004, none, true⟩,
+    ⟨128586, 50376004, none, true⟩,
+    ⟨128211, 50376006, none, true⟩,
+    ⟨128249, 50376006, none, true⟩,
+    ⟨128250, 50376006, none, true⟩,
+    ⟨128254, 50376006, none, true⟩,
+    ⟨128590, 50376006, none, true⟩,
+    ⟨128240, 50376008, none, true⟩,
+    ⟨128244, 50376008, none, true⟩,
+    ⟨128260, 50376008, none, true⟩,
+    ⟨128248, 50376010, none, true⟩,
+    ⟨128259, 50376010, none, true⟩,
+    ⟨128104, 50376078, none, true⟩,
+    ⟨128262, 50376078, none, true⟩,
+    ⟨128264, 50376078, none, true⟩,
+    ⟨128357, 50376078, none, true⟩,
+    ⟨128402, 50376078, none, true⟩,
+    ⟨128356, 50376080, none, true⟩,
+    ⟨128277, 50376082, none, true⟩,
+    ⟨128279, 50376082, none, true⟩,
+    ⟨128582, 50376082, none, true⟩,
+    ⟨128080, 50376084, none, true⟩,
+    ⟨128109, 50376084, none, true⟩,
+    ⟨128123, 50376084, none, true⟩,
+    ⟨128266, 50376084, none, true⟩,
+    ⟨128270, 50376084, none, true⟩,
+    ⟨128271, 50376084, none, true⟩,
+    ⟨128272, 50376084, none, true⟩,
+    ⟨128276, 50376084, none, true⟩,
+    ⟨128292, 50376084, none, true⟩,
+    ⟨128265, 50376086, none, true⟩,
+    ⟨128294, 50376088, none, true⟩,
+    ⟨128296, 50376088, none, true⟩,
+    ⟨128297, 50376088, none, true⟩,
+    ⟨128267, 50376090, none, true⟩,
+    ⟨128269, 50376090, none, true⟩,
+    ⟨128391, 50376152, none, true⟩,
+    ⟨128103, 50376154, none, true⟩,
+    ⟨128151, 50376154, none, true⟩,
+    ⟨128308, 50376154, none, true⟩,
+    ⟨128817, 50376154, none, true⟩,
+    ⟨128821, 50376154, none, true⟩,
+    ⟨128824, 50376154, none, true⟩,
+    ⟨128310, 50376156, none, true⟩,
+    ⟨128317, 50376156, none, true⟩,
+    ⟨128339, 50376162, none, true⟩,
+    ⟨128342, 50376162, none, true⟩,
+    ⟨128384, 50376162, none, true⟩,
+    ⟨128387, 50376162, none, true⟩,
+    ⟨128388, 50376162, none, true⟩,
+    ⟨26465, 50376164, none, true⟩,
+    ⟨128322, 50376164, none, true⟩,
+    ⟨128325, 50376164, none, true⟩,
+    ⟨128336, 50376164, none, true⟩,
+    ⟨128337, 50376164, none, true⟩,
+    ⟨128416, 50376164, none, true⟩,
+    ⟨128343, 50376166, none, true⟩,
+    ⟨128120, 50376224, none, true⟩,
+    ⟨128122, 50376224, none, true⟩,
+    ⟨128364, 50376224, none, true⟩,
+    ⟨128365, 50376224, none, true⟩,
+    ⟨128366, 50376224, none, true⟩,
+    ⟨128372, 50376224, none, true⟩,
+    ⟨128135, 50376228, none, true⟩,
+    ⟨128450, 50376234, none, true⟩,
+    ⟨128451, 50376236, none, true⟩,
+    ⟨128455, 50376238, none, true⟩,
+    ⟨128459, 50376238, none, true⟩,
+    ⟨128462, 50376240, none, true⟩,
+    ⟨128436, 50485364, none, true⟩,
+    ⟨128439, 50485364, none, true⟩,
+    ⟨128404, 50485372, none, true⟩,
+    ⟨128406, 50485374, none, true⟩,
+    ⟨128408, 50485440, none, true⟩,
+    ⟨128414, 50485448, none, true⟩,
+    ⟨128409, 50485452, none, true⟩,
+    ⟨128410, 50485452, none, true⟩,
+    ⟨128412, 50485452, none, true⟩,
+    ⟨128432, 50485512, none, true⟩,
+    ⟨128433, 50485512, none, true⟩,
+    ⟨128434, 50485512, none, true⟩,
+    ⟨128595, 50485512, none, true⟩,
+    ⟨128626, 50485512, none, true⟩,
+    ⟨128627, 50485512, none, true⟩,
+    ⟨128746, 50485596, none, true⟩,
+    ⟨128810, 50485596, none, true⟩,
+    ⟨128753, 50485598, none, true⟩,
+    ⟨128804, 50485598, none, true⟩,
+    ⟨128806, 50485598, none, true⟩,
+    ⟨128760, 50485600, none, true⟩,
+    ⟨128762, 50485600, none, true⟩,
+    ⟨128783, 50485600, none, true⟩,
+    ⟨128775, 50485668, none, true⟩,
+    ⟨26355, 50485676, none, true⟩,
+    ⟨128531, 50485676, none, true⟩,
+    ⟨128532, 50485676, none, true⟩,
+    ⟨128585, 50485740, none, true⟩,
+    ⟨128616, 50485740, none, true⟩,
+    ⟨128698, 50485740, none, true⟩,
+    ⟨128178, 50485748, none, true⟩,
+    ⟨128181, 50485748, none, true⟩,
+    ⟨128818, 50485754, none, true⟩,
+    ⟨128313, 50485758, none, true⟩,
+    ⟨128790, 50485758, none, true⟩,
+    ⟨128802, 50485758, none, true⟩,
+    ⟨128827, 50485758, none, true⟩,
+    ⟨128831, 50485758, none, true⟩,
+    ⟨128832, 50485758, none, true⟩,
+    ⟨128768, 50485816, none, true⟩,
+    ⟨128799, 50485822, none, true⟩,
+    ⟨128793, 50485824, none, true⟩,
+    ⟨128829, 50485824, none, true⟩,
+    ⟨128735, 50485828, none, true⟩,
+    ⟨128803, 50485828, none, true⟩,
+    ⟨128816, 50485830, none, true⟩,
+    ⟨128837, 50485832, none, true⟩,
+    ⟨128549, 50595104, none, true⟩,
+    ⟨128550, 50595104, none, true⟩,
+    ⟨128160, 50595188, none, true⟩,
+    ⟨128535, 50595188, none, true⟩,
+    ⟨128537, 50595188, none, true⟩,
+    ⟨128601, 50595188, none, true⟩,
+    ⟨128069, 50595334, none, true⟩,
+    ⟨128767, 50595336, none, true⟩,
+    ⟨128791, 50595340, none, true⟩,
+    ⟨128724, 50595344, none, true⟩,
     ⟨587, 50595408, none, true⟩,
-    ⟨151987, 50595408, none, true⟩,
-    ⟨35186, 50595410, none, true⟩,
-    ⟨38791, 50595410, none, true⟩,
-    ⟨35184, 50595422, none, true⟩,
-    ⟨35308, 50595422, none, true⟩,
-    ⟨38793, 50595422, none, true⟩,
-    ⟨145148, 50595422, none, true⟩,
-    ⟨145149, 50595422, none, true⟩,
-    ⟨145160, 50595422, none, true⟩,
-    ⟨35185, 50595424, none, true⟩,
-    ⟨38794, 50595486, none, true⟩,
-    ⟨7726, 50595498, none, true⟩,
-    ⟨7729, 50595498, none, true⟩,
-    ⟨128875, 50595498, none, true⟩,
-    ⟨128942, 50814592, none, true⟩,
-    ⟨128945, 50814594, none, true⟩,
-    ⟨128982, 50924336, none, true⟩,
-    ⟨128987, 50924338, none, true⟩,
-    ⟨129013, 51034080, none, true⟩,
-    ⟨129017, 51034080, none, true⟩,
-    ⟨129020, 51034080, none, true⟩,
-    ⟨129022, 51034080, none, true⟩,
-    ⟨129027, 51034080, none, true⟩,
-    ⟨128881, 51143824, none, true⟩,
-    ⟨129045, 51143826, none, true⟩,
-    ⟨49072, 51253570, none, true⟩,
-    ⟨129082, 51253570, none, true⟩,
-    ⟨129083, 51253570, none, true⟩,
-    ⟨128578, 60581812, none, true⟩,
-    ⟨128589, 60581812, none, true⟩,
-    ⟨128528, 60581814, none, true⟩,
-    ⟨128990, 60581818, none, true⟩,
-    ⟨35227, 60581886, none, true⟩,
-    ⟨128523, 1914273414, none, true⟩,
-    ⟨128557, 1914273420, none, true⟩,
-    ⟨64387, 1914273422, none, true⟩,
-    ⟨64389, 1914273422, none, true⟩,
-    ⟨21781, 1914273424, none, true⟩,
-    ⟨26458, 1914273424, none, true⟩,
-    ⟨128563, 1914273424, none, true⟩,
-    ⟨128583, 1914273424, none, true⟩,
-    ⟨128586, 1914273424, none, true⟩,
-    ⟨128762, 1914273424, none, true⟩,
-    ⟨64263, 1914273426, none, true⟩,
-    ⟨128763, 1914273426, none, true⟩,
-    ⟨128777, 1914273430, none, true⟩,
-    ⟨128693, 1914273488, none, true⟩,
-    ⟨128781, 1914273490, none, true⟩,
-    ⟨128782, 1914273490, none, true⟩,
-    ⟨128799, 1914273490, none, true⟩,
-    ⟨134386, 1918443692, none, true⟩]
+    ⟨150634, 50595408, none, true⟩,
+    ⟨35061, 50595410, none, true⟩,
+    ⟨38666, 50595410, none, true⟩,
+    ⟨35059, 50595422, none, true⟩,
+    ⟨35183, 50595422, none, true⟩,
+    ⟨38668, 50595422, none, true⟩,
+    ⟨144650, 50595422, none, true⟩,
+    ⟨144651, 50595422, none, true⟩,
+    ⟨144662, 50595422, none, true⟩,
+    ⟨35060, 50595424, none, true⟩,
+    ⟨38669, 50595486, none, true⟩,
+    ⟨7724, 50595498, none, true⟩,
+    ⟨7727, 50595498, none, true⟩,
+    ⟨128513, 50595498, none, true⟩,
+    ⟨128580, 50814592, none, true⟩,
+    ⟨128583, 50814594, none, true⟩,
+    ⟨128620, 50924336, none, true⟩,
+    ⟨128625, 50924338, none, true⟩,
+    ⟨128651, 51034080, none, true⟩,
+    ⟨128655, 51034080, none, true⟩,
+    ⟨128658, 51034080, none, true⟩,
+    ⟨128660, 51034080, none, true⟩,
+    ⟨128665, 51034080, none, true⟩,
+    ⟨128519, 51143824, none, true⟩,
+    ⟨128683, 51143826, none, true⟩,
+    ⟨48880, 51253570, none, true⟩,
+    ⟨128720, 51253570, none, true⟩,
+    ⟨128721, 51253570, none, true⟩,
+    ⟨128216, 60581812, none, true⟩,
+    ⟨128227, 60581812, none, true⟩,
+    ⟨128166, 60581814, none, true⟩,
+    ⟨128628, 60581818, none, true⟩,
+    ⟨35102, 60581886, none, true⟩,
+    ⟨128161, 1914273414, none, true⟩,
+    ⟨128195, 1914273420, none, true⟩,
+    ⟨64180, 1914273422, none, true⟩,
+    ⟨64182, 1914273422, none, true⟩,
+    ⟨21709, 1914273424, none, true⟩,
+    ⟨26363, 1914273424, none, true⟩,
+    ⟨128201, 1914273424, none, true⟩,
+    ⟨128221, 1914273424, none, true⟩,
+    ⟨128224, 1914273424, none, true⟩,
+    ⟨128400, 1914273424, none, true⟩,
+    ⟨64056, 1914273426, none, true⟩,
+    ⟨128401, 1914273426, none, true⟩,
+    ⟨128415, 1914273430, none, true⟩,
+    ⟨128331, 1914273488, none, true⟩,
+    ⟨128419, 1914273490, none, true⟩,
+    ⟨128420, 1914273490, none, true⟩,
+    ⟨128437, 1914273490, none, true⟩,
+    ⟨134024, 1918443692, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2023-7053 con ancla: 370, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2023-7053 con ancla: 363, 0 no resuelven. -/
 theorem «BOE-A-2023-7053».enlaces : bienFormada «BOE-A-2023-7053».bloques = true ∧ fallos «BOE-A-2023-7053».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2023-7415».destino : Destino := ⟨(.derogada 20260522), [
-    ⟨143004, 20260522⟩,
-    ⟨143006, 20260522⟩]⟩
+    ⟨142629, 20260522⟩,
+    ⟨142631, 20260522⟩]⟩
 
 /-- Real Decreto 191/2023, de 21 de marzo, por el que se establecen las normas reguladoras del Bono Cultural Joven.: derogada 20260522; 2 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2023-7415».enlaces : fallosDestino «BOE-A-2023-7415».destino = [
-      (143004, .derogadaDespues),
-      (143006, .derogadaDespues)] := by
+      (142629, .derogadaDespues),
+      (142631, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2023-7416».bloques : Norma where
@@ -9144,7 +8099,7 @@ def «BOE-A-2023-7416».bloques : Norma where
     ⟨50595106, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨141165, 1328572, none, true⟩]
+    ⟨140803, 1328572, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-7416 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-7416».enlaces : bienFormada «BOE-A-2023-7416».bloques = true ∧ fallos «BOE-A-2023-7416».bloques = [] := by
@@ -9211,12 +8166,9 @@ def «BOE-A-2023-7417».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨139133, 1325682, none, true⟩,
-    ⟨144616, 1328570, none, true⟩,
-    ⟨144613, 1328578, none, true⟩,
-    ⟨144608, 1594262, none, true⟩]
+    ⟨138771, 1325682, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2023-7417 con ancla: 4, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2023-7417 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-7417».enlaces : bienFormada «BOE-A-2023-7417».bloques = true ∧ fallos «BOE-A-2023-7417».bloques = [] := by
   decide +kernel
 
@@ -9325,7 +8277,7 @@ def «BOE-A-2023-7421».bloques : Norma where
     ⟨65959264, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨32931, 930, none, true⟩]
+    ⟨32820, 930, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-7421 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2023-7421».enlaces : bienFormada «BOE-A-2023-7421».bloques = true ∧ fallos «BOE-A-2023-7421».bloques = [] := by
@@ -9500,139 +8452,134 @@ def «BOE-A-2023-7500».bloques : Norma where
     ⟨65959270, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨143852, 918, none, true⟩,
-    ⟨148658, 920, none, true⟩,
-    ⟨148659, 922, none, true⟩,
-    ⟨148787, 924, none, true⟩,
-    ⟨148804, 924, none, true⟩,
-    ⟨143216, 926, none, true⟩,
-    ⟨143228, 926, none, true⟩,
-    ⟨148660, 928, none, true⟩,
-    ⟨148661, 928, none, true⟩,
+    ⟨143477, 918, none, true⟩,
+    ⟨147340, 920, none, true⟩,
+    ⟨147341, 922, none, true⟩,
+    ⟨147469, 924, none, true⟩,
+    ⟨147486, 924, none, true⟩,
+    ⟨142841, 926, none, true⟩,
+    ⟨142853, 926, none, true⟩,
+    ⟨147342, 928, none, true⟩,
+    ⟨147343, 928, none, true⟩,
     ⟨847, 932, none, true⟩,
     ⟨846, 934, none, true⟩,
     ⟨850, 934, none, true⟩,
-    ⟨57794, 934, none, true⟩,
-    ⟨98419, 934, none, true⟩,
-    ⟨133497, 934, none, true⟩,
-    ⟨146784, 934, none, true⟩,
-    ⟨146787, 934, none, true⟩,
-    ⟨57796, 1325680, none, true⟩,
-    ⟨148670, 1325680, none, true⟩,
-    ⟨139027, 1325686, none, true⟩,
-    ⟨139028, 1325688, none, true⟩,
-    ⟨139029, 1325690, none, true⟩,
-    ⟨57807, 1328576, none, true⟩,
-    ⟨133559, 1331454, none, true⟩,
-    ⟨148794, 1331454, none, true⟩,
-    ⟨133501, 1331456, none, true⟩,
-    ⟨145233, 1331458, none, true⟩,
-    ⟨148677, 1331458, none, true⟩,
-    ⟨148682, 1331458, none, true⟩,
-    ⟨148683, 1331464, none, true⟩,
-    ⟨148684, 1331464, none, true⟩,
-    ⟨57798, 1334342, none, true⟩,
-    ⟨148741, 1334342, none, true⟩,
-    ⟨133500, 1334344, none, true⟩,
-    ⟨148288, 1334344, none, true⟩,
-    ⟨145229, 1334346, none, true⟩,
-    ⟨148747, 1334346, none, true⟩,
-    ⟨145226, 1334348, none, true⟩,
-    ⟨148749, 1334350, none, true⟩,
-    ⟨148714, 1334352, none, true⟩,
-    ⟨148750, 1334352, none, true⟩,
-    ⟨148751, 1334352, none, true⟩,
-    ⟨148758, 1334352, none, true⟩,
-    ⟨148756, 1334354, none, true⟩,
-    ⟨148761, 1334354, none, true⟩,
-    ⟨148763, 1334354, none, true⟩,
-    ⟨148753, 1337228, none, true⟩,
-    ⟨148754, 1337228, none, true⟩,
-    ⟨148755, 1337228, none, true⟩,
-    ⟨147615, 1337234, none, true⟩,
-    ⟨148767, 1337238, none, true⟩,
-    ⟨148768, 1337238, none, true⟩,
-    ⟨148771, 1337238, none, true⟩,
-    ⟨148770, 1337240, none, true⟩,
-    ⟨147611, 1337242, none, true⟩,
-    ⟨147617, 1337242, none, true⟩,
-    ⟨148665, 1337242, none, true⟩,
-    ⟨148772, 1337242, none, true⟩,
-    ⟨148773, 1337242, none, true⟩,
-    ⟨149671, 1337242, none, true⟩,
-    ⟨3978, 1340116, none, true⟩,
-    ⟨148301, 1340116, none, true⟩,
-    ⟨148312, 1340116, none, true⟩,
-    ⟨148669, 1340118, none, true⟩,
-    ⟨148762, 1340118, none, true⟩,
-    ⟨148748, 1340122, none, true⟩,
-    ⟨148795, 1340124, none, true⟩,
-    ⟨148835, 1340124, none, true⟩,
-    ⟨128045, 1340126, none, true⟩,
-    ⟨128069, 1343006, none, true⟩,
-    ⟨148694, 1343006, none, true⟩,
-    ⟨148695, 1343006, none, true⟩,
-    ⟨148696, 1343006, none, true⟩,
-    ⟨148691, 1343014, none, true⟩,
-    ⟨148692, 1343014, none, true⟩,
-    ⟨148693, 1343014, none, true⟩,
-    ⟨140495, 1343016, none, true⟩,
-    ⟨148697, 1343016, none, true⟩,
-    ⟨148710, 1343018, none, true⟩,
-    ⟨148707, 1345892, none, true⟩,
-    ⟨148708, 1345892, none, true⟩,
-    ⟨148709, 1345892, none, true⟩,
-    ⟨146153, 1345896, none, true⟩,
-    ⟨146154, 1345896, none, true⟩,
-    ⟨148704, 1345896, none, true⟩,
-    ⟨150004, 1345896, none, true⟩,
-    ⟨148711, 1345900, none, true⟩,
-    ⟨146152, 1345902, none, true⟩,
-    ⟨128077, 1345904, none, true⟩,
-    ⟨128080, 1345904, none, true⟩,
-    ⟨146166, 1345904, none, true⟩,
-    ⟨148713, 1345904, none, true⟩,
-    ⟨140496, 1345906, none, true⟩,
-    ⟨148722, 1348780, none, true⟩,
-    ⟨148729, 1348786, none, true⟩,
-    ⟨148304, 1348788, none, true⟩,
-    ⟨148724, 1348788, none, true⟩,
-    ⟨148800, 1348790, none, true⟩,
-    ⟨148803, 1348792, none, true⟩,
-    ⟨93783, 1594264, none, true⟩,
-    ⟨148685, 1594264, none, true⟩,
-    ⟨25091, 1680900, none, true⟩,
-    ⟨146163, 1735774, none, true⟩,
-    ⟨148324, 1735778, none, true⟩,
-    ⟨148672, 50375616, none, true⟩,
-    ⟨148798, 50375620, none, true⟩,
-    ⟨148818, 50375620, none, true⟩,
-    ⟨148819, 50375620, none, true⟩,
-    ⟨148740, 50485362, none, true⟩,
-    ⟨148681, 50595106, none, true⟩,
-    ⟨148774, 50595106, none, true⟩,
-    ⟨148837, 50704848, none, true⟩,
-    ⟨148744, 50704850, none, true⟩,
-    ⟨148313, 50814592, none, true⟩,
-    ⟨148766, 50814592, none, true⟩,
-    ⟨148775, 50814594, none, true⟩,
-    ⟨148777, 50814594, none, true⟩,
-    ⟨128046, 50924338, none, true⟩,
-    ⟨128063, 50924338, none, true⟩,
-    ⟨136747, 50924338, none, true⟩,
-    ⟨148703, 51034080, none, true⟩,
-    ⟨148705, 51034082, none, true⟩,
-    ⟨128065, 51143824, none, true⟩,
-    ⟨136740, 51143824, none, true⟩,
-    ⟨136749, 51143824, none, true⟩,
-    ⟨148715, 51143826, none, true⟩,
-    ⟨148716, 51143826, none, true⟩,
-    ⟨146161, 51253570, none, true⟩,
-    ⟨148671, 51253570, none, true⟩,
-    ⟨148323, 63874130, none, true⟩,
-    ⟨139036, 64422850, none, true⟩]
+    ⟨57590, 934, none, true⟩,
+    ⟨98155, 934, none, true⟩,
+    ⟨133135, 934, none, true⟩,
+    ⟨145760, 934, none, true⟩,
+    ⟨145763, 934, none, true⟩,
+    ⟨57592, 1325680, none, true⟩,
+    ⟨147352, 1325680, none, true⟩,
+    ⟨138665, 1325686, none, true⟩,
+    ⟨138666, 1325688, none, true⟩,
+    ⟨138667, 1325690, none, true⟩,
+    ⟨57603, 1328576, none, true⟩,
+    ⟨133197, 1331454, none, true⟩,
+    ⟨147476, 1331454, none, true⟩,
+    ⟨133139, 1331456, none, true⟩,
+    ⟨144727, 1331458, none, true⟩,
+    ⟨147359, 1331458, none, true⟩,
+    ⟨147364, 1331458, none, true⟩,
+    ⟨147365, 1331464, none, true⟩,
+    ⟨147366, 1331464, none, true⟩,
+    ⟨57594, 1334342, none, true⟩,
+    ⟨147423, 1334342, none, true⟩,
+    ⟨133138, 1334344, none, true⟩,
+    ⟨146970, 1334344, none, true⟩,
+    ⟨144723, 1334346, none, true⟩,
+    ⟨147429, 1334346, none, true⟩,
+    ⟨144720, 1334348, none, true⟩,
+    ⟨147431, 1334350, none, true⟩,
+    ⟨147396, 1334352, none, true⟩,
+    ⟨147432, 1334352, none, true⟩,
+    ⟨147433, 1334352, none, true⟩,
+    ⟨147440, 1334352, none, true⟩,
+    ⟨147438, 1334354, none, true⟩,
+    ⟨147443, 1334354, none, true⟩,
+    ⟨147445, 1334354, none, true⟩,
+    ⟨147435, 1337228, none, true⟩,
+    ⟨147436, 1337228, none, true⟩,
+    ⟨147437, 1337228, none, true⟩,
+    ⟨146297, 1337234, none, true⟩,
+    ⟨147449, 1337238, none, true⟩,
+    ⟨147450, 1337238, none, true⟩,
+    ⟨147453, 1337238, none, true⟩,
+    ⟨147452, 1337240, none, true⟩,
+    ⟨146293, 1337242, none, true⟩,
+    ⟨146299, 1337242, none, true⟩,
+    ⟨147347, 1337242, none, true⟩,
+    ⟨147454, 1337242, none, true⟩,
+    ⟨147455, 1337242, none, true⟩,
+    ⟨148353, 1337242, none, true⟩,
+    ⟨3976, 1340116, none, true⟩,
+    ⟨146983, 1340116, none, true⟩,
+    ⟨146994, 1340116, none, true⟩,
+    ⟨147351, 1340118, none, true⟩,
+    ⟨147444, 1340118, none, true⟩,
+    ⟨147430, 1340122, none, true⟩,
+    ⟨147477, 1340124, none, true⟩,
+    ⟨147517, 1340124, none, true⟩,
+    ⟨127686, 1340126, none, true⟩,
+    ⟨127707, 1343006, none, true⟩,
+    ⟨147376, 1343006, none, true⟩,
+    ⟨147377, 1343006, none, true⟩,
+    ⟨147378, 1343006, none, true⟩,
+    ⟨147373, 1343014, none, true⟩,
+    ⟨147374, 1343014, none, true⟩,
+    ⟨147375, 1343014, none, true⟩,
+    ⟨140133, 1343016, none, true⟩,
+    ⟨147379, 1343016, none, true⟩,
+    ⟨147392, 1343018, none, true⟩,
+    ⟨147389, 1345892, none, true⟩,
+    ⟨147390, 1345892, none, true⟩,
+    ⟨147391, 1345892, none, true⟩,
+    ⟨147386, 1345896, none, true⟩,
+    ⟨148651, 1345896, none, true⟩,
+    ⟨147393, 1345900, none, true⟩,
+    ⟨127715, 1345904, none, true⟩,
+    ⟨127718, 1345904, none, true⟩,
+    ⟨145396, 1345904, none, true⟩,
+    ⟨147395, 1345904, none, true⟩,
+    ⟨140134, 1345906, none, true⟩,
+    ⟨147404, 1348780, none, true⟩,
+    ⟨147411, 1348786, none, true⟩,
+    ⟨146986, 1348788, none, true⟩,
+    ⟨147406, 1348788, none, true⟩,
+    ⟨147482, 1348790, none, true⟩,
+    ⟨147485, 1348792, none, true⟩,
+    ⟨93520, 1594264, none, true⟩,
+    ⟨147367, 1594264, none, true⟩,
+    ⟨24996, 1680900, none, true⟩,
+    ⟨147006, 1735778, none, true⟩,
+    ⟨147354, 50375616, none, true⟩,
+    ⟨147480, 50375620, none, true⟩,
+    ⟨147500, 50375620, none, true⟩,
+    ⟨147501, 50375620, none, true⟩,
+    ⟨147422, 50485362, none, true⟩,
+    ⟨147363, 50595106, none, true⟩,
+    ⟨147456, 50595106, none, true⟩,
+    ⟨147519, 50704848, none, true⟩,
+    ⟨147426, 50704850, none, true⟩,
+    ⟨146995, 50814592, none, true⟩,
+    ⟨147448, 50814592, none, true⟩,
+    ⟨147457, 50814594, none, true⟩,
+    ⟨147459, 50814594, none, true⟩,
+    ⟨127687, 50924338, none, true⟩,
+    ⟨127703, 50924338, none, true⟩,
+    ⟨136385, 50924338, none, true⟩,
+    ⟨147385, 51034080, none, true⟩,
+    ⟨147387, 51034082, none, true⟩,
+    ⟨127705, 51143824, none, true⟩,
+    ⟨136378, 51143824, none, true⟩,
+    ⟨136387, 51143824, none, true⟩,
+    ⟨147397, 51143826, none, true⟩,
+    ⟨147398, 51143826, none, true⟩,
+    ⟨147353, 51253570, none, true⟩,
+    ⟨147005, 63874130, none, true⟩,
+    ⟨138674, 64422850, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2023-7500 con ancla: 131, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2023-7500 con ancla: 126, 0 no resuelven. -/
 theorem «BOE-A-2023-7500».enlaces : bienFormada «BOE-A-2023-7500».bloques = true ∧ fallos «BOE-A-2023-7500».bloques = [] := by
   decide +kernel
 
@@ -9774,31 +8721,29 @@ def «BOE-A-2023-7936».bloques : Norma where
     ⟨60581812, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145931, 918, none, true⟩,
-    ⟨71777, 922, none, true⟩,
-    ⟨95077, 922, none, true⟩,
-    ⟨95078, 922, none, true⟩,
-    ⟨95080, 922, none, true⟩,
-    ⟨111984, 922, none, true⟩,
-    ⟨111985, 922, none, true⟩,
-    ⟨139134, 922, none, true⟩,
-    ⟨139146, 2422, none, true⟩,
-    ⟨139137, 1325676, none, true⟩,
-    ⟨111989, 1328570, none, true⟩,
-    ⟨132436, 1328578, none, true⟩,
-    ⟨145946, 1337230, none, true⟩,
-    ⟨84352, 1337234, none, true⟩,
-    ⟨84353, 1337238, none, true⟩,
-    ⟨111991, 1337238, none, true⟩,
-    ⟨84355, 1340120, none, true⟩,
-    ⟨84359, 1340128, none, true⟩,
-    ⟨84351, 3459910, none, true⟩,
-    ⟨84354, 3459912, none, true⟩,
-    ⟨139132, 50485362, none, true⟩,
-    ⟨139140, 50485362, none, true⟩,
-    ⟨132440, 50814592, none, true⟩]
+    ⟨71570, 922, none, true⟩,
+    ⟨94814, 922, none, true⟩,
+    ⟨94815, 922, none, true⟩,
+    ⟨94817, 922, none, true⟩,
+    ⟨111675, 922, none, true⟩,
+    ⟨111676, 922, none, true⟩,
+    ⟨138772, 922, none, true⟩,
+    ⟨138784, 2422, none, true⟩,
+    ⟨138775, 1325676, none, true⟩,
+    ⟨111680, 1328570, none, true⟩,
+    ⟨132074, 1328578, none, true⟩,
+    ⟨84089, 1337234, none, true⟩,
+    ⟨84090, 1337238, none, true⟩,
+    ⟨111682, 1337238, none, true⟩,
+    ⟨84092, 1340120, none, true⟩,
+    ⟨84096, 1340128, none, true⟩,
+    ⟨84088, 3459910, none, true⟩,
+    ⟨84091, 3459912, none, true⟩,
+    ⟨138770, 50485362, none, true⟩,
+    ⟨138778, 50485362, none, true⟩,
+    ⟨132078, 50814592, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2023-7936 con ancla: 23, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2023-7936 con ancla: 21, 0 no resuelven. -/
 theorem «BOE-A-2023-7936».enlaces : bienFormada «BOE-A-2023-7936».bloques = true ∧ fallos «BOE-A-2023-7936».bloques = [] := by
   decide +kernel
 
@@ -9938,20 +8883,20 @@ def «BOE-A-2023-9168».bloques : Norma where
     ⟨60581810, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨137655, 922, none, true⟩,
-    ⟨129367, 1325690, none, true⟩,
-    ⟨129926, 1328564, none, true⟩]
+    ⟨137293, 922, none, true⟩,
+    ⟨129005, 1325690, none, true⟩,
+    ⟨129564, 1328564, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-9168 con ancla: 3, 0 no resuelven. -/
 theorem «BOE-A-2023-9168».enlaces : bienFormada «BOE-A-2023-9168».bloques = true ∧ fallos «BOE-A-2023-9168».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2023-9417».destino : Destino := ⟨(.derogada 20260401), [
-    ⟨149087, 20260401⟩]⟩
+    ⟨147769, 20260401⟩]⟩
 
 /-- Instrucción 3/2023, de 13 de abril, de la Junta Electoral Central, sobre el acceso telemático a las copias del censo electoral por los representantes de las candidaturas electorales proclamadas.: derogada 20260401; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2023-9417».enlaces : fallosDestino «BOE-A-2023-9417».destino = [
-      (149087, .derogadaDespues)] := by
+      (147769, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2023-9957».bloques : Norma where
@@ -10107,10 +9052,10 @@ def «BOE-A-2023-9957».bloques : Norma where
     ⟨64422858, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨141599, 2422, none, true⟩,
-    ⟨141616, 1325680, none, true⟩,
-    ⟨149133, 1343010, none, true⟩,
-    ⟨149115, 1680902, none, true⟩]
+    ⟨141237, 2422, none, true⟩,
+    ⟨141254, 1325680, none, true⟩,
+    ⟨147815, 1343010, none, true⟩,
+    ⟨147797, 1680902, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2023-9957 con ancla: 4, 0 no resuelven. -/
 theorem «BOE-A-2023-9957».enlaces : bienFormada «BOE-A-2023-9957».bloques = true ∧ fallos «BOE-A-2023-9957».bloques = [] := by
@@ -10159,7 +9104,7 @@ def «BOE-A-2024-10239».bloques : Norma where
     ⟨50375616, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨133936, 922, none, true⟩]
+    ⟨133574, 922, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-10239 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-10239».enlaces : bienFormada «BOE-A-2024-10239».bloques = true ∧ fallos «BOE-A-2024-10239».bloques = [] := by
@@ -10306,57 +9251,57 @@ def «BOE-A-2024-11613».bloques : Norma where
     ⟨64422850, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨146765, 926, none, true⟩,
-    ⟨140044, 928, none, true⟩,
-    ⟨142078, 928, none, true⟩,
-    ⟨142092, 928, none, true⟩,
-    ⟨143292, 928, none, true⟩,
-    ⟨143302, 928, none, true⟩,
-    ⟨146769, 928, none, true⟩,
-    ⟨148229, 928, none, true⟩,
-    ⟨148244, 928, none, true⟩,
-    ⟨143301, 930, none, true⟩,
-    ⟨146776, 930, none, true⟩,
-    ⟨146781, 930, none, true⟩,
-    ⟨146783, 930, none, true⟩,
-    ⟨146773, 932, none, true⟩,
-    ⟨146774, 932, none, true⟩,
-    ⟨146775, 932, none, true⟩,
-    ⟨146782, 932, none, true⟩,
-    ⟨146791, 932, none, true⟩,
-    ⟨146794, 932, none, true⟩,
-    ⟨146796, 932, none, true⟩,
-    ⟨146810, 932, none, true⟩,
-    ⟨139538, 1164, none, true⟩,
-    ⟨139550, 1164, none, true⟩,
-    ⟨139540, 2396, none, true⟩,
-    ⟨139541, 2396, none, true⟩,
-    ⟨139549, 2396, none, true⟩,
-    ⟨139552, 2396, none, true⟩,
-    ⟨146802, 1325678, none, true⟩,
-    ⟨146766, 1325682, none, true⟩,
-    ⟨139558, 1331456, none, true⟩,
-    ⟨139559, 1337234, none, true⟩,
-    ⟨139560, 1337238, none, true⟩,
-    ⟨139555, 1340124, none, true⟩,
-    ⟨143280, 1340128, none, true⟩,
-    ⟨139554, 1594262, none, true⟩,
-    ⟨139543, 1631806, none, true⟩,
-    ⟨139556, 1631806, none, true⟩,
-    ⟨139553, 1637582, none, true⟩,
-    ⟨139542, 1637584, none, true⟩,
-    ⟨139539, 1680900, none, true⟩,
-    ⟨139551, 1680900, none, true⟩,
-    ⟨146767, 1680900, none, true⟩,
-    ⟨143279, 1680904, none, true⟩,
-    ⟨143313, 1680908, none, true⟩,
-    ⟨146811, 1735778, none, true⟩,
-    ⟨139545, 1735780, none, true⟩,
-    ⟨146770, 50595106, none, true⟩,
-    ⟨139548, 63874132, none, true⟩,
-    ⟨139563, 63874132, none, true⟩,
-    ⟨139544, 63874138, none, true⟩,
-    ⟨139557, 63874138, none, true⟩]
+    ⟨145741, 926, none, true⟩,
+    ⟨139682, 928, none, true⟩,
+    ⟨141716, 928, none, true⟩,
+    ⟨141730, 928, none, true⟩,
+    ⟨142917, 928, none, true⟩,
+    ⟨142927, 928, none, true⟩,
+    ⟨145745, 928, none, true⟩,
+    ⟨146911, 928, none, true⟩,
+    ⟨146926, 928, none, true⟩,
+    ⟨142926, 930, none, true⟩,
+    ⟨145752, 930, none, true⟩,
+    ⟨145757, 930, none, true⟩,
+    ⟨145759, 930, none, true⟩,
+    ⟨145749, 932, none, true⟩,
+    ⟨145750, 932, none, true⟩,
+    ⟨145751, 932, none, true⟩,
+    ⟨145758, 932, none, true⟩,
+    ⟨145767, 932, none, true⟩,
+    ⟨145770, 932, none, true⟩,
+    ⟨145772, 932, none, true⟩,
+    ⟨145786, 932, none, true⟩,
+    ⟨139176, 1164, none, true⟩,
+    ⟨139188, 1164, none, true⟩,
+    ⟨139178, 2396, none, true⟩,
+    ⟨139179, 2396, none, true⟩,
+    ⟨139187, 2396, none, true⟩,
+    ⟨139190, 2396, none, true⟩,
+    ⟨145778, 1325678, none, true⟩,
+    ⟨145742, 1325682, none, true⟩,
+    ⟨139196, 1331456, none, true⟩,
+    ⟨139197, 1337234, none, true⟩,
+    ⟨139198, 1337238, none, true⟩,
+    ⟨139193, 1340124, none, true⟩,
+    ⟨142905, 1340128, none, true⟩,
+    ⟨139192, 1594262, none, true⟩,
+    ⟨139181, 1631806, none, true⟩,
+    ⟨139194, 1631806, none, true⟩,
+    ⟨139191, 1637582, none, true⟩,
+    ⟨139180, 1637584, none, true⟩,
+    ⟨139177, 1680900, none, true⟩,
+    ⟨139189, 1680900, none, true⟩,
+    ⟨145743, 1680900, none, true⟩,
+    ⟨142904, 1680904, none, true⟩,
+    ⟨142938, 1680908, none, true⟩,
+    ⟨145787, 1735778, none, true⟩,
+    ⟨139183, 1735780, none, true⟩,
+    ⟨145746, 50595106, none, true⟩,
+    ⟨139186, 63874132, none, true⟩,
+    ⟨139201, 63874132, none, true⟩,
+    ⟨139182, 63874138, none, true⟩,
+    ⟨139195, 63874138, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-11613 con ancla: 51, 0 no resuelven. -/
 theorem «BOE-A-2024-11613».enlaces : bienFormada «BOE-A-2024-11613».bloques = true ∧ fallos «BOE-A-2024-11613».bloques = [] := by
@@ -10440,8 +9385,8 @@ def «BOE-A-2024-11858».bloques : Norma where
     ⟨63874130, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨139175, 1328570, none, true⟩,
-    ⟨146779, 50485360, none, true⟩]
+    ⟨138813, 1328570, none, true⟩,
+    ⟨145755, 50485360, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-11858 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2024-11858».enlaces : bienFormada «BOE-A-2024-11858».bloques = true ∧ fallos «BOE-A-2024-11858».bloques = [] := by
@@ -10520,12 +9465,12 @@ def «BOE-A-2024-12944».bloques : Norma where
     ⟨50595106, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨143149, 932, none, true⟩,
-    ⟨139788, 1331462, none, true⟩,
-    ⟨139796, 1331462, none, true⟩,
-    ⟨139797, 1331464, none, true⟩,
-    ⟨139799, 1331464, none, true⟩,
-    ⟨139800, 1331464, none, true⟩]
+    ⟨142774, 932, none, true⟩,
+    ⟨139426, 1331462, none, true⟩,
+    ⟨139434, 1331462, none, true⟩,
+    ⟨139435, 1331464, none, true⟩,
+    ⟨139437, 1331464, none, true⟩,
+    ⟨139438, 1331464, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-12944 con ancla: 6, 0 no resuelven. -/
 theorem «BOE-A-2024-12944».enlaces : bienFormada «BOE-A-2024-12944».bloques = true ∧ fallos «BOE-A-2024-12944».bloques = [] := by
@@ -10563,7 +9508,7 @@ def «BOE-A-2024-13825».bloques : Norma where
     ⟨1735774, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨149706, 1695346, none, true⟩]
+    ⟨148388, 1695346, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-13825 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-13825».enlaces : bienFormada «BOE-A-2024-13825».bloques = true ∧ fallos «BOE-A-2024-13825».bloques = [] := by
@@ -10637,7 +9582,7 @@ def «BOE-A-2024-14312».bloques : Norma where
     ⟨50595104, [], false, true⟩]
   caducados := [1202]
   citas := [
-    ⟨142166, 1328570, none, true⟩]
+    ⟨141804, 1328570, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-14312 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-14312».enlaces : bienFormada «BOE-A-2024-14312».bloques = true ∧ fallos «BOE-A-2024-14312».bloques = [] := by
@@ -10702,8 +9647,8 @@ def «BOE-A-2024-14545».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨78976, 1328578, none, true⟩,
-    ⟨144089, 1331460, none, true⟩]
+    ⟨78760, 1328578, none, true⟩,
+    ⟨143684, 1331460, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-14545 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2024-14545».enlaces : bienFormada «BOE-A-2024-14545».bloques = true ∧ fallos «BOE-A-2024-14545».bloques = [] := by
@@ -10734,8 +9679,8 @@ def «BOE-A-2024-1471».bloques : Norma where
     ⟨1695340, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨137114, 922, none, true⟩,
-    ⟨137124, 922, none, true⟩]
+    ⟨136752, 922, none, true⟩,
+    ⟨136762, 922, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-1471 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2024-1471».enlaces : bienFormada «BOE-A-2024-1471».bloques = true ∧ fallos «BOE-A-2024-1471».bloques = [] := by
@@ -10754,8 +9699,8 @@ def «BOE-A-2024-15001».bloques : Norma where
     ⟨2110, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨144237, 972, none, true⟩,
-    ⟨144238, 974, none, true⟩]
+    ⟨143800, 972, none, true⟩,
+    ⟨143801, 974, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-15001 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2024-15001».enlaces : bienFormada «BOE-A-2024-15001».bloques = true ∧ fallos «BOE-A-2024-15001».bloques = [] := by
@@ -10783,7 +9728,7 @@ def «BOE-A-2024-15204».bloques : Norma where
     ⟨1695342, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨139436, 1374776, none, true⟩]
+    ⟨139074, 1374776, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-15204 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-15204».enlaces : bienFormada «BOE-A-2024-15204».bloques = true ∧ fallos «BOE-A-2024-15204».bloques = [] := by
@@ -10841,7 +9786,7 @@ def «BOE-A-2024-15205».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨134890, 1331456, none, true⟩]
+    ⟨134528, 1331456, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-15205 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-15205».enlaces : bienFormada «BOE-A-2024-15205».bloques = true ∧ fallos «BOE-A-2024-15205».bloques = [] := by
@@ -10879,7 +9824,7 @@ def «BOE-A-2024-15213».bloques : Norma where
     ⟨1695342, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨146004, 1680910, none, true⟩]
+    ⟨145259, 1680910, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-15213 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-15213».enlaces : bienFormada «BOE-A-2024-15213».bloques = true ∧ fallos «BOE-A-2024-15213».bloques = [] := by
@@ -10917,8 +9862,8 @@ def «BOE-A-2024-15575».bloques : Norma where
     ⟨63874140, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨73793, 920, none, true⟩,
-    ⟨73802, 920, none, true⟩]
+    ⟨73577, 920, none, true⟩,
+    ⟨73586, 920, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-15575 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2024-15575».enlaces : bienFormada «BOE-A-2024-15575».bloques = true ∧ fallos «BOE-A-2024-15575».bloques = [] := by
@@ -10943,7 +9888,7 @@ def «BOE-A-2024-15705».bloques : Norma where
     ⟨1695342, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨141457, 922, none, true⟩]
+    ⟨141095, 922, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-15705 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-15705».enlaces : bienFormada «BOE-A-2024-15705».bloques = true ∧ fallos «BOE-A-2024-15705».bloques = [] := by
@@ -11010,18 +9955,18 @@ def «BOE-A-2024-15936».bloques : Norma where
     ⟨64422858, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨21983, 1164, none, true⟩,
-    ⟨140906, 1164, none, true⟩,
-    ⟨146035, 1164, none, true⟩,
-    ⟨146049, 1164, none, true⟩,
-    ⟨146686, 1164, none, true⟩,
-    ⟨146690, 1164, none, true⟩,
-    ⟨146685, 1360340, none, true⟩,
-    ⟨2385, 1680900, none, true⟩,
-    ⟨146694, 1680900, none, true⟩,
-    ⟨144256, 1680904, none, true⟩,
-    ⟨144300, 1680904, none, true⟩,
-    ⟨144317, 1680904, none, true⟩]
+    ⟨21911, 1164, none, true⟩,
+    ⟨140544, 1164, none, true⟩,
+    ⟨145290, 1164, none, true⟩,
+    ⟨145304, 1164, none, true⟩,
+    ⟨145715, 1164, none, true⟩,
+    ⟨145719, 1164, none, true⟩,
+    ⟨145714, 1360340, none, true⟩,
+    ⟨2383, 1680900, none, true⟩,
+    ⟨145723, 1680900, none, true⟩,
+    ⟨143819, 1680904, none, true⟩,
+    ⟨143863, 1680904, none, true⟩,
+    ⟨143880, 1680904, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-15936 con ancla: 12, 0 no resuelven. -/
 theorem «BOE-A-2024-15936».enlaces : bienFormada «BOE-A-2024-15936».bloques = true ∧ fallos «BOE-A-2024-15936».bloques = [] := by
@@ -11107,48 +10052,48 @@ def «BOE-A-2024-15937».bloques : Norma where
     ⟨63874128, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨148041, 918, none, true⟩,
-    ⟨148044, 918, none, true⟩,
-    ⟨148084, 932, none, true⟩,
-    ⟨148096, 932, none, true⟩,
-    ⟨148114, 932, none, true⟩,
-    ⟨148107, 934, none, true⟩,
-    ⟨148054, 1130, none, true⟩,
-    ⟨148056, 1130, none, true⟩,
-    ⟨148022, 1164, none, true⟩,
-    ⟨148027, 1202, none, true⟩,
-    ⟨148064, 1325678, none, true⟩,
-    ⟨148106, 1325678, none, true⟩,
-    ⟨148065, 1325680, none, true⟩,
-    ⟨148069, 1325686, none, true⟩,
-    ⟨148071, 1325690, none, true⟩,
-    ⟨148072, 1325690, none, true⟩,
-    ⟨148113, 1328568, none, true⟩,
-    ⟨148059, 1331454, none, true⟩,
-    ⟨148018, 1331456, none, true⟩,
-    ⟨148019, 1331456, none, true⟩,
-    ⟨148062, 1331460, none, true⟩,
-    ⟨148020, 1331462, none, true⟩,
-    ⟨148073, 1331462, none, true⟩,
-    ⟨148091, 1331462, none, true⟩,
-    ⟨148092, 1331462, none, true⟩,
-    ⟨148094, 1331466, none, true⟩,
-    ⟨148108, 1331466, none, true⟩,
-    ⟨148110, 1331466, none, true⟩,
-    ⟨148037, 1334340, none, true⟩,
-    ⟨148137, 1334340, none, true⟩,
-    ⟨148087, 1334342, none, true⟩,
-    ⟨148088, 1334342, none, true⟩,
-    ⟨148052, 1680902, none, true⟩,
-    ⟨148021, 1680904, none, true⟩,
-    ⟨148055, 1680906, none, true⟩,
-    ⟨148017, 1695348, none, true⟩,
-    ⟨148040, 1695348, none, true⟩,
-    ⟨148068, 50485360, none, true⟩,
-    ⟨148082, 50485360, none, true⟩,
-    ⟨148097, 50595104, none, true⟩,
-    ⟨148089, 50595106, none, true⟩,
-    ⟨148147, 50595106, none, true⟩]
+    ⟨146723, 918, none, true⟩,
+    ⟨146726, 918, none, true⟩,
+    ⟨146766, 932, none, true⟩,
+    ⟨146778, 932, none, true⟩,
+    ⟨146796, 932, none, true⟩,
+    ⟨146789, 934, none, true⟩,
+    ⟨146736, 1130, none, true⟩,
+    ⟨146738, 1130, none, true⟩,
+    ⟨146704, 1164, none, true⟩,
+    ⟨146709, 1202, none, true⟩,
+    ⟨146746, 1325678, none, true⟩,
+    ⟨146788, 1325678, none, true⟩,
+    ⟨146747, 1325680, none, true⟩,
+    ⟨146751, 1325686, none, true⟩,
+    ⟨146753, 1325690, none, true⟩,
+    ⟨146754, 1325690, none, true⟩,
+    ⟨146795, 1328568, none, true⟩,
+    ⟨146741, 1331454, none, true⟩,
+    ⟨146700, 1331456, none, true⟩,
+    ⟨146701, 1331456, none, true⟩,
+    ⟨146744, 1331460, none, true⟩,
+    ⟨146702, 1331462, none, true⟩,
+    ⟨146755, 1331462, none, true⟩,
+    ⟨146773, 1331462, none, true⟩,
+    ⟨146774, 1331462, none, true⟩,
+    ⟨146776, 1331466, none, true⟩,
+    ⟨146790, 1331466, none, true⟩,
+    ⟨146792, 1331466, none, true⟩,
+    ⟨146719, 1334340, none, true⟩,
+    ⟨146819, 1334340, none, true⟩,
+    ⟨146769, 1334342, none, true⟩,
+    ⟨146770, 1334342, none, true⟩,
+    ⟨146734, 1680902, none, true⟩,
+    ⟨146703, 1680904, none, true⟩,
+    ⟨146737, 1680906, none, true⟩,
+    ⟨146699, 1695348, none, true⟩,
+    ⟨146722, 1695348, none, true⟩,
+    ⟨146750, 50485360, none, true⟩,
+    ⟨146764, 50485360, none, true⟩,
+    ⟨146779, 50595104, none, true⟩,
+    ⟨146771, 50595106, none, true⟩,
+    ⟨146829, 50595106, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-15937 con ancla: 42, 0 no resuelven. -/
 theorem «BOE-A-2024-15937».enlaces : bienFormada «BOE-A-2024-15937».bloques = true ∧ fallos «BOE-A-2024-15937».bloques = [] := by
@@ -11207,21 +10152,21 @@ def «BOE-A-2024-16885».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨148817, 1325690, none, true⟩,
-    ⟨149578, 1325690, none, true⟩]
+    ⟨147499, 1325690, none, true⟩,
+    ⟨148260, 1325690, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-16885 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2024-16885».enlaces : bienFormada «BOE-A-2024-16885».bloques = true ∧ fallos «BOE-A-2024-16885».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2024-16940».destino : Destino := ⟨(.derogada 20241214), [
-    ⟨142526, 20241214⟩,
-    ⟨142527, 20241214⟩]⟩
+    ⟨142164, 20241214⟩,
+    ⟨142165, 20241214⟩]⟩
 
 /-- Decreto-ley 3/2024, de 24 de mayo, de medidas urgentes de simplificación y racionalización administrativas de las administraciones públicas de las Illes Balears.: derogada 20241214; 2 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2024-16940».enlaces : fallosDestino «BOE-A-2024-16940».destino = [
-      (142526, .derogadaDespues),
-      (142527, .derogadaDespues)] := by
+      (142164, .derogadaDespues),
+      (142165, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2024-1771».bloques : Norma where
@@ -11250,13 +10195,13 @@ def «BOE-A-2024-1771».bloques : Norma where
     ⟨64422850, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨38878, 926, none, true⟩,
-    ⟨38885, 926, none, true⟩,
-    ⟨38881, 932, none, true⟩,
-    ⟨38718, 962, none, true⟩,
-    ⟨38721, 962, none, true⟩,
-    ⟨38724, 962, none, true⟩,
-    ⟨38872, 962, none, true⟩]
+    ⟨38753, 926, none, true⟩,
+    ⟨38760, 926, none, true⟩,
+    ⟨38756, 932, none, true⟩,
+    ⟨38593, 962, none, true⟩,
+    ⟨38596, 962, none, true⟩,
+    ⟨38599, 962, none, true⟩,
+    ⟨38747, 962, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-1771 con ancla: 7, 0 no resuelven. -/
 theorem «BOE-A-2024-1771».enlaces : bienFormada «BOE-A-2024-1771».bloques = true ∧ fallos «BOE-A-2024-1771».bloques = [] := by
@@ -11288,7 +10233,7 @@ def «BOE-A-2024-18182».bloques : Norma where
     ⟨1695346, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨142909, 1680906, none, true⟩]
+    ⟨142534, 1680906, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-18182 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-18182».enlaces : bienFormada «BOE-A-2024-18182».bloques = true ∧ fallos «BOE-A-2024-18182».bloques = [] := by
@@ -11336,8 +10281,8 @@ def «BOE-A-2024-20760».bloques : Norma where
     ⟨50375616, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145957, 1325682, none, true⟩,
-    ⟨141780, 1374774, none, true⟩]
+    ⟨145241, 1325682, none, true⟩,
+    ⟨141418, 1374774, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-20760 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2024-20760».enlaces : bienFormada «BOE-A-2024-20760».bloques = true ∧ fallos «BOE-A-2024-20760».bloques = [] := by
@@ -11490,8 +10435,8 @@ def «BOE-A-2024-21123».bloques : Norma where
     ⟨51253568, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨135508, 1348788, none, true⟩,
-    ⟨137215, 1348790, none, true⟩]
+    ⟨135146, 1348788, none, true⟩,
+    ⟨136853, 1348790, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-21123 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2024-21123».enlaces : bienFormada «BOE-A-2024-21123».bloques = true ∧ fallos «BOE-A-2024-21123».bloques = [] := by
@@ -11527,18 +10472,18 @@ def «BOE-A-2024-22438».bloques : Norma where
     ⟨1695354, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨140792, 920, none, true⟩]
+    ⟨140430, 920, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-22438 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-22438».enlaces : bienFormada «BOE-A-2024-22438».bloques = true ∧ fallos «BOE-A-2024-22438».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2024-2251».destino : Destino := ⟨.vigenciaAgotada, [
-    ⟨134584, 20240329⟩]⟩
+    ⟨134222, 20240329⟩]⟩
 
 /-- Real Decreto 145/2024, de 6 de febrero, por el que se fija el salario mínimo interprofesional para 2024.: vigenciaAgotada; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2024-2251».enlaces : fallosDestino «BOE-A-2024-2251».destino = [
-      (134584, .vigenciaAgotada)] := by
+      (134222, .vigenciaAgotada)] := by
   decide +kernel
 
 def «BOE-A-2024-22928».bloques : Norma where
@@ -11631,139 +10576,138 @@ def «BOE-A-2024-22928».bloques : Norma where
     ⟨63874134, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨135666, 918, none, true⟩,
-    ⟨135826, 918, none, true⟩,
-    ⟨135829, 918, none, true⟩,
-    ⟨135832, 918, none, true⟩,
-    ⟨135842, 918, none, true⟩,
-    ⟨136481, 918, none, true⟩,
-    ⟨135789, 922, none, true⟩,
-    ⟨135845, 922, none, true⟩,
-    ⟨136406, 922, none, true⟩,
-    ⟨136414, 922, none, true⟩,
-    ⟨136418, 922, none, true⟩,
-    ⟨136448, 922, none, true⟩,
-    ⟨136454, 922, none, true⟩,
-    ⟨136457, 922, none, true⟩,
-    ⟨140113, 926, none, true⟩,
-    ⟨140114, 926, none, true⟩,
-    ⟨140126, 926, none, true⟩,
-    ⟨135634, 932, none, true⟩,
-    ⟨120011, 962, none, true⟩,
-    ⟨120012, 962, none, true⟩,
-    ⟨135622, 962, none, true⟩,
-    ⟨135623, 962, none, true⟩,
-    ⟨135627, 962, none, true⟩,
-    ⟨135628, 962, none, true⟩,
-    ⟨135629, 962, none, true⟩,
-    ⟨135630, 962, none, true⟩,
-    ⟨135631, 962, none, true⟩,
-    ⟨135632, 962, none, true⟩,
-    ⟨135636, 962, none, true⟩,
-    ⟨135638, 962, none, true⟩,
-    ⟨135640, 962, none, true⟩,
-    ⟨135641, 962, none, true⟩,
-    ⟨135643, 962, none, true⟩,
-    ⟨135645, 962, none, true⟩,
-    ⟨135646, 962, none, true⟩,
-    ⟨135647, 962, none, true⟩,
-    ⟨135648, 962, none, true⟩,
-    ⟨135651, 962, none, true⟩,
-    ⟨135654, 962, none, true⟩,
-    ⟨135655, 962, none, true⟩,
-    ⟨135656, 962, none, true⟩,
-    ⟨135659, 962, none, true⟩,
-    ⟨135660, 962, none, true⟩,
-    ⟨135661, 962, none, true⟩,
-    ⟨135662, 962, none, true⟩,
-    ⟨135696, 962, none, true⟩,
-    ⟨135702, 962, none, true⟩,
-    ⟨135717, 962, none, true⟩,
-    ⟨135723, 962, none, true⟩,
-    ⟨135725, 962, none, true⟩,
-    ⟨135729, 962, none, true⟩,
-    ⟨135731, 962, none, true⟩,
-    ⟨135736, 962, none, true⟩,
-    ⟨135738, 962, none, true⟩,
-    ⟨135746, 962, none, true⟩,
-    ⟨135751, 962, none, true⟩,
-    ⟨135767, 962, none, true⟩,
-    ⟨135770, 962, none, true⟩,
-    ⟨135785, 962, none, true⟩,
-    ⟨135790, 962, none, true⟩,
-    ⟨135796, 962, none, true⟩,
-    ⟨135808, 962, none, true⟩,
-    ⟨135822, 962, none, true⟩,
-    ⟨135825, 962, none, true⟩,
-    ⟨135828, 962, none, true⟩,
-    ⟨135831, 962, none, true⟩,
-    ⟨135834, 962, none, true⟩,
-    ⟨135858, 962, none, true⟩,
-    ⟨135859, 962, none, true⟩,
-    ⟨136292, 962, none, true⟩,
-    ⟨136342, 962, none, true⟩,
-    ⟨136346, 962, none, true⟩,
-    ⟨136349, 962, none, true⟩,
-    ⟨136350, 962, none, true⟩,
-    ⟨136352, 962, none, true⟩,
-    ⟨136353, 962, none, true⟩,
-    ⟨136359, 962, none, true⟩,
-    ⟨136367, 962, none, true⟩,
-    ⟨136370, 962, none, true⟩,
-    ⟨136371, 962, none, true⟩,
-    ⟨136372, 962, none, true⟩,
-    ⟨136375, 962, none, true⟩,
-    ⟨136376, 962, none, true⟩,
-    ⟨136377, 962, none, true⟩,
-    ⟨136378, 962, none, true⟩,
-    ⟨136379, 962, none, true⟩,
-    ⟨136380, 962, none, true⟩,
-    ⟨136381, 962, none, true⟩,
-    ⟨136382, 962, none, true⟩,
-    ⟨136383, 962, none, true⟩,
-    ⟨136384, 962, none, true⟩,
-    ⟨136386, 962, none, true⟩,
-    ⟨136387, 962, none, true⟩,
-    ⟨136388, 962, none, true⟩,
-    ⟨136389, 962, none, true⟩,
-    ⟨136390, 962, none, true⟩,
-    ⟨136393, 962, none, true⟩,
-    ⟨136394, 962, none, true⟩,
-    ⟨136395, 962, none, true⟩,
-    ⟨136397, 962, none, true⟩,
-    ⟨136398, 962, none, true⟩,
-    ⟨136400, 962, none, true⟩,
-    ⟨136405, 962, none, true⟩,
-    ⟨136407, 962, none, true⟩,
-    ⟨136417, 962, none, true⟩,
-    ⟨136425, 962, none, true⟩,
-    ⟨136427, 962, none, true⟩,
-    ⟨136436, 962, none, true⟩,
-    ⟨136450, 962, none, true⟩,
-    ⟨136462, 962, none, true⟩,
-    ⟨136553, 962, none, true⟩,
-    ⟨136555, 962, none, true⟩,
-    ⟨142854, 962, none, true⟩,
-    ⟨136480, 1164, none, true⟩,
-    ⟨135667, 1325678, none, true⟩,
-    ⟨135669, 1325678, none, true⟩,
-    ⟨135672, 1325678, none, true⟩,
-    ⟨135771, 1325678, none, true⟩,
-    ⟨135777, 1325678, none, true⟩,
-    ⟨136428, 1325678, none, true⟩,
-    ⟨135727, 1328566, none, true⟩,
-    ⟨136479, 1328572, none, true⟩,
-    ⟨135721, 1328578, none, true⟩,
-    ⟨135722, 1328578, none, true⟩,
-    ⟨9825, 1331454, none, true⟩,
-    ⟨136357, 1631804, none, true⟩,
-    ⟨135747, 1680906, none, true⟩,
-    ⟨136453, 1680912, none, true⟩,
-    ⟨140150, 1680912, none, true⟩,
-    ⟨140151, 1680914, none, true⟩,
-    ⟨135728, 50375616, none, true⟩]
+    ⟨135304, 918, none, true⟩,
+    ⟨135464, 918, none, true⟩,
+    ⟨135467, 918, none, true⟩,
+    ⟨135470, 918, none, true⟩,
+    ⟨135480, 918, none, true⟩,
+    ⟨136119, 918, none, true⟩,
+    ⟨135427, 922, none, true⟩,
+    ⟨135483, 922, none, true⟩,
+    ⟨136044, 922, none, true⟩,
+    ⟨136052, 922, none, true⟩,
+    ⟨136056, 922, none, true⟩,
+    ⟨136086, 922, none, true⟩,
+    ⟨136092, 922, none, true⟩,
+    ⟨136095, 922, none, true⟩,
+    ⟨139751, 926, none, true⟩,
+    ⟨139752, 926, none, true⟩,
+    ⟨139764, 926, none, true⟩,
+    ⟨135272, 932, none, true⟩,
+    ⟨119681, 962, none, true⟩,
+    ⟨119682, 962, none, true⟩,
+    ⟨135260, 962, none, true⟩,
+    ⟨135261, 962, none, true⟩,
+    ⟨135265, 962, none, true⟩,
+    ⟨135266, 962, none, true⟩,
+    ⟨135267, 962, none, true⟩,
+    ⟨135268, 962, none, true⟩,
+    ⟨135269, 962, none, true⟩,
+    ⟨135270, 962, none, true⟩,
+    ⟨135274, 962, none, true⟩,
+    ⟨135276, 962, none, true⟩,
+    ⟨135278, 962, none, true⟩,
+    ⟨135279, 962, none, true⟩,
+    ⟨135281, 962, none, true⟩,
+    ⟨135283, 962, none, true⟩,
+    ⟨135284, 962, none, true⟩,
+    ⟨135285, 962, none, true⟩,
+    ⟨135286, 962, none, true⟩,
+    ⟨135289, 962, none, true⟩,
+    ⟨135292, 962, none, true⟩,
+    ⟨135293, 962, none, true⟩,
+    ⟨135294, 962, none, true⟩,
+    ⟨135297, 962, none, true⟩,
+    ⟨135298, 962, none, true⟩,
+    ⟨135299, 962, none, true⟩,
+    ⟨135300, 962, none, true⟩,
+    ⟨135334, 962, none, true⟩,
+    ⟨135340, 962, none, true⟩,
+    ⟨135355, 962, none, true⟩,
+    ⟨135361, 962, none, true⟩,
+    ⟨135363, 962, none, true⟩,
+    ⟨135367, 962, none, true⟩,
+    ⟨135369, 962, none, true⟩,
+    ⟨135374, 962, none, true⟩,
+    ⟨135376, 962, none, true⟩,
+    ⟨135384, 962, none, true⟩,
+    ⟨135389, 962, none, true⟩,
+    ⟨135405, 962, none, true⟩,
+    ⟨135408, 962, none, true⟩,
+    ⟨135423, 962, none, true⟩,
+    ⟨135428, 962, none, true⟩,
+    ⟨135434, 962, none, true⟩,
+    ⟨135446, 962, none, true⟩,
+    ⟨135460, 962, none, true⟩,
+    ⟨135463, 962, none, true⟩,
+    ⟨135466, 962, none, true⟩,
+    ⟨135469, 962, none, true⟩,
+    ⟨135472, 962, none, true⟩,
+    ⟨135496, 962, none, true⟩,
+    ⟨135497, 962, none, true⟩,
+    ⟨135930, 962, none, true⟩,
+    ⟨135980, 962, none, true⟩,
+    ⟨135984, 962, none, true⟩,
+    ⟨135987, 962, none, true⟩,
+    ⟨135988, 962, none, true⟩,
+    ⟨135990, 962, none, true⟩,
+    ⟨135991, 962, none, true⟩,
+    ⟨135997, 962, none, true⟩,
+    ⟨136005, 962, none, true⟩,
+    ⟨136008, 962, none, true⟩,
+    ⟨136009, 962, none, true⟩,
+    ⟨136010, 962, none, true⟩,
+    ⟨136013, 962, none, true⟩,
+    ⟨136014, 962, none, true⟩,
+    ⟨136015, 962, none, true⟩,
+    ⟨136016, 962, none, true⟩,
+    ⟨136017, 962, none, true⟩,
+    ⟨136018, 962, none, true⟩,
+    ⟨136019, 962, none, true⟩,
+    ⟨136020, 962, none, true⟩,
+    ⟨136021, 962, none, true⟩,
+    ⟨136022, 962, none, true⟩,
+    ⟨136024, 962, none, true⟩,
+    ⟨136025, 962, none, true⟩,
+    ⟨136026, 962, none, true⟩,
+    ⟨136027, 962, none, true⟩,
+    ⟨136028, 962, none, true⟩,
+    ⟨136031, 962, none, true⟩,
+    ⟨136032, 962, none, true⟩,
+    ⟨136033, 962, none, true⟩,
+    ⟨136035, 962, none, true⟩,
+    ⟨136036, 962, none, true⟩,
+    ⟨136038, 962, none, true⟩,
+    ⟨136043, 962, none, true⟩,
+    ⟨136045, 962, none, true⟩,
+    ⟨136055, 962, none, true⟩,
+    ⟨136063, 962, none, true⟩,
+    ⟨136065, 962, none, true⟩,
+    ⟨136074, 962, none, true⟩,
+    ⟨136088, 962, none, true⟩,
+    ⟨136100, 962, none, true⟩,
+    ⟨136191, 962, none, true⟩,
+    ⟨136193, 962, none, true⟩,
+    ⟨142479, 962, none, true⟩,
+    ⟨136118, 1164, none, true⟩,
+    ⟨135305, 1325678, none, true⟩,
+    ⟨135307, 1325678, none, true⟩,
+    ⟨135310, 1325678, none, true⟩,
+    ⟨135409, 1325678, none, true⟩,
+    ⟨135415, 1325678, none, true⟩,
+    ⟨136066, 1325678, none, true⟩,
+    ⟨135365, 1328566, none, true⟩,
+    ⟨136117, 1328572, none, true⟩,
+    ⟨135359, 1328578, none, true⟩,
+    ⟨135360, 1328578, none, true⟩,
+    ⟨135995, 1631804, none, true⟩,
+    ⟨135385, 1680906, none, true⟩,
+    ⟨136091, 1680912, none, true⟩,
+    ⟨139788, 1680912, none, true⟩,
+    ⟨139789, 1680914, none, true⟩,
+    ⟨135366, 50375616, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2024-22928 con ancla: 131, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2024-22928 con ancla: 130, 0 no resuelven. -/
 theorem «BOE-A-2024-22928».enlaces : bienFormada «BOE-A-2024-22928».bloques = true ∧ fallos «BOE-A-2024-22928».bloques = [] := by
   decide +kernel
 
@@ -11858,10 +10802,10 @@ def «BOE-A-2024-22929».bloques : Norma where
     ⟨63874204, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨135531, 1164, none, true⟩,
-    ⟨137533, 1164, none, true⟩,
-    ⟨135521, 1680900, none, true⟩,
-    ⟨146003, 63874142, none, true⟩]
+    ⟨135169, 1164, none, true⟩,
+    ⟨137171, 1164, none, true⟩,
+    ⟨135159, 1680900, none, true⟩,
+    ⟨145258, 63874142, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-22929 con ancla: 4, 0 no resuelven. -/
 theorem «BOE-A-2024-22929».enlaces : bienFormada «BOE-A-2024-22929».bloques = true ∧ fallos «BOE-A-2024-22929».bloques = [] := by
@@ -11907,38 +10851,38 @@ def «BOE-A-2024-22935».bloques : Norma where
     ⟨1735774, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨94421, 924, none, true⟩,
-    ⟨94422, 924, none, true⟩,
-    ⟨135470, 924, none, true⟩,
-    ⟨135476, 924, none, true⟩,
-    ⟨135477, 924, none, true⟩,
-    ⟨139901, 924, none, true⟩,
-    ⟨139904, 924, none, true⟩,
-    ⟨139882, 926, none, true⟩,
-    ⟨139883, 926, none, true⟩,
-    ⟨135427, 930, none, true⟩,
-    ⟨135428, 930, none, true⟩,
-    ⟨148024, 930, none, true⟩,
-    ⟨135429, 934, none, true⟩,
-    ⟨135430, 934, none, true⟩,
-    ⟨135431, 934, none, true⟩,
-    ⟨135432, 934, none, true⟩,
-    ⟨135433, 934, none, true⟩,
-    ⟨135434, 934, none, true⟩,
-    ⟨135436, 934, none, true⟩,
-    ⟨135439, 934, none, true⟩,
-    ⟨135440, 934, none, true⟩,
-    ⟨139896, 934, none, true⟩,
-    ⟨94427, 1325678, none, true⟩,
-    ⟨94432, 1325678, none, true⟩,
-    ⟨94434, 1325678, none, true⟩,
-    ⟨139885, 1325678, none, true⟩,
-    ⟨139902, 1325678, none, true⟩,
-    ⟨94437, 1325680, none, true⟩,
-    ⟨139897, 1325680, none, true⟩,
-    ⟨94433, 1325682, none, true⟩,
-    ⟨139898, 1325682, none, true⟩,
-    ⟨94436, 1680900, none, true⟩]
+    ⟨94158, 924, none, true⟩,
+    ⟨94159, 924, none, true⟩,
+    ⟨135108, 924, none, true⟩,
+    ⟨135114, 924, none, true⟩,
+    ⟨135115, 924, none, true⟩,
+    ⟨139539, 924, none, true⟩,
+    ⟨139542, 924, none, true⟩,
+    ⟨139520, 926, none, true⟩,
+    ⟨139521, 926, none, true⟩,
+    ⟨135065, 930, none, true⟩,
+    ⟨135066, 930, none, true⟩,
+    ⟨146706, 930, none, true⟩,
+    ⟨135067, 934, none, true⟩,
+    ⟨135068, 934, none, true⟩,
+    ⟨135069, 934, none, true⟩,
+    ⟨135070, 934, none, true⟩,
+    ⟨135071, 934, none, true⟩,
+    ⟨135072, 934, none, true⟩,
+    ⟨135074, 934, none, true⟩,
+    ⟨135077, 934, none, true⟩,
+    ⟨135078, 934, none, true⟩,
+    ⟨139534, 934, none, true⟩,
+    ⟨94164, 1325678, none, true⟩,
+    ⟨94169, 1325678, none, true⟩,
+    ⟨94171, 1325678, none, true⟩,
+    ⟨139523, 1325678, none, true⟩,
+    ⟨139540, 1325678, none, true⟩,
+    ⟨94174, 1325680, none, true⟩,
+    ⟨139535, 1325680, none, true⟩,
+    ⟨94170, 1325682, none, true⟩,
+    ⟨139536, 1325682, none, true⟩,
+    ⟨94173, 1680900, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-22935 con ancla: 32, 0 no resuelven. -/
 theorem «BOE-A-2024-22935».enlaces : bienFormada «BOE-A-2024-22935».bloques = true ∧ fallos «BOE-A-2024-22935».bloques = [] := by
@@ -11973,7 +10917,7 @@ def «BOE-A-2024-23271».bloques : Norma where
     ⟨1695346, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨140532, 1680902, none, true⟩]
+    ⟨140170, 1680902, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-23271 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-23271».enlaces : bienFormada «BOE-A-2024-23271».bloques = true ∧ fallos «BOE-A-2024-23271».bloques = [] := by
@@ -12011,7 +10955,7 @@ def «BOE-A-2024-23272».bloques : Norma where
     ⟨1695346, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨45532, 924, none, true⟩]
+    ⟨45382, 924, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-23272 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-23272».enlaces : bienFormada «BOE-A-2024-23272».bloques = true ∧ fallos «BOE-A-2024-23272».bloques = [] := by
@@ -12164,92 +11108,35 @@ def «BOE-A-2024-23422».bloques : Norma where
     ⟨64422856, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨136358, 1130, none, true⟩,
-    ⟨142686, 1328570, none, true⟩,
-    ⟨136483, 1328572, none, true⟩,
-    ⟨142687, 1328574, none, true⟩,
-    ⟨18111, 1334344, none, true⟩,
-    ⟨136361, 1334344, none, true⟩,
-    ⟨136362, 1334346, none, true⟩,
-    ⟨136360, 1334348, none, true⟩,
-    ⟨136363, 1334348, none, true⟩,
-    ⟨136463, 1334352, none, true⟩,
-    ⟨135325, 1343012, none, true⟩,
-    ⟨136477, 1343012, none, true⟩,
-    ⟨140118, 1343012, none, true⟩,
-    ⟨136478, 1343014, none, true⟩,
-    ⟨139809, 3459912, none, true⟩,
-    ⟨139810, 3459912, none, true⟩,
-    ⟨142856, 50595106, none, true⟩,
-    ⟨136368, 63874132, none, true⟩]
+    ⟨135996, 1130, none, true⟩,
+    ⟨142311, 1328570, none, true⟩,
+    ⟨136121, 1328572, none, true⟩,
+    ⟨142312, 1328574, none, true⟩,
+    ⟨18042, 1334344, none, true⟩,
+    ⟨135999, 1334344, none, true⟩,
+    ⟨136000, 1334346, none, true⟩,
+    ⟨135998, 1334348, none, true⟩,
+    ⟨136001, 1334348, none, true⟩,
+    ⟨136101, 1334352, none, true⟩,
+    ⟨134963, 1343012, none, true⟩,
+    ⟨136115, 1343012, none, true⟩,
+    ⟨139756, 1343012, none, true⟩,
+    ⟨136116, 1343014, none, true⟩,
+    ⟨139447, 3459912, none, true⟩,
+    ⟨139448, 3459912, none, true⟩,
+    ⟨142481, 50595106, none, true⟩,
+    ⟨136006, 63874132, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-23422 con ancla: 18, 0 no resuelven. -/
 theorem «BOE-A-2024-23422».enlaces : bienFormada «BOE-A-2024-23422».bloques = true ∧ fallos «BOE-A-2024-23422».bloques = [] := by
   decide +kernel
 
-def «BOE-A-2024-23630».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨2286, [], false, true⟩,
-    ⟨2288, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1328566, [], false, true⟩,
-    ⟨1328568, [], false, true⟩,
-    ⟨1328570, [], false, true⟩,
-    ⟨1328572, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1680902, [], false, true⟩,
-    ⟨1680904, [], false, true⟩,
-    ⟨1680906, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1695344, [], false, true⟩,
-    ⟨1695346, [], false, true⟩,
-    ⟨1695348, [], false, true⟩,
-    ⟨1695350, [], false, true⟩,
-    ⟨1695352, [], false, true⟩,
-    ⟨1695354, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨144614, 934, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2024-23630 con ancla: 1, 0 no resuelven. -/
-theorem «BOE-A-2024-23630».enlaces : bienFormada «BOE-A-2024-23630».bloques = true ∧ fallos «BOE-A-2024-23630».bloques = [] := by
-  decide +kernel
-
 def «BOE-A-2024-24085».destino : Destino := ⟨(.derogada 20250802), [
-    ⟨139937, 20250802⟩]⟩
+    ⟨139575, 20250802⟩]⟩
 
 /-- Orden APA/1301/2024, de 6 de noviembre, por la que se publican las nuevas relaciones de zonas de producción de moluscos y otros invertebrados marinos en el litoral español.: derogada 20250802; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2024-24085».enlaces : fallosDestino «BOE-A-2024-24085».destino = [
-      (139937, .derogadaDespues)] := by
+      (139575, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2024-24840».bloques : Norma where
@@ -12361,7 +11248,7 @@ def «BOE-A-2024-24840».bloques : Norma where
     ⟨63874142, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨140119, 63874130, none, true⟩]
+    ⟨139757, 63874130, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-24840 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-24840».enlaces : bienFormada «BOE-A-2024-24840».bloques = true ∧ fallos «BOE-A-2024-24840».bloques = [] := by
@@ -12570,10 +11457,10 @@ def «BOE-A-2024-25205».bloques : Norma where
     ⟨60581826, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨120582, 1348794, none, true⟩,
-    ⟨120585, 3503228, none, true⟩,
-    ⟨72001, 50375694, none, true⟩,
-    ⟨72004, 50375694, none, true⟩]
+    ⟨120246, 1348794, none, true⟩,
+    ⟨120249, 3503228, none, true⟩,
+    ⟨71794, 50375694, none, true⟩,
+    ⟨71797, 50375694, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-25205 con ancla: 4, 0 no resuelven. -/
 theorem «BOE-A-2024-25205».enlaces : bienFormada «BOE-A-2024-25205».bloques = true ∧ fallos «BOE-A-2024-25205».bloques = [] := by
@@ -12699,11 +11586,11 @@ def «BOE-A-2024-26694».bloques : Norma where
     ⟨64422928, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨140783, 1334354, none, true⟩,
-    ⟨139162, 1695354, none, true⟩,
-    ⟨139165, 1695354, none, true⟩,
-    ⟨139166, 1695354, none, true⟩,
-    ⟨139169, 1695354, none, true⟩]
+    ⟨140421, 1334354, none, true⟩,
+    ⟨138800, 1695354, none, true⟩,
+    ⟨138803, 1695354, none, true⟩,
+    ⟨138804, 1695354, none, true⟩,
+    ⟨138807, 1695354, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-26694 con ancla: 5, 0 no resuelven. -/
 theorem «BOE-A-2024-26694».enlaces : bienFormada «BOE-A-2024-26694».bloques = true ∧ fallos «BOE-A-2024-26694».bloques = [] := by
@@ -12735,25 +11622,25 @@ def «BOE-A-2024-26931».bloques : Norma where
     ⟨1695344, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨139254, 920, none, true⟩,
-    ⟨141795, 922, none, true⟩,
-    ⟨139257, 928, none, true⟩,
-    ⟨141520, 930, none, true⟩,
-    ⟨141794, 1325676, none, true⟩,
-    ⟨141796, 1325676, none, true⟩,
-    ⟨141797, 1325676, none, true⟩,
-    ⟨141798, 1325676, none, true⟩]
+    ⟨138892, 920, none, true⟩,
+    ⟨141433, 922, none, true⟩,
+    ⟨138895, 928, none, true⟩,
+    ⟨141158, 930, none, true⟩,
+    ⟨141432, 1325676, none, true⟩,
+    ⟨141434, 1325676, none, true⟩,
+    ⟨141435, 1325676, none, true⟩,
+    ⟨141436, 1325676, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-26931 con ancla: 8, 4 no resuelven:
-* enlace 141794: BOE-A-2025-27116 (Artículo 1. Objeto y ámbito de aplicación.) → #a1-2: `sinContenido`
-* enlace 141796: BOE-A-2025-27116 (Artículo 1. Objeto y ámbito de aplicación.) → #a1-2: `sinContenido`
-* enlace 141797: BOE-A-2025-27116 (Disposición transitoria única. Obligación de comunicación de la información correspondiente al año 2025.) → #a1-2: `sinContenido`
-* enlace 141798: BOE-A-2025-27116 (Disposición final primera. Título competencial.) → #a1-2: `sinContenido` -/
+* enlace 141432: BOE-A-2025-27116 (Artículo 1. Objeto y ámbito de aplicación.) → #a1-2: `sinContenido`
+* enlace 141434: BOE-A-2025-27116 (Artículo 1. Objeto y ámbito de aplicación.) → #a1-2: `sinContenido`
+* enlace 141435: BOE-A-2025-27116 (Disposición transitoria única. Obligación de comunicación de la información correspondiente al año 2025.) → #a1-2: `sinContenido`
+* enlace 141436: BOE-A-2025-27116 (Disposición final primera. Título competencial.) → #a1-2: `sinContenido` -/
 theorem «BOE-A-2024-26931».enlaces : bienFormada «BOE-A-2024-26931».bloques = true ∧ fallos «BOE-A-2024-26931».bloques = [
-      ⟨141794, .sinContenido⟩,
-      ⟨141796, .sinContenido⟩,
-      ⟨141797, .sinContenido⟩,
-      ⟨141798, .sinContenido⟩] := by
+      ⟨141432, .sinContenido⟩,
+      ⟨141434, .sinContenido⟩,
+      ⟨141435, .sinContenido⟩,
+      ⟨141436, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2024-3789».bloques : Norma where
@@ -12791,9 +11678,9 @@ def «BOE-A-2024-3789».bloques : Norma where
     ⟨1695344, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨33096, 1325682, none, true⟩,
-    ⟨102286, 1594262, none, true⟩,
-    ⟨141455, 1680900, none, true⟩]
+    ⟨32985, 1325682, none, true⟩,
+    ⟨102001, 1594262, none, true⟩,
+    ⟨141093, 1680900, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-3789 con ancla: 3, 0 no resuelven. -/
 theorem «BOE-A-2024-3789».enlaces : bienFormada «BOE-A-2024-3789».bloques = true ∧ fallos «BOE-A-2024-3789».bloques = [] := by
@@ -12858,11 +11745,11 @@ def «BOE-A-2024-3792».bloques : Norma where
     ⟨63874132, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨139906, 1325682, none, true⟩,
-    ⟨142897, 1680908, none, true⟩,
-    ⟨142898, 1680908, none, true⟩,
-    ⟨142891, 1680910, none, true⟩,
-    ⟨142895, 1680910, none, true⟩]
+    ⟨139544, 1325682, none, true⟩,
+    ⟨142522, 1680908, none, true⟩,
+    ⟨142523, 1680908, none, true⟩,
+    ⟨142516, 1680910, none, true⟩,
+    ⟨142520, 1680910, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-3792 con ancla: 5, 0 no resuelven. -/
 theorem «BOE-A-2024-3792».enlaces : bienFormada «BOE-A-2024-3792».bloques = true ∧ fallos «BOE-A-2024-3792».bloques = [] := by
@@ -12907,59 +11794,21 @@ def «BOE-A-2024-3796».bloques : Norma where
     ⟨1735780, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨135452, 932, none, true⟩,
-    ⟨135446, 1325676, none, true⟩,
-    ⟨135443, 1735774, none, true⟩,
-    ⟨138637, 1735774, none, true⟩]
+    ⟨135090, 932, none, true⟩,
+    ⟨135084, 1325676, none, true⟩,
+    ⟨135081, 1735774, none, true⟩,
+    ⟨138275, 1735774, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-3796 con ancla: 4, 0 no resuelven. -/
 theorem «BOE-A-2024-3796».enlaces : bienFormada «BOE-A-2024-3796».bloques = true ∧ fallos «BOE-A-2024-3796».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2024-4428».destino : Destino := ⟨(.derogada 20240612), [
-    ⟨134376, 20240612⟩]⟩
+    ⟨134014, 20240612⟩]⟩
 
 /-- Decreto-ley 9/2023, de 18 de diciembre, de medidas en materia territorial y urbanística para la recuperación económica y social de la isla de La Palma tras la erupción volcánica de Cumbre Vieja.: derogada 20240612; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2024-4428».enlaces : fallosDestino «BOE-A-2024-4428».destino = [
-      (134376, .derogadaDespues)] := by
-  decide +kernel
-
-def «BOE-A-2024-6087».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨1952, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨1337228, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1680902, [], false, true⟩,
-    ⟨1680904, [], false, true⟩,
-    ⟨1680906, [], false, true⟩,
-    ⟨1680908, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1695344, [], false, true⟩,
-    ⟨1695346, [], false, true⟩,
-    ⟨1695348, [], false, true⟩,
-    ⟨1695350, [], false, true⟩,
-    ⟨1695352, [], false, true⟩,
-    ⟨1735772, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨146982, 1680902, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2024-6087 con ancla: 1, 0 no resuelven. -/
-theorem «BOE-A-2024-6087».enlaces : bienFormada «BOE-A-2024-6087».bloques = true ∧ fallos «BOE-A-2024-6087».bloques = [] := by
+      (134014, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2024-8194».bloques : Norma where
@@ -12998,8 +11847,8 @@ def «BOE-A-2024-8194».bloques : Norma where
     ⟨1735774, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨57158, 934, none, true⟩,
-    ⟨57159, 934, none, true⟩]
+    ⟨56954, 934, none, true⟩,
+    ⟨56955, 934, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-8194 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2024-8194».enlaces : bienFormada «BOE-A-2024-8194».bloques = true ∧ fallos «BOE-A-2024-8194».bloques = [] := by
@@ -13172,7 +12021,7 @@ def «BOE-A-2024-901».bloques : Norma where
     ⟨60581888, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨137702, 1340128, none, true⟩]
+    ⟨137340, 1340128, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2024-901 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2024-901».enlaces : bienFormada «BOE-A-2024-901».bloques = true ∧ fallos «BOE-A-2024-901».bloques = [] := by
@@ -13392,18 +12241,18 @@ def «BOE-A-2025-1».bloques : Norma where
     ⟨60581960, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨149769, 1134, none, true⟩]
+    ⟨148416, 1134, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-1 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2025-1».enlaces : bienFormada «BOE-A-2025-1».bloques = true ∧ fallos «BOE-A-2025-1».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2025-10211».destino : Destino := ⟨(.derogada 20250724), [
-    ⟨140829, 20250724⟩]⟩
+    ⟨140467, 20250724⟩]⟩
 
 /-- Decreto-ley 3/2025, de 14 de marzo, de actuaciones urgentes destinadas a la obtención de suelo mediante proyectos residenciales estratégicos en el municipio de Palma.: derogada 20250724; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2025-10211».enlaces : fallosDestino «BOE-A-2025-10211».destino = [
-      (140829, .derogadaDespues)] := by
+      (140467, .derogadaDespues)] := by
   decide +kernel
 
 def «BOE-A-2025-10488».bloques : Norma where
@@ -13448,23 +12297,23 @@ def «BOE-A-2025-10488».bloques : Norma where
     ⟨50375618, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨140518, 1325684, none, true⟩,
-    ⟨140513, 1680900, none, true⟩,
-    ⟨140516, 50375618, none, true⟩,
-    ⟨140517, 50375618, none, true⟩,
-    ⟨140520, 50375618, none, true⟩]
+    ⟨140156, 1325684, none, true⟩,
+    ⟨140151, 1680900, none, true⟩,
+    ⟨140154, 50375618, none, true⟩,
+    ⟨140155, 50375618, none, true⟩,
+    ⟨140158, 50375618, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-10488 con ancla: 5, 0 no resuelven. -/
 theorem «BOE-A-2025-10488».enlaces : bienFormada «BOE-A-2025-10488».bloques = true ∧ fallos «BOE-A-2025-10488».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2025-12857».destino : Destino := ⟨(.derogada 20250724), [
-    ⟨148529, 20260322⟩]⟩
+    ⟨147211, 20260322⟩]⟩
 
 /-- Real Decreto-ley 7/2025, de 24 de junio, por el que se aprueban medidas urgentes para el refuerzo del sistema eléctrico.: derogada 20250724; 1 enlaces, 1 en redacciones posteriores a la derogación:
-* enlace 148529: BOE-A-2026-6544 (Artículo 25. Extensión excepcional del quinto hito administrativo establecido en el artículo 1 del Real Decreto-ley 23/2020, de 23 de junio, para aquellas instalaciones que hubieran obtenido permisos de acceso y conexión., redacción de 20260322) -/
+* enlace 147211: BOE-A-2026-6544 (Artículo 25. Extensión excepcional del quinto hito administrativo establecido en el artículo 1 del Real Decreto-ley 23/2020, de 23 de junio, para aquellas instalaciones que hubieran obtenido permisos de acceso y conexión., redacción de 20260322) -/
 theorem «BOE-A-2025-12857».enlaces : fallosDestino «BOE-A-2025-12857».destino = [
-      (148529, .derogadaAntesDeLaRedaccion)] := by
+      (147211, .derogadaAntesDeLaRedaccion)] := by
   decide +kernel
 
 def «BOE-A-2025-1560».bloques : Norma where
@@ -13594,9 +12443,9 @@ def «BOE-A-2025-1560».bloques : Norma where
     ⟨60581812, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨141897, 1340128, none, true⟩,
-    ⟨141932, 1340128, none, true⟩,
-    ⟨141296, 1594262, none, true⟩]
+    ⟨141535, 1340128, none, true⟩,
+    ⟨141570, 1340128, none, true⟩,
+    ⟨140934, 1594262, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-1560 con ancla: 3, 0 no resuelven. -/
 theorem «BOE-A-2025-1560».enlaces : bienFormada «BOE-A-2025-1560».bloques = true ∧ fallos «BOE-A-2025-1560».bloques = [] := by
@@ -13630,11 +12479,11 @@ def «BOE-A-2025-15652».bloques : Norma where
     ⟨1695352, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨146017, 920, none, true⟩,
-    ⟨146083, 930, none, true⟩,
-    ⟨146002, 1164, none, true⟩,
-    ⟨146056, 1164, none, true⟩,
-    ⟨146013, 1680900, none, true⟩]
+    ⟨145272, 920, none, true⟩,
+    ⟨145338, 930, none, true⟩,
+    ⟨145257, 1164, none, true⟩,
+    ⟨145311, 1164, none, true⟩,
+    ⟨145268, 1680900, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-15652 con ancla: 5, 0 no resuelven. -/
 theorem «BOE-A-2025-15652».enlaces : bienFormada «BOE-A-2025-15652».bloques = true ∧ fallos «BOE-A-2025-15652».bloques = [] := by
@@ -13671,23 +12520,23 @@ def «BOE-A-2025-17189».bloques : Norma where
     ⟨1695344, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨146257, 924, none, true⟩,
-    ⟨146261, 924, none, true⟩,
-    ⟨146266, 924, none, true⟩,
-    ⟨146268, 924, none, true⟩,
-    ⟨146249, 932, none, true⟩,
-    ⟨146250, 932, none, true⟩,
-    ⟨146248, 934, none, true⟩,
-    ⟨146251, 934, none, true⟩,
-    ⟨146252, 934, none, true⟩,
-    ⟨146253, 934, none, true⟩,
-    ⟨146254, 934, none, true⟩,
-    ⟨146255, 934, none, true⟩,
-    ⟨146263, 934, none, true⟩,
-    ⟨146264, 934, none, true⟩,
-    ⟨146269, 934, none, true⟩,
-    ⟨146262, 1325680, none, true⟩,
-    ⟨146256, 1680900, none, true⟩]
+    ⟨145487, 924, none, true⟩,
+    ⟨145491, 924, none, true⟩,
+    ⟨145496, 924, none, true⟩,
+    ⟨145498, 924, none, true⟩,
+    ⟨145479, 932, none, true⟩,
+    ⟨145480, 932, none, true⟩,
+    ⟨145478, 934, none, true⟩,
+    ⟨145481, 934, none, true⟩,
+    ⟨145482, 934, none, true⟩,
+    ⟨145483, 934, none, true⟩,
+    ⟨145484, 934, none, true⟩,
+    ⟨145485, 934, none, true⟩,
+    ⟨145493, 934, none, true⟩,
+    ⟨145494, 934, none, true⟩,
+    ⟨145499, 934, none, true⟩,
+    ⟨145492, 1325680, none, true⟩,
+    ⟨145486, 1680900, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-17189 con ancla: 17, 0 no resuelven. -/
 theorem «BOE-A-2025-17189».enlaces : bienFormada «BOE-A-2025-17189».bloques = true ∧ fallos «BOE-A-2025-17189».bloques = [] := by
@@ -13855,8 +12704,8 @@ def «BOE-A-2025-2145».bloques : Norma where
     ⟨63874128, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨147641, 1340122, none, true⟩,
-    ⟨147643, 1340126, none, true⟩]
+    ⟨146323, 1340122, none, true⟩,
+    ⟨146325, 1340126, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-2145 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2025-2145».enlaces : bienFormada «BOE-A-2025-2145».bloques = true ∧ fallos «BOE-A-2025-2145».bloques = [] := by
@@ -13929,7 +12778,7 @@ def «BOE-A-2025-2146».bloques : Norma where
     ⟨50595106, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨148208, 1328574, none, true⟩]
+    ⟨146890, 1328574, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-2146 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2025-2146».enlaces : bienFormada «BOE-A-2025-2146».bloques = true ∧ fallos «BOE-A-2025-2146».bloques = [] := by
@@ -13965,11 +12814,10 @@ def «BOE-A-2025-22434».bloques : Norma where
     ⟨1735776, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨146815, 924, none, true⟩,
-    ⟨103034, 930, none, true⟩,
-    ⟨146214, 930, none, true⟩]
+    ⟨102749, 930, none, true⟩,
+    ⟨145444, 930, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2025-22434 con ancla: 3, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2025-22434 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2025-22434».enlaces : bienFormada «BOE-A-2025-22434».bloques = true ∧ fallos «BOE-A-2025-22434».bloques = [] := by
   decide +kernel
 
@@ -14081,11 +12929,11 @@ def «BOE-A-2025-237».bloques : Norma where
     ⟨60581812, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨50767, 1325676, none, true⟩,
-    ⟨56939, 1325690, none, true⟩,
-    ⟨50768, 1594264, none, true⟩,
-    ⟨50703, 50375616, none, true⟩,
-    ⟨50782, 50375616, none, true⟩]
+    ⟨50575, 1325676, none, true⟩,
+    ⟨56735, 1325690, none, true⟩,
+    ⟨50576, 1594264, none, true⟩,
+    ⟨50511, 50375616, none, true⟩,
+    ⟨50590, 50375616, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-237 con ancla: 5, 0 no resuelven. -/
 theorem «BOE-A-2025-237».enlaces : bienFormada «BOE-A-2025-237».bloques = true ∧ fallos «BOE-A-2025-237».bloques = [] := by
@@ -14306,9 +13154,9 @@ def «BOE-A-2025-24545».bloques : Norma where
     ⟨65959264, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨143713, 1328576, none, true⟩,
-    ⟨144908, 1328576, none, true⟩,
-    ⟨148631, 1328576, none, true⟩]
+    ⟨143338, 1328576, none, true⟩,
+    ⟨144410, 1328576, none, true⟩,
+    ⟨147313, 1328576, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-24545 con ancla: 3, 0 no resuelven. -/
 theorem «BOE-A-2025-24545».enlaces : bienFormada «BOE-A-2025-24545».bloques = true ∧ fallos «BOE-A-2025-24545».bloques = [] := by
@@ -14345,15 +13193,15 @@ def «BOE-A-2025-25271».bloques : Norma where
     ⟨1735774, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨141811, 932, none, true⟩,
-    ⟨141812, 932, none, true⟩,
-    ⟨141806, 952, none, true⟩,
-    ⟨141807, 952, none, true⟩,
-    ⟨141815, 952, none, true⟩,
-    ⟨141800, 1374772, none, true⟩,
-    ⟨141805, 1374772, none, true⟩,
-    ⟨141810, 1374772, none, true⟩,
-    ⟨141801, 1374776, none, true⟩]
+    ⟨141449, 932, none, true⟩,
+    ⟨141450, 932, none, true⟩,
+    ⟨141444, 952, none, true⟩,
+    ⟨141445, 952, none, true⟩,
+    ⟨141453, 952, none, true⟩,
+    ⟨141438, 1374772, none, true⟩,
+    ⟨141443, 1374772, none, true⟩,
+    ⟨141448, 1374772, none, true⟩,
+    ⟨141439, 1374776, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-25271 con ancla: 9, 0 no resuelven. -/
 theorem «BOE-A-2025-25271».enlaces : bienFormada «BOE-A-2025-25271».bloques = true ∧ fallos «BOE-A-2025-25271».bloques = [] := by
@@ -14378,21 +13226,21 @@ def «BOE-A-2025-25272».bloques : Norma where
     ⟨1680902, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145490, 952, none, true⟩,
-    ⟨35302, 1164, none, true⟩,
-    ⟨35310, 1164, none, true⟩,
-    ⟨145493, 1164, none, true⟩]
+    ⟨144984, 952, none, true⟩,
+    ⟨35177, 1164, none, true⟩,
+    ⟨35185, 1164, none, true⟩,
+    ⟨144987, 1164, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-25272 con ancla: 4, 0 no resuelven. -/
 theorem «BOE-A-2025-25272».enlaces : bienFormada «BOE-A-2025-25272».bloques = true ∧ fallos «BOE-A-2025-25272».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2025-2576».destino : Destino := ⟨.vigenciaAgotada, [
-    ⟨141917, 20250227⟩]⟩
+    ⟨141555, 20250227⟩]⟩
 
 /-- Real Decreto 87/2025, de 11 de febrero, por el que se fija el salario mínimo interprofesional para 2025.: vigenciaAgotada; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOE-A-2025-2576».enlaces : fallosDestino «BOE-A-2025-2576».destino = [
-      (141917, .vigenciaAgotada)] := by
+      (141555, .vigenciaAgotada)] := by
   decide +kernel
 
 def «BOE-A-2025-26698».bloques : Norma where
@@ -14439,8 +13287,8 @@ def «BOE-A-2025-26698».bloques : Norma where
     ⟨50375618, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨149381, 1325688, none, true⟩,
-    ⟨149384, 1325688, none, true⟩]
+    ⟨148063, 1325688, none, true⟩,
+    ⟨148066, 1325688, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-26698 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2025-26698».enlaces : bienFormada «BOE-A-2025-26698».bloques = true ∧ fallos «BOE-A-2025-26698».bloques = [] := by
@@ -14471,19 +13319,19 @@ def «BOE-A-2025-2870».bloques : Norma where
     ⟨1695342, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨148899, 922, none, true⟩,
-    ⟨148900, 922, none, true⟩,
-    ⟨148896, 930, none, true⟩,
-    ⟨148903, 930, none, true⟩,
-    ⟨148910, 930, none, true⟩,
-    ⟨148911, 930, none, true⟩,
-    ⟨148915, 930, none, true⟩,
-    ⟨148893, 932, none, true⟩,
-    ⟨148895, 932, none, true⟩,
-    ⟨148905, 932, none, true⟩,
-    ⟨148907, 1164, none, true⟩,
-    ⟨148916, 1164, none, true⟩,
-    ⟨148917, 1695342, none, true⟩]
+    ⟨147581, 922, none, true⟩,
+    ⟨147582, 922, none, true⟩,
+    ⟨147578, 930, none, true⟩,
+    ⟨147585, 930, none, true⟩,
+    ⟨147592, 930, none, true⟩,
+    ⟨147593, 930, none, true⟩,
+    ⟨147597, 930, none, true⟩,
+    ⟨147575, 932, none, true⟩,
+    ⟨147577, 932, none, true⟩,
+    ⟨147587, 932, none, true⟩,
+    ⟨147589, 1164, none, true⟩,
+    ⟨147598, 1164, none, true⟩,
+    ⟨147599, 1695342, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-2870 con ancla: 13, 0 no resuelven. -/
 theorem «BOE-A-2025-2870».enlaces : bienFormada «BOE-A-2025-2870».bloques = true ∧ fallos «BOE-A-2025-2870».bloques = [] := by
@@ -14507,7 +13355,7 @@ def «BOE-A-2025-587».bloques : Norma where
     ⟨1695340, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨77344, 1164, none, true⟩]
+    ⟨77128, 1164, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-587 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2025-587».enlaces : bienFormada «BOE-A-2025-587».bloques = true ∧ fallos «BOE-A-2025-587».bloques = [] := by
@@ -14578,7 +13426,7 @@ def «BOE-A-2025-6597».bloques : Norma where
     ⟨64422924, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨119118, 1680908, none, true⟩]
+    ⟨118809, 1680908, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-6597 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2025-6597».enlaces : bienFormada «BOE-A-2025-6597».bloques = true ∧ fallos «BOE-A-2025-6597».bloques = [] := by
@@ -14641,7 +13489,7 @@ def «BOE-A-2025-6598».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨140779, 50375616, none, true⟩]
+    ⟨140417, 50375616, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-6598 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2025-6598».enlaces : bienFormada «BOE-A-2025-6598».bloques = true ∧ fallos «BOE-A-2025-6598».bloques = [] := by
@@ -14685,7 +13533,7 @@ def «BOE-A-2025-6601».bloques : Norma where
     ⟨1735774, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨139210, 922, none, true⟩]
+    ⟨138848, 922, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-6601 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2025-6601».enlaces : bienFormada «BOE-A-2025-6601».bloques = true ∧ fallos «BOE-A-2025-6601».bloques = [] := by
@@ -14867,7 +13715,7 @@ def «BOE-A-2025-717».bloques : Norma where
     ⟨63874132, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨149752, 922, none, true⟩]
+    ⟨148399, 922, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-717 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2025-717».enlaces : bienFormada «BOE-A-2025-717».bloques = true ∧ fallos «BOE-A-2025-717».bloques = [] := by
@@ -15060,19 +13908,19 @@ def «BOE-A-2025-720».bloques : Norma where
     ⟨65959266, [], true, true⟩]
   caducados := []
   citas := [
-    ⟨118378, 1164, none, true⟩,
-    ⟨15050, 1325690, none, true⟩,
-    ⟨94960, 1325690, none, true⟩,
-    ⟨94967, 1325690, none, true⟩,
-    ⟨95016, 1325690, none, true⟩,
-    ⟨98738, 1325690, none, true⟩,
-    ⟨99664, 3459912, none, true⟩,
-    ⟨99666, 3459912, none, true⟩]
+    ⟨118069, 1164, none, true⟩,
+    ⟨14982, 1325690, none, true⟩,
+    ⟨94697, 1325690, none, true⟩,
+    ⟨94704, 1325690, none, true⟩,
+    ⟨94753, 1325690, none, true⟩,
+    ⟨98454, 1325690, none, true⟩,
+    ⟨99380, 3459912, none, true⟩,
+    ⟨99382, 3459912, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-720 con ancla: 8, 1 no resuelven:
-* enlace 118378: BOE-A-2022-13798 (Disposición adicional decimoséptima. Complemento de dificultad técnica del personal sanitario de las residencias de gestión directa de la Fundación de Atención y Apoyo a la Dependencia y de Promoción de la Autonomía Personal de las Islas Baleares y del personal sanitario de la Fundación Banco de Sangre y Tejidos de las Islas Baleares.) → #da: `sinContenido` -/
+* enlace 118069: BOE-A-2022-13798 (Disposición adicional decimoséptima. Complemento de dificultad técnica del personal sanitario de las residencias de gestión directa de la Fundación de Atención y Apoyo a la Dependencia y de Promoción de la Autonomía Personal de las Islas Baleares y del personal sanitario de la Fundación Banco de Sangre y Tejidos de las Islas Baleares.) → #da: `sinContenido` -/
 theorem «BOE-A-2025-720».enlaces : bienFormada «BOE-A-2025-720».bloques = true ∧ fallos «BOE-A-2025-720».bloques = [
-      ⟨118378, .sinContenido⟩] := by
+      ⟨118069, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2025-76».bloques : Norma where
@@ -15175,10 +14023,10 @@ def «BOE-A-2025-76».bloques : Norma where
     ⟨65959274, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨139191, 1735776, none, true⟩,
-    ⟨139283, 1735778, none, true⟩,
-    ⟨139278, 1735780, none, true⟩,
-    ⟨139284, 1735780, none, true⟩]
+    ⟨138829, 1735776, none, true⟩,
+    ⟨138921, 1735778, none, true⟩,
+    ⟨138916, 1735780, none, true⟩,
+    ⟨138922, 1735780, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-76 con ancla: 4, 0 no resuelven. -/
 theorem «BOE-A-2025-76».enlaces : bienFormada «BOE-A-2025-76».bloques = true ∧ fallos «BOE-A-2025-76».bloques = [] := by
@@ -15269,13 +14117,13 @@ def «BOE-A-2025-7661».bloques : Norma where
     ⟨50814592, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨139259, 924, none, true⟩,
-    ⟨139265, 1325684, none, true⟩,
-    ⟨139266, 1325684, none, true⟩,
-    ⟨139268, 1331454, none, true⟩,
-    ⟨139273, 1337228, none, true⟩,
-    ⟨139263, 50595106, none, true⟩,
-    ⟨139267, 50595106, none, true⟩]
+    ⟨138897, 924, none, true⟩,
+    ⟨138903, 1325684, none, true⟩,
+    ⟨138904, 1325684, none, true⟩,
+    ⟨138906, 1331454, none, true⟩,
+    ⟨138911, 1337228, none, true⟩,
+    ⟨138901, 50595106, none, true⟩,
+    ⟨138905, 50595106, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-7661 con ancla: 7, 0 no resuelven. -/
 theorem «BOE-A-2025-7661».enlaces : bienFormada «BOE-A-2025-7661».bloques = true ∧ fallos «BOE-A-2025-7661».bloques = [] := by
@@ -15309,8 +14157,8 @@ def «BOE-A-2025-8159».bloques : Norma where
     ⟨1680900, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨147742, 924, none, true⟩,
-    ⟨147841, 1325680, none, true⟩]
+    ⟨146424, 924, none, true⟩,
+    ⟨146523, 1325680, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-8159 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2025-8159».enlaces : bienFormada «BOE-A-2025-8159».bloques = true ∧ fallos «BOE-A-2025-8159».bloques = [] := by
@@ -15353,26 +14201,26 @@ def «BOE-A-2025-8160».bloques : Norma where
     ⟨64422848, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨24969, 922, none, true⟩,
-    ⟨28718, 922, none, true⟩,
-    ⟨54292, 922, none, true⟩,
-    ⟨103981, 922, none, true⟩,
-    ⟨109166, 922, none, true⟩,
-    ⟨122432, 922, none, true⟩,
-    ⟨24970, 924, none, true⟩,
-    ⟨28719, 924, none, true⟩,
-    ⟨54293, 924, none, true⟩,
-    ⟨103982, 924, none, true⟩,
-    ⟨120397, 924, none, true⟩,
-    ⟨122433, 924, none, true⟩,
-    ⟨21201, 926, none, true⟩,
-    ⟨24971, 930, none, true⟩,
-    ⟨28720, 930, none, true⟩,
-    ⟨54294, 930, none, true⟩,
-    ⟨103983, 930, none, true⟩,
-    ⟨109168, 930, none, true⟩,
-    ⟨122434, 930, none, true⟩,
-    ⟨120392, 952, none, true⟩]
+    ⟨24874, 922, none, true⟩,
+    ⟨28623, 922, none, true⟩,
+    ⟨54093, 922, none, true⟩,
+    ⟨103696, 922, none, true⟩,
+    ⟨108857, 922, none, true⟩,
+    ⟨122092, 922, none, true⟩,
+    ⟨24875, 924, none, true⟩,
+    ⟨28624, 924, none, true⟩,
+    ⟨54094, 924, none, true⟩,
+    ⟨103697, 924, none, true⟩,
+    ⟨120061, 924, none, true⟩,
+    ⟨122093, 924, none, true⟩,
+    ⟨21129, 926, none, true⟩,
+    ⟨24876, 930, none, true⟩,
+    ⟨28625, 930, none, true⟩,
+    ⟨54095, 930, none, true⟩,
+    ⟨103698, 930, none, true⟩,
+    ⟨108859, 930, none, true⟩,
+    ⟨122094, 930, none, true⟩,
+    ⟨120056, 952, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2025-8160 con ancla: 20, 0 no resuelven. -/
 theorem «BOE-A-2025-8160».enlaces : bienFormada «BOE-A-2025-8160».bloques = true ∧ fallos «BOE-A-2025-8160».bloques = [] := by
@@ -15443,9 +14291,9 @@ def «BOE-A-2026-14112».bloques : Norma where
     ⟨50485362, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨144868, 1328568, none, true⟩,
-    ⟨144870, 1328568, none, true⟩,
-    ⟨144900, 50485360, none, true⟩]
+    ⟨144370, 1328568, none, true⟩,
+    ⟨144372, 1328568, none, true⟩,
+    ⟨144402, 50485360, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-14112 con ancla: 3, 0 no resuelven. -/
 theorem «BOE-A-2026-14112».enlaces : bienFormada «BOE-A-2026-14112».bloques = true ∧ fallos «BOE-A-2026-14112».bloques = [] := by
@@ -15544,7 +14392,7 @@ def «BOE-A-2026-16011».bloques : Norma where
     ⟨60581814, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨124792, 1331462, none, true⟩]
+    ⟨124452, 1331462, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-16011 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2026-16011».enlaces : bienFormada «BOE-A-2026-16011».bloques = true ∧ fallos «BOE-A-2026-16011».bloques = [] := by
@@ -15570,64 +14418,10 @@ def «BOE-A-2026-18149».bloques : Norma where
     ⟨1695340, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨144557, 928, none, true⟩]
+    ⟨144111, 928, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-18149 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2026-18149».enlaces : bienFormada «BOE-A-2026-18149».bloques = true ∧ fallos «BOE-A-2026-18149».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2026-18509».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨976, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨1952, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨2236, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1328566, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1680902, [], false, true⟩,
-    ⟨1680904, [], false, true⟩,
-    ⟨1680906, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1695344, [], false, true⟩,
-    ⟨1695346, [], false, true⟩,
-    ⟨1695348, [], false, true⟩,
-    ⟨1695350, [], false, true⟩,
-    ⟨1695352, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨41539, 1325676, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2026-18509 con ancla: 1, 0 no resuelven. -/
-theorem «BOE-A-2026-18509».enlaces : bienFormada «BOE-A-2026-18509».bloques = true ∧ fallos «BOE-A-2026-18509».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2026-20528».bloques : Norma where
@@ -15692,7 +14486,7 @@ def «BOE-A-2026-20528».bloques : Norma where
     ⟨64422940, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨19963, 1680900, none, true⟩]
+    ⟨19892, 1680900, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-20528 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2026-20528».enlaces : bienFormada «BOE-A-2026-20528».bloques = true ∧ fallos «BOE-A-2026-20528».bloques = [] := by
@@ -15749,7 +14543,7 @@ def «BOE-A-2026-20823».bloques : Norma where
     ⟨64422850, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨20993, 920, none, true⟩]
+    ⟨20922, 920, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-20823 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2026-20823».enlaces : bienFormada «BOE-A-2026-20823».bloques = true ∧ fallos «BOE-A-2026-20823».bloques = [] := by
@@ -15776,7 +14570,7 @@ def «BOE-A-2026-22615».bloques : Norma where
     ⟨1695348, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨73314, 926, none, true⟩]
+    ⟨73098, 926, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-22615 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2026-22615».enlaces : bienFormada «BOE-A-2026-22615».bloques = true ∧ fallos «BOE-A-2026-22615».bloques = [] := by
@@ -15802,273 +14596,10 @@ def «BOE-A-2026-23174».bloques : Norma where
     ⟨1680904, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨35311, 1680904, none, true⟩]
+    ⟨35186, 1680904, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-23174 con ancla: 1, 0 no resuelven. -/
 theorem «BOE-A-2026-23174».enlaces : bienFormada «BOE-A-2026-23174».bloques = true ∧ fallos «BOE-A-2026-23174».bloques = [] := by
-  decide +kernel
-
-def «BOE-A-2026-24702».bloques : Norma where
-  articulos := [
-    ⟨918, [], false, true⟩,
-    ⟨920, [], false, true⟩,
-    ⟨922, [], false, true⟩,
-    ⟨924, [], false, true⟩,
-    ⟨926, [], false, true⟩,
-    ⟨928, [], false, true⟩,
-    ⟨930, [], false, true⟩,
-    ⟨932, [], false, true⟩,
-    ⟨934, [], false, true⟩,
-    ⟨1104, [], false, true⟩,
-    ⟨1130, [], false, true⟩,
-    ⟨1164, [], false, true⟩,
-    ⟨1170, [], false, true⟩,
-    ⟨1174, [], false, true⟩,
-    ⟨1202, [], false, true⟩,
-    ⟨1332, [], false, true⟩,
-    ⟨1802, [], false, true⟩,
-    ⟨1808, [], false, true⟩,
-    ⟨2110, [], false, true⟩,
-    ⟨2286, [], false, true⟩,
-    ⟨2288, [], false, true⟩,
-    ⟨2290, [], false, true⟩,
-    ⟨2292, [], false, true⟩,
-    ⟨2294, [], false, true⟩,
-    ⟨2296, [], false, true⟩,
-    ⟨2298, [], false, true⟩,
-    ⟨2300, [], false, true⟩,
-    ⟨2302, [], false, true⟩,
-    ⟨2396, [], false, true⟩,
-    ⟨2410, [], false, true⟩,
-    ⟨2422, [], false, true⟩,
-    ⟨1325676, [], false, true⟩,
-    ⟨1325678, [], false, true⟩,
-    ⟨1325680, [], false, true⟩,
-    ⟨1325682, [], false, true⟩,
-    ⟨1325684, [], false, true⟩,
-    ⟨1325686, [], false, true⟩,
-    ⟨1325688, [], false, true⟩,
-    ⟨1325690, [], false, true⟩,
-    ⟨1328564, [], false, true⟩,
-    ⟨1328566, [], false, true⟩,
-    ⟨1328568, [], false, true⟩,
-    ⟨1328570, [], false, true⟩,
-    ⟨1328572, [], false, true⟩,
-    ⟨1328574, [], false, true⟩,
-    ⟨1328576, [], false, true⟩,
-    ⟨1328578, [], false, true⟩,
-    ⟨1331452, [], false, true⟩,
-    ⟨1331454, [], false, true⟩,
-    ⟨1331456, [], false, true⟩,
-    ⟨1331458, [], false, true⟩,
-    ⟨1331460, [], false, true⟩,
-    ⟨1331462, [], false, true⟩,
-    ⟨1331464, [], false, true⟩,
-    ⟨1331466, [], false, true⟩,
-    ⟨1334340, [], false, true⟩,
-    ⟨1334342, [], false, true⟩,
-    ⟨1334344, [], false, true⟩,
-    ⟨1334346, [], false, true⟩,
-    ⟨1334348, [], false, true⟩,
-    ⟨1334350, [], false, true⟩,
-    ⟨1334352, [], false, true⟩,
-    ⟨1334354, [], false, true⟩,
-    ⟨1337228, [], false, true⟩,
-    ⟨1337230, [], false, true⟩,
-    ⟨1337232, [], false, true⟩,
-    ⟨1337234, [], false, true⟩,
-    ⟨1337236, [], false, true⟩,
-    ⟨1337238, [], false, true⟩,
-    ⟨1337240, [], false, true⟩,
-    ⟨1337242, [], false, true⟩,
-    ⟨1340116, [], false, true⟩,
-    ⟨1340118, [], false, true⟩,
-    ⟨1340120, [], false, true⟩,
-    ⟨1340122, [], false, true⟩,
-    ⟨1340124, [], false, true⟩,
-    ⟨1340126, [], false, true⟩,
-    ⟨1340128, [], false, true⟩,
-    ⟨1340130, [], false, true⟩,
-    ⟨1343004, [], false, true⟩,
-    ⟨1343006, [], false, true⟩,
-    ⟨1343008, [], false, true⟩,
-    ⟨1343010, [], false, true⟩,
-    ⟨1343012, [], false, true⟩,
-    ⟨1343014, [], false, true⟩,
-    ⟨1343016, [], false, true⟩,
-    ⟨1343018, [], false, true⟩,
-    ⟨1345892, [], false, true⟩,
-    ⟨1345894, [], false, true⟩,
-    ⟨1345896, [], false, true⟩,
-    ⟨1345898, [], false, true⟩,
-    ⟨1345900, [], false, true⟩,
-    ⟨1345902, [], false, true⟩,
-    ⟨1345904, [], false, true⟩,
-    ⟨1345906, [], false, true⟩,
-    ⟨1348780, [], false, true⟩,
-    ⟨1348782, [], false, true⟩,
-    ⟨1348784, [], false, true⟩,
-    ⟨1348786, [], false, true⟩,
-    ⟨1348788, [], false, true⟩,
-    ⟨1348790, [], false, true⟩,
-    ⟨1348792, [], false, true⟩,
-    ⟨1348794, [], false, true⟩,
-    ⟨1594260, [], false, true⟩,
-    ⟨1594262, [], false, true⟩,
-    ⟨1594264, [], false, true⟩,
-    ⟨1594266, [], false, true⟩,
-    ⟨1594268, [], false, true⟩,
-    ⟨1594270, [], false, true⟩,
-    ⟨1594272, [], false, true⟩,
-    ⟨1594274, [], false, true⟩,
-    ⟨1680900, [], false, true⟩,
-    ⟨1680902, [], false, true⟩,
-    ⟨1680904, [], false, true⟩,
-    ⟨1680906, [], false, true⟩,
-    ⟨1680908, [], false, true⟩,
-    ⟨1680910, [], false, true⟩,
-    ⟨1680912, [], false, true⟩,
-    ⟨1680914, [], false, true⟩,
-    ⟨1695340, [], false, true⟩,
-    ⟨1695342, [], false, true⟩,
-    ⟨1695344, [], false, true⟩,
-    ⟨1695346, [], false, true⟩,
-    ⟨1695348, [], false, true⟩,
-    ⟨1695350, [], false, true⟩,
-    ⟨1695352, [], false, true⟩,
-    ⟨1695354, [], false, true⟩,
-    ⟨1735772, [], false, true⟩,
-    ⟨1735774, [], false, true⟩,
-    ⟨1735776, [], false, true⟩,
-    ⟨1735778, [], false, true⟩,
-    ⟨1735780, [], false, true⟩,
-    ⟨1735782, [], false, true⟩,
-    ⟨1735784, [], false, true⟩,
-    ⟨1735786, [], false, true⟩,
-    ⟨3301068, [], false, true⟩,
-    ⟨3301070, [], false, true⟩,
-    ⟨3301072, [], false, true⟩,
-    ⟨3301074, [], false, true⟩,
-    ⟨3301076, [], false, true⟩,
-    ⟨3301078, [], false, true⟩,
-    ⟨3303956, [], false, true⟩,
-    ⟨3303958, [], false, true⟩,
-    ⟨3303960, [], false, true⟩,
-    ⟨3306844, [], false, true⟩,
-    ⟨3309732, [], false, true⟩,
-    ⟨3459908, [], false, true⟩,
-    ⟨3459910, [], false, true⟩,
-    ⟨3459912, [], false, true⟩,
-    ⟨3459914, [], false, true⟩,
-    ⟨3459916, [], false, true⟩,
-    ⟨3459918, [], false, true⟩,
-    ⟨3459920, [], false, true⟩,
-    ⟨3480124, [], false, true⟩,
-    ⟨3497452, [], false, true⟩,
-    ⟨50375616, [], false, true⟩,
-    ⟨50375618, [], false, true⟩,
-    ⟨50375620, [], false, true⟩,
-    ⟨50375622, [], false, true⟩,
-    ⟨50375624, [], false, true⟩,
-    ⟨50375626, [], false, true⟩,
-    ⟨50375628, [], false, true⟩,
-    ⟨50375630, [], false, true⟩,
-    ⟨50375632, [], false, true⟩,
-    ⟨50375634, [], false, true⟩,
-    ⟨50375692, [], false, true⟩,
-    ⟨50375694, [], false, true⟩,
-    ⟨50375696, [], false, true⟩,
-    ⟨50375698, [], false, true⟩,
-    ⟨50375700, [], false, true⟩,
-    ⟨50375702, [], false, true⟩,
-    ⟨50375704, [], false, true⟩,
-    ⟨50375706, [], false, true⟩,
-    ⟨50375708, [], false, true⟩,
-    ⟨50375710, [], false, true⟩,
-    ⟨50375768, [], false, true⟩,
-    ⟨50375770, [], false, true⟩,
-    ⟨50375772, [], false, true⟩,
-    ⟨50375774, [], false, true⟩,
-    ⟨50375776, [], false, true⟩,
-    ⟨50375778, [], false, true⟩,
-    ⟨50375780, [], false, true⟩,
-    ⟨50375782, [], false, true⟩,
-    ⟨50375784, [], false, true⟩,
-    ⟨50375786, [], false, true⟩,
-    ⟨50375844, [], false, true⟩,
-    ⟨50375846, [], false, true⟩,
-    ⟨50375848, [], false, true⟩,
-    ⟨50485360, [], false, true⟩,
-    ⟨50485362, [], false, true⟩,
-    ⟨50595104, [], false, true⟩,
-    ⟨50595106, [], false, true⟩,
-    ⟨50704848, [], false, true⟩,
-    ⟨50704850, [], false, true⟩,
-    ⟨50814592, [], false, true⟩,
-    ⟨50814594, [], false, true⟩,
-    ⟨50924336, [], false, true⟩,
-    ⟨50924338, [], false, true⟩,
-    ⟨51034080, [], false, true⟩,
-    ⟨51034082, [], false, true⟩,
-    ⟨51143824, [], false, true⟩,
-    ⟨51143826, [], false, true⟩,
-    ⟨51253568, [], false, true⟩,
-    ⟨51253570, [], false, true⟩,
-    ⟨60581808, [], false, true⟩,
-    ⟨60581810, [], false, true⟩,
-    ⟨60581812, [], false, true⟩,
-    ⟨60581814, [], false, true⟩,
-    ⟨60581816, [], false, true⟩,
-    ⟨60581818, [], false, true⟩,
-    ⟨60581820, [], false, true⟩,
-    ⟨60581822, [], false, true⟩,
-    ⟨60581824, [], false, true⟩,
-    ⟨60581826, [], false, true⟩,
-    ⟨60581884, [], false, true⟩,
-    ⟨63874128, [], false, true⟩,
-    ⟨63874130, [], false, true⟩,
-    ⟨63874132, [], false, true⟩,
-    ⟨63874134, [], false, true⟩,
-    ⟨63874136, [], false, true⟩,
-    ⟨64422848, [], false, true⟩,
-    ⟨64422850, [], false, true⟩,
-    ⟨64422852, [], false, true⟩,
-    ⟨64422854, [], false, true⟩,
-    ⟨64422856, [], false, true⟩,
-    ⟨65959264, [], false, true⟩,
-    ⟨65959266, [], false, true⟩,
-    ⟨65959268, [], false, true⟩,
-    ⟨65959270, [], false, true⟩,
-    ⟨65959272, [], false, true⟩,
-    ⟨65959274, [], false, true⟩,
-    ⟨65959276, [], false, true⟩]
-  caducados := []
-  citas := [
-    ⟨81159, 922, none, true⟩,
-    ⟨40045, 924, none, true⟩,
-    ⟨40046, 1802, none, true⟩,
-    ⟨48391, 1802, none, true⟩,
-    ⟨48400, 1802, none, true⟩,
-    ⟨48412, 1802, none, true⟩,
-    ⟨48414, 1802, none, true⟩,
-    ⟨48415, 1802, none, true⟩,
-    ⟨48416, 1802, none, true⟩,
-    ⟨48417, 1802, none, true⟩,
-    ⟨24000, 1808, none, true⟩,
-    ⟨24007, 1808, none, true⟩,
-    ⟨48398, 1808, none, true⟩,
-    ⟨98491, 1808, none, true⟩,
-    ⟨98520, 1808, none, true⟩,
-    ⟨48411, 2396, none, true⟩,
-    ⟨48392, 1328574, none, true⟩,
-    ⟨21054, 1334340, none, true⟩,
-    ⟨48395, 1348780, none, true⟩,
-    ⟨9827, 1735786, none, true⟩,
-    ⟨98511, 1735786, none, true⟩,
-    ⟨48399, 50924336, none, true⟩]
-
-/-- Enlaces del BOE a BOE-A-2026-24702 con ancla: 22, 0 no resuelven. -/
-theorem «BOE-A-2026-24702».enlaces : bienFormada «BOE-A-2026-24702».bloques = true ∧ fallos «BOE-A-2026-24702».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2026-2548».bloques : Norma where
@@ -16092,8 +14623,8 @@ def «BOE-A-2026-2548».bloques : Norma where
     ⟨1695344, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨148983, 922, none, true⟩,
-    ⟨149013, 922, none, true⟩]
+    ⟨147665, 922, none, true⟩,
+    ⟨147695, 922, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-2548 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2026-2548».enlaces : bienFormada «BOE-A-2026-2548».bloques = true ∧ fallos «BOE-A-2026-2548».bloques = [] := by
@@ -16163,19 +14694,19 @@ def «BOE-A-2026-2622».bloques : Norma where
     ⟨50595106, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145461, 924, none, true⟩,
-    ⟨145455, 926, none, true⟩,
-    ⟨145456, 928, none, true⟩,
-    ⟨145458, 930, none, true⟩,
-    ⟨145457, 932, none, true⟩,
-    ⟨145472, 952, none, true⟩,
-    ⟨145462, 1325676, none, true⟩,
-    ⟨145467, 1328572, none, true⟩,
-    ⟨145471, 1328574, none, true⟩,
-    ⟨145466, 1328576, none, true⟩,
-    ⟨145473, 1328576, none, true⟩,
-    ⟨145465, 1594260, none, true⟩,
-    ⟨145474, 1594262, none, true⟩]
+    ⟨144955, 924, none, true⟩,
+    ⟨144949, 926, none, true⟩,
+    ⟨144950, 928, none, true⟩,
+    ⟨144952, 930, none, true⟩,
+    ⟨144951, 932, none, true⟩,
+    ⟨144966, 952, none, true⟩,
+    ⟨144956, 1325676, none, true⟩,
+    ⟨144961, 1328572, none, true⟩,
+    ⟨144965, 1328574, none, true⟩,
+    ⟨144960, 1328576, none, true⟩,
+    ⟨144967, 1328576, none, true⟩,
+    ⟨144959, 1594260, none, true⟩,
+    ⟨144968, 1594262, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-2622 con ancla: 13, 0 no resuelven. -/
 theorem «BOE-A-2026-2622».enlaces : bienFormada «BOE-A-2026-2622».bloques = true ∧ fallos «BOE-A-2026-2622».bloques = [] := by
@@ -16298,8 +14829,8 @@ def «BOE-A-2026-3212».bloques : Norma where
     ⟨65959264, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨102375, 926, none, true⟩,
-    ⟨148479, 926, none, true⟩]
+    ⟨102090, 926, none, true⟩,
+    ⟨147161, 926, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-3212 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2026-3212».enlaces : bienFormada «BOE-A-2026-3212».bloques = true ∧ fallos «BOE-A-2026-3212».bloques = [] := by
@@ -16389,14 +14920,14 @@ def «BOE-A-2026-3810».bloques : Norma where
     ⟨50595106, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨148168, 932, none, true⟩,
-    ⟨148170, 934, none, true⟩,
-    ⟨148171, 934, none, true⟩,
-    ⟨148648, 962, none, true⟩,
-    ⟨148169, 1325680, none, true⟩,
-    ⟨148594, 1325684, none, true⟩,
-    ⟨149555, 1331452, none, true⟩,
-    ⟨149552, 50485362, none, true⟩]
+    ⟨146850, 932, none, true⟩,
+    ⟨146852, 934, none, true⟩,
+    ⟨146853, 934, none, true⟩,
+    ⟨147330, 962, none, true⟩,
+    ⟨146851, 1325680, none, true⟩,
+    ⟨147276, 1325684, none, true⟩,
+    ⟨148237, 1331452, none, true⟩,
+    ⟨148234, 50485362, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-3810 con ancla: 8, 0 no resuelven. -/
 theorem «BOE-A-2026-3810».enlaces : bienFormada «BOE-A-2026-3810».bloques = true ∧ fallos «BOE-A-2026-3810».bloques = [] := by
@@ -16415,11 +14946,11 @@ def «BOE-A-2026-6401».bloques : Norma where
     ⟨1695342, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145822, 918, none, true⟩,
-    ⟨145825, 918, none, true⟩,
-    ⟨145828, 918, none, true⟩,
-    ⟨145823, 920, none, true⟩,
-    ⟨145826, 920, none, true⟩]
+    ⟨145133, 918, none, true⟩,
+    ⟨145136, 918, none, true⟩,
+    ⟨145139, 918, none, true⟩,
+    ⟨145134, 920, none, true⟩,
+    ⟨145137, 920, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-6401 con ancla: 5, 0 no resuelven. -/
 theorem «BOE-A-2026-6401».enlaces : bienFormada «BOE-A-2026-6401».bloques = true ∧ fallos «BOE-A-2026-6401».bloques = [] := by
@@ -16561,43 +15092,42 @@ def «BOE-A-2026-6544».bloques : Norma where
     ⟨64422926, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨66181, 1164, none, true⟩,
-    ⟨66183, 1164, none, true⟩,
-    ⟨69469, 1164, none, true⟩,
-    ⟨69470, 1164, none, true⟩,
-    ⟨146191, 1164, none, true⟩,
-    ⟨146197, 1164, none, true⟩,
-    ⟨146233, 1164, none, true⟩,
-    ⟨146823, 1164, none, true⟩,
-    ⟨103036, 1328566, none, true⟩,
-    ⟨143716, 1334350, none, true⟩,
-    ⟨144914, 1334350, none, true⟩,
-    ⟨143654, 1334352, none, true⟩,
-    ⟨144859, 1334352, none, true⟩,
-    ⟨143656, 1334354, none, true⟩,
-    ⟨144861, 1334354, none, true⟩,
-    ⟨143660, 1337228, none, true⟩,
-    ⟨143662, 1337230, none, true⟩,
-    ⟨144865, 1337230, none, true⟩,
-    ⟨143657, 50704850, none, true⟩,
-    ⟨144862, 50704850, none, true⟩,
-    ⟨103033, 63874128, none, true⟩,
-    ⟨103037, 63874128, none, true⟩]
+    ⟨65974, 1164, none, true⟩,
+    ⟨65976, 1164, none, true⟩,
+    ⟨69262, 1164, none, true⟩,
+    ⟨69263, 1164, none, true⟩,
+    ⟨145421, 1164, none, true⟩,
+    ⟨145427, 1164, none, true⟩,
+    ⟨145463, 1164, none, true⟩,
+    ⟨102751, 1328566, none, true⟩,
+    ⟨143341, 1334350, none, true⟩,
+    ⟨144416, 1334350, none, true⟩,
+    ⟨143279, 1334352, none, true⟩,
+    ⟨144361, 1334352, none, true⟩,
+    ⟨143281, 1334354, none, true⟩,
+    ⟨144363, 1334354, none, true⟩,
+    ⟨143285, 1337228, none, true⟩,
+    ⟨143287, 1337230, none, true⟩,
+    ⟨144367, 1337230, none, true⟩,
+    ⟨143282, 50704850, none, true⟩,
+    ⟨144364, 50704850, none, true⟩,
+    ⟨102748, 63874128, none, true⟩,
+    ⟨102752, 63874128, none, true⟩]
 
-/-- Enlaces del BOE a BOE-A-2026-6544 con ancla: 22, 0 no resuelven. -/
+/-- Enlaces del BOE a BOE-A-2026-6544 con ancla: 21, 0 no resuelven. -/
 theorem «BOE-A-2026-6544».enlaces : bienFormada «BOE-A-2026-6544».bloques = true ∧ fallos «BOE-A-2026-6544».bloques = [] := by
   decide +kernel
 
 def «BOE-A-2026-6545».destino : Destino := ⟨(.derogada 20260430), [
-    ⟨145139, 20261008⟩,
-    ⟨145140, 20261008⟩]⟩
+    ⟨144641, 20261008⟩,
+    ⟨144642, 20261008⟩]⟩
 
 /-- Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán.: derogada 20260430; 2 enlaces, 2 en redacciones posteriores a la derogación:
-* enlace 145139: BOE-A-2026-20823 (Disposición transitoria primera. Solicitudes de prórroga extraordinaria formuladas al amparo del Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán., redacción de 20261008)
-* enlace 145140: BOE-A-2026-20823 (Disposición transitoria primera. Solicitudes de prórroga extraordinaria formuladas al amparo del Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán., redacción de 20261008) -/
+* enlace 144641: BOE-A-2026-20823 (Disposición transitoria primera. Solicitudes de prórroga extraordinaria formuladas al amparo del Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán., redacción de 20261008)
+* enlace 144642: BOE-A-2026-20823 (Disposición transitoria primera. Solicitudes de prórroga extraordinaria formuladas al amparo del Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán., redacción de 20261008) -/
 theorem «BOE-A-2026-6545».enlaces : fallosDestino «BOE-A-2026-6545».destino = [
-      (145139, .derogadaAntesDeLaRedaccion),
-      (145140, .derogadaAntesDeLaRedaccion)] := by
+      (144641, .derogadaAntesDeLaRedaccion),
+      (144642, .derogadaAntesDeLaRedaccion)] := by
   decide +kernel
 
 def «BOE-A-2026-7295».bloques : Norma where
@@ -16635,16 +15165,16 @@ def «BOE-A-2026-7295».bloques : Norma where
     ⟨1735774, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145087, 920, none, true⟩,
-    ⟨145085, 922, none, true⟩,
-    ⟨61464, 930, none, true⟩,
-    ⟨145099, 932, none, true⟩,
-    ⟨145088, 1164, none, true⟩,
-    ⟨145093, 1164, none, true⟩,
-    ⟨145098, 1164, none, true⟩,
-    ⟨61469, 1325678, none, true⟩,
-    ⟨145097, 1325680, none, true⟩,
-    ⟨129324, 1695344, none, true⟩]
+    ⟨144589, 920, none, true⟩,
+    ⟨144587, 922, none, true⟩,
+    ⟨61257, 930, none, true⟩,
+    ⟨144601, 932, none, true⟩,
+    ⟨144590, 1164, none, true⟩,
+    ⟨144595, 1164, none, true⟩,
+    ⟨144600, 1164, none, true⟩,
+    ⟨61262, 1325678, none, true⟩,
+    ⟨144599, 1325680, none, true⟩,
+    ⟨128962, 1695344, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-7295 con ancla: 10, 0 no resuelven. -/
 theorem «BOE-A-2026-7295».enlaces : bienFormada «BOE-A-2026-7295».bloques = true ∧ fallos «BOE-A-2026-7295».bloques = [] := by
@@ -16668,8 +15198,8 @@ def «BOE-A-2026-8283».bloques : Norma where
     ⟨1695346, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨143705, 922, none, true⟩,
-    ⟨144899, 922, none, true⟩]
+    ⟨143330, 922, none, true⟩,
+    ⟨144401, 922, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-8283 con ancla: 2, 0 no resuelven. -/
 theorem «BOE-A-2026-8283».enlaces : bienFormada «BOE-A-2026-8283».bloques = true ∧ fallos «BOE-A-2026-8283».bloques = [] := by
@@ -16887,15 +15417,15 @@ def «BOE-A-2026-8872».bloques : Norma where
     ⟨63874132, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨145671, 930, none, true⟩,
-    ⟨145674, 1680910, none, true⟩,
-    ⟨145675, 1680914, none, true⟩,
-    ⟨145662, 50376008, none, true⟩,
-    ⟨145664, 50376008, none, true⟩,
-    ⟨145667, 50376008, none, true⟩,
-    ⟨145668, 50376008, none, true⟩,
-    ⟨145676, 50376008, none, true⟩,
-    ⟨145670, 50376012, none, true⟩]
+    ⟨145003, 930, none, true⟩,
+    ⟨145006, 1680910, none, true⟩,
+    ⟨145007, 1680914, none, true⟩,
+    ⟨144994, 50376008, none, true⟩,
+    ⟨144996, 50376008, none, true⟩,
+    ⟨144999, 50376008, none, true⟩,
+    ⟨145000, 50376008, none, true⟩,
+    ⟨145008, 50376008, none, true⟩,
+    ⟨145002, 50376012, none, true⟩]
 
 /-- Enlaces del BOE a BOE-A-2026-8872 con ancla: 9, 0 no resuelven. -/
 theorem «BOE-A-2026-8872».enlaces : bienFormada «BOE-A-2026-8872».bloques = true ∧ fallos «BOE-A-2026-8872».bloques = [] := by
@@ -16917,7 +15447,7 @@ def «BOIB-i-1984-90002».bloques : Norma where
     ⟨1695340, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨7182, 926, none, true⟩]
+    ⟨7180, 926, none, true⟩]
 
 /-- Enlaces del BOE a BOIB-i-1984-90002 con ancla: 1, 0 no resuelven. -/
 theorem «BOIB-i-1984-90002».enlaces : bienFormada «BOIB-i-1984-90002».bloques = true ∧ fallos «BOIB-i-1984-90002».bloques = [] := by
@@ -17017,15 +15547,15 @@ def «BOIB-i-2005-90013».bloques : Norma where
     ⟨105664850260, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨39538, 920, none, true⟩,
-    ⟨100132, 920, none, true⟩,
-    ⟨99714, 930, none, true⟩,
-    ⟨99716, 930, none, true⟩,
-    ⟨107125, 930, none, true⟩,
-    ⟨142519, 1325682, none, true⟩,
-    ⟨48732, 1331466, none, true⟩,
-    ⟨118443, 1680904, none, true⟩,
-    ⟨48734, 50595106, none, true⟩]
+    ⟨39413, 920, none, true⟩,
+    ⟨99848, 920, none, true⟩,
+    ⟨99430, 930, none, true⟩,
+    ⟨99432, 930, none, true⟩,
+    ⟨106816, 930, none, true⟩,
+    ⟨142157, 1325682, none, true⟩,
+    ⟨48541, 1331466, none, true⟩,
+    ⟨118134, 1680904, none, true⟩,
+    ⟨48543, 50595106, none, true⟩]
 
 /-- Enlaces del BOE a BOIB-i-2005-90013 con ancla: 9, 0 no resuelven. -/
 theorem «BOIB-i-2005-90013».enlaces : bienFormada «BOIB-i-2005-90013».bloques = true ∧ fallos «BOIB-i-2005-90013».bloques = [] := by
@@ -17100,7 +15630,7 @@ def «BOIB-i-2012-90028».bloques : Norma where
     ⟨63874142, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨101771, 50485360, none, true⟩]
+    ⟨101486, 50485360, none, true⟩]
 
 /-- Enlaces del BOE a BOIB-i-2012-90028 con ancla: 1, 0 no resuelven. -/
 theorem «BOIB-i-2012-90028».enlaces : bienFormada «BOIB-i-2012-90028».bloques = true ∧ fallos «BOIB-i-2012-90028».bloques = [] := by
@@ -17259,8 +15789,8 @@ def «BOJA-b-2013-90010».bloques : Norma where
     ⟨398426779060974354, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨74679, 920, none, true⟩,
-    ⟨150573, 35438, none, true⟩]
+    ⟨74463, 920, none, true⟩,
+    ⟨149220, 35438, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2013-90010 con ancla: 2, 0 no resuelven. -/
 theorem «BOJA-b-2013-90010».enlaces : bienFormada «BOJA-b-2013-90010».bloques = true ∧ fallos «BOJA-b-2013-90010».bloques = [] := by
@@ -17365,61 +15895,61 @@ def «BOJA-b-2017-90529».bloques : Norma where
     ⟨50814594, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨150203, 924, none, true⟩,
-    ⟨150206, 930, none, true⟩,
-    ⟨150207, 930, none, true⟩,
-    ⟨150211, 930, none, true⟩,
-    ⟨150216, 930, none, true⟩,
-    ⟨150217, 930, none, true⟩,
-    ⟨150218, 930, none, true⟩,
-    ⟨150222, 930, none, true⟩,
-    ⟨150368, 930, none, true⟩,
-    ⟨150369, 930, none, true⟩,
-    ⟨150373, 930, none, true⟩,
-    ⟨150376, 978, none, true⟩,
-    ⟨150208, 1325682, none, true⟩,
-    ⟨150210, 1325682, none, true⟩,
-    ⟨150219, 1325682, none, true⟩,
-    ⟨150221, 1325682, none, true⟩,
-    ⟨150370, 1325682, none, true⟩,
-    ⟨150372, 1325682, none, true⟩,
-    ⟨150212, 1325686, none, true⟩,
-    ⟨150223, 1325686, none, true⟩,
-    ⟨150374, 1325686, none, true⟩,
-    ⟨150227, 1331458, none, true⟩,
-    ⟨150228, 1594262, none, true⟩,
-    ⟨150375, 1594262, none, true⟩]
+    ⟨148850, 924, none, true⟩,
+    ⟨148853, 930, none, true⟩,
+    ⟨148854, 930, none, true⟩,
+    ⟨148858, 930, none, true⟩,
+    ⟨148863, 930, none, true⟩,
+    ⟨148864, 930, none, true⟩,
+    ⟨148865, 930, none, true⟩,
+    ⟨148869, 930, none, true⟩,
+    ⟨149015, 930, none, true⟩,
+    ⟨149016, 930, none, true⟩,
+    ⟨149020, 930, none, true⟩,
+    ⟨149023, 978, none, true⟩,
+    ⟨148855, 1325682, none, true⟩,
+    ⟨148857, 1325682, none, true⟩,
+    ⟨148866, 1325682, none, true⟩,
+    ⟨148868, 1325682, none, true⟩,
+    ⟨149017, 1325682, none, true⟩,
+    ⟨149019, 1325682, none, true⟩,
+    ⟨148859, 1325686, none, true⟩,
+    ⟨148870, 1325686, none, true⟩,
+    ⟨149021, 1325686, none, true⟩,
+    ⟨148874, 1331458, none, true⟩,
+    ⟨148875, 1594262, none, true⟩,
+    ⟨149022, 1594262, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2017-90529 con ancla: 24, 0 no resuelven. -/
 theorem «BOJA-b-2017-90529».enlaces : bienFormada «BOJA-b-2017-90529».bloques = true ∧ fallos «BOJA-b-2017-90529».bloques = [] := by
   decide +kernel
 
 def «BOJA-b-2018-90363».destino : Destino := ⟨(.derogada 20220101), [
-    ⟨150184, 20200527⟩,
-    ⟨150187, 20200527⟩,
-    ⟨150624, 20200714⟩,
-    ⟨150923, 20201118⟩,
-    ⟨150925, 20201118⟩,
-    ⟨151203, 20210326⟩,
-    ⟨151205, 20210326⟩]⟩
+    ⟨148831, 20200527⟩,
+    ⟨148834, 20200527⟩,
+    ⟨149271, 20200714⟩,
+    ⟨149570, 20201118⟩,
+    ⟨149572, 20201118⟩,
+    ⟨149850, 20210326⟩,
+    ⟨149852, 20210326⟩]⟩
 
 /-- Decreto Legislativo 1/2018, de 19 de junio, por el que se aprueba el Texto Refundido de las disposiciones dictadas por la Comunidad Autónoma de Andalucía en materia de tributos cedidos.: derogada 20220101; 7 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOJA-b-2018-90363».enlaces : fallosDestino «BOJA-b-2018-90363».destino = [
-      (150184, .derogadaDespues),
-      (150187, .derogadaDespues),
-      (150624, .derogadaDespues),
-      (150923, .derogadaDespues),
-      (150925, .derogadaDespues),
-      (151203, .derogadaDespues),
-      (151205, .derogadaDespues)] := by
+      (148831, .derogadaDespues),
+      (148834, .derogadaDespues),
+      (149271, .derogadaDespues),
+      (149570, .derogadaDespues),
+      (149572, .derogadaDespues),
+      (149850, .derogadaDespues),
+      (149852, .derogadaDespues)] := by
   decide +kernel
 
 def «BOJA-b-2019-90536».destino : Destino := ⟨.vigenciaAgotada, [
-    ⟨112749, 20211223⟩]⟩
+    ⟨112440, 20211223⟩]⟩
 
 /-- Decreto-ley 3/2019, de 24 de septiembre, de medidas urgentes para la adecuación ambiental y territorial de las edificaciones irregulares en la Comunidad Autónoma de Andalucía.: vigenciaAgotada; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOJA-b-2019-90536».enlaces : fallosDestino «BOJA-b-2019-90536».destino = [
-      (112749, .vigenciaAgotada)] := by
+      (112440, .vigenciaAgotada)] := by
   decide +kernel
 
 def «BOJA-b-2019-90583».bloques : Norma where
@@ -17447,11 +15977,11 @@ def «BOJA-b-2019-90583».bloques : Norma where
     ⟨1695342, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨133030, 922, none, true⟩,
-    ⟨147908, 932, none, true⟩,
-    ⟨147920, 932, none, true⟩,
-    ⟨147925, 932, none, true⟩,
-    ⟨147930, 932, none, true⟩]
+    ⟨132668, 922, none, true⟩,
+    ⟨146590, 932, none, true⟩,
+    ⟨146602, 932, none, true⟩,
+    ⟨146607, 932, none, true⟩,
+    ⟨146612, 932, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2019-90583 con ancla: 5, 0 no resuelven. -/
 theorem «BOJA-b-2019-90583».enlaces : bienFormada «BOJA-b-2019-90583».bloques = true ∧ fallos «BOJA-b-2019-90583».bloques = [] := by
@@ -17513,26 +16043,26 @@ def «BOJA-b-2020-90061».bloques : Norma where
     ⟨50485360, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨150383, 918, none, true⟩,
-    ⟨150384, 918, none, true⟩,
-    ⟨150391, 918, none, true⟩,
-    ⟨150412, 918, none, true⟩,
-    ⟨150392, 920, none, true⟩,
-    ⟨150409, 920, none, true⟩,
-    ⟨150418, 920, none, true⟩,
-    ⟨150425, 920, none, true⟩,
-    ⟨150437, 920, none, true⟩,
-    ⟨150575, 1325680, none, true⟩,
-    ⟨150579, 1325682, none, true⟩,
-    ⟨150855, 1325682, none, true⟩,
-    ⟨150233, 1695342, none, true⟩]
+    ⟨149030, 918, none, true⟩,
+    ⟨149031, 918, none, true⟩,
+    ⟨149038, 918, none, true⟩,
+    ⟨149059, 918, none, true⟩,
+    ⟨149039, 920, none, true⟩,
+    ⟨149056, 920, none, true⟩,
+    ⟨149065, 920, none, true⟩,
+    ⟨149072, 920, none, true⟩,
+    ⟨149084, 920, none, true⟩,
+    ⟨149222, 1325680, none, true⟩,
+    ⟨149226, 1325682, none, true⟩,
+    ⟨149502, 1325682, none, true⟩,
+    ⟨148880, 1695342, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2020-90061 con ancla: 13, 2 no resuelven:
-* enlace 150579: BOJA-b-2020-90188 (Artículo 4. Dotación de recursos destinados al uso seguro de las playas con motivo del COVID-19.) → #a1-5: `sinContenido`
-* enlace 150855: BOJA-b-2020-90417 (Artículo único. Obligación de relacionarse electrónicamente con la Administración de la Junta de Andalucía en los procedimientos selectivos de acceso, provisión de puestos y bolsas de trabajo.) → #a1-5: `sinContenido` -/
+* enlace 149226: BOJA-b-2020-90188 (Artículo 4. Dotación de recursos destinados al uso seguro de las playas con motivo del COVID-19.) → #a1-5: `sinContenido`
+* enlace 149502: BOJA-b-2020-90417 (Artículo único. Obligación de relacionarse electrónicamente con la Administración de la Junta de Andalucía en los procedimientos selectivos de acceso, provisión de puestos y bolsas de trabajo.) → #a1-5: `sinContenido` -/
 theorem «BOJA-b-2020-90061».enlaces : bienFormada «BOJA-b-2020-90061».bloques = true ∧ fallos «BOJA-b-2020-90061».bloques = [
-      ⟨150579, .sinContenido⟩,
-      ⟨150855, .sinContenido⟩] := by
+      ⟨149226, .sinContenido⟩,
+      ⟨149502, .sinContenido⟩] := by
   decide +kernel
 
 def «BOJA-b-2020-90080».bloques : Norma where
@@ -17564,7 +16094,7 @@ def «BOJA-b-2020-90080».bloques : Norma where
     ⟨1695348, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨150364, 920, none, true⟩]
+    ⟨149011, 920, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2020-90080 con ancla: 1, 0 no resuelven. -/
 theorem «BOJA-b-2020-90080».enlaces : bienFormada «BOJA-b-2020-90080».bloques = true ∧ fallos «BOJA-b-2020-90080».bloques = [] := by
@@ -17631,7 +16161,7 @@ def «BOJA-b-2020-90103».bloques : Norma where
     ⟨50595106, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨150886, 1104, none, true⟩]
+    ⟨149533, 1104, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2020-90103 con ancla: 1, 0 no resuelven. -/
 theorem «BOJA-b-2020-90103».enlaces : bienFormada «BOJA-b-2020-90103».bloques = true ∧ fallos «BOJA-b-2020-90103».bloques = [] := by
@@ -17715,8 +16245,8 @@ def «BOJA-b-2020-90161».bloques : Norma where
     ⟨64422850, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨150578, 1202, none, true⟩,
-    ⟨150584, 1202, none, true⟩]
+    ⟨149225, 1202, none, true⟩,
+    ⟨149231, 1202, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2020-90161 con ancla: 2, 0 no resuelven. -/
 theorem «BOJA-b-2020-90161».enlaces : bienFormada «BOJA-b-2020-90161».bloques = true ∧ fallos «BOJA-b-2020-90161».bloques = [] := by
@@ -17877,8 +16407,8 @@ def «BOJA-b-2020-90175».bloques : Norma where
     ⟨64422866, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨151026, 1130, none, true⟩,
-    ⟨150646, 50485362, none, true⟩]
+    ⟨149673, 1130, none, true⟩,
+    ⟨149293, 50485362, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2020-90175 con ancla: 2, 0 no resuelven. -/
 theorem «BOJA-b-2020-90175».enlaces : bienFormada «BOJA-b-2020-90175».bloques = true ∧ fallos «BOJA-b-2020-90175».bloques = [] := by
@@ -17924,7 +16454,7 @@ def «BOJA-b-2020-90216».bloques : Norma where
     ⟨64422848, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨150859, 1104, none, true⟩]
+    ⟨149506, 1104, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2020-90216 con ancla: 1, 0 no resuelven. -/
 theorem «BOJA-b-2020-90216».enlaces : bienFormada «BOJA-b-2020-90216».bloques = true ∧ fallos «BOJA-b-2020-90216».bloques = [] := by
@@ -17967,7 +16497,7 @@ def «BOJA-b-2020-90361».bloques : Norma where
     ⟨1695348, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨151023, 928, none, true⟩]
+    ⟨149670, 928, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2020-90361 con ancla: 1, 0 no resuelven. -/
 theorem «BOJA-b-2020-90361».enlaces : bienFormada «BOJA-b-2020-90361».bloques = true ∧ fallos «BOJA-b-2020-90361».bloques = [] := by
@@ -18010,9 +16540,9 @@ def «BOJA-b-2020-90385».bloques : Norma where
     ⟨50375618, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨150857, 928, none, true⟩,
-    ⟨150858, 1104, none, true⟩,
-    ⟨150887, 1104, none, true⟩]
+    ⟨149504, 928, none, true⟩,
+    ⟨149505, 1104, none, true⟩,
+    ⟨149534, 1104, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2020-90385 con ancla: 3, 0 no resuelven. -/
 theorem «BOJA-b-2020-90385».enlaces : bienFormada «BOJA-b-2020-90385».bloques = true ∧ fallos «BOJA-b-2020-90385».bloques = [] := by
@@ -18094,8 +16624,8 @@ def «BOJA-b-2021-90075».bloques : Norma where
     ⟨64422856, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨124465, 932, none, true⟩,
-    ⟨124457, 1325688, none, true⟩]
+    ⟨124125, 932, none, true⟩,
+    ⟨124117, 1325688, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2021-90075 con ancla: 2, 0 no resuelven. -/
 theorem «BOJA-b-2021-90075».enlaces : bienFormada «BOJA-b-2021-90075».bloques = true ∧ fallos «BOJA-b-2021-90075».bloques = [] := by
@@ -18189,8 +16719,8 @@ def «BOJA-b-2021-90124».bloques : Norma where
     ⟨64422850, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨151235, 1104, none, true⟩,
-    ⟨151379, 1104, none, true⟩]
+    ⟨149882, 1104, none, true⟩,
+    ⟨150026, 1104, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2021-90124 con ancla: 2, 0 no resuelven. -/
 theorem «BOJA-b-2021-90124».enlaces : bienFormada «BOJA-b-2021-90124».bloques = true ∧ fallos «BOJA-b-2021-90124».bloques = [] := by
@@ -18264,18 +16794,18 @@ def «BOJA-b-2021-90133».bloques : Norma where
     ⟨50704850, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨151380, 1104, none, true⟩]
+    ⟨150027, 1104, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2021-90133 con ancla: 1, 0 no resuelven. -/
 theorem «BOJA-b-2021-90133».enlaces : bienFormada «BOJA-b-2021-90133».bloques = true ∧ fallos «BOJA-b-2021-90133».bloques = [] := by
   decide +kernel
 
 def «BOJA-b-2021-90167».destino : Destino := ⟨(.derogada 20220101), [
-    ⟨124441, 20220101⟩]⟩
+    ⟨124101, 20220101⟩]⟩
 
 /-- Decreto-ley 8/2021, de 4 de mayo, por el que se aprueba una línea de subvenciones destinadas a las Entidades Locales Autónomas Andaluzas para la financiación de actuaciones relacionadas con el desarrollo y ejecución de sus competencias, y se modifican varios decretos-leyes.: derogada 20220101; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOJA-b-2021-90167».enlaces : fallosDestino «BOJA-b-2021-90167».destino = [
-      (124441, .derogadaDespues)] := by
+      (124101, .derogadaDespues)] := by
   decide +kernel
 
 def «BOJA-b-2021-90434».bloques : Norma where
@@ -18416,7 +16946,7 @@ def «BOJA-b-2021-90434».bloques : Norma where
     ⟨65959348, [], false, true⟩]
   caducados := [65959340]
   citas := [
-    ⟨149114, 1680902, none, true⟩]
+    ⟨147796, 1680902, none, true⟩]
 
 /-- Enlaces del BOE a BOJA-b-2021-90434 con ancla: 1, 0 no resuelven. -/
 theorem «BOJA-b-2021-90434».enlaces : bienFormada «BOJA-b-2021-90434».bloques = true ∧ fallos «BOJA-b-2021-90434».bloques = [] := by
@@ -18613,9 +17143,9 @@ def «BON-n-1993-90004».bloques : Norma where
     ⟨63874144, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨118218, 2422, none, true⟩,
-    ⟨90200, 1334340, none, true⟩,
-    ⟨124764, 51253568, none, true⟩]
+    ⟨117909, 2422, none, true⟩,
+    ⟨89937, 1334340, none, true⟩,
+    ⟨124424, 51253568, none, true⟩]
 
 /-- Enlaces del BOE a BON-n-1993-90004 con ancla: 3, 0 no resuelven. -/
 theorem «BON-n-1993-90004».enlaces : bienFormada «BON-n-1993-90004».bloques = true ∧ fallos «BON-n-1993-90004».bloques = [] := by
@@ -18676,7 +17206,7 @@ def «BON-n-1998-90001».bloques : Norma where
     ⟨12615136449617150378090552, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨19574, 3461384, none, true⟩]
+    ⟨19503, 3461384, none, true⟩]
 
 /-- Enlaces del BOE a BON-n-1998-90001 con ancla: 1, 0 no resuelven. -/
 theorem «BON-n-1998-90001».enlaces : bienFormada «BON-n-1998-90001».bloques = true ∧ fallos «BON-n-1998-90001».bloques = [] := by
@@ -18926,7 +17456,7 @@ def «BON-n-2008-90013».bloques : Norma where
     ⟨65959422, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨88861, 50485360, none, true⟩]
+    ⟨88598, 50485360, none, true⟩]
 
 /-- Enlaces del BOE a BON-n-2008-90013 con ancla: 1, 0 no resuelven. -/
 theorem «BON-n-2008-90013».enlaces : bienFormada «BON-n-2008-90013».bloques = true ∧ fallos «BON-n-2008-90013».bloques = [] := by
@@ -19008,22 +17538,22 @@ def «BOPV-p-1998-90002».bloques : Norma where
     ⟨50814596, [], true, true⟩]
   caducados := [930, 932, 934, 1104, 1130, 1325676, 1325678, 1325680, 1325682, 1325684, 1325686, 1325688, 1325690, 1328564, 1328566, 1328568, 1328570, 1594260, 1594262, 1594264, 50375616, 50375618, 50485364, 50485366, 50485368]
   citas := [
-    ⟨76302, 1164, none, true⟩,
-    ⟨70707, 3459910, none, true⟩,
-    ⟨56891, 3497452, none, true⟩]
+    ⟨76086, 1164, none, true⟩,
+    ⟨70500, 3459910, none, true⟩,
+    ⟨56687, 3497452, none, true⟩]
 
 /-- Enlaces del BOE a BOPV-p-1998-90002 con ancla: 3, 1 no resuelven:
-* enlace 76302: BOE-A-2015-11599 (Artículo 18. Participación en el sector público.) → #da: `sinContenido` -/
+* enlace 76086: BOE-A-2015-11599 (Artículo 18. Participación en el sector público.) → #da: `sinContenido` -/
 theorem «BOPV-p-1998-90002».enlaces : bienFormada «BOPV-p-1998-90002».bloques = true ∧ fallos «BOPV-p-1998-90002».bloques = [
-      ⟨76302, .sinContenido⟩] := by
+      ⟨76086, .sinContenido⟩] := by
   decide +kernel
 
 def «BOPV-p-2007-90050».destino : Destino := ⟨(.derogada 20250405), [
-    ⟨142703, 20250405⟩]⟩
+    ⟨142328, 20250405⟩]⟩
 
 /-- Decreto Legislativo 1/2007, de 11 de septiembre, de aprobación del texto refundido de la Ley de Tasas y Precios Públicos de la Administración de la Comunidad Autónoma del País Vasco.: derogada 20250405; 1 enlaces, 0 en redacciones posteriores a la derogación. -/
 theorem «BOPV-p-2007-90050».enlaces : fallosDestino «BOPV-p-2007-90050».destino = [
-      (142703, .derogadaDespues)] := by
+      (142328, .derogadaDespues)] := by
   decide +kernel
 
 def «BOPV-p-2008-90003».bloques : Norma where
@@ -19215,7 +17745,7 @@ def «BOPV-p-2008-90003».bloques : Norma where
     ⟨21666080265314330288184, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨142706, 918, none, true⟩]
+    ⟨142331, 918, none, true⟩]
 
 /-- Enlaces del BOE a BOPV-p-2008-90003 con ancla: 1, 0 no resuelven. -/
 theorem «BOPV-p-2008-90003».enlaces : bienFormada «BOPV-p-2008-90003».bloques = true ∧ fallos «BOPV-p-2008-90003».bloques = [] := by
@@ -19358,22 +17888,22 @@ def «BORM-s-2000-90008».bloques : Norma where
     ⟨398426779060974354, [], false, true⟩]
   caducados := [35208, 50843324, 50927076, 50929964, 50932852, 50935740, 50938628, 50941516, 50944404, 50947292, 50950180, 50953068, 51036820, 51039708, 51042596, 51045484]
   citas := [
-    ⟨79909, 34888, none, true⟩,
-    ⟨113036, 34904, none, true⟩,
-    ⟨152140, 34964, none, true⟩,
-    ⟨152141, 34964, none, true⟩,
-    ⟨112938, 34978, none, true⟩,
-    ⟨152241, 35054, none, true⟩,
-    ⟨112939, 35124, none, true⟩,
-    ⟨113009, 35124, none, true⟩,
-    ⟨113010, 35124, none, true⟩,
-    ⟨113011, 35124, none, true⟩,
-    ⟨113013, 35202, none, true⟩,
-    ⟨66660, 35512, none, true⟩,
-    ⟨113032, 91088, none, true⟩,
-    ⟨152098, 91114, none, true⟩,
-    ⟨152128, 91114, none, true⟩,
-    ⟨112948, 133363008495572, none, true⟩]
+    ⟨79693, 34888, none, true⟩,
+    ⟨112727, 34904, none, true⟩,
+    ⟨150787, 34964, none, true⟩,
+    ⟨150788, 34964, none, true⟩,
+    ⟨112629, 34978, none, true⟩,
+    ⟨150888, 35054, none, true⟩,
+    ⟨112630, 35124, none, true⟩,
+    ⟨112700, 35124, none, true⟩,
+    ⟨112701, 35124, none, true⟩,
+    ⟨112702, 35124, none, true⟩,
+    ⟨112704, 35202, none, true⟩,
+    ⟨66453, 35512, none, true⟩,
+    ⟨112723, 91088, none, true⟩,
+    ⟨150745, 91114, none, true⟩,
+    ⟨150775, 91114, none, true⟩,
+    ⟨112639, 133363008495572, none, true⟩]
 
 /-- Enlaces del BOE a BORM-s-2000-90008 con ancla: 16, 0 no resuelven. -/
 theorem «BORM-s-2000-90008».enlaces : bienFormada «BORM-s-2000-90008».bloques = true ∧ fallos «BORM-s-2000-90008».bloques = [] := by
@@ -19520,13 +18050,13 @@ def «BORM-s-2001-90004».bloques : Norma where
     ⟨51143826, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨152107, 920, none, true⟩,
-    ⟨54088, 2312, none, true⟩,
-    ⟨152096, 1334354, none, true⟩,
-    ⟨85767, 1337232, none, true⟩,
-    ⟨42819, 1637584, none, true⟩,
-    ⟨152110, 50814592, none, true⟩,
-    ⟨112964, 50924336, none, true⟩]
+    ⟨150754, 920, none, true⟩,
+    ⟨53889, 2312, none, true⟩,
+    ⟨150743, 1334354, none, true⟩,
+    ⟨85504, 1337232, none, true⟩,
+    ⟨42676, 1637584, none, true⟩,
+    ⟨150757, 50814592, none, true⟩,
+    ⟨112655, 50924336, none, true⟩]
 
 /-- Enlaces del BOE a BORM-s-2001-90004 con ancla: 7, 0 no resuelven. -/
 theorem «BORM-s-2001-90004».enlaces : bienFormada «BORM-s-2001-90004».bloques = true ∧ fallos «BORM-s-2001-90004».bloques = [] := by
@@ -19558,9 +18088,9 @@ def «BORM-s-2001-90005».bloques : Norma where
     ⟨3338614, [], false, true⟩]
   caducados := []
   citas := [
-    ⟨95046, 924, none, true⟩,
-    ⟨108023, 924, none, true⟩,
-    ⟨152184, 924, none, true⟩]
+    ⟨94783, 924, none, true⟩,
+    ⟨107714, 924, none, true⟩,
+    ⟨150831, 924, none, true⟩]
 
 /-- Enlaces del BOE a BORM-s-2001-90005 con ancla: 3, 0 no resuelven. -/
 theorem «BORM-s-2001-90005».enlaces : bienFormada «BORM-s-2001-90005».bloques = true ∧ fallos «BORM-s-2001-90005».bloques = [] := by
@@ -19696,8 +18226,8 @@ def «BORM-s-2001-90010».bloques : Norma where
     ⟨401275508224821405784564, [], false, true⟩]
   caducados := [277897016262448895542]
   citas := [
-    ⟨54082, 1337242, none, true⟩,
-    ⟨66682, 50485360, none, true⟩]
+    ⟨53883, 1337242, none, true⟩,
+    ⟨66475, 50485360, none, true⟩]
 
 /-- Enlaces del BOE a BORM-s-2001-90010 con ancla: 2, 0 no resuelven. -/
 theorem «BORM-s-2001-90010».enlaces : bienFormada «BORM-s-2001-90010».bloques = true ∧ fallos «BORM-s-2001-90010».bloques = [] := by
@@ -20285,11 +18815,1632 @@ def «BORM-s-2004-90027».bloques : Norma where
     ⟨1914273496, [], true, true⟩]
   caducados := [1331458, 1334342, 1337230, 50375622, 50375776, 50375846, 50376080, 50376084, 50376156, 50376240, 50485366, 50485520, 50485590, 50485816, 50485820, 50485892, 50485910, 50485978, 50595192, 50595262, 50595488, 50595492, 50595564, 50595638, 50595650, 50704932, 50705002, 50705228, 50705232, 50705304, 50705322, 50705390, 50814674, 50814684, 50814760, 50814820, 50814836, 50924350, 1914273414, 1914273426]
   citas := [
-    ⟨152199, 966, none, true⟩,
-    ⟨113005, 1328566, none, true⟩]
+    ⟨150846, 966, none, true⟩,
+    ⟨112696, 1328566, none, true⟩]
 
 /-- Enlaces del BOE a BORM-s-2004-90027 con ancla: 2, 0 no resuelven. -/
 theorem «BORM-s-2004-90027».enlaces : bienFormada «BORM-s-2004-90027».bloques = true ∧ fallos «BORM-s-2004-90027».bloques = [] := by
+  decide +kernel
+
+def «BORM-s-2005-90022».destino : Destino := ⟨(.derogada 20150506), [
+    ⟨57563, 20081114⟩,
+    ⟨57708, 20100101⟩,
+    ⟨66448, 20120722⟩,
+    ⟨81081, 20260708⟩]⟩
+
+/-- Decreto Legislativo 1/2005, de 10 de junio, por el que se aprueba el texto refundido de la Ley del Suelo de la Región de Murcia.: derogada 20150506; 4 enlaces, 1 en redacciones posteriores a la derogación:
+* enlace 81081: BOE-A-2015-4790 (Disposición transitoria quinta. Régimen del suelo en el planeamiento general no adaptado al texto refundido de la Ley del Suelo de la Región de Murcia., redacción de 20260708) -/
+theorem «BORM-s-2005-90022».enlaces : fallosDestino «BORM-s-2005-90022».destino = [
+      (57563, .derogadaDespues),
+      (57708, .derogadaDespues),
+      (66448, .derogadaDespues),
+      (81081, .derogadaAntesDeLaRedaccion)] := by
+  decide +kernel
+
+def «DOCM-q-2002-90021».bloques : Norma where
+  articulos := [
+    ⟨918, [], false, true⟩,
+    ⟨920, [], false, true⟩,
+    ⟨922, [], false, true⟩,
+    ⟨924, [], false, true⟩,
+    ⟨926, [], false, true⟩,
+    ⟨928, [], false, true⟩,
+    ⟨930, [], false, true⟩,
+    ⟨932, [], false, true⟩,
+    ⟨934, [], false, true⟩,
+    ⟨1104, [], false, true⟩,
+    ⟨2396, [], false, true⟩,
+    ⟨34888, [], false, true⟩,
+    ⟨34890, [], false, true⟩,
+    ⟨34892, [], false, true⟩,
+    ⟨34894, [], false, true⟩,
+    ⟨34896, [], false, true⟩,
+    ⟨34898, [], false, true⟩,
+    ⟨34900, [], false, true⟩,
+    ⟨34902, [], false, true⟩,
+    ⟨34904, [], false, true⟩,
+    ⟨34906, [], false, true⟩,
+    ⟨34964, [], false, true⟩,
+    ⟨34966, [], false, true⟩,
+    ⟨34968, [], false, true⟩,
+    ⟨34970, [], false, true⟩,
+    ⟨34972, [], false, true⟩,
+    ⟨34974, [], false, true⟩,
+    ⟨34976, [], false, true⟩,
+    ⟨34978, [], false, true⟩,
+    ⟨34980, [], false, true⟩,
+    ⟨34982, [], false, true⟩,
+    ⟨35040, [], false, true⟩,
+    ⟨35042, [], false, true⟩,
+    ⟨35044, [], false, true⟩,
+    ⟨35046, [], false, true⟩,
+    ⟨35048, [], false, true⟩,
+    ⟨35050, [], false, true⟩,
+    ⟨35052, [], false, true⟩,
+    ⟨35054, [], false, true⟩,
+    ⟨35056, [], false, true⟩,
+    ⟨35058, [], false, true⟩,
+    ⟨35116, [], false, true⟩,
+    ⟨35118, [], false, true⟩,
+    ⟨35120, [], false, true⟩,
+    ⟨35122, [], false, true⟩,
+    ⟨35124, [], false, true⟩,
+    ⟨35126, [], false, true⟩,
+    ⟨35128, [], false, true⟩,
+    ⟨35130, [], false, true⟩,
+    ⟨35132, [], false, true⟩,
+    ⟨35134, [], false, true⟩,
+    ⟨35192, [], false, true⟩,
+    ⟨35194, [], false, true⟩,
+    ⟨35196, [], false, true⟩,
+    ⟨35198, [], false, true⟩,
+    ⟨35200, [], false, true⟩,
+    ⟨35202, [], false, true⟩,
+    ⟨35204, [], false, true⟩,
+    ⟨35206, [], false, true⟩,
+    ⟨35208, [], false, true⟩,
+    ⟨35210, [], false, true⟩,
+    ⟨35268, [], false, true⟩,
+    ⟨35270, [], false, true⟩,
+    ⟨35272, [], false, true⟩,
+    ⟨35274, [], false, true⟩,
+    ⟨35276, [], false, true⟩,
+    ⟨35278, [], false, true⟩,
+    ⟨35280, [], false, true⟩,
+    ⟨35282, [], false, true⟩,
+    ⟨35284, [], false, true⟩,
+    ⟨35286, [], false, true⟩,
+    ⟨35344, [], false, true⟩,
+    ⟨35346, [], false, true⟩,
+    ⟨35348, [], false, true⟩,
+    ⟨35350, [], false, true⟩,
+    ⟨35352, [], false, true⟩,
+    ⟨35354, [], false, true⟩,
+    ⟨35356, [], false, true⟩,
+    ⟨35358, [], false, true⟩,
+    ⟨35360, [], false, true⟩,
+    ⟨35362, [], false, true⟩,
+    ⟨35420, [], false, true⟩,
+    ⟨35422, [], false, true⟩,
+    ⟨35424, [], false, true⟩,
+    ⟨35426, [], false, true⟩,
+    ⟨35428, [], false, true⟩,
+    ⟨35430, [], false, true⟩,
+    ⟨35432, [], false, true⟩,
+    ⟨35434, [], false, true⟩,
+    ⟨35436, [], false, true⟩,
+    ⟨35438, [], false, true⟩,
+    ⟨35496, [], false, true⟩,
+    ⟨35498, [], false, true⟩,
+    ⟨35500, [], false, true⟩,
+    ⟨35502, [], false, true⟩,
+    ⟨35504, [], false, true⟩,
+    ⟨35506, [], false, true⟩,
+    ⟨35508, [], false, true⟩,
+    ⟨35510, [], false, true⟩,
+    ⟨35512, [], false, true⟩,
+    ⟨35514, [], false, true⟩,
+    ⟨41992, [], false, true⟩,
+    ⟨42018, [], true, true⟩,
+    ⟨91088, [], false, true⟩,
+    ⟨1325676, [], false, true⟩,
+    ⟨1325748, [], false, true⟩,
+    ⟨1325750, [], false, true⟩,
+    ⟨1325752, [], false, true⟩,
+    ⟨1325754, [], false, true⟩,
+    ⟨1325756, [], false, true⟩,
+    ⟨1325758, [], false, true⟩,
+    ⟨1325760, [], false, true⟩,
+    ⟨1325762, [], false, true⟩,
+    ⟨1325764, [], false, true⟩,
+    ⟨1325766, [], false, true⟩,
+    ⟨1325824, [], false, true⟩,
+    ⟨1325826, [], false, true⟩,
+    ⟨1325828, [], false, true⟩,
+    ⟨1325830, [], false, true⟩,
+    ⟨1325832, [], false, true⟩,
+    ⟨1325834, [], false, true⟩,
+    ⟨1325836, [], false, true⟩,
+    ⟨1325838, [], false, true⟩,
+    ⟨1325840, [], false, true⟩,
+    ⟨1325842, [], false, true⟩,
+    ⟨1325900, [], false, true⟩,
+    ⟨1594260, [], false, true⟩,
+    ⟨1594262, [], false, true⟩,
+    ⟨1594264, [], false, true⟩,
+    ⟨1594266, [], false, true⟩,
+    ⟨1594268, [], false, true⟩,
+    ⟨1594270, [], false, true⟩,
+    ⟨1595736, [], false, true⟩,
+    ⟨1689564, [], false, true⟩,
+    ⟨1695340, [], false, true⟩,
+    ⟨1735772, [], false, true⟩,
+    ⟨3497452, [], false, true⟩,
+    ⟨60636532, [], false, true⟩,
+    ⟨60636534, [], false, true⟩,
+    ⟨60636536, [], false, true⟩,
+    ⟨60636538, [], false, true⟩,
+    ⟨60636540, [], false, true⟩,
+    ⟨60636542, [], true, true⟩,
+    ⟨73175104, [], false, true⟩,
+    ⟨131137824, [], false, true⟩,
+    ⟨131568700, [], false, true⟩,
+    ⟨132957830, [], false, true⟩,
+    ⟨1923192980, [], false, true⟩,
+    ⟨2037895212, [], false, true⟩,
+    ⟨2304242868, [], false, true⟩,
+    ⟨2304242870, [], false, true⟩,
+    ⟨2304242872, [], false, true⟩,
+    ⟨2304242874, [], true, true⟩,
+    ⟨2428728072, [], false, true⟩,
+    ⟨4998238582, [], false, true⟩,
+    ⟨5052452116, [], false, true⟩,
+    ⟨92356703076, [], false, true⟩,
+    ⟨3509302838548, [], false, true⟩,
+    ⟨133347010429300, [], false, true⟩,
+    ⟨133369074241012, [], false, true⟩,
+    ⟨241515232484856, [], false, true⟩,
+    ⟨192576184267606052, [], false, true⟩,
+    ⟨398426779060974354, [], false, true⟩]
+  caducados := [3497454, 60674076, 131568702, 132957828, 4998238580]
+  citas := [
+    ⟨108533, 924, none, true⟩,
+    ⟨108539, 35354, none, true⟩]
+
+/-- Enlaces del BOE a DOCM-q-2002-90021 con ancla: 2, 0 no resuelven. -/
+theorem «DOCM-q-2002-90021».enlaces : bienFormada «DOCM-q-2002-90021».bloques = true ∧ fallos «DOCM-q-2002-90021».bloques = [] := by
+  decide +kernel
+
+def «DOCM-q-2010-90043».destino : Destino := ⟨(.derogada 20230326), [
+    ⟨64570, 20130613⟩,
+    ⟨82114, 20150428⟩,
+    ⟨82115, 20150428⟩,
+    ⟨101083, 20200801⟩,
+    ⟨101087, 20200801⟩,
+    ⟨101092, 20200801⟩]⟩
+
+/-- Decreto Legislativo 1/2010, de 18 de mayo, por el que se aprueba el texto refundido de la Ley de Ordenación del Territorio y de la Actividad Urbanística.: derogada 20230326; 6 enlaces, 0 en redacciones posteriores a la derogación. -/
+theorem «DOCM-q-2010-90043».enlaces : fallosDestino «DOCM-q-2010-90043».destino = [
+      (64570, .derogadaDespues),
+      (82114, .derogadaDespues),
+      (82115, .derogadaDespues),
+      (101083, .derogadaDespues),
+      (101087, .derogadaDespues),
+      (101092, .derogadaDespues)] := by
+  decide +kernel
+
+def «DOE-e-2006-90037».bloques : Norma where
+  articulos := [
+    ⟨918, [], false, true⟩,
+    ⟨920, [], false, true⟩,
+    ⟨922, [], false, true⟩,
+    ⟨924, [], true, true⟩,
+    ⟨926, [], false, true⟩,
+    ⟨928, [], false, true⟩,
+    ⟨930, [], false, true⟩,
+    ⟨932, [], false, true⟩,
+    ⟨934, [], false, true⟩,
+    ⟨976, [], false, true⟩,
+    ⟨1104, [], false, true⟩,
+    ⟨1164, [], false, true⟩,
+    ⟨1170, [], false, true⟩,
+    ⟨1174, [], false, true⟩,
+    ⟨1332, [], false, true⟩,
+    ⟨2110, [], false, true⟩,
+    ⟨2286, [], false, true⟩,
+    ⟨2288, [], false, true⟩,
+    ⟨2290, [], false, true⟩,
+    ⟨2292, [], false, true⟩,
+    ⟨2294, [], false, true⟩,
+    ⟨2296, [], false, true⟩,
+    ⟨2298, [], false, true⟩,
+    ⟨2388, [], false, true⟩,
+    ⟨2396, [], false, true⟩,
+    ⟨2422, [], false, true⟩,
+    ⟨1325676, [], false, true⟩,
+    ⟨1325678, [], false, true⟩,
+    ⟨1325680, [], false, true⟩,
+    ⟨1325682, [], false, true⟩,
+    ⟨1325684, [], false, true⟩,
+    ⟨1325686, [], false, true⟩,
+    ⟨1325688, [], false, true⟩,
+    ⟨1325690, [], false, true⟩,
+    ⟨1328564, [], false, true⟩,
+    ⟨1328566, [], false, true⟩,
+    ⟨1328568, [], false, true⟩,
+    ⟨1328570, [], false, true⟩,
+    ⟨1328572, [], false, true⟩,
+    ⟨1334340, [], false, true⟩,
+    ⟨1334342, [], false, true⟩,
+    ⟨1334344, [], false, true⟩,
+    ⟨1334346, [], false, true⟩,
+    ⟨1334348, [], false, true⟩,
+    ⟨1334350, [], false, true⟩,
+    ⟨1334352, [], false, true⟩,
+    ⟨1334354, [], false, true⟩,
+    ⟨1337228, [], false, true⟩,
+    ⟨1337230, [], false, true⟩,
+    ⟨1337232, [], false, true⟩,
+    ⟨1337234, [], false, true⟩,
+    ⟨1594260, [], false, true⟩,
+    ⟨1594262, [], false, true⟩,
+    ⟨1594264, [], false, true⟩,
+    ⟨1594270, [], false, true⟩,
+    ⟨1594272, [], false, true⟩,
+    ⟨1680900, [], false, true⟩,
+    ⟨1695340, [], false, true⟩,
+    ⟨1695342, [], false, true⟩,
+    ⟨1695344, [], false, true⟩,
+    ⟨3301068, [], false, true⟩,
+    ⟨3301072, [], false, true⟩,
+    ⟨3303956, [], false, true⟩,
+    ⟨3303960, [], false, true⟩,
+    ⟨3306844, [], false, true⟩,
+    ⟨3306848, [], false, true⟩,
+    ⟨3309732, [], false, true⟩,
+    ⟨3309736, [], false, true⟩,
+    ⟨3312620, [], false, true⟩,
+    ⟨3312624, [], false, true⟩,
+    ⟨3315508, [], false, true⟩,
+    ⟨3315512, [], false, true⟩,
+    ⟨3459908, [], false, true⟩,
+    ⟨3459910, [], false, true⟩,
+    ⟨3459912, [], false, true⟩,
+    ⟨50375616, [], false, true⟩,
+    ⟨50375618, [], false, true⟩,
+    ⟨50485364, [], false, true⟩,
+    ⟨50485366, [], true, true⟩,
+    ⟨50704848, [], false, true⟩,
+    ⟨50704850, [], false, true⟩]
+  caducados := [1328574, 1328576, 1328578, 1331452, 1331454, 1331456, 1331458, 1331460, 1331462, 1331464, 1331466, 1594266, 1594268, 3301070, 3303958, 3306846, 3309734, 3312622, 3315510, 50485360, 50485362, 50595104, 50595106]
+  citas := [
+    ⟨63853, 1334350, none, true⟩]
+
+/-- Enlaces del BOE a DOE-e-2006-90037 con ancla: 1, 0 no resuelven. -/
+theorem «DOE-e-2006-90037».enlaces : bienFormada «DOE-e-2006-90037».bloques = true ∧ fallos «DOE-e-2006-90037».bloques = [] := by
+  decide +kernel
+
+def «DOG-g-2015-90667».destino : Destino := ⟨(.derogada 20231231), [
+    ⟨71709, 20210130⟩,
+    ⟨86305, 20170101⟩,
+    ⟨93226, 20180614⟩,
+    ⟨122636, 20220101⟩]⟩
+
+/-- Decreto Legislativo 2/2015, de 12 de febrero, por el que se aprueba el texto refundido de las disposiciones legales de la Comunidad Autónoma de Galicia en materia de igualdad.: derogada 20231231; 4 enlaces, 0 en redacciones posteriores a la derogación. -/
+theorem «DOG-g-2015-90667».enlaces : fallosDestino «DOG-g-2015-90667».destino = [
+      (71709, .derogadaDespues),
+      (86305, .derogadaDespues),
+      (93226, .derogadaDespues),
+      (122636, .derogadaDespues)] := by
+  decide +kernel
+
+def «DOGC-f-1997-90001».bloques : Norma where
+  articulos := [
+    ⟨918, [], false, true⟩,
+    ⟨920, [], false, true⟩,
+    ⟨922, [], false, true⟩,
+    ⟨924, [], false, true⟩,
+    ⟨926, [], false, true⟩,
+    ⟨928, [], false, true⟩,
+    ⟨930, [], false, true⟩,
+    ⟨932, [], false, true⟩,
+    ⟨934, [], false, true⟩,
+    ⟨1070, [], false, true⟩,
+    ⟨1072, [], false, true⟩,
+    ⟨1074, [], false, true⟩,
+    ⟨1076, [], false, true⟩,
+    ⟨1078, [], false, true⟩,
+    ⟨1164, [], false, true⟩,
+    ⟨1202, [], false, true⟩,
+    ⟨1578, [], false, true⟩,
+    ⟨2362, [], false, true⟩,
+    ⟨2364, [], false, true⟩,
+    ⟨2366, [], false, true⟩,
+    ⟨2368, [], false, true⟩,
+    ⟨2370, [], false, true⟩,
+    ⟨2372, [], false, true⟩,
+    ⟨2374, [], false, true⟩,
+    ⟨2376, [], false, true⟩,
+    ⟨34888, [], false, true⟩,
+    ⟨34890, [], false, true⟩,
+    ⟨34892, [], false, true⟩,
+    ⟨34894, [], false, true⟩,
+    ⟨34896, [], false, true⟩,
+    ⟨34898, [], false, true⟩,
+    ⟨34900, [], false, true⟩,
+    ⟨34902, [], false, true⟩,
+    ⟨34904, [], false, true⟩,
+    ⟨34906, [], false, true⟩,
+    ⟨34964, [], false, true⟩,
+    ⟨34966, [], false, true⟩,
+    ⟨34968, [], false, true⟩,
+    ⟨34970, [], false, true⟩,
+    ⟨34972, [], false, true⟩,
+    ⟨34974, [], false, true⟩,
+    ⟨34976, [], false, true⟩,
+    ⟨34978, [], false, true⟩,
+    ⟨34980, [], false, true⟩,
+    ⟨34982, [], false, true⟩,
+    ⟨35040, [], false, true⟩,
+    ⟨35042, [], false, true⟩,
+    ⟨35044, [], false, true⟩,
+    ⟨35046, [], false, true⟩,
+    ⟨35048, [], false, true⟩,
+    ⟨35050, [], false, true⟩,
+    ⟨35052, [], false, true⟩,
+    ⟨35054, [], false, true⟩,
+    ⟨35056, [], false, true⟩,
+    ⟨35058, [], false, true⟩,
+    ⟨35116, [], false, true⟩,
+    ⟨35118, [], false, true⟩,
+    ⟨35120, [], false, true⟩,
+    ⟨35122, [], false, true⟩,
+    ⟨35124, [], false, true⟩,
+    ⟨35126, [], false, true⟩,
+    ⟨35128, [], false, true⟩,
+    ⟨35130, [], false, true⟩,
+    ⟨35132, [], false, true⟩,
+    ⟨35134, [], false, true⟩,
+    ⟨35192, [], false, true⟩,
+    ⟨35194, [], false, true⟩,
+    ⟨35196, [], false, true⟩,
+    ⟨35198, [], false, true⟩,
+    ⟨35200, [], false, true⟩,
+    ⟨35202, [], false, true⟩,
+    ⟨35204, [], false, true⟩,
+    ⟨35206, [], false, true⟩,
+    ⟨35208, [], false, true⟩,
+    ⟨35210, [], false, true⟩,
+    ⟨35268, [], false, true⟩,
+    ⟨35270, [], false, true⟩,
+    ⟨35272, [], false, true⟩,
+    ⟨35274, [], false, true⟩,
+    ⟨35276, [], false, true⟩,
+    ⟨35278, [], false, true⟩,
+    ⟨35280, [], false, true⟩,
+    ⟨35282, [], false, true⟩,
+    ⟨35284, [], false, true⟩,
+    ⟨35286, [], false, true⟩,
+    ⟨35344, [], false, true⟩,
+    ⟨35346, [], false, true⟩,
+    ⟨35348, [], false, true⟩,
+    ⟨35350, [], false, true⟩,
+    ⟨35352, [], false, true⟩,
+    ⟨35354, [], false, true⟩,
+    ⟨35356, [], false, true⟩,
+    ⟨35358, [], false, true⟩,
+    ⟨35360, [], false, true⟩,
+    ⟨35362, [], false, true⟩,
+    ⟨35420, [], false, true⟩,
+    ⟨35422, [], false, true⟩,
+    ⟨35424, [], false, true⟩,
+    ⟨35426, [], false, true⟩,
+    ⟨35428, [], false, true⟩,
+    ⟨35430, [], false, true⟩,
+    ⟨35432, [], false, true⟩,
+    ⟨35434, [], false, true⟩,
+    ⟨35436, [], false, true⟩,
+    ⟨35438, [], false, true⟩,
+    ⟨35496, [], false, true⟩,
+    ⟨35498, [], false, true⟩,
+    ⟨35500, [], false, true⟩,
+    ⟨35502, [], false, true⟩,
+    ⟨35504, [], false, true⟩,
+    ⟨35506, [], false, true⟩,
+    ⟨35508, [], false, true⟩,
+    ⟨35510, [], true, true⟩,
+    ⟨35512, [], false, true⟩,
+    ⟨35514, [], false, true⟩,
+    ⟨1325748, [], false, true⟩,
+    ⟨1325750, [], false, true⟩,
+    ⟨1325752, [], false, true⟩,
+    ⟨1325754, [], false, true⟩,
+    ⟨1325756, [], false, true⟩,
+    ⟨1325758, [], false, true⟩,
+    ⟨1325760, [], false, true⟩,
+    ⟨1325762, [], false, true⟩,
+    ⟨1325764, [], false, true⟩,
+    ⟨1325766, [], false, true⟩,
+    ⟨1325824, [], false, true⟩,
+    ⟨1325826, [], false, true⟩,
+    ⟨1325828, [], false, true⟩,
+    ⟨1325830, [], false, true⟩,
+    ⟨1325832, [], false, true⟩,
+    ⟨1325834, [], false, true⟩,
+    ⟨1325836, [], false, true⟩,
+    ⟨1325838, [], false, true⟩,
+    ⟨1325840, [], false, true⟩,
+    ⟨1325842, [], false, true⟩,
+    ⟨1325900, [], false, true⟩,
+    ⟨1325902, [], false, true⟩,
+    ⟨1325904, [], false, true⟩,
+    ⟨1325906, [], false, true⟩,
+    ⟨1325908, [], false, true⟩,
+    ⟨1325910, [], false, true⟩,
+    ⟨1325912, [], false, true⟩,
+    ⟨1325914, [], false, true⟩,
+    ⟨1331452, [], false, true⟩,
+    ⟨1340116, [], false, true⟩,
+    ⟨1545164, [], false, true⟩,
+    ⟨1545166, [], false, true⟩,
+    ⟨1545168, [], false, true⟩,
+    ⟨1548052, [], false, true⟩,
+    ⟨1548054, [], false, true⟩,
+    ⟨1548056, [], false, true⟩,
+    ⟨1550940, [], false, true⟩,
+    ⟨1550942, [], false, true⟩,
+    ⟨1550944, [], false, true⟩,
+    ⟨1553828, [], false, true⟩,
+    ⟨1553830, [], false, true⟩,
+    ⟨1553832, [], false, true⟩,
+    ⟨1556716, [], false, true⟩,
+    ⟨1680900, [], false, true⟩,
+    ⟨1680902, [], false, true⟩,
+    ⟨1680904, [], false, true⟩,
+    ⟨1680906, [], false, true⟩,
+    ⟨1735772, [], false, true⟩,
+    ⟨73175104, [], false, true⟩,
+    ⟨131137824, [], false, true⟩,
+    ⟨2037895212, [], false, true⟩,
+    ⟨2428728072, [], false, true⟩,
+    ⟨2507963240, [], false, true⟩,
+    ⟨72746922356, [], false, true⟩,
+    ⟨92356703076, [], false, true⟩,
+    ⟨95367639460, [], false, true⟩,
+    ⟨3507175326392, [], false, true⟩,
+    ⟨3508803806132, [], false, true⟩,
+    ⟨3508912002772, [], false, true⟩,
+    ⟨3509302838548, [], false, true⟩,
+    ⟨3621590908984, [], false, true⟩,
+    ⟨3623219388724, [], false, true⟩,
+    ⟨3623327585364, [], false, true⟩,
+    ⟨3623718421140, [], false, true⟩,
+    ⟨133347010429300, [], false, true⟩,
+    ⟨133363008495572, [], false, true⟩,
+    ⟨133363045904520, [], false, true⟩,
+    ⟨133369074241012, [], false, true⟩,
+    ⟨134491166255220, [], false, true⟩,
+    ⟨134507164321492, [], false, true⟩,
+    ⟨137694802567796, [], false, true⟩,
+    ⟨137710800634068, [], false, true⟩,
+    ⟨137710838043016, [], false, true⟩,
+    ⟨137716866379508, [], false, true⟩,
+    ⟨241515232484856, [], false, true⟩,
+    ⟨5068305638689848, [], false, true⟩,
+    ⟨5068504837658104, [], false, true⟩,
+    ⟨5233521739952696, [], false, true⟩,
+    ⟨192449457245463224, [], false, true⟩,
+    ⟨198727669093451448, [], false, true⟩,
+    ⟨7312937531431722888, [], false, true⟩,
+    ⟨277891626194405361620, [], false, true⟩,
+    ⟨277891626194470506084, [], false, true⟩,
+    ⟨10559881795389128320436, [], false, true⟩,
+    ⟨10559881795389627352852, [], false, true⟩,
+    ⟨10568521903175069971912, [], false, true⟩,
+    ⟨401275508224815377448072, [], true, true⟩,
+    ⟨401275508224821405784564, [], false, true⟩,
+    ⟨401603832320652723968996, [], false, true⟩,
+    ⟨414366433764688179223028, [], false, true⟩,
+    ⟨15260945628184802759911092, [], false, true⟩,
+    ⟨15260945628184803258943508, [], false, true⟩,
+    ⟨579915933871022517342417780, [], false, true⟩,
+    ⟨579915933871022533340484052, [], false, true⟩,
+    ⟨579915933871022533377893000, [], false, true⟩,
+    ⟨579915933871022539406229492, [], false, true⟩]
+  caducados := []
+  citas := [
+    ⟨10636, 34906, none, true⟩,
+    ⟨10637, 34906, none, true⟩,
+    ⟨8259, 35056, none, true⟩,
+    ⟨62449, 35284, none, true⟩,
+    ⟨18989, 35432, none, true⟩,
+    ⟨27766, 1325750, none, true⟩,
+    ⟨25361, 137716866379508, none, true⟩,
+    ⟨25362, 137716866379508, none, true⟩,
+    ⟨21841, 5068305638689848, none, true⟩,
+    ⟨114337, 401603832320652723968996, none, true⟩,
+    ⟨114334, 15260945628184802759911092, none, true⟩]
+
+/-- Enlaces del BOE a DOGC-f-1997-90001 con ancla: 11, 0 no resuelven. -/
+theorem «DOGC-f-1997-90001».enlaces : bienFormada «DOGC-f-1997-90001».bloques = true ∧ fallos «DOGC-f-1997-90001».bloques = [] := by
+  decide +kernel
+
+def «DOGC-f-2000-90007».bloques : Norma where
+  articulos := [
+    ⟨918, [], false, true⟩,
+    ⟨920, [], false, true⟩,
+    ⟨922, [], false, true⟩,
+    ⟨924, [], false, true⟩,
+    ⟨926, [], false, true⟩,
+    ⟨928, [], false, true⟩,
+    ⟨930, [], false, true⟩,
+    ⟨932, [], false, true⟩,
+    ⟨934, [], false, true⟩,
+    ⟨1070, [], false, true⟩,
+    ⟨1072, [], false, true⟩,
+    ⟨1074, [], false, true⟩,
+    ⟨1076, [], false, true⟩,
+    ⟨1078, [], false, true⟩,
+    ⟨1174, [], false, true⟩,
+    ⟨1952, [], false, true⟩,
+    ⟨2286, [], false, true⟩,
+    ⟨2288, [], false, true⟩,
+    ⟨2290, [], false, true⟩,
+    ⟨2362, [], false, true⟩,
+    ⟨2364, [], false, true⟩,
+    ⟨2366, [], false, true⟩,
+    ⟨2368, [], false, true⟩,
+    ⟨2370, [], false, true⟩,
+    ⟨2372, [], false, true⟩,
+    ⟨34888, [], false, true⟩,
+    ⟨34890, [], false, true⟩,
+    ⟨34892, [], false, true⟩,
+    ⟨34894, [], false, true⟩,
+    ⟨34896, [], false, true⟩,
+    ⟨34898, [], false, true⟩,
+    ⟨34900, [], false, true⟩,
+    ⟨34902, [], false, true⟩,
+    ⟨34904, [], false, true⟩,
+    ⟨34906, [], false, true⟩,
+    ⟨34964, [], false, true⟩,
+    ⟨34966, [], false, true⟩,
+    ⟨34968, [], false, true⟩,
+    ⟨34970, [], false, true⟩,
+    ⟨34972, [], false, true⟩,
+    ⟨34974, [], false, true⟩,
+    ⟨34976, [], false, true⟩,
+    ⟨34978, [], false, true⟩,
+    ⟨34980, [], false, true⟩,
+    ⟨34982, [], false, true⟩,
+    ⟨35040, [], false, true⟩,
+    ⟨35042, [], false, true⟩,
+    ⟨35044, [], false, true⟩,
+    ⟨35046, [], false, true⟩,
+    ⟨35048, [], false, true⟩,
+    ⟨35050, [], false, true⟩,
+    ⟨35052, [], true, true⟩,
+    ⟨35054, [], true, true⟩,
+    ⟨35056, [], false, true⟩,
+    ⟨35058, [], false, true⟩,
+    ⟨35116, [], false, true⟩,
+    ⟨35118, [], false, true⟩,
+    ⟨35120, [], false, true⟩,
+    ⟨35122, [], false, true⟩,
+    ⟨35124, [], false, true⟩,
+    ⟨35126, [], false, true⟩,
+    ⟨35128, [], false, true⟩,
+    ⟨35130, [], false, true⟩,
+    ⟨35132, [], false, true⟩,
+    ⟨35134, [], false, true⟩,
+    ⟨35192, [], false, true⟩,
+    ⟨35194, [], false, true⟩,
+    ⟨35196, [], false, true⟩,
+    ⟨35198, [], false, true⟩,
+    ⟨35200, [], false, true⟩,
+    ⟨35202, [], false, true⟩,
+    ⟨35204, [], false, true⟩,
+    ⟨35206, [], false, true⟩,
+    ⟨35208, [], false, true⟩,
+    ⟨35210, [], false, true⟩,
+    ⟨35268, [], false, true⟩,
+    ⟨35270, [], false, true⟩,
+    ⟨35272, [], false, true⟩,
+    ⟨35274, [], false, true⟩,
+    ⟨35276, [], false, true⟩,
+    ⟨35278, [], false, true⟩,
+    ⟨35280, [], false, true⟩,
+    ⟨35282, [], false, true⟩,
+    ⟨35284, [], false, true⟩,
+    ⟨35286, [], false, true⟩,
+    ⟨35344, [], false, true⟩,
+    ⟨35346, [], false, true⟩,
+    ⟨35348, [], false, true⟩,
+    ⟨35350, [], false, true⟩,
+    ⟨35352, [], false, true⟩,
+    ⟨35354, [], false, true⟩,
+    ⟨35356, [], false, true⟩,
+    ⟨35358, [], false, true⟩,
+    ⟨35360, [], false, true⟩,
+    ⟨35362, [], false, true⟩,
+    ⟨35420, [], false, true⟩,
+    ⟨35422, [], false, true⟩,
+    ⟨35424, [], false, true⟩,
+    ⟨35426, [], false, true⟩,
+    ⟨35428, [], false, true⟩,
+    ⟨35430, [], false, true⟩,
+    ⟨35432, [], false, true⟩,
+    ⟨35434, [], false, true⟩,
+    ⟨35436, [], false, true⟩,
+    ⟨35438, [], false, true⟩,
+    ⟨35496, [], false, true⟩,
+    ⟨35498, [], false, true⟩,
+    ⟨35500, [], false, true⟩,
+    ⟨35502, [], false, true⟩,
+    ⟨35504, [], false, true⟩,
+    ⟨35506, [], false, true⟩,
+    ⟨35508, [], false, true⟩,
+    ⟨35510, [], false, true⟩,
+    ⟨35512, [], false, true⟩,
+    ⟨35514, [], false, true⟩,
+    ⟨1325748, [], false, true⟩,
+    ⟨1325750, [], false, true⟩,
+    ⟨1325752, [], false, true⟩,
+    ⟨1325754, [], false, true⟩,
+    ⟨1325756, [], false, true⟩,
+    ⟨1325758, [], false, true⟩,
+    ⟨1325760, [], false, true⟩,
+    ⟨1325762, [], false, true⟩,
+    ⟨1325764, [], false, true⟩,
+    ⟨1325766, [], false, true⟩,
+    ⟨1325824, [], false, true⟩,
+    ⟨1325826, [], false, true⟩,
+    ⟨1325828, [], false, true⟩,
+    ⟨1325830, [], false, true⟩,
+    ⟨1325832, [], false, true⟩,
+    ⟨1325834, [], false, true⟩,
+    ⟨1325836, [], false, true⟩,
+    ⟨1325838, [], false, true⟩,
+    ⟨1325840, [], false, true⟩,
+    ⟨1325842, [], false, true⟩,
+    ⟨1325900, [], false, true⟩,
+    ⟨1325902, [], false, true⟩,
+    ⟨1325904, [], false, true⟩,
+    ⟨1325906, [], false, true⟩,
+    ⟨1325908, [], false, true⟩,
+    ⟨1325910, [], false, true⟩,
+    ⟨1325912, [], false, true⟩,
+    ⟨1325914, [], false, true⟩,
+    ⟨1325916, [], false, true⟩,
+    ⟨1325918, [], false, true⟩,
+    ⟨1325976, [], false, true⟩,
+    ⟨1325978, [], false, true⟩,
+    ⟨1325980, [], false, true⟩,
+    ⟨1325982, [], false, true⟩,
+    ⟨1325984, [], false, true⟩,
+    ⟨1325986, [], false, true⟩,
+    ⟨1325988, [], false, true⟩,
+    ⟨1325990, [], false, true⟩,
+    ⟨1325992, [], false, true⟩,
+    ⟨1325994, [], false, true⟩,
+    ⟨1326052, [], false, true⟩,
+    ⟨1326054, [], false, true⟩,
+    ⟨1326056, [], false, true⟩,
+    ⟨1326058, [], false, true⟩,
+    ⟨1326060, [], false, true⟩,
+    ⟨1326062, [], false, true⟩,
+    ⟨1326064, [], false, true⟩,
+    ⟨1331452, [], false, true⟩,
+    ⟨1545164, [], false, true⟩,
+    ⟨1545166, [], false, true⟩,
+    ⟨1545168, [], false, true⟩,
+    ⟨1545170, [], false, true⟩,
+    ⟨1545172, [], false, true⟩,
+    ⟨1548052, [], false, true⟩,
+    ⟨1548054, [], false, true⟩,
+    ⟨1548056, [], false, true⟩,
+    ⟨1548058, [], false, true⟩,
+    ⟨1548060, [], false, true⟩,
+    ⟨1550940, [], false, true⟩,
+    ⟨1553828, [], false, true⟩,
+    ⟨73175104, [], false, true⟩,
+    ⟨131137824, [], false, true⟩,
+    ⟨2037895212, [], false, true⟩,
+    ⟨2428728072, [], false, true⟩,
+    ⟨2507963240, [], false, true⟩,
+    ⟨92356703076, [], false, true⟩,
+    ⟨3507175326392, [], false, true⟩,
+    ⟨3508803806132, [], false, true⟩,
+    ⟨3508912002772, [], false, true⟩,
+    ⟨3509302838548, [], false, true⟩,
+    ⟨3623718421140, [], false, true⟩,
+    ⟨133347010429300, [], false, true⟩,
+    ⟨133363008495572, [], false, true⟩,
+    ⟨133363045904520, [], false, true⟩,
+    ⟨133369074241012, [], false, true⟩,
+    ⟨137694802567796, [], false, true⟩,
+    ⟨137710800634068, [], false, true⟩,
+    ⟨137716866379508, [], false, true⟩,
+    ⟨241515232484856, [], false, true⟩,
+    ⟨267899735557492, [], false, true⟩,
+    ⟨267915733623764, [], false, true⟩,
+    ⟨267921799369204, [], false, true⟩,
+    ⟨398426779060974354, [], false, true⟩]
+  caducados := []
+  citas := [
+    ⟨114315, 1331452, none, true⟩]
+
+/-- Enlaces del BOE a DOGC-f-2000-90007 con ancla: 1, 0 no resuelven. -/
+theorem «DOGC-f-2000-90007».enlaces : bienFormada «DOGC-f-2000-90007».bloques = true ∧ fallos «DOGC-f-2000-90007».bloques = [] := by
+  decide +kernel
+
+def «DOGC-f-2002-90023».bloques : Norma where
+  articulos := [
+    ⟨918, [], false, true⟩,
+    ⟨920, [], false, true⟩,
+    ⟨922, [], false, true⟩,
+    ⟨924, [], false, true⟩,
+    ⟨926, [], false, true⟩,
+    ⟨928, [], false, true⟩,
+    ⟨930, [], false, true⟩,
+    ⟨932, [], false, true⟩,
+    ⟨934, [], false, true⟩,
+    ⟨1104, [], false, true⟩,
+    ⟨1130, [], false, true⟩,
+    ⟨1174, [], false, true⟩,
+    ⟨34888, [], false, true⟩,
+    ⟨34890, [], false, true⟩,
+    ⟨34892, [], false, true⟩,
+    ⟨34894, [], false, true⟩,
+    ⟨34896, [], false, true⟩,
+    ⟨34898, [], false, true⟩,
+    ⟨34900, [], false, true⟩,
+    ⟨34902, [], false, true⟩,
+    ⟨34904, [], false, true⟩,
+    ⟨34906, [], false, true⟩,
+    ⟨34964, [], false, true⟩,
+    ⟨34966, [], false, true⟩,
+    ⟨34968, [], false, true⟩,
+    ⟨34970, [], false, true⟩,
+    ⟨34972, [], false, true⟩,
+    ⟨34974, [], false, true⟩,
+    ⟨34976, [], false, true⟩,
+    ⟨34978, [], false, true⟩,
+    ⟨34980, [], false, true⟩,
+    ⟨34982, [], true, true⟩,
+    ⟨35040, [], true, true⟩,
+    ⟨35042, [], true, true⟩,
+    ⟨35044, [], true, true⟩,
+    ⟨35046, [], false, true⟩,
+    ⟨35048, [], false, true⟩,
+    ⟨35050, [], false, true⟩,
+    ⟨35052, [], false, true⟩,
+    ⟨35054, [], false, true⟩,
+    ⟨35056, [], false, true⟩,
+    ⟨35058, [], false, true⟩,
+    ⟨35116, [], false, true⟩,
+    ⟨35118, [], false, true⟩,
+    ⟨35120, [], false, true⟩,
+    ⟨35122, [], false, true⟩,
+    ⟨35124, [], false, true⟩,
+    ⟨35126, [], false, true⟩,
+    ⟨41992, [], false, true⟩,
+    ⟨42018, [], false, true⟩,
+    ⟨1595736, [], false, true⟩,
+    ⟨1680900, [], false, true⟩,
+    ⟨1680902, [], false, true⟩,
+    ⟨1695340, [], false, true⟩,
+    ⟨73175104, [], false, true⟩,
+    ⟨131137824, [], false, true⟩,
+    ⟨2037895212, [], false, true⟩,
+    ⟨134491166255220, [], false, true⟩,
+    ⟨134507164321492, [], false, true⟩,
+    ⟨134513230066932, [], false, true⟩,
+    ⟨241515232484856, [], false, true⟩]
+  caducados := [1164]
+  citas := [
+    ⟨46622, 918, none, true⟩,
+    ⟨38325, 34966, none, true⟩,
+    ⟨46624, 34982, none, true⟩]
+
+/-- Enlaces del BOE a DOGC-f-2002-90023 con ancla: 3, 1 no resuelven:
+* enlace 46624: BOE-A-2009-17181 (Artículo 62. Atribuciones del Consejo de Dirección.) → #a29: `sinContenido` -/
+theorem «DOGC-f-2002-90023».enlaces : bienFormada «DOGC-f-2002-90023».bloques = true ∧ fallos «DOGC-f-2002-90023».bloques = [
+      ⟨46624, .sinContenido⟩] := by
+  decide +kernel
+
+def «DOGC-f-2002-90024».bloques : Norma where
+  articulos := [
+    ⟨918, [], false, true⟩,
+    ⟨920, [], false, true⟩,
+    ⟨922, [], false, true⟩,
+    ⟨924, [], false, true⟩,
+    ⟨926, [], false, true⟩,
+    ⟨928, [], false, true⟩,
+    ⟨930, [], false, true⟩,
+    ⟨932, [], false, true⟩,
+    ⟨934, [], false, true⟩,
+    ⟨1104, [], false, true⟩,
+    ⟨1130, [], false, true⟩,
+    ⟨1134, [], false, true⟩,
+    ⟨1164, [], false, true⟩,
+    ⟨1170, [], false, true⟩,
+    ⟨1174, [], false, true⟩,
+    ⟨1202, [], false, true⟩,
+    ⟨2286, [], false, true⟩,
+    ⟨2288, [], false, true⟩,
+    ⟨2290, [], false, true⟩,
+    ⟨2292, [], false, true⟩,
+    ⟨2294, [], false, true⟩,
+    ⟨2296, [], false, true⟩,
+    ⟨34888, [], false, true⟩,
+    ⟨34890, [], false, true⟩,
+    ⟨34892, [], false, true⟩,
+    ⟨34894, [], false, true⟩,
+    ⟨34896, [], false, true⟩,
+    ⟨34898, [], false, true⟩,
+    ⟨34900, [], false, true⟩,
+    ⟨34902, [], false, true⟩,
+    ⟨34904, [], false, true⟩,
+    ⟨34906, [], false, true⟩,
+    ⟨34964, [], false, true⟩,
+    ⟨34966, [], false, true⟩,
+    ⟨34968, [], false, true⟩,
+    ⟨34970, [], false, true⟩,
+    ⟨34972, [], false, true⟩,
+    ⟨34974, [], false, true⟩,
+    ⟨34976, [], false, true⟩,
+    ⟨34978, [], false, true⟩,
+    ⟨34980, [], false, true⟩,
+    ⟨34982, [], false, true⟩,
+    ⟨35040, [], false, true⟩,
+    ⟨35042, [], false, true⟩,
+    ⟨35044, [], false, true⟩,
+    ⟨35046, [], false, true⟩,
+    ⟨35048, [], false, true⟩,
+    ⟨35050, [], false, true⟩,
+    ⟨35052, [], false, true⟩,
+    ⟨35054, [], false, true⟩,
+    ⟨35056, [], false, true⟩,
+    ⟨35058, [], false, true⟩,
+    ⟨35116, [], false, true⟩,
+    ⟨35118, [], false, true⟩,
+    ⟨35120, [], false, true⟩,
+    ⟨35122, [], false, true⟩,
+    ⟨35124, [], false, true⟩,
+    ⟨35126, [], false, true⟩,
+    ⟨35128, [], false, true⟩,
+    ⟨35130, [], false, true⟩,
+    ⟨35132, [], false, true⟩,
+    ⟨35134, [], false, true⟩,
+    ⟨35192, [], false, true⟩,
+    ⟨35194, [], false, true⟩,
+    ⟨35196, [], false, true⟩,
+    ⟨35198, [], false, true⟩,
+    ⟨35200, [], false, true⟩,
+    ⟨35202, [], false, true⟩,
+    ⟨35204, [], false, true⟩,
+    ⟨35206, [], false, true⟩,
+    ⟨35208, [], false, true⟩,
+    ⟨35210, [], false, true⟩,
+    ⟨35268, [], false, true⟩,
+    ⟨35270, [], false, true⟩,
+    ⟨35272, [], false, true⟩,
+    ⟨35274, [], false, true⟩,
+    ⟨35276, [], false, true⟩,
+    ⟨35278, [], false, true⟩,
+    ⟨35280, [], false, true⟩,
+    ⟨35282, [], false, true⟩,
+    ⟨35284, [], false, true⟩,
+    ⟨35286, [], false, true⟩,
+    ⟨35344, [], false, true⟩,
+    ⟨35346, [], false, true⟩,
+    ⟨35348, [], false, true⟩,
+    ⟨35350, [], false, true⟩,
+    ⟨35352, [], false, true⟩,
+    ⟨35354, [], false, true⟩,
+    ⟨35356, [], false, true⟩,
+    ⟨35358, [], false, true⟩,
+    ⟨35360, [], false, true⟩,
+    ⟨35362, [], false, true⟩,
+    ⟨35420, [], false, true⟩,
+    ⟨35422, [], false, true⟩,
+    ⟨35424, [], false, true⟩,
+    ⟨35426, [], false, true⟩,
+    ⟨35428, [], false, true⟩,
+    ⟨35430, [], false, true⟩,
+    ⟨35432, [], false, true⟩,
+    ⟨35434, [], false, true⟩,
+    ⟨35436, [], false, true⟩,
+    ⟨35438, [], false, true⟩,
+    ⟨35496, [], false, true⟩,
+    ⟨35498, [], false, true⟩,
+    ⟨35500, [], false, true⟩,
+    ⟨35502, [], false, true⟩,
+    ⟨35504, [], false, true⟩,
+    ⟨35506, [], false, true⟩,
+    ⟨35508, [], false, true⟩,
+    ⟨35510, [], false, true⟩,
+    ⟨35512, [], false, true⟩,
+    ⟨35514, [], false, true⟩,
+    ⟨41992, [], false, true⟩,
+    ⟨42018, [], false, true⟩,
+    ⟨42022, [], false, true⟩,
+    ⟨42980, [], false, true⟩,
+    ⟨1325676, [], false, true⟩,
+    ⟨1325678, [], false, true⟩,
+    ⟨1325680, [], false, true⟩,
+    ⟨1325682, [], false, true⟩,
+    ⟨1325684, [], false, true⟩,
+    ⟨1325686, [], false, true⟩,
+    ⟨1325688, [], false, true⟩,
+    ⟨1325748, [], false, true⟩,
+    ⟨1325750, [], false, true⟩,
+    ⟨1325752, [], false, true⟩,
+    ⟨1325754, [], false, true⟩,
+    ⟨1325756, [], false, true⟩,
+    ⟨1325758, [], false, true⟩,
+    ⟨1325760, [], false, true⟩,
+    ⟨1325762, [], false, true⟩,
+    ⟨1325764, [], false, true⟩,
+    ⟨1328564, [], false, true⟩,
+    ⟨1343004, [], false, true⟩,
+    ⟨1343006, [], false, true⟩,
+    ⟨1345892, [], false, true⟩,
+    ⟨1348780, [], false, true⟩,
+    ⟨1595736, [], false, true⟩,
+    ⟨1633280, [], false, true⟩,
+    ⟨1637580, [], false, true⟩,
+    ⟨1680900, [], false, true⟩,
+    ⟨1680902, [], false, true⟩,
+    ⟨1695342, [], false, true⟩,
+    ⟨1695344, [], false, true⟩,
+    ⟨1735772, [], false, true⟩,
+    ⟨3301068, [], false, true⟩,
+    ⟨3301070, [], false, true⟩,
+    ⟨3303956, [], false, true⟩,
+    ⟨3303958, [], false, true⟩,
+    ⟨3306844, [], false, true⟩,
+    ⟨3309732, [], false, true⟩,
+    ⟨3312620, [], false, true⟩,
+    ⟨50375620, [], true, true⟩,
+    ⟨50375622, [], false, true⟩,
+    ⟨62064680, [], false, true⟩,
+    ⟨73175104, [], false, true⟩,
+    ⟨1918803220, [], false, true⟩,
+    ⟨1922863748, [], false, true⟩,
+    ⟨1923302724, [], false, true⟩,
+    ⟨1931423780, [], false, true⟩,
+    ⟨1947775636, [], false, true⟩,
+    ⟨1947995124, [], false, true⟩,
+    ⟨2037895212, [], false, true⟩,
+    ⟨137694802567796, [], false, true⟩,
+    ⟨137710800634068, [], false, true⟩,
+    ⟨241515232484856, [], false, true⟩,
+    ⟨21666080265314330288184, [], false, true⟩]
+  caducados := [1325690, 1695340, 50375616, 50375618, 92365986704]
+  citas := [
+    ⟨31245, 928, none, true⟩,
+    ⟨46311, 932, none, true⟩,
+    ⟨46315, 932, none, true⟩,
+    ⟨83610, 932, none, true⟩,
+    ⟨83613, 932, none, true⟩,
+    ⟨86732, 932, none, true⟩,
+    ⟨90086, 932, none, true⟩,
+    ⟨33824, 35198, none, true⟩,
+    ⟨38336, 35198, none, true⟩,
+    ⟨45621, 35198, none, true⟩,
+    ⟨53466, 35198, none, true⟩,
+    ⟨114330, 35284, none, true⟩,
+    ⟨114332, 35284, none, true⟩,
+    ⟨114333, 35284, none, true⟩,
+    ⟨39453, 35346, none, true⟩,
+    ⟨42115, 35346, none, true⟩,
+    ⟨54864, 35346, none, true⟩,
+    ⟨54868, 35346, none, true⟩,
+    ⟨124909, 35346, none, true⟩,
+    ⟨91143, 35354, none, true⟩,
+    ⟨105690, 35422, none, true⟩,
+    ⟨105691, 35422, none, true⟩,
+    ⟨105692, 35422, none, true⟩,
+    ⟨109889, 35506, none, true⟩,
+    ⟨109891, 35512, none, true⟩,
+    ⟨48540, 42022, none, true⟩,
+    ⟨83611, 1325748, none, true⟩,
+    ⟨109892, 1947995124, none, true⟩]
+
+/-- Enlaces del BOE a DOGC-f-2002-90024 con ancla: 28, 0 no resuelven. -/
+theorem «DOGC-f-2002-90024».enlaces : bienFormada «DOGC-f-2002-90024».bloques = true ∧ fallos «DOGC-f-2002-90024».bloques = [] := by
+  decide +kernel
+
+def «DOGC-f-2002-90025».destino : Destino := ⟨(.derogada 20220729), [
+    ⟨71999, 20140131⟩,
+    ⟨90093, 20170331⟩,
+    ⟨124912, 20220101⟩]⟩
+
+/-- Decreto Legislativo 4/2002, de 24 de diciembre, por el que se aprueba el Texto refundido de la Ley del Instituto Catalán de Finanzas.: derogada 20220729; 3 enlaces, 0 en redacciones posteriores a la derogación. -/
+theorem «DOGC-f-2002-90025».enlaces : fallosDestino «DOGC-f-2002-90025».destino = [
+      (71999, .derogadaDespues),
+      (90093, .derogadaDespues),
+      (124912, .derogadaDespues)] := by
+  decide +kernel
+
+def «DOGC-f-2003-90008».bloques : Norma where
+  articulos := [
+    ⟨918, [], false, true⟩,
+    ⟨920, [], false, true⟩,
+    ⟨922, [], false, true⟩,
+    ⟨924, [], false, true⟩,
+    ⟨926, [], false, true⟩,
+    ⟨928, [], false, true⟩,
+    ⟨930, [], false, true⟩,
+    ⟨932, [], false, true⟩,
+    ⟨934, [], false, true⟩,
+    ⟨1104, [], false, true⟩,
+    ⟨1130, [], false, true⟩,
+    ⟨1164, [], false, true⟩,
+    ⟨1174, [], false, true⟩,
+    ⟨1202, [], false, true⟩,
+    ⟨1952, [], false, true⟩,
+    ⟨2396, [], false, true⟩,
+    ⟨2422, [], false, true⟩,
+    ⟨2426, [], false, true⟩,
+    ⟨34888, [], false, true⟩,
+    ⟨34890, [], false, true⟩,
+    ⟨34892, [], false, true⟩,
+    ⟨34894, [], false, true⟩,
+    ⟨34896, [], false, true⟩,
+    ⟨34898, [], false, true⟩,
+    ⟨34900, [], false, true⟩,
+    ⟨34902, [], false, true⟩,
+    ⟨34904, [], false, true⟩,
+    ⟨34906, [], false, true⟩,
+    ⟨34964, [], false, true⟩,
+    ⟨34966, [], false, true⟩,
+    ⟨34968, [], false, true⟩,
+    ⟨34970, [], false, true⟩,
+    ⟨34972, [], false, true⟩,
+    ⟨34974, [], false, true⟩,
+    ⟨34976, [], false, true⟩,
+    ⟨34978, [], false, true⟩,
+    ⟨34980, [], false, true⟩,
+    ⟨34982, [], false, true⟩,
+    ⟨35040, [], false, true⟩,
+    ⟨35042, [], false, true⟩,
+    ⟨35044, [], false, true⟩,
+    ⟨35046, [], false, true⟩,
+    ⟨35048, [], false, true⟩,
+    ⟨35050, [], false, true⟩,
+    ⟨35052, [], false, true⟩,
+    ⟨35054, [], false, true⟩,
+    ⟨35056, [], false, true⟩,
+    ⟨35058, [], false, true⟩,
+    ⟨35116, [], false, true⟩,
+    ⟨35118, [], false, true⟩,
+    ⟨35120, [], false, true⟩,
+    ⟨35122, [], false, true⟩,
+    ⟨35124, [], false, true⟩,
+    ⟨35126, [], false, true⟩,
+    ⟨35128, [], false, true⟩,
+    ⟨35130, [], false, true⟩,
+    ⟨35132, [], false, true⟩,
+    ⟨35134, [], false, true⟩,
+    ⟨35192, [], false, true⟩,
+    ⟨35194, [], false, true⟩,
+    ⟨35196, [], false, true⟩,
+    ⟨35198, [], false, true⟩,
+    ⟨35200, [], false, true⟩,
+    ⟨35202, [], false, true⟩,
+    ⟨35204, [], false, true⟩,
+    ⟨35206, [], false, true⟩,
+    ⟨35208, [], false, true⟩,
+    ⟨35210, [], false, true⟩,
+    ⟨35268, [], false, true⟩,
+    ⟨35270, [], false, true⟩,
+    ⟨35272, [], false, true⟩,
+    ⟨35274, [], false, true⟩,
+    ⟨35276, [], false, true⟩,
+    ⟨35278, [], false, true⟩,
+    ⟨35280, [], false, true⟩,
+    ⟨35282, [], false, true⟩,
+    ⟨35284, [], false, true⟩,
+    ⟨35286, [], false, true⟩,
+    ⟨35344, [], false, true⟩,
+    ⟨35346, [], false, true⟩,
+    ⟨35348, [], false, true⟩,
+    ⟨35350, [], false, true⟩,
+    ⟨35352, [], false, true⟩,
+    ⟨35354, [], false, true⟩,
+    ⟨35356, [], false, true⟩,
+    ⟨35358, [], false, true⟩,
+    ⟨35360, [], false, true⟩,
+    ⟨35362, [], false, true⟩,
+    ⟨35420, [], false, true⟩,
+    ⟨35422, [], false, true⟩,
+    ⟨35424, [], false, true⟩,
+    ⟨35426, [], false, true⟩,
+    ⟨35428, [], false, true⟩,
+    ⟨35430, [], false, true⟩,
+    ⟨35432, [], false, true⟩,
+    ⟨35434, [], false, true⟩,
+    ⟨35436, [], false, true⟩,
+    ⟨35438, [], false, true⟩,
+    ⟨35496, [], false, true⟩,
+    ⟨35498, [], false, true⟩,
+    ⟨35500, [], false, true⟩,
+    ⟨35502, [], false, true⟩,
+    ⟨35504, [], false, true⟩,
+    ⟨35506, [], false, true⟩,
+    ⟨35508, [], false, true⟩,
+    ⟨35510, [], false, true⟩,
+    ⟨35512, [], false, true⟩,
+    ⟨35514, [], false, true⟩,
+    ⟨41992, [], false, true⟩,
+    ⟨42018, [], false, true⟩,
+    ⟨91088, [], false, true⟩,
+    ⟨91114, [], false, true⟩,
+    ⟨91118, [], false, true⟩,
+    ⟨92076, [], false, true⟩,
+    ⟨92228, [], false, true⟩,
+    ⟨92254, [], false, true⟩,
+    ⟨92258, [], false, true⟩,
+    ⟨1325676, [], false, true⟩,
+    ⟨1325748, [], false, true⟩,
+    ⟨1325750, [], false, true⟩,
+    ⟨1325752, [], false, true⟩,
+    ⟨1325754, [], false, true⟩,
+    ⟨1325756, [], false, true⟩,
+    ⟨1325758, [], false, true⟩,
+    ⟨1325760, [], false, true⟩,
+    ⟨1325762, [], false, true⟩,
+    ⟨1325764, [], false, true⟩,
+    ⟨1325766, [], false, true⟩,
+    ⟨1325824, [], false, true⟩,
+    ⟨1325826, [], false, true⟩,
+    ⟨1325828, [], false, true⟩,
+    ⟨1325830, [], false, true⟩,
+    ⟨1325832, [], false, true⟩,
+    ⟨1325834, [], false, true⟩,
+    ⟨1325836, [], false, true⟩,
+    ⟨1325838, [], false, true⟩,
+    ⟨1325840, [], false, true⟩,
+    ⟨1325842, [], false, true⟩,
+    ⟨1325900, [], false, true⟩,
+    ⟨1325902, [], false, true⟩,
+    ⟨1325904, [], false, true⟩,
+    ⟨1325906, [], false, true⟩,
+    ⟨1325908, [], false, true⟩,
+    ⟨1325910, [], false, true⟩,
+    ⟨1325912, [], false, true⟩,
+    ⟨1325914, [], false, true⟩,
+    ⟨1325916, [], false, true⟩,
+    ⟨1325918, [], false, true⟩,
+    ⟨1325976, [], false, true⟩,
+    ⟨1325978, [], false, true⟩,
+    ⟨1325980, [], false, true⟩,
+    ⟨1325982, [], false, true⟩,
+    ⟨1325984, [], false, true⟩,
+    ⟨1325986, [], false, true⟩,
+    ⟨1325988, [], false, true⟩,
+    ⟨1325990, [], false, true⟩,
+    ⟨1325992, [], false, true⟩,
+    ⟨1325994, [], false, true⟩,
+    ⟨1326052, [], false, true⟩,
+    ⟨1326054, [], false, true⟩,
+    ⟨1326056, [], false, true⟩,
+    ⟨1326058, [], false, true⟩,
+    ⟨1326060, [], false, true⟩,
+    ⟨1326062, [], false, true⟩,
+    ⟨1326064, [], false, true⟩,
+    ⟨1326066, [], false, true⟩,
+    ⟨1326068, [], false, true⟩,
+    ⟨1326070, [], false, true⟩,
+    ⟨1326128, [], false, true⟩,
+    ⟨1326130, [], false, true⟩,
+    ⟨1326132, [], false, true⟩,
+    ⟨1326134, [], false, true⟩,
+    ⟨1326136, [], false, true⟩,
+    ⟨1326138, [], false, true⟩,
+    ⟨1326140, [], false, true⟩,
+    ⟨1326142, [], false, true⟩,
+    ⟨1326144, [], false, true⟩,
+    ⟨1326208, [], false, true⟩,
+    ⟨1326210, [], false, true⟩,
+    ⟨1326212, [], false, true⟩,
+    ⟨1326214, [], false, true⟩,
+    ⟨1326216, [], false, true⟩,
+    ⟨1326218, [], false, true⟩,
+    ⟨1326220, [], false, true⟩,
+    ⟨1326222, [], false, true⟩,
+    ⟨1326280, [], false, true⟩,
+    ⟨1326282, [], false, true⟩,
+    ⟨1326284, [], false, true⟩,
+    ⟨1326286, [], false, true⟩,
+    ⟨1326288, [], false, true⟩,
+    ⟨1326290, [], false, true⟩,
+    ⟨1326292, [], false, true⟩,
+    ⟨1326294, [], false, true⟩,
+    ⟨1326296, [], false, true⟩,
+    ⟨1326298, [], false, true⟩,
+    ⟨1326356, [], false, true⟩,
+    ⟨1326358, [], false, true⟩,
+    ⟨1326360, [], false, true⟩,
+    ⟨1326362, [], false, true⟩,
+    ⟨1326364, [], false, true⟩,
+    ⟨1326366, [], false, true⟩,
+    ⟨1326368, [], false, true⟩,
+    ⟨1326370, [], false, true⟩,
+    ⟨1326372, [], false, true⟩,
+    ⟨1326374, [], false, true⟩,
+    ⟨1326432, [], false, true⟩,
+    ⟨1326434, [], false, true⟩,
+    ⟨1326436, [], false, true⟩,
+    ⟨1326438, [], false, true⟩,
+    ⟨1326440, [], false, true⟩,
+    ⟨1326442, [], false, true⟩,
+    ⟨1326444, [], false, true⟩,
+    ⟨1326446, [], false, true⟩,
+    ⟨1326448, [], false, true⟩,
+    ⟨1326450, [], false, true⟩,
+    ⟨1328636, [], false, true⟩,
+    ⟨1328638, [], false, true⟩,
+    ⟨1328640, [], false, true⟩,
+    ⟨1328642, [], false, true⟩,
+    ⟨1328644, [], false, true⟩,
+    ⟨1328646, [], false, true⟩,
+    ⟨1328648, [], false, true⟩,
+    ⟨1328650, [], false, true⟩,
+    ⟨1328652, [], false, true⟩,
+    ⟨1328654, [], false, true⟩,
+    ⟨1328712, [], false, true⟩,
+    ⟨1328714, [], false, true⟩,
+    ⟨1328716, [], false, true⟩,
+    ⟨1328718, [], false, true⟩,
+    ⟨1328720, [], false, true⟩,
+    ⟨1328722, [], false, true⟩,
+    ⟨1328724, [], false, true⟩,
+    ⟨1328726, [], false, true⟩,
+    ⟨1328728, [], false, true⟩,
+    ⟨1328730, [], false, true⟩,
+    ⟨1328788, [], false, true⟩,
+    ⟨1328790, [], false, true⟩,
+    ⟨1328792, [], false, true⟩,
+    ⟨1328794, [], false, true⟩,
+    ⟨1328796, [], false, true⟩,
+    ⟨1328798, [], false, true⟩,
+    ⟨1328800, [], false, true⟩,
+    ⟨1328802, [], false, true⟩,
+    ⟨1328804, [], false, true⟩,
+    ⟨1328806, [], false, true⟩,
+    ⟨1328864, [], false, true⟩,
+    ⟨1328866, [], false, true⟩,
+    ⟨1328868, [], false, true⟩,
+    ⟨1328870, [], false, true⟩,
+    ⟨1328872, [], false, true⟩,
+    ⟨1328874, [], false, true⟩,
+    ⟨1328876, [], false, true⟩,
+    ⟨1328878, [], false, true⟩,
+    ⟨1328880, [], false, true⟩,
+    ⟨1328882, [], false, true⟩,
+    ⟨1328940, [], false, true⟩,
+    ⟨1328942, [], false, true⟩,
+    ⟨1328944, [], false, true⟩,
+    ⟨1328946, [], false, true⟩,
+    ⟨1328948, [], false, true⟩,
+    ⟨1328950, [], false, true⟩,
+    ⟨1328952, [], false, true⟩,
+    ⟨1328954, [], false, true⟩,
+    ⟨1328956, [], false, true⟩,
+    ⟨1328958, [], false, true⟩,
+    ⟨1329016, [], false, true⟩,
+    ⟨1329018, [], false, true⟩,
+    ⟨1329020, [], false, true⟩,
+    ⟨1329022, [], false, true⟩,
+    ⟨1329024, [], false, true⟩,
+    ⟨1329026, [], false, true⟩,
+    ⟨1329028, [], false, true⟩,
+    ⟨1329030, [], false, true⟩,
+    ⟨1329110, [], false, true⟩,
+    ⟨1329168, [], false, true⟩,
+    ⟨1329170, [], false, true⟩,
+    ⟨1329172, [], true, true⟩,
+    ⟨1329248, [], false, true⟩,
+    ⟨1329250, [], false, true⟩,
+    ⟨1329252, [], false, true⟩,
+    ⟨1329254, [], false, true⟩,
+    ⟨1329256, [], false, true⟩,
+    ⟨1329258, [], false, true⟩,
+    ⟨1329260, [], false, true⟩,
+    ⟨1329262, [], false, true⟩,
+    ⟨1329320, [], false, true⟩,
+    ⟨1329322, [], false, true⟩,
+    ⟨1329324, [], false, true⟩,
+    ⟨1329326, [], false, true⟩,
+    ⟨1329328, [], false, true⟩,
+    ⟨1329330, [], false, true⟩,
+    ⟨1329332, [], false, true⟩,
+    ⟨1329334, [], false, true⟩,
+    ⟨1329336, [], false, true⟩,
+    ⟨1329338, [], false, true⟩,
+    ⟨1331524, [], false, true⟩,
+    ⟨1331526, [], false, true⟩,
+    ⟨1331528, [], false, true⟩,
+    ⟨1331530, [], false, true⟩,
+    ⟨1331532, [], false, true⟩,
+    ⟨1331534, [], false, true⟩,
+    ⟨1331536, [], false, true⟩,
+    ⟨1594260, [], false, true⟩,
+    ⟨1594262, [], false, true⟩,
+    ⟨1594264, [], false, true⟩,
+    ⟨1594266, [], false, true⟩,
+    ⟨1594268, [], false, true⟩,
+    ⟨1594270, [], false, true⟩,
+    ⟨1594272, [], false, true⟩,
+    ⟨1594274, [], false, true⟩,
+    ⟨1595736, [], false, true⟩,
+    ⟨1631804, [], false, true⟩,
+    ⟨1680900, [], false, true⟩,
+    ⟨1680902, [], false, true⟩,
+    ⟨1735772, [], false, true⟩,
+    ⟨3461384, [], false, true⟩,
+    ⟨3498928, [], false, true⟩,
+    ⟨3504704, [], false, true⟩,
+    ⟨3504730, [], false, true⟩,
+    ⟨3504734, [], false, true⟩,
+    ⟨3505692, [], false, true⟩,
+    ⟨60636532, [], false, true⟩,
+    ⟨60636534, [], false, true⟩,
+    ⟨60636536, [], false, true⟩,
+    ⟨60636538, [], false, true⟩,
+    ⟨60636540, [], false, true⟩,
+    ⟨60636542, [], false, true⟩,
+    ⟨60636544, [], false, true⟩,
+    ⟨60636546, [], false, true⟩,
+    ⟨60674076, [], false, true⟩,
+    ⟨60674078, [], false, true⟩,
+    ⟨60674080, [], false, true⟩,
+    ⟨73175104, [], false, true⟩,
+    ⟨131137824, [], false, true⟩,
+    ⟨132959304, [], false, true⟩,
+    ⟨133178792, [], false, true⟩,
+    ⟨133216336, [], false, true⟩,
+    ⟨1936252516, [], false, true⟩,
+    ⟨2037895212, [], false, true⟩,
+    ⟨2304242868, [], false, true⟩,
+    ⟨2304242870, [], false, true⟩,
+    ⟨2304242872, [], false, true⟩,
+    ⟨2304242874, [], false, true⟩,
+    ⟨2304242876, [], false, true⟩,
+    ⟨2304242878, [], false, true⟩,
+    ⟨5062220808, [], false, true⟩,
+    ⟨72909782452, [], false, true⟩,
+    ⟨72918122996, [], false, true⟩,
+    ⟨111231168389278, [], true, true⟩,
+    ⟨111237186094676, [], true, true⟩,
+    ⟨111237482184126, [], true, true⟩,
+    ⟨133347010429300, [], false, true⟩,
+    ⟨133363008495572, [], false, true⟩,
+    ⟨133369074241012, [], false, true⟩,
+    ⟨134491166255220, [], false, true⟩,
+    ⟨134507164321492, [], false, true⟩,
+    ⟨134513230066932, [], false, true⟩,
+    ⟨137694802567796, [], false, true⟩,
+    ⟨137710800634068, [], false, true⟩,
+    ⟨241515232484856, [], false, true⟩]
+  caducados := [1326146, 1326204, 1326206, 1329032, 1329034, 1329092, 1329094, 1329096, 1329098, 1329100, 1329102, 1329104, 1329106, 1329108, 1329174, 1329176, 1329178, 1329180, 1329182, 1329184, 1329186, 1329244, 1329246]
+  citas := [
+    ⟨9441, 35346, none, true⟩,
+    ⟨46606, 1326068, none, true⟩,
+    ⟨53463, 1326068, none, true⟩,
+    ⟨46605, 1326070, none, true⟩,
+    ⟨46607, 1326130, none, true⟩,
+    ⟨46609, 1326130, none, true⟩,
+    ⟨46621, 1326130, none, true⟩,
+    ⟨151129, 1326368, none, true⟩,
+    ⟨46670, 1328876, none, true⟩,
+    ⟨49885, 134513230066932, none, true⟩]
+
+/-- Enlaces del BOE a DOGC-f-2003-90008 con ancla: 10, 0 no resuelven. -/
+theorem «DOGC-f-2003-90008».enlaces : bienFormada «DOGC-f-2003-90008».bloques = true ∧ fallos «DOGC-f-2003-90008».bloques = [] := by
+  decide +kernel
+
+def «DOGC-f-2003-90016».bloques : Norma where
+  articulos := [
+    ⟨918, [], false, true⟩,
+    ⟨920, [], false, true⟩,
+    ⟨922, [], false, true⟩,
+    ⟨924, [], false, true⟩,
+    ⟨926, [], false, true⟩,
+    ⟨928, [], false, true⟩,
+    ⟨930, [], false, true⟩,
+    ⟨932, [], false, true⟩,
+    ⟨934, [], false, true⟩,
+    ⟨1104, [], false, true⟩,
+    ⟨1164, [], false, true⟩,
+    ⟨1170, [], false, true⟩,
+    ⟨1174, [], false, true⟩,
+    ⟨1202, [], false, true⟩,
+    ⟨2396, [], false, true⟩,
+    ⟨2422, [], false, true⟩,
+    ⟨34888, [], false, true⟩,
+    ⟨34890, [], false, true⟩,
+    ⟨34892, [], false, true⟩,
+    ⟨34894, [], false, true⟩,
+    ⟨34896, [], false, true⟩,
+    ⟨34898, [], false, true⟩,
+    ⟨34900, [], false, true⟩,
+    ⟨34902, [], false, true⟩,
+    ⟨34904, [], false, true⟩,
+    ⟨34906, [], false, true⟩,
+    ⟨34964, [], false, true⟩,
+    ⟨34966, [], false, true⟩,
+    ⟨34968, [], false, true⟩,
+    ⟨34970, [], false, true⟩,
+    ⟨34972, [], false, true⟩,
+    ⟨34974, [], false, true⟩,
+    ⟨34976, [], false, true⟩,
+    ⟨34978, [], false, true⟩,
+    ⟨34980, [], false, true⟩,
+    ⟨34982, [], false, true⟩,
+    ⟨35040, [], false, true⟩,
+    ⟨35042, [], false, true⟩,
+    ⟨35044, [], false, true⟩,
+    ⟨35046, [], false, true⟩,
+    ⟨35048, [], false, true⟩,
+    ⟨35050, [], false, true⟩,
+    ⟨35052, [], true, true⟩,
+    ⟨35054, [], false, true⟩,
+    ⟨35056, [], false, true⟩,
+    ⟨35058, [], false, true⟩,
+    ⟨35116, [], true, true⟩,
+    ⟨35118, [], true, true⟩,
+    ⟨35120, [], true, true⟩,
+    ⟨35122, [], true, true⟩,
+    ⟨35124, [], false, true⟩,
+    ⟨35126, [], false, true⟩,
+    ⟨35128, [], false, true⟩,
+    ⟨35130, [], false, true⟩,
+    ⟨35132, [], false, true⟩,
+    ⟨35134, [], false, true⟩,
+    ⟨35192, [], false, true⟩,
+    ⟨35194, [], false, true⟩,
+    ⟨35196, [], false, true⟩,
+    ⟨35198, [], false, true⟩,
+    ⟨35200, [], false, true⟩,
+    ⟨35202, [], false, true⟩,
+    ⟨35204, [], false, true⟩,
+    ⟨35206, [], false, true⟩,
+    ⟨35208, [], false, true⟩,
+    ⟨35210, [], false, true⟩,
+    ⟨35268, [], false, true⟩,
+    ⟨35270, [], false, true⟩,
+    ⟨35272, [], false, true⟩,
+    ⟨35274, [], false, true⟩,
+    ⟨35276, [], false, true⟩,
+    ⟨35278, [], false, true⟩,
+    ⟨35280, [], false, true⟩,
+    ⟨35282, [], false, true⟩,
+    ⟨35284, [], false, true⟩,
+    ⟨35286, [], false, true⟩,
+    ⟨35344, [], false, true⟩,
+    ⟨35346, [], false, true⟩,
+    ⟨35348, [], false, true⟩,
+    ⟨35350, [], false, true⟩,
+    ⟨35352, [], false, true⟩,
+    ⟨35354, [], false, true⟩,
+    ⟨35356, [], false, true⟩,
+    ⟨35358, [], false, true⟩,
+    ⟨35360, [], false, true⟩,
+    ⟨35362, [], false, true⟩,
+    ⟨35420, [], false, true⟩,
+    ⟨35422, [], false, true⟩,
+    ⟨36562, [], false, true⟩,
+    ⟨36564, [], false, true⟩,
+    ⟨36566, [], false, true⟩,
+    ⟨36568, [], false, true⟩,
+    ⟨36570, [], false, true⟩,
+    ⟨36572, [], false, true⟩,
+    ⟨36574, [], false, true⟩,
+    ⟨36576, [], false, true⟩,
+    ⟨41992, [], false, true⟩,
+    ⟨91088, [], false, true⟩,
+    ⟨91114, [], false, true⟩,
+    ⟨92076, [], false, true⟩,
+    ⟨1328564, [], false, true⟩,
+    ⟨1337228, [], false, true⟩,
+    ⟨1337230, [], false, true⟩,
+    ⟨1337232, [], false, true⟩,
+    ⟨1340116, [], false, true⟩,
+    ⟨1345892, [], false, true⟩,
+    ⟨1680900, [], false, true⟩,
+    ⟨1680902, [], false, true⟩,
+    ⟨1680904, [], false, true⟩,
+    ⟨1680906, [], false, true⟩,
+    ⟨1680908, [], false, true⟩,
+    ⟨1680910, [], false, true⟩,
+    ⟨1680912, [], false, true⟩,
+    ⟨1680914, [], false, true⟩,
+    ⟨1689564, [], false, true⟩,
+    ⟨1695340, [], false, true⟩,
+    ⟨1695342, [], false, true⟩,
+    ⟨1735772, [], true, true⟩,
+    ⟨1735774, [], false, true⟩,
+    ⟨1735776, [], false, true⟩,
+    ⟨1735778, [], false, true⟩,
+    ⟨1735780, [], false, true⟩,
+    ⟨1735782, [], false, true⟩,
+    ⟨1735784, [], false, true⟩,
+    ⟨1735786, [], false, true⟩,
+    ⟨3461384, [], false, true⟩,
+    ⟨63874128, [], false, true⟩,
+    ⟨63874130, [], false, true⟩,
+    ⟨63874132, [], false, true⟩,
+    ⟨63874134, [], false, true⟩,
+    ⟨63874136, [], false, true⟩,
+    ⟨63874138, [], false, true⟩,
+    ⟨63874140, [], false, true⟩,
+    ⟨63874142, [], false, true⟩,
+    ⟨63874144, [], false, true⟩,
+    ⟨73175104, [], false, true⟩,
+    ⟨1939654580, [], false, true⟩,
+    ⟨1940093556, [], false, true⟩,
+    ⟨1940203300, [], false, true⟩,
+    ⟨2037895212, [], false, true⟩,
+    ⟨2428728072, [], false, true⟩,
+    ⟨2507963240, [], false, true⟩,
+    ⟨92356703076, [], false, true⟩,
+    ⟨95367639460, [], false, true⟩,
+    ⟨3507175326392, [], false, true⟩,
+    ⟨3508803806132, [], false, true⟩,
+    ⟨3508912002772, [], false, true⟩,
+    ⟨3509302838548, [], false, true⟩,
+    ⟨3623219388724, [], false, true⟩,
+    ⟨3623327585364, [], false, true⟩,
+    ⟨3623718421140, [], false, true⟩,
+    ⟨133347010429300, [], false, true⟩,
+    ⟨133363008495572, [], false, true⟩,
+    ⟨133363045904520, [], false, true⟩,
+    ⟨133369074241012, [], false, true⟩,
+    ⟨134491166255220, [], false, true⟩,
+    ⟨134507164321492, [], false, true⟩,
+    ⟨137694802567796, [], false, true⟩,
+    ⟨137710800634068, [], false, true⟩,
+    ⟨137710838043016, [], false, true⟩,
+    ⟨137716866379508, [], true, true⟩,
+    ⟨241515232484856, [], false, true⟩,
+    ⟨5068305638689848, [], true, true⟩,
+    ⟨5233521739952696, [], false, true⟩,
+    ⟨192449457245463224, [], false, true⟩,
+    ⟨398426779060974354, [], false, true⟩,
+    ⟨7312937531431722888, [], false, true⟩,
+    ⟨277891626194405361620, [], false, true⟩,
+    ⟨277891626194470506084, [], false, true⟩,
+    ⟨10559881795389128320436, [], false, true⟩,
+    ⟨10559881795389627352852, [], false, true⟩,
+    ⟨21666080265314330288184, [], false, true⟩,
+    ⟨401275508224815377448072, [], false, true⟩,
+    ⟨401275508224821405784564, [], false, true⟩]
+  caducados := []
+  citas := [
+    ⟨62505, 934, none, true⟩,
+    ⟨91670, 35048, none, true⟩,
+    ⟨91671, 35048, none, true⟩,
+    ⟨91672, 35048, none, true⟩,
+    ⟨91674, 35048, none, true⟩,
+    ⟨62507, 35130, none, true⟩,
+    ⟨62456, 35276, none, true⟩,
+    ⟨105693, 35286, none, true⟩,
+    ⟨105694, 35286, none, true⟩,
+    ⟨72001, 35346, none, true⟩,
+    ⟨105695, 35346, none, true⟩,
+    ⟨71995, 35354, none, true⟩,
+    ⟨71996, 35354, none, true⟩,
+    ⟨71997, 35356, none, true⟩,
+    ⟨151185, 35360, none, true⟩,
+    ⟨54883, 36572, none, true⟩,
+    ⟨105696, 36572, none, true⟩]
+
+/-- Enlaces del BOE a DOGC-f-2003-90016 con ancla: 17, 0 no resuelven. -/
+theorem «DOGC-f-2003-90016».enlaces : bienFormada «DOGC-f-2003-90016».bloques = true ∧ fallos «DOGC-f-2003-90016».bloques = [] := by
   decide +kernel
 
 end EsLaw.Enlaces

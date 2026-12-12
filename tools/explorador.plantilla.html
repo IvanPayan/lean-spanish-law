@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lean-spanish-law · explorador de fallos</title>
+<style>
+  :root { --fg:#1d1d1f; --mute:#6b6b70; --line:#e3e3e6; --bg:#fff; --acc:#0b57d0; --chip:#f2f2f5; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#ececef; --mute:#a0a0a8; --line:#33333a; --bg:#151518; --acc:#8ab4f8; --chip:#24242a; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--fg); background:var(--bg); }
+  header, main { max-width:1200px; margin:0 auto; padding:16px 20px; }
+  h1 { font-size:20px; margin:8px 0 4px; }
+  p.sub { color:var(--mute); margin:0 0 12px; }
+  form { display:flex; flex-wrap:wrap; gap:10px; align-items:end; }
+  label { display:flex; flex-direction:column; font-size:12px; color:var(--mute); gap:3px; }
+  input[type=search], select { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); }
+  input[type=search] { min-width:260px; }
+  label.chk { flex-direction:row; align-items:center; gap:6px; font-size:14px; color:var(--fg); }
+  #cuenta { margin:14px 0 6px; color:var(--mute); }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th, td { text-align:left; vertical-align:top; padding:7px 8px; border-bottom:1px solid var(--line); }
+  th { font-weight:600; position:sticky; top:0; background:var(--bg); }
+  td.ctx { color:var(--mute); max-width:420px; }
+  code { background:var(--chip); padding:1px 5px; border-radius:4px; font-size:12px; white-space:nowrap; }
+  a { color:var(--acc); text-decoration:none; } a:hover { text-decoration:underline; }
+  .chip { display:inline-block; background:var(--chip); border-radius:10px; padding:0 7px; font-size:11.5px; margin-top:3px; }
+  button { font:inherit; padding:6px 12px; border:1px solid var(--line); border-radius:6px; background:var(--chip); color:var(--fg); cursor:pointer; }
+  footer { color:var(--mute); font-size:12px; max-width:1200px; margin:0 auto; padding:10px 20px 30px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Explorador de fallos de remisión en la legislación consolidada</h1>
+  <p class="sub">$total fallos de <a href="https://github.com/IvanPayan/lean-spanish-law">lean-spanish-law</a>: remisiones internas y externas, enlaces del BOE,
+    numeración duplicada y cambios que traerán reformas ya publicadas. Los enlaces a normas derogadas <em>después</em> de redactarse la cita
+    no están aquí (sí en <code>fallos_todos.csv.gz</code>).</p>
+  <form id="f" onsubmit="return false">
+    <label>Buscar (norma, artículo, texto)<input type="search" id="q" placeholder="BOE-A-2000-323, artículo 49 bis…"></label>
+    <label>Familia<select id="familia"><option value="">todas</option></select></label>
+    <label>Tipo<select id="tipo"><option value="">todos</option></select></label>
+    <label>Ámbito<select id="ambito"><option value="">todos</option><option>estatal</option><option>autonomico</option></select></label>
+    <label>Origen<select id="origen"><option value="">todos</option></select></label>
+    <label class="chk"><input type="checkbox" id="nodelib"> ocultar los que parecen deliberados</label>
+  </form>
+  <div id="cuenta" role="status" aria-live="polite"></div>
+</header>
+<main>
+  <table>
+    <thead><tr><th>Norma</th><th>Desde</th><th>Cita</th><th>Tipo</th><th>Destino</th><th>Origen</th><th>Contexto</th></tr></thead>
+    <tbody id="t"></tbody>
+  </table>
+  <p><button id="mas" type="button">Mostrar más</button></p>
+</main>
+<footer>Basado en datos de la Agencia Estatal Boletín Oficial del Estado. Los textos consolidados tienen carácter meramente informativo; la
+  Agencia no participa en este proyecto. Esquema de columnas: <code>results/SCHEMA.md</code>. Si ves un falso positivo, abre un <em>issue</em>.</footer>
+<script>
+const D = /*DATOS*/[];
+const C = Object.fromEntries(D.campos.map((c, i) => [c, i]));
+const ACT = 'https://www.boe.es/buscar/act.php?id=';
+const $ = id => document.getElementById(id);
+const esc = s => (s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function opciones(sel, campo, f) {
+  const n = {}; D.filas.forEach(r => { const v = f ? f(r[C[campo]]) : r[C[campo]]; if (v) n[v] = (n[v] || 0) + 1; });
+  Object.keys(n).sort().forEach(v => { const o = document.createElement('option'); o.value = v; o.textContent = `${v} (${n[v]})`; sel.appendChild(o); });
+}
+const tipoBase = t => t.split('|')[0].split(':')[0];
+opciones($('familia'), 'familia'); opciones($('tipo'), 'tipo', tipoBase); opciones($('origen'), 'origen_del_fallo');
+let vis = [], mostrados = 0;
+function filtrar() {
+  const q = $('q').value.trim().toLowerCase(), fa = $('familia').value, ti = $('tipo').value, am = $('ambito').value, ori = $('origen').value, nd = $('nodelib').checked;
+  vis = D.filas.filter(r => (!fa || r[C.familia] === fa) && (!ti || tipoBase(r[C.tipo]) === ti) && (!am || r[C.ambito] === am)
+    && (!ori || r[C.origen_del_fallo] === ori) && (!nd || (!r[C.formula_deliberada] && !r[C.en_transitoria]))
+    && (!q || [C.norma, C.desde, C.cita, C.destino, C.contexto, C.reforma].some(i => (r[i] || '').toLowerCase().includes(q))));
+  $('t').innerHTML = ''; mostrados = 0; pintar();
+}
+function pintar() {
+  const trozo = vis.slice(mostrados, mostrados + 200); mostrados += trozo.length;
+  $('t').insertAdjacentHTML('beforeend', trozo.map(r => {
+    const dest = r[C.destino] ? `<a href="${ACT}${esc(r[C.destino])}${r[C.ancla] && r[C.familia] !== 'interna' ? '#' + esc(r[C.ancla]) : ''}">${esc(r[C.destino])}</a>` : '<span class="chip">misma norma</span>';
+    const ori = r[C.origen_del_fallo] ? esc(r[C.origen_del_fallo].replace(/_/g, ' ')) + (r[C.reforma] ? `<br><a href="https://www.boe.es/buscar/doc.php?id=${esc(r[C.reforma])}">${esc(r[C.reforma])}</a>` : '') : '';
+    const marcas = (r[C.formula_deliberada] ? `<br><span class="chip" title="${esc(r[C.formula_deliberada])}">¿deliberada?</span>` : '')
+      + (r[C.en_transitoria] ? '<br><span class="chip">transitoria</span>' : '') + (r[C.fecha] && r[C.familia] === 'futuro' ? `<br><span class="chip">${esc(r[C.fecha])}</span>` : '');
+    return `<tr><td><a href="${ACT}${esc(r[C.norma])}">${esc(r[C.norma])}</a><br><span class="chip">${esc(r[C.familia])}</span></td>
+      <td>${esc(r[C.desde]).slice(0, 60)}</td><td>${esc(r[C.cita]).slice(0, 90)}</td><td><code>${esc(r[C.tipo])}</code>${marcas}</td>
+      <td>${dest}</td><td>${ori}</td><td class="ctx">${esc(r[C.contexto])}</td></tr>`;
+  }).join(''));
+  $('cuenta').textContent = `${vis.length.toLocaleString('es')} fallos con estos filtros; se muestran ${mostrados.toLocaleString('es')}.`;
+  $('mas').hidden = mostrados >= vis.length;
+}
+['q', 'familia', 'tipo', 'ambito', 'origen', 'nodelib'].forEach(id => $(id).addEventListener('input', filtrar));
+$('mas').addEventListener('click', pintar);
+const h = new URLSearchParams(location.search).get('q'); if (h) $('q').value = h;
+filtrar();
+</script>
+</body>
+</html>

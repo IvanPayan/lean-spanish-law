@@ -528,7 +528,7 @@ def «BOE-A-1990-19872» : Norma where
   articulos := [
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [], true, true⟩,
-    ⟨384000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨384000000, [4], false, true⟩,
     ⟨512000000, [1, 2, 3], false, true⟩,
     ⟨640000000, [1, 2, 3, 4], false, true⟩,
     ⟨768000000, [1, 2, 3], false, true⟩,
@@ -573,7 +573,7 @@ def «BOE-A-1990-20304» : Norma where
     ⟨2816000000, [1, 2, 3, 4], false, true⟩,
     ⟨2944000000, [], false, true⟩,
     ⟨3072000000, [], false, true⟩,
-    ⟨3200000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨3200000000, [1, 2, 4, 5, 6, 7], false, true⟩,
     ⟨3328000000, [1, 2], false, true⟩,
     ⟨3456000000, [1, 2, 3], false, true⟩,
     ⟨3584000000, [1, 2], false, true⟩,
@@ -582,7 +582,7 @@ def «BOE-A-1990-20304» : Norma where
     ⟨3968000000, [], true, true⟩,
     ⟨4096000000, [], true, true⟩,
     ⟨4224000000, [1, 2, 3], false, true⟩,
-    ⟨4352000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨4352000000, [1, 2, 3, 5], false, true⟩,
     ⟨4480000000, [1, 2], false, true⟩,
     ⟨4608000000, [1, 2, 3], false, true⟩,
     ⟨4736000000, [1, 2, 3, 4], false, true⟩,
@@ -1130,7 +1130,7 @@ def «BOE-A-1990-28240» : Norma where
     ⟨2176000000, [], false, true⟩,
     ⟨2304000000, [1, 2], false, true⟩,
     ⟨2432000000, [], false, true⟩,
-    ⟨2560000000, [1, 2, 3, 4], false, true⟩,
+    ⟨2560000000, [1, 3, 4], false, true⟩,
     ⟨2688000000, [], true, true⟩,
     ⟨2816000000, [], false, true⟩,
     ⟨2944000000, [1, 2], false, true⟩,
@@ -1316,7 +1316,7 @@ def «BOE-A-1990-3358» : Norma where
     ⟨2304000000, [1, 2], false, true⟩,
     ⟨2432000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨2560000000, [1, 2, 3, 4], false, true⟩,
-    ⟨2688000000, [1, 2, 3], false, true⟩,
+    ⟨2688000000, [1, 3], false, true⟩,
     ⟨2816000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨2944000000, [], true, true⟩,
     ⟨3072000000, [], false, true⟩,
@@ -2485,7 +2485,7 @@ def «BOE-A-1991-14132» : Norma where
     ⟨5632000000, [], true, true⟩,
     ⟨5760000000, [], true, true⟩,
     ⟨5888000000, [], true, true⟩,
-    ⟨6016000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], false, true⟩,
+    ⟨6016000000, [2, 3, 4, 5, 6, 7, 8, 9, 10, 11], false, true⟩,
     ⟨6144000000, [], false, true⟩,
     ⟨6272000000, [1, 2, 3], false, true⟩,
     ⟨6400000000, [1, 2], false, true⟩,
@@ -3670,19 +3670,17 @@ def «BOE-A-1991-7462» : Norma where
     ⟨11648000000, [], false, true⟩]
   caducados := [10624000000, 10752000000, 10880000000, 11008000000]
   citas := [
-    ⟨3, 384000000, none, true⟩,
-    ⟨0, 4736000000, none, false⟩,
-    ⟨1, 4992000000, some 1, false⟩,
-    ⟨2, 5504000000, none, false⟩,
-    ⟨4, 7808000000, none, false⟩,
-    ⟨5, 9984000000, none, false⟩]
+    ⟨1, 384000000, none, true⟩,
+    ⟨0, 5504000000, none, false⟩,
+    ⟨2, 7808000000, none, false⟩,
+    ⟨3, 9984000000, none, false⟩]
 
 /-- Ley Foral 10/1990, de 23 de noviembre, de Salud.
 
-6 remisiones internas, 1 no resuelven:
-* cita 3: Disposición adicional cuarta → «artículo 3» (explícita): `sinContenido` -/
+4 remisiones internas, 1 no resuelven:
+* cita 1: Disposición adicional cuarta → «artículo 3» (explícita): `sinContenido` -/
 theorem «BOE-A-1991-7462».remisiones : bienFormada «BOE-A-1991-7462» = true ∧ fallos «BOE-A-1991-7462» = [
-      ⟨3, .sinContenido⟩] := by
+      ⟨1, .sinContenido⟩] := by
   decide +kernel
 
 /-- Ley 3/1991, de 21 de marzo, de Elecciones a la Diputación General de La Rioja. (Ley; texto consolidado actualizado el 16/07/2026) -/
@@ -3926,7 +3924,7 @@ def «BOE-A-1991-8064» : Norma where
     ⟨1408000000, [], true, true⟩,
     ⟨1536000000, [], true, true⟩,
     ⟨1664000000, [1, 2, 3], false, true⟩,
-    ⟨1792000000, [1, 2, 3], false, true⟩,
+    ⟨1792000000, [1, 3], false, true⟩,
     ⟨1920000000, [1, 2, 3, 4], false, true⟩,
     ⟨2048000000, [1, 2, 3], false, true⟩,
     ⟨2176000000, [], false, true⟩,
@@ -3996,7 +3994,7 @@ def «BOE-A-1991-9291» : Norma where
   articulos := [
     ⟨128000000, [1, 2], false, true⟩,
     ⟨256000000, [1, 2, 3, 4], false, true⟩,
-    ⟨384000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47], false, true⟩,
+    ⟨384000000, [1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47], false, true⟩,
     ⟨512000000, [], false, true⟩,
     ⟨640000000, [1, 2, 3], false, true⟩,
     ⟨768000000, [1, 2, 3], false, true⟩,
@@ -4061,7 +4059,7 @@ def «BOE-A-1991-9614» : Norma where
     ⟨2048000000, [], false, true⟩,
     ⟨2176000000, [], false, true⟩]
   citas := [
-    ⟨0, 768000000, some 1, false⟩,
+    ⟨0, 768000000, some 1, true⟩,
     ⟨2, 1536000000, none, true⟩,
     ⟨1, 5760000000, none, false⟩]
 
@@ -4558,10 +4556,10 @@ def «BOE-A-1992-22500» : Norma where
     ⟨2304000000, [], false, true⟩,
     ⟨2432000000, [], false, true⟩,
     ⟨2560000000, [], false, true⟩,
-    ⟨2688000000, [1, 2], false, true⟩,
+    ⟨2688000000, [2], false, true⟩,
     ⟨2816000000, [], true, true⟩,
-    ⟨2944000000, [1, 2], false, true⟩,
-    ⟨3072000000, [1, 2, 3], false, true⟩,
+    ⟨2944000000, [2], false, true⟩,
+    ⟨3072000000, [1, 3], false, true⟩,
     ⟨3200000000, [], false, true⟩,
     ⟨3328000000, [], false, true⟩,
     ⟨3456000000, [1, 2], false, true⟩,
@@ -4571,7 +4569,7 @@ def «BOE-A-1992-22500» : Norma where
     ⟨3968000000, [1, 2], false, true⟩,
     ⟨4096000000, [], false, true⟩,
     ⟨4224000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
-    ⟨4352000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
+    ⟨4352000000, [1, 2, 3, 4, 5, 6, 7, 9, 10], false, true⟩,
     ⟨4480000000, [1, 2, 3, 4], false, true⟩,
     ⟨4608000000, [], false, true⟩,
     ⟨4736000000, [1, 2, 3, 4], false, true⟩,
@@ -5144,7 +5142,7 @@ def «BOE-A-1993-13993» : Norma where
     ⟨2432000000, [1, 2, 3, 4], false, true⟩,
     ⟨2560000000, [1, 2, 3], false, true⟩,
     ⟨2688000000, [1, 2, 3], false, true⟩,
-    ⟨2816000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨2816000000, [1, 2, 3, 4, 6, 7], false, true⟩,
     ⟨2944000000, [1, 2], false, true⟩,
     ⟨3072000000, [], false, true⟩,
     ⟨3200000000, [1, 2, 3], false, true⟩,
@@ -5234,8 +5232,8 @@ def «BOE-A-1993-13993» : Norma where
     ⟨13952000000, [], false, true⟩,
     ⟨14080000000, [1, 2], false, true⟩,
     ⟨14208000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], false, true⟩,
-    ⟨14336000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], false, true⟩,
-    ⟨14464000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨14336000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15, 16], false, true⟩,
+    ⟨14464000000, [1, 2, 3, 4, 5, 7], false, true⟩,
     ⟨14592000000, [1], false, true⟩,
     ⟨14720000000, [], false, true⟩,
     ⟨14848000000, [], true, true⟩,
@@ -5268,9 +5266,11 @@ def «BOE-A-1993-13993» : Norma where
 
 /-- Ley Foral 2/1993, de 5 de marzo, de protección y gestión de la fauna silvestre y sus hábitats.
 
-16 remisiones internas, 1 no resuelven:
+16 remisiones internas, 2 no resuelven:
+* cita 15: Disposición transitoria decimotercera → «artículo 22.5» (explícita): `apartadoNoExiste`
 * cita 13: Disposición transitoria quinta → «artículo 85.2» (explícita): `sinContenido` -/
 theorem «BOE-A-1993-13993».remisiones : bienFormada «BOE-A-1993-13993» = true ∧ fallos «BOE-A-1993-13993» = [
+      ⟨15, .apartadoNoExiste⟩,
       ⟨13, .sinContenido⟩] := by
   decide +kernel
 
@@ -6598,14 +6598,14 @@ def «BOE-A-1994-13807» : Norma where
     ⟨1280000000, [1, 2, 3], false, true⟩,
     ⟨1408000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨1536000000, [], false, true⟩,
-    ⟨1664000000, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨1792000000, [1, 2, 3, 4], false, true⟩,
+    ⟨1664000000, [2, 3, 4, 5, 6], false, true⟩,
+    ⟨1792000000, [1, 3, 4], false, true⟩,
     ⟨1920000000, [], false, true⟩,
     ⟨2048000000, [1, 2, 3, 4], false, true⟩,
     ⟨2176000000, [1, 2, 3], false, true⟩,
     ⟨2304000000, [], false, true⟩,
     ⟨2432000000, [1, 2], false, true⟩,
-    ⟨2560000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨2560000000, [1, 2, 5], false, true⟩,
     ⟨2688000000, [1, 2, 3], false, true⟩,
     ⟨2816000000, [], false, true⟩,
     ⟨2944000000, [], false, true⟩,
@@ -7561,7 +7561,7 @@ def «BOE-A-1994-5709» : Norma where
     ⟨512000000, [], false, true⟩,
     ⟨640000000, [1, 2], false, true⟩,
     ⟨768000000, [], false, true⟩,
-    ⟨896000000, [1, 2], false, true⟩]
+    ⟨896000000, [2], false, true⟩]
   citas := [
     ⟨0, 128000000, none, false⟩]
 
@@ -7756,7 +7756,7 @@ def «BOE-A-1994-9365» : Norma where
     ⟨5248000000, [], false, true⟩,
     ⟨5376000000, [1, 2, 3], false, true⟩,
     ⟨5504000000, [1, 2], false, true⟩,
-    ⟨5632000000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
+    ⟨5632000000, [1, 2, 4, 6, 7, 8], false, true⟩,
     ⟨5760000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
     ⟨5760000064, [1, 2], false, true⟩,
     ⟨5888000000, [1, 2], false, true⟩,
@@ -7878,7 +7878,7 @@ def «BOE-A-1995-10633» : Norma where
     ⟨4608000000, [], false, true⟩,
     ⟨4736000000, [1, 2, 3], false, true⟩,
     ⟨4864000000, [], false, true⟩,
-    ⟨4992000000, [1, 2], false, true⟩,
+    ⟨4992000000, [1], false, true⟩,
     ⟨4992000064, [], false, true⟩,
     ⟨4992000128, [1, 2], false, true⟩,
     ⟨5120000000, [], false, true⟩,
@@ -7955,7 +7955,7 @@ def «BOE-A-1995-11842» : Norma where
     ⟨1280000000, [1, 2, 3], false, true⟩,
     ⟨1408000000, [1, 2, 3], false, true⟩,
     ⟨1536000000, [1, 2], false, true⟩,
-    ⟨1664000000, [1, 2], false, true⟩,
+    ⟨1664000000, [2], false, true⟩,
     ⟨1792000000, [], true, true⟩,
     ⟨1920000000, [], true, true⟩,
     ⟨2048000000, [], true, true⟩,
@@ -8026,7 +8026,7 @@ def «BOE-A-1995-11843» : Norma where
     ⟨512000384, [1, 2, 3, 4, 5], false, true⟩,
     ⟨640000000, [1, 2, 3], false, true⟩,
     ⟨768000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
-    ⟨896000000, [1, 2, 3, 4], false, true⟩,
+    ⟨896000000, [1, 3, 4], false, true⟩,
     ⟨1024000000, [], false, true⟩,
     ⟨1152000000, [], false, true⟩,
     ⟨1280000000, [1, 2, 3], false, true⟩,
@@ -8105,7 +8105,7 @@ def «BOE-A-1995-12102» : Norma where
     ⟨384000000, [], false, true⟩,
     ⟨512000000, [1, 2], false, true⟩,
     ⟨640000000, [1, 2], false, true⟩,
-    ⟨768000000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨768000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨896000000, [1, 2, 3], false, true⟩,
     ⟨1024000000, [], false, true⟩,
     ⟨1152000000, [], true, true⟩,
@@ -9161,7 +9161,7 @@ def «BOE-A-1995-16401» : Norma where
     ⟨22400000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨22528000000, [1, 2, 3], false, true⟩,
     ⟨22656000000, [1, 2, 3, 4], false, true⟩,
-    ⟨22784000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨22784000000, [1, 2, 3, 5, 6, 7], false, true⟩,
     ⟨22912000000, [], false, true⟩,
     ⟨23040000000, [], false, true⟩,
     ⟨23168000000, [1, 2], false, true⟩,
@@ -9910,17 +9910,14 @@ def «BOE-A-1995-1949» : Norma where
     ⟨1, 512000000, some 3, false⟩,
     ⟨2, 768000000, some 4, false⟩,
     ⟨3, 768000000, none, false⟩,
-    ⟨7, 1280000000, some 8, true⟩,
+    ⟨6, 1280000000, some 8, true⟩,
     ⟨5, 1408000000, none, true⟩,
-    ⟨0, 1664000000, none, true⟩,
-    ⟨6, 2816000000, some 1, false⟩]
+    ⟨0, 1664000000, none, true⟩]
 
 /-- Ley 10/1994, de 19 de diciembre, de creación del Consejo Jurídico Consultivo de la Comunidad Valenciana.
 
-8 remisiones internas, 1 no resuelven:
-* cita 6: Artículo 11 → «artículo 22.1» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-1995-1949».remisiones : bienFormada «BOE-A-1995-1949» = true ∧ fallos «BOE-A-1995-1949» = [
-      ⟨6, .articuloNoExiste⟩] := by
+7 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-1995-1949».remisiones : bienFormada «BOE-A-1995-1949» = true ∧ fallos «BOE-A-1995-1949» = [] := by
   decide +kernel
 
 /-- Ley 9/1995, de 27 de julio, de regulación del acceso motorizado al medio natural. (Ley; texto consolidado actualizado el 18/12/2025) -/
@@ -10435,7 +10432,7 @@ def «BOE-A-1995-4814» : Norma where
     ⟨2560000000, [], false, true⟩,
     ⟨2688000000, [], false, true⟩,
     ⟨2816000000, [1, 2], false, true⟩,
-    ⟨2944000000, [1, 2, 3, 4], false, true⟩,
+    ⟨2944000000, [1, 2, 4], false, true⟩,
     ⟨3072000000, [], true, true⟩,
     ⟨3200000000, [], true, true⟩,
     ⟨3328000000, [], false, true⟩,
@@ -10781,7 +10778,7 @@ def «BOE-A-1995-9734» : Norma where
     ⟨768000000, [1, 2, 3, 4], false, true⟩,
     ⟨896000000, [], false, true⟩,
     ⟨1024000000, [1, 2], false, true⟩,
-    ⟨1152000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨1152000000, [2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨1280000000, [], false, true⟩,
     ⟨1408000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨1536000000, [1, 2], false, true⟩,
@@ -10835,7 +10832,7 @@ theorem «BOE-A-1996-10312».remisiones : bienFormada «BOE-A-1996-10312» = tru
 /-- Ley 1/1996, de 5 de marzo, de regulación de las actividades feriales de Galicia. (Ley; texto consolidado actualizado el 18/12/2025) -/
 def «BOE-A-1996-10313» : Norma where
   articulos := [
-    ⟨128000000, [1, 2], false, true⟩,
+    ⟨128000000, [1], false, true⟩,
     ⟨256000000, [], false, true⟩,
     ⟨384000000, [1, 2, 3], false, true⟩,
     ⟨512000000, [1, 2], false, true⟩,
@@ -11325,7 +11322,7 @@ def «BOE-A-1996-19382» : Norma where
     ⟨768000000, [], false, true⟩,
     ⟨896000000, [1, 2, 3, 4], false, true⟩,
     ⟨1024000000, [1, 2, 3], false, true⟩,
-    ⟨1152000000, [1, 2, 3], false, true⟩,
+    ⟨1152000000, [1, 2], false, true⟩,
     ⟨1280000000, [], false, true⟩,
     ⟨1408000000, [1, 2], false, true⟩,
     ⟨1536000000, [], false, true⟩,
@@ -11863,7 +11860,7 @@ def «BOE-A-1997-1256» : Norma where
     ⟨128000000, [], false, true⟩,
     ⟨256000000, [1, 2], false, true⟩,
     ⟨384000000, [1, 2, 3], false, true⟩,
-    ⟨384000064, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨384000064, [1, 2, 3, 4, 6], false, true⟩,
     ⟨512000000, [], false, true⟩,
     ⟨640000000, [1, 2], false, true⟩,
     ⟨768000000, [], false, true⟩,
@@ -12234,15 +12231,12 @@ def «BOE-A-1997-16892» : Norma where
     ⟨384000000, [], false, true⟩,
     ⟨512000000, [], false, true⟩,
     ⟨640000000, [], false, true⟩]
-  citas := [
-    ⟨0, 1152000000, none, false⟩]
+  citas := []
 
 /-- Ley 7/1997, de 17 de junio, de Declaración de la Reserva Natural del Valle de Iruelas (Ávila).
 
-1 remisiones internas, 1 no resuelven:
-* cita 0: Artículo 4 → «artículo 9» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-1997-16892».remisiones : bienFormada «BOE-A-1997-16892» = true ∧ fallos «BOE-A-1997-16892» = [
-      ⟨0, .articuloNoExiste⟩] := by
+0 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-1997-16892».remisiones : bienFormada «BOE-A-1997-16892» = true ∧ fallos «BOE-A-1997-16892» = [] := by
   decide +kernel
 
 /-- Ley 8/1997, de 8 de julio, de Colegios Profesionales de Castilla y León. (Ley; texto consolidado actualizado el 18/12/2025) -/
@@ -12361,7 +12355,7 @@ def «BOE-A-1997-17140» : Norma where
     ⟨5760000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨5888000000, [], false, true⟩,
     ⟨6016000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], false, true⟩,
-    ⟨6144000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], false, true⟩,
+    ⟨6144000000, [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14], false, true⟩,
     ⟨6272000000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
     ⟨6400000000, [1, 2], false, true⟩,
     ⟨6528000000, [1, 2, 3], false, true⟩,
@@ -12468,10 +12462,10 @@ theorem «BOE-A-1997-18196».remisiones : bienFormada «BOE-A-1997-18196» = tru
 def «BOE-A-1997-18197» : Norma where
   articulos := [
     ⟨128000000, [1, 2, 3], false, true⟩,
-    ⟨256000000, [1, 2, 3], false, true⟩,
+    ⟨256000000, [3], false, true⟩,
     ⟨384000000, [1, 2], false, true⟩,
     ⟨512000000, [1, 2], false, true⟩,
-    ⟨640000000, [1, 2, 3, 4], false, true⟩,
+    ⟨640000000, [1, 3, 4], false, true⟩,
     ⟨768000000, [1, 2, 3], false, true⟩,
     ⟨896000000, [], false, true⟩,
     ⟨1024000000, [], true, true⟩,
@@ -12685,7 +12679,7 @@ def «BOE-A-1997-19021» : Norma where
     ⟨3456000000, [1, 2, 3], false, true⟩,
     ⟨3584000000, [], false, true⟩,
     ⟨3712000000, [1, 2, 3], false, true⟩,
-    ⟨3840000000, [1, 2, 3, 4], false, true⟩,
+    ⟨3840000000, [1, 2, 4], false, true⟩,
     ⟨3968000000, [1], false, true⟩,
     ⟨4096000000, [1, 2, 3], false, true⟩,
     ⟨4224000000, [1, 2, 3], false, true⟩,

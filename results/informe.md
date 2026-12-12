@@ -1,5 +1,7 @@
 # Remisiones internas rotas en la legislación consolidada vigente del BOE (estatal y autonómica)
 
+> **Nota (12/12/2026).** Este informe recoge la revisión tal como se hizo, con las cifras de entonces. Las cifras vigentes, tras pasar a la versión vigente a la fecha de corte y mejorar el detector, están en el [README](../README.md) y los cambios en [`CORRECTIONS.md`](../CORRECTIONS.md).
+
 > Parte I: legislación estatal (6.865 normas). Parte II (al final): legislación autonómica consolidada por el BOE (3.180 normas).
 
 ## Comprobación en Lean (11/12/2026)

@@ -62,11 +62,6 @@ def «BOE-A-2022-20278» : Norma where
     ⟨6144000000, [], false, true⟩,
     ⟨6272000000, [], false, true⟩,
     ⟨6400000000, [], false, true⟩,
-    ⟨6400000064, [], false, true⟩,
-    ⟨6400000128, [1, 2, 3], false, true⟩,
-    ⟨6400000192, [1, 2, 3, 4], false, true⟩,
-    ⟨6400000320, [], false, true⟩,
-    ⟨6400000384, [], false, true⟩,
     ⟨6528000000, [1, 2, 3], false, true⟩,
     ⟨6656000000, [], false, true⟩,
     ⟨6784000000, [], false, true⟩,
@@ -121,21 +116,21 @@ def «BOE-A-2022-20278» : Norma where
     ⟨17, 4992000000, none, true⟩,
     ⟨10, 6272000000, none, true⟩,
     ⟨11, 6400000000, none, true⟩,
-    ⟨24, 6400000128, none, false⟩,
-    ⟨25, 6400000192, none, false⟩,
-    ⟨23, 6400000320, none, false⟩,
-    ⟨29, 7552000000, none, false⟩,
-    ⟨30, 7552000000, none, false⟩,
-    ⟨26, 7936000000, none, true⟩,
-    ⟨28, 8832000000, none, true⟩,
-    ⟨27, 9472000000, some 2, true⟩]
+    ⟨27, 7552000000, none, false⟩,
+    ⟨28, 7552000000, none, false⟩,
+    ⟨23, 7936000000, none, true⟩,
+    ⟨26, 8448000000, some 8, false⟩,
+    ⟨25, 8832000000, none, true⟩,
+    ⟨24, 9472000000, some 2, true⟩]
 
 /-- Ley 8/2022, de 11 de noviembre, de sucesión voluntaria paccionada o contractual de las Illes Balears.
 
-31 remisiones internas, 1 no resuelven:
-* cita 8: Artículo 29 → «artículo 7 bis» (implícita): `articuloNoExiste` -/
+29 remisiones internas, 2 no resuelven:
+* cita 8: Artículo 29 → «artículo 7 bis» (implícita): `articuloNoExiste`
+* cita 26: Artículo 62 → «artículo 66.8.c)» (implícita): `apartadoNoExiste` -/
 theorem «BOE-A-2022-20278».remisiones : bienFormada «BOE-A-2022-20278» = true ∧ fallos «BOE-A-2022-20278» = [
-      ⟨8, .articuloNoExiste⟩] := by
+      ⟨8, .articuloNoExiste⟩,
+      ⟨26, .apartadoNoExiste⟩] := by
   decide +kernel
 
 /-- Ley 7/2022, de 3 de noviembre, de creación del Instituto Cántabro de Administración Pública "Rafael de la Sierra". (Ley; texto consolidado actualizado el 20/12/2025) -/
@@ -851,7 +846,7 @@ def «BOE-A-2022-4920» : Norma where
     ⟨6528000000, [1, 2], false, true⟩,
     ⟨6656000000, [1, 2, 3], false, true⟩,
     ⟨6784000000, [1, 2, 3], false, true⟩,
-    ⟨6912000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨6912000000, [1, 2, 3, 5, 6, 7], false, true⟩,
     ⟨7040000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨7168000000, [1, 2, 3, 4], false, true⟩,
     ⟨7296000000, [1, 2, 3], false, true⟩,
@@ -2126,15 +2121,14 @@ def «BOE-A-2022-758» : Norma where
     ⟨34304000000, [], false, true⟩,
     ⟨34432000000, [], false, true⟩]
   citas := [
-    ⟨34, 256000000, none, false⟩,
     ⟨1, 512000000, none, true⟩,
     ⟨2, 512000000, none, false⟩,
     ⟨3, 640000000, none, false⟩,
     ⟨6, 640000000, none, true⟩,
     ⟨7, 640000000, none, true⟩,
-    ⟨43, 768000000, none, true⟩,
-    ⟨36, 1536000000, some 2, false⟩,
-    ⟨38, 1536000000, some 2, false⟩,
+    ⟨42, 768000000, none, true⟩,
+    ⟨35, 1536000000, some 2, false⟩,
+    ⟨37, 1536000000, some 2, false⟩,
     ⟨9, 2176000000, none, false⟩,
     ⟨10, 2432000000, none, false⟩,
     ⟨13, 2688000000, some 1, true⟩,
@@ -2144,40 +2138,40 @@ def «BOE-A-2022-758» : Norma where
     ⟨8, 4224000000, none, false⟩,
     ⟨11, 4864000000, some 2, false⟩,
     ⟨12, 5632000000, none, false⟩,
+    ⟨51, 5888000000, none, false⟩,
     ⟨52, 5888000000, none, false⟩,
-    ⟨53, 5888000000, none, false⟩,
-    ⟨48, 6784000000, none, false⟩,
+    ⟨47, 6784000000, none, false⟩,
     ⟨14, 7040000000, none, false⟩,
     ⟨15, 7680000000, none, false⟩,
-    ⟨44, 7936000000, none, false⟩,
-    ⟨45, 7936000000, some 4, false⟩,
+    ⟨43, 7936000000, none, false⟩,
+    ⟨44, 7936000000, some 4, false⟩,
     ⟨16, 8320000000, none, false⟩,
     ⟨17, 10112000000, none, false⟩,
     ⟨18, 10496000000, some 1, false⟩,
     ⟨19, 14464000000, none, false⟩,
     ⟨20, 14976000000, none, false⟩,
-    ⟨54, 16512000000, none, false⟩,
+    ⟨53, 16512000000, none, false⟩,
     ⟨21, 16768000000, some 4, false⟩,
-    ⟨56, 16768000000, some 4, true⟩,
-    ⟨55, 17024000000, none, false⟩,
+    ⟨55, 16768000000, some 4, true⟩,
+    ⟨54, 17024000000, none, false⟩,
     ⟨27, 23936000000, some 1, false⟩,
     ⟨28, 23936000000, some 2, false⟩,
     ⟨30, 23936000000, some 1, false⟩,
     ⟨31, 23936000000, some 2, false⟩,
     ⟨32, 23936000000, some 2, false⟩,
     ⟨33, 23936000064, none, false⟩,
-    ⟨50, 23936000064, none, false⟩,
-    ⟨51, 24064000000, none, false⟩,
+    ⟨49, 23936000064, none, false⟩,
+    ⟨50, 24064000000, none, false⟩,
     ⟨29, 24192000000, some 2, false⟩,
-    ⟨35, 28928000000, none, false⟩,
-    ⟨46, 28928000000, none, false⟩,
-    ⟨49, 29312000000, none, false⟩,
-    ⟨37, 29568000000, none, false⟩,
-    ⟨47, 29568000000, none, false⟩,
+    ⟨34, 28928000000, none, false⟩,
+    ⟨45, 28928000000, none, false⟩,
+    ⟨48, 29312000000, none, false⟩,
+    ⟨36, 29568000000, none, false⟩,
+    ⟨46, 29568000000, none, false⟩,
+    ⟨38, 30208000000, none, false⟩,
     ⟨39, 30208000000, none, false⟩,
-    ⟨40, 30208000000, none, false⟩,
-    ⟨41, 32000000000, none, false⟩,
-    ⟨42, 32896000000, some 3, false⟩,
+    ⟨40, 32000000000, none, false⟩,
+    ⟨41, 32896000000, some 3, false⟩,
     ⟨22, 33152000000, none, true⟩,
     ⟨23, 33152000000, some 1, true⟩,
     ⟨24, 33152000000, some 2, true⟩,
@@ -2186,7 +2180,7 @@ def «BOE-A-2022-758» : Norma where
 
 /-- Ley 10/2021, de 28 de diciembre, de tasas y precios públicos de la Comunidad Autónoma de Andalucía.
 
-57 remisiones internas, 0 no resuelven. -/
+56 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2022-758».remisiones : bienFormada «BOE-A-2022-758» = true ∧ fallos «BOE-A-2022-758» = [] := by
   decide +kernel
 
@@ -2332,7 +2326,7 @@ theorem «BOE-A-2022-7640».remisiones : bienFormada «BOE-A-2022-7640» = true 
 /-- Decreto-ley 4/2022, de 5 de abril, de medidas urgentes en el ámbito tributario y financiero. (Decreto-ley; texto consolidado actualizado el 17/11/2026) -/
 def «BOE-A-2022-7705» : Norma where
   articulos := [
-    ⟨128000000, [1, 2], false, true⟩,
+    ⟨128000000, [2], false, true⟩,
     ⟨256000000, [1], false, true⟩,
     ⟨384000000, [], false, true⟩]
   citas := []
@@ -2450,7 +2444,7 @@ def «BOE-A-2022-8187» : Norma where
     ⟨5376000000, [1, 2, 3, 4], false, true⟩,
     ⟨5504000000, [1, 2], false, true⟩,
     ⟨5632000000, [1, 2, 3], false, true⟩,
-    ⟨5760000000, [1, 2, 3, 4], false, true⟩,
+    ⟨5760000000, [1, 4], false, true⟩,
     ⟨5888000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨6016000000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨6144000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], false, true⟩,
@@ -2485,7 +2479,7 @@ def «BOE-A-2022-8187» : Norma where
   citas := [
     ⟨0, 384000000, none, true⟩,
     ⟨1, 384000000, none, false⟩,
-    ⟨3, 384000000, some 1, false⟩,
+    ⟨3, 384000000, some 1, true⟩,
     ⟨4, 384000000, none, false⟩,
     ⟨5, 384000000, none, false⟩,
     ⟨6, 384000000, none, false⟩,
@@ -2512,7 +2506,7 @@ def «BOE-A-2022-8187» : Norma where
     ⟨37, 384000000, some 1, false⟩,
     ⟨41, 384000000, some 1, false⟩,
     ⟨42, 384000000, some 1, false⟩,
-    ⟨43, 384000000, some 1, false⟩,
+    ⟨43, 384000000, some 1, true⟩,
     ⟨51, 384000000, none, false⟩,
     ⟨52, 384000000, none, false⟩,
     ⟨53, 384000000, none, false⟩,
@@ -3647,12 +3641,12 @@ def «BOE-A-2022-952» : Norma where
     ⟨6, 128000000, none, false⟩,
     ⟨34, 128000000, some 1, false⟩,
     ⟨35, 128000000, some 1, false⟩,
-    ⟨44, 128000000, none, false⟩,
-    ⟨58, 128000000, none, false⟩,
-    ⟨62, 128000000, some 1, false⟩,
-    ⟨63, 128000000, some 2, false⟩,
+    ⟨43, 128000000, none, false⟩,
+    ⟨57, 128000000, none, false⟩,
+    ⟨61, 128000000, some 1, false⟩,
+    ⟨62, 128000000, some 2, false⟩,
+    ⟨105, 128000000, some 1, false⟩,
     ⟨106, 128000000, some 1, false⟩,
-    ⟨107, 128000000, some 1, false⟩,
     ⟨29, 640000000, some 1, false⟩,
     ⟨32, 640000000, some 1, false⟩,
     ⟨16, 768000000, none, false⟩,
@@ -3672,7 +3666,7 @@ def «BOE-A-2022-952» : Norma where
     ⟨10, 1280000000, some 1, false⟩,
     ⟨11, 1280000000, some 2, false⟩,
     ⟨14, 1280000000, none, true⟩,
-    ⟨105, 1280000000, some 2, false⟩,
+    ⟨104, 1280000000, some 2, false⟩,
     ⟨15, 1408000000, none, true⟩,
     ⟨24, 1792000000, none, false⟩,
     ⟨7, 1920000000, none, false⟩,
@@ -3681,78 +3675,75 @@ def «BOE-A-2022-952» : Norma where
     ⟨27, 2688000000, some 2, false⟩,
     ⟨37, 3200000000, none, false⟩,
     ⟨38, 3200000000, none, false⟩,
-    ⟨52, 3200000000, none, false⟩,
-    ⟨55, 3200000000, none, false⟩,
-    ⟨61, 3200000000, none, false⟩,
+    ⟨51, 3200000000, none, false⟩,
+    ⟨54, 3200000000, none, false⟩,
+    ⟨60, 3200000000, none, false⟩,
     ⟨39, 3328000000, some 1, false⟩,
     ⟨40, 3328000000, some 2, false⟩,
-    ⟨43, 3328000000, none, false⟩,
+    ⟨42, 3328000000, none, false⟩,
+    ⟨44, 3328000000, some 1, false⟩,
     ⟨45, 3328000000, some 1, false⟩,
-    ⟨46, 3328000000, some 1, false⟩,
+    ⟨46, 3328000000, none, false⟩,
     ⟨47, 3328000000, none, false⟩,
     ⟨48, 3328000000, none, false⟩,
-    ⟨49, 3328000000, none, false⟩,
-    ⟨51, 3328000000, none, false⟩,
+    ⟨50, 3328000000, none, false⟩,
+    ⟨52, 3328000000, some 1, false⟩,
     ⟨53, 3328000000, some 1, false⟩,
-    ⟨54, 3328000000, some 1, false⟩,
-    ⟨56, 3328000000, some 1, false⟩,
-    ⟨57, 3328000000, none, false⟩,
-    ⟨59, 3328000000, some 1, false⟩,
-    ⟨68, 3328000000, some 1, false⟩,
-    ⟨69, 3328000000, some 7, false⟩,
-    ⟨75, 3328000000, some 1, false⟩,
-    ⟨76, 3328000000, some 7, false⟩,
-    ⟨82, 3328000000, some 6, false⟩,
-    ⟨83, 3328000000, some 7, false⟩,
-    ⟨84, 3328000000, some 1, false⟩,
-    ⟨85, 3328000000, some 5, false⟩,
-    ⟨91, 3328000000, some 1, false⟩,
-    ⟨92, 3328000000, some 5, false⟩,
-    ⟨98, 3328000000, some 1, false⟩,
-    ⟨99, 3328000000, some 7, false⟩,
-    ⟨60, 3712000000, some 4, false⟩,
-    ⟨70, 3712000000, some 1, false⟩,
-    ⟨71, 3712000000, some 2, false⟩,
-    ⟨77, 3712000000, some 1, false⟩,
-    ⟨78, 3712000000, some 2, false⟩,
-    ⟨86, 3712000000, some 1, false⟩,
-    ⟨87, 3712000000, some 2, false⟩,
-    ⟨93, 3712000000, some 1, false⟩,
-    ⟨94, 3712000000, some 2, false⟩,
-    ⟨100, 3712000000, some 1, false⟩,
-    ⟨101, 3712000000, some 2, false⟩,
-    ⟨50, 3968000000, none, false⟩,
-    ⟨72, 4224000000, none, false⟩,
-    ⟨79, 4224000000, none, false⟩,
-    ⟨88, 4224000000, none, false⟩,
-    ⟨95, 4224000000, none, false⟩,
-    ⟨102, 4224000000, none, false⟩,
-    ⟨73, 4352000000, some 1, false⟩,
-    ⟨74, 4352000000, some 2, false⟩,
-    ⟨80, 4352000000, some 1, false⟩,
-    ⟨81, 4352000000, some 2, false⟩,
-    ⟨89, 4352000000, some 1, false⟩,
-    ⟨90, 4352000000, some 2, false⟩,
-    ⟨96, 4352000000, some 1, false⟩,
-    ⟨97, 4352000000, some 2, false⟩,
-    ⟨103, 4352000000, some 1, false⟩,
-    ⟨104, 4352000000, some 2, false⟩,
-    ⟨42, 4736000000, none, false⟩,
+    ⟨55, 3328000000, some 1, false⟩,
+    ⟨56, 3328000000, none, false⟩,
+    ⟨58, 3328000000, some 1, false⟩,
+    ⟨67, 3328000000, some 1, false⟩,
+    ⟨68, 3328000000, some 7, false⟩,
+    ⟨74, 3328000000, some 1, false⟩,
+    ⟨75, 3328000000, some 7, false⟩,
+    ⟨81, 3328000000, some 6, false⟩,
+    ⟨82, 3328000000, some 7, false⟩,
+    ⟨83, 3328000000, some 1, false⟩,
+    ⟨84, 3328000000, some 5, false⟩,
+    ⟨90, 3328000000, some 1, false⟩,
+    ⟨91, 3328000000, some 5, false⟩,
+    ⟨97, 3328000000, some 1, false⟩,
+    ⟨98, 3328000000, some 7, false⟩,
+    ⟨59, 3712000000, some 4, false⟩,
+    ⟨69, 3712000000, some 1, false⟩,
+    ⟨70, 3712000000, some 2, false⟩,
+    ⟨76, 3712000000, some 1, false⟩,
+    ⟨77, 3712000000, some 2, false⟩,
+    ⟨85, 3712000000, some 1, false⟩,
+    ⟨86, 3712000000, some 2, false⟩,
+    ⟨92, 3712000000, some 1, false⟩,
+    ⟨93, 3712000000, some 2, false⟩,
+    ⟨99, 3712000000, some 1, false⟩,
+    ⟨100, 3712000000, some 2, false⟩,
+    ⟨49, 3968000000, none, false⟩,
+    ⟨71, 4224000000, none, false⟩,
+    ⟨78, 4224000000, none, false⟩,
+    ⟨87, 4224000000, none, false⟩,
+    ⟨94, 4224000000, none, false⟩,
+    ⟨101, 4224000000, none, false⟩,
+    ⟨72, 4352000000, some 1, false⟩,
+    ⟨73, 4352000000, some 2, false⟩,
+    ⟨79, 4352000000, some 1, false⟩,
+    ⟨80, 4352000000, some 2, false⟩,
+    ⟨88, 4352000000, some 1, false⟩,
+    ⟨89, 4352000000, some 2, false⟩,
+    ⟨95, 4352000000, some 1, false⟩,
+    ⟨96, 4352000000, some 2, false⟩,
+    ⟨102, 4352000000, some 1, false⟩,
+    ⟨103, 4352000000, some 2, false⟩,
+    ⟨41, 4736000000, none, false⟩,
     ⟨19, 4864000000, some 6, false⟩,
     ⟨20, 4864000000, some 1, false⟩,
     ⟨22, 4864000000, some 1, false⟩,
-    ⟨64, 4864000000, some 4, false⟩,
+    ⟨63, 4864000000, some 4, false⟩,
+    ⟨64, 4864000000, some 2, false⟩,
     ⟨65, 4864000000, some 2, false⟩,
-    ⟨66, 4864000000, some 2, false⟩,
-    ⟨67, 4864000000, none, false⟩,
-    ⟨41, 13184000000, some 1, false⟩]
+    ⟨66, 4864000000, none, false⟩]
 
 /-- Ley 1/2021, de 29 de diciembre, de presupuestos de la Generalidad de Cataluña para 2022.
 
-108 remisiones internas, 1 no resuelven:
-* cita 41: Artículo 27 → «artículo 103.1» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2022-952».remisiones : bienFormada «BOE-A-2022-952» = true ∧ fallos «BOE-A-2022-952» = [
-      ⟨41, .articuloNoExiste⟩] := by
+107 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2022-952».remisiones : bienFormada «BOE-A-2022-952» = true ∧ fallos «BOE-A-2022-952» = [] := by
   decide +kernel
 
 /-- Ley 4/2022, de 19 de mayo, del Recurso de Casación Civil Vasco. (Ley; texto consolidado actualizado el 20/12/2025) -/
@@ -3765,16 +3756,13 @@ def «BOE-A-2022-9851» : Norma where
     ⟨640000000, [], false, true⟩]
   citas := [
     ⟨0, 384000000, some 3, true⟩,
-    ⟨2, 384000000, none, true⟩,
-    ⟨3, 384000000, some 1, true⟩,
-    ⟨1, 9344000000, some 1, false⟩]
+    ⟨1, 384000000, none, true⟩,
+    ⟨2, 384000000, some 1, true⟩]
 
 /-- Ley 4/2022, de 19 de mayo, del Recurso de Casación Civil Vasco.
 
-4 remisiones internas, 1 no resuelven:
-* cita 1: Disposición transitoria segunda → «artículo 73.1» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2022-9851».remisiones : bienFormada «BOE-A-2022-9851» = true ∧ fallos «BOE-A-2022-9851» = [
-      ⟨1, .articuloNoExiste⟩] := by
+3 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2022-9851».remisiones : bienFormada «BOE-A-2022-9851» = true ∧ fallos «BOE-A-2022-9851» = [] := by
   decide +kernel
 
 /-- Ley 3/2023, de 5 de abril, de Emergencias y Protección Civil de la Región de Murcia. (Ley; texto consolidado actualizado el 20/12/2025) -/
@@ -3877,25 +3865,21 @@ def «BOE-A-2023-10134» : Norma where
     ⟨2048000000, [1, 2], false, true⟩,
     ⟨2176000000, [], false, true⟩,
     ⟨2304000000, [], false, true⟩,
-    ⟨2432000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], false, true⟩,
+    ⟨2432000000, [1, 2, 3, 4, 6, 7, 8, 9, 10, 11], false, true⟩,
     ⟨2560000000, [], false, true⟩,
     ⟨2688000000, [1, 2], false, true⟩,
     ⟨2816000000, [], false, true⟩]
   citas := [
-    ⟨5, 1152000000, some 4, false⟩,
+    ⟨4, 1152000000, some 4, false⟩,
     ⟨0, 1280000000, none, true⟩,
     ⟨1, 1280000000, none, true⟩,
     ⟨2, 1536000000, some 4, false⟩,
-    ⟨6, 1664000000, none, false⟩,
-    ⟨3, 2176000000, some 1, true⟩,
-    ⟨4, 13440000000, some 4, false⟩]
+    ⟨3, 2176000000, some 1, true⟩]
 
 /-- Ley 3/2023, de 13 de abril, de viviendas colaborativas de la Comunitat Valenciana.
 
-7 remisiones internas, 1 no resuelven:
-* cita 4: Artículo 19 → «artículo 105.4» (implícita): `articuloNoExiste` -/
-theorem «BOE-A-2023-10134».remisiones : bienFormada «BOE-A-2023-10134» = true ∧ fallos «BOE-A-2023-10134» = [
-      ⟨4, .articuloNoExiste⟩] := by
+5 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2023-10134».remisiones : bienFormada «BOE-A-2023-10134» = true ∧ fallos «BOE-A-2023-10134» = [] := by
   decide +kernel
 
 /-- Ley 5/2023, de 5 de abril, de reconocimiento del escultismo. (Ley; texto consolidado actualizado el 20/12/2025) -/
@@ -4457,15 +4441,14 @@ def «BOE-A-2023-10639» : Norma where
     ⟨20608000000, [], false, true⟩,
     ⟨20736000000, [], false, true⟩]
   citas := [
-    ⟨3, 1152000000, some 2, false⟩,
     ⟨0, 5376000000, none, true⟩,
     ⟨2, 13568000000, none, true⟩,
-    ⟨4, 14592000000, some 2, false⟩,
+    ⟨3, 14592000000, some 2, false⟩,
     ⟨1, 15744000000, none, false⟩]
 
 /-- Ley 2/2023, de 30 de marzo, de la actividad física y del deporte del País Vasco.
 
-5 remisiones internas, 0 no resuelven. -/
+4 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2023-10639».remisiones : bienFormada «BOE-A-2023-10639» = true ∧ fallos «BOE-A-2023-10639» = [] := by
   decide +kernel
 
@@ -5121,20 +5104,19 @@ def «BOE-A-2023-10923» : Norma where
     ⟨5, 256000000, some 1, false⟩,
     ⟨6, 256000000, some 1, false⟩,
     ⟨7, 256000000, some 1, false⟩,
-    ⟨10, 256000000, none, false⟩,
-    ⟨11, 256000000, some 1, false⟩,
+    ⟨10, 256000000, some 1, false⟩,
     ⟨2, 640000000, some 2, false⟩,
     ⟨8, 640000000, some 2, false⟩,
-    ⟨12, 640000000, some 1, false⟩,
+    ⟨11, 640000000, some 1, false⟩,
     ⟨9, 1024000000, none, false⟩,
-    ⟨13, 1024000000, none, false⟩,
-    ⟨16, 1280000000, some 3, false⟩,
-    ⟨14, 1920000000, some 8, false⟩,
-    ⟨15, 1920000000, some 8, false⟩]
+    ⟨12, 1024000000, none, false⟩,
+    ⟨15, 1280000000, some 3, false⟩,
+    ⟨13, 1920000000, some 8, false⟩,
+    ⟨14, 1920000000, some 8, false⟩]
 
 /-- Ley Foral 14/2023, de 5 de abril, del Impuesto especial sobre los envases de plástico no reutilizables.
 
-17 remisiones internas, 0 no resuelven. -/
+16 remisiones internas, 0 no resuelven. -/
 theorem «BOE-A-2023-10923».remisiones : bienFormada «BOE-A-2023-10923» = true ∧ fallos «BOE-A-2023-10923» = [] := by
   decide +kernel
 
@@ -5640,7 +5622,7 @@ def «BOE-A-2023-12918» : Norma where
     ⟨3456000064, [1, 2, 3], false, true⟩,
     ⟨3584000000, [1, 2, 3, 4], false, true⟩,
     ⟨3712000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
-    ⟨3840000000, [1, 3, 4, 5, 6], false, true⟩,
+    ⟨3840000000, [1, 4, 5, 6], false, true⟩,
     ⟨3968000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨4096000000, [1, 2, 3, 4], false, true⟩,
     ⟨4224000000, [], false, true⟩,
@@ -6455,7 +6437,7 @@ def «BOE-A-2023-13669» : Norma where
     ⟨12288000000, [1, 2, 3, 4], false, true⟩,
     ⟨12416000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨12544000000, [1, 2, 3], false, true⟩,
-    ⟨12672000000, [1, 2, 3, 4, 5], false, true⟩,
+    ⟨12672000000, [1, 5], false, true⟩,
     ⟨12800000000, [1, 2], false, true⟩,
     ⟨12928000000, [], false, true⟩,
     ⟨13056000000, [1, 2, 3], false, true⟩,
@@ -9561,7 +9543,7 @@ def «BOE-A-2023-19356» : Norma where
     ⟨7296000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨7424000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨7552000000, [1, 2, 3], false, true⟩,
-    ⟨7680000000, [1, 2, 3, 4], false, true⟩,
+    ⟨7680000000, [1, 2, 4], false, true⟩,
     ⟨7808000000, [], false, true⟩,
     ⟨7936000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨8064000000, [1, 2, 3, 4, 5], false, true⟩,
@@ -10766,7 +10748,7 @@ def «BOE-A-2023-2941» : Norma where
     ⟨256000000, [], false, true⟩,
     ⟨384000000, [1, 2], false, true⟩,
     ⟨512000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38], false, true⟩,
-    ⟨640000000, [1, 2], false, true⟩,
+    ⟨640000000, [1], false, true⟩,
     ⟨768000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], false, true⟩,
     ⟨896000000, [], true, true⟩,
     ⟨1024000000, [1, 2, 3], false, true⟩,
@@ -10831,7 +10813,7 @@ def «BOE-A-2023-2941» : Norma where
     ⟨8576000000, [], false, true⟩,
     ⟨8704000000, [], false, true⟩,
     ⟨8832000000, [1, 2], false, true⟩,
-    ⟨8960000000, [1, 2, 3, 4], false, true⟩,
+    ⟨8960000000, [2, 3, 4], false, true⟩,
     ⟨9088000000, [1, 2, 3], false, true⟩,
     ⟨9216000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨9344000000, [1, 2, 3], false, true⟩,
@@ -10841,7 +10823,7 @@ def «BOE-A-2023-2941» : Norma where
     ⟨9856000000, [], false, true⟩,
     ⟨9984000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨10112000000, [], false, true⟩,
-    ⟨10240000000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
+    ⟨10240000000, [1, 3, 6, 7], false, true⟩,
     ⟨10368000000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], false, true⟩,
     ⟨10496000000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨10624000000, [1, 2], false, true⟩,

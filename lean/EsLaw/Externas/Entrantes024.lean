@@ -53,1673 +53,1828 @@ set_option maxHeartbeats 0
 namespace EsLaw.Externas
 open EsLaw EsLaw.Normas
 
-def «BOE-A-2018-8950».entrantes : Norma := { «BOE-A-2018-8950» with citas := [
-    ⟨46513, 512000000, none, true⟩,
-    ⟨46514, 640000000, none, true⟩,
-    ⟨46515, 2816000000, none, true⟩,
-    ⟨46516, 3968000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2018-8950 desde otras normas: 4, 0 no resuelven. -/
-theorem «BOE-A-2018-8950».entrantes_remisiones : bienFormada «BOE-A-2018-8950».entrantes = true ∧ fallos «BOE-A-2018-8950».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2018-8953».entrantes : Norma := { «BOE-A-2018-8953» with citas := [
-    ⟨49608, 1664000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2018-8953 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2018-8953».entrantes_remisiones : bienFormada «BOE-A-2018-8953».entrantes = true ∧ fallos «BOE-A-2018-8953».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2018-9268».entrantes : Norma := { «BOE-A-2018-9268» with citas := [
-    ⟨36791, 2304000000, none, true⟩,
-    ⟨35882, 2432000000, none, true⟩,
-    ⟨38286, 2432000000, none, true⟩,
-    ⟨39195, 2432000000, none, true⟩,
-    ⟨41290, 2432000000, none, true⟩,
-    ⟨43683, 2432000000, none, true⟩,
-    ⟨37965, 5120000000, none, true⟩,
-    ⟨36176, 5888000000, none, true⟩,
-    ⟨36177, 5888000000, none, true⟩,
-    ⟨38176, 5888000000, none, true⟩,
-    ⟨38177, 5888000000, none, true⟩,
-    ⟨38243, 5888000000, none, true⟩,
-    ⟨38477, 5888000000, none, true⟩,
-    ⟨38518, 5888000000, none, true⟩,
-    ⟨41167, 5888000000, none, true⟩,
-    ⟨45464, 5888000000, none, true⟩,
-    ⟨36818, 11008000000, none, true⟩,
-    ⟨36182, 12672000000, none, true⟩,
-    ⟨36859, 12800000000, none, true⟩,
-    ⟨41400, 12800000000, none, true⟩,
-    ⟨36860, 13184000000, none, true⟩,
-    ⟨41401, 13184000000, none, true⟩,
-    ⟨36861, 13440000000, none, true⟩,
-    ⟨41402, 13440000000, none, true⟩,
-    ⟨34073, 13568000000, none, true⟩,
-    ⟨36862, 13568000000, none, true⟩,
-    ⟨41403, 13568000000, none, true⟩,
-    ⟨36863, 13824000000, none, true⟩,
-    ⟨41404, 13824000000, none, true⟩,
-    ⟨36864, 14208000000, none, true⟩,
-    ⟨41405, 14208000000, none, true⟩,
-    ⟨36865, 14464000000, none, true⟩,
-    ⟨41406, 14464000000, none, true⟩,
-    ⟨36866, 14720000000, none, true⟩,
-    ⟨41407, 14720000000, none, true⟩,
-    ⟨37091, 15232000000, none, true⟩,
-    ⟨34074, 15872000000, none, true⟩,
-    ⟨34065, 16000000000, none, true⟩,
-    ⟨34075, 16512000000, none, true⟩,
-    ⟨32796, 16640000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2018-9268 desde otras normas: 40, 0 no resuelven. -/
-theorem «BOE-A-2018-9268».entrantes_remisiones : bienFormada «BOE-A-2018-9268».entrantes = true ∧ fallos «BOE-A-2018-9268».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2018-9462».entrantes : Norma := { «BOE-A-2018-9462» with citas := [
-    ⟨33782, 1408000000, none, true⟩,
-    ⟨33784, 1408000000, none, true⟩,
-    ⟨33785, 1408000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2018-9462 desde otras normas: 3, 0 no resuelven. -/
-theorem «BOE-A-2018-9462».entrantes_remisiones : bienFormada «BOE-A-2018-9462».entrantes = true ∧ fallos «BOE-A-2018-9462».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2018-9466».entrantes : Norma := { «BOE-A-2018-9466» with citas := [
-    ⟨37212, 512000000, some 3, true⟩,
-    ⟨39482, 512000000, some 3, true⟩,
-    ⟨45313, 512000000, some 3, true⟩,
-    ⟨53573, 1024000000, none, true⟩,
-    ⟨45297, 1280000000, none, true⟩,
-    ⟨53570, 1280000000, some 4, true⟩,
-    ⟨53572, 1280000000, some 6, true⟩,
-    ⟨53574, 1536000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2018-9466 desde otras normas: 8, 0 no resuelven. -/
-theorem «BOE-A-2018-9466».entrantes_remisiones : bienFormada «BOE-A-2018-9466».entrantes = true ∧ fallos «BOE-A-2018-9466».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2018-9774».entrantes : Norma := { «BOE-A-2018-9774» with citas := [
-    ⟨37968, 256000000, some 1, true⟩,
-    ⟨50184, 256000000, some 1, true⟩,
-    ⟨37969, 384000000, none, true⟩,
-    ⟨50188, 512000000, none, true⟩,
-    ⟨37975, 1536000000, none, true⟩,
-    ⟨36197, 7552000000, none, true⟩,
-    ⟨50186, 8704000000, none, true⟩,
-    ⟨37976, 8960000000, some 7, true⟩] }
-
-/-- Citas entrantes a BOE-A-2018-9774 desde otras normas: 8, 0 no resuelven. -/
-theorem «BOE-A-2018-9774».entrantes_remisiones : bienFormada «BOE-A-2018-9774».entrantes = true ∧ fallos «BOE-A-2018-9774».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-10102».entrantes : Norma := { «BOE-A-2019-10102» with citas := [
-    ⟨47188, 768000000, none, true⟩,
-    ⟨47193, 4224000000, some 2, true⟩,
-    ⟨47194, 4224000000, some 2, true⟩,
-    ⟨47191, 4352000000, none, true⟩,
-    ⟨47190, 4480000000, none, true⟩,
-    ⟨47192, 4480000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-10102 desde otras normas: 6, 0 no resuelven. -/
-theorem «BOE-A-2019-10102».entrantes_remisiones : bienFormada «BOE-A-2019-10102».entrantes = true ∧ fallos «BOE-A-2019-10102».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-11398».entrantes : Norma := { «BOE-A-2019-11398» with citas := [
-    ⟨42938, 256000000, some 1, true⟩,
-    ⟨10959, 3072000000, none, true⟩,
-    ⟨34977, 7936000000, none, true⟩,
-    ⟨34978, 8064000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-11398 desde otras normas: 4, 0 no resuelven. -/
-theorem «BOE-A-2019-11398».entrantes_remisiones : bienFormada «BOE-A-2019-11398».entrantes = true ∧ fallos «BOE-A-2019-11398».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-13518».entrantes : Norma := { «BOE-A-2019-13518» with citas := [
-    ⟨14410, 3200000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-13518 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2019-13518».entrantes_remisiones : bienFormada «BOE-A-2019-13518».entrantes = true ∧ fallos «BOE-A-2019-13518».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-13519».entrantes : Norma := { «BOE-A-2019-13519» with citas := [
-    ⟨39048, 4096000000, none, true⟩,
-    ⟨42127, 12672000000, some 1, true⟩,
-    ⟨42128, 12672000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-13519 desde otras normas: 3, 0 no resuelven. -/
-theorem «BOE-A-2019-13519».entrantes_remisiones : bienFormada «BOE-A-2019-13519».entrantes = true ∧ fallos «BOE-A-2019-13519».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-15604».entrantes : Norma := { «BOE-A-2019-15604» with citas := [
-    ⟨47348, 1152000000, some 2, true⟩,
-    ⟨53979, 1408000000, none, true⟩,
-    ⟨47345, 1536000000, none, true⟩,
-    ⟨53980, 1536000000, none, true⟩,
-    ⟨47346, 1792000000, some 1, true⟩,
-    ⟨47347, 1792000000, some 2, true⟩,
-    ⟨53981, 1792000000, some 2, true⟩,
-    ⟨47349, 1920000000, some 4, true⟩,
-    ⟨53982, 1920000000, some 4, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-15604 desde otras normas: 9, 0 no resuelven. -/
-theorem «BOE-A-2019-15604».entrantes_remisiones : bienFormada «BOE-A-2019-15604».entrantes = true ∧ fallos «BOE-A-2019-15604».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-16635».entrantes : Norma := { «BOE-A-2019-16635» with citas := [
-    ⟨51174, 384000000, some 1, true⟩,
-    ⟨51177, 896000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-16635 desde otras normas: 2, 0 no resuelven. -/
-theorem «BOE-A-2019-16635».entrantes_remisiones : bienFormada «BOE-A-2019-16635».entrantes = true ∧ fallos «BOE-A-2019-16635».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-16636».entrantes : Norma := { «BOE-A-2019-16636» with citas := [
-    ⟨43112, 384000000, some 2, true⟩,
-    ⟨45317, 384000000, none, true⟩,
-    ⟨49722, 512000000, none, true⟩,
-    ⟨43113, 640000000, none, true⟩,
-    ⟨43114, 768000000, none, true⟩,
-    ⟨43115, 768000000, none, true⟩,
-    ⟨49721, 768000000, none, true⟩,
-    ⟨43116, 1536000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-16636 desde otras normas: 8, 0 no resuelven. -/
-theorem «BOE-A-2019-16636».entrantes_remisiones : bienFormada «BOE-A-2019-16636».entrantes = true ∧ fallos «BOE-A-2019-16636».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-16637».entrantes : Norma := { «BOE-A-2019-16637» with citas := [
-    ⟨40757, 256000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-16637 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2019-16637».entrantes_remisiones : bienFormada «BOE-A-2019-16637».entrantes = true ∧ fallos «BOE-A-2019-16637».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-16639».entrantes : Norma := { «BOE-A-2019-16639» with citas := [
-    ⟨34275, 1280000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-16639 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2019-16639».entrantes_remisiones : bienFormada «BOE-A-2019-16639».entrantes = true ∧ fallos «BOE-A-2019-16639».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-1695».entrantes : Norma := { «BOE-A-2019-1695» with citas := [
-    ⟨24552, 256000000, none, true⟩,
-    ⟨24553, 512000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-1695 desde otras normas: 2, 0 no resuelven. -/
-theorem «BOE-A-2019-1695».entrantes_remisiones : bienFormada «BOE-A-2019-1695».entrantes = true ∧ fallos «BOE-A-2019-1695».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-1790».entrantes : Norma := { «BOE-A-2019-1790» with citas := [
-    ⟨28382, 6272000000, some 4, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-1790 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2019-1790».entrantes_remisiones : bienFormada «BOE-A-2019-1790».entrantes = true ∧ fallos «BOE-A-2019-1790».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-1791».entrantes : Norma := { «BOE-A-2019-1791» with citas := [
-    ⟨39934, 3968000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-1791 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2019-1791».entrantes_remisiones : bienFormada «BOE-A-2019-1791».entrantes = true ∧ fallos «BOE-A-2019-1791».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-18260».entrantes : Norma := { «BOE-A-2019-18260» with citas := [
-    ⟨6773, 1152000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-18260 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2019-18260».entrantes_remisiones : bienFormada «BOE-A-2019-18260».entrantes = true ∧ fallos «BOE-A-2019-18260».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-18361».entrantes : Norma := { «BOE-A-2019-18361» with citas := [
-    ⟨49938, 512000000, some 4, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-18361 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2019-18361».entrantes_remisiones : bienFormada «BOE-A-2019-18361».entrantes = true ∧ fallos «BOE-A-2019-18361».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-18425».entrantes : Norma := { «BOE-A-2019-18425» with citas := [
-    ⟨21250, 256000000, none, true⟩,
-    ⟨21264, 1536000000, none, true⟩,
-    ⟨21265, 1664000000, none, true⟩,
-    ⟨21266, 1792000000, none, true⟩,
-    ⟨21267, 1920000000, none, true⟩,
-    ⟨21283, 2176000000, none, true⟩,
-    ⟨21284, 2304000000, none, true⟩,
-    ⟨21300, 2688000000, none, true⟩,
-    ⟨36280, 2944000000, some 1, true⟩,
-    ⟨50378, 2944000000, none, true⟩,
-    ⟨21294, 3200000000, none, true⟩,
-    ⟨21297, 3328000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-18425 desde otras normas: 12, 0 no resuelven. -/
-theorem «BOE-A-2019-18425».entrantes_remisiones : bienFormada «BOE-A-2019-18425».entrantes = true ∧ fallos «BOE-A-2019-18425».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-18619».entrantes : Norma := { «BOE-A-2019-18619» with citas := [
-    ⟨37162, 512000000, some 5, true⟩,
-    ⟨37164, 512000000, some 6, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-18619 desde otras normas: 2, 0 no resuelven. -/
-theorem «BOE-A-2019-18619».entrantes_remisiones : bienFormada «BOE-A-2019-18619».entrantes = true ∧ fallos «BOE-A-2019-18619».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-18677».entrantes : Norma := { «BOE-A-2019-18677» with citas := [
-    ⟨21750, 512000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-18677 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2019-18677».entrantes_remisiones : bienFormada «BOE-A-2019-18677».entrantes = true ∧ fallos «BOE-A-2019-18677».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-1986».entrantes : Norma := { «BOE-A-2019-1986» with citas := [
-    ⟨40954, 16896000000, none, true⟩,
-    ⟨41003, 16896000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-1986 desde otras normas: 2, 0 no resuelven. -/
-theorem «BOE-A-2019-1986».entrantes_remisiones : bienFormada «BOE-A-2019-1986».entrantes = true ∧ fallos «BOE-A-2019-1986».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-2550».entrantes : Norma := { «BOE-A-2019-2550» with citas := [
-    ⟨50157, 384000000, some 2, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-2550 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2019-2550».entrantes_remisiones : bienFormada «BOE-A-2019-2550».entrantes = true ∧ fallos «BOE-A-2019-2550».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-2713».entrantes : Norma := { «BOE-A-2019-2713» with citas := [
-    ⟨233, 3456000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-2713 desde otras normas: 1, 0 no resuelven. -/
-theorem «BOE-A-2019-2713».entrantes_remisiones : bienFormada «BOE-A-2019-2713».entrantes = true ∧ fallos «BOE-A-2019-2713».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-2859».entrantes : Norma := { «BOE-A-2019-2859» with citas := [
-    ⟨45324, 384000000, none, true⟩,
-    ⟨40110, 896000000, none, true⟩,
-    ⟨40111, 1152000000, some 1, true⟩,
-    ⟨47355, 1152000000, some 1, true⟩,
-    ⟨47356, 1152000000, some 3, true⟩,
-    ⟨47357, 1152000000, some 4, true⟩,
-    ⟨53398, 1152000000, some 1, true⟩,
-    ⟨53407, 1152000000, some 1, true⟩,
-    ⟨40112, 1408000000, some 1, true⟩,
-    ⟨46359, 1920000000, some 5, true⟩,
-    ⟨46360, 1920000000, some 5, true⟩,
-    ⟨46358, 3200000000, none, true⟩,
-    ⟨40086, 3712000000, none, true⟩,
-    ⟨47358, 3712000000, some 1, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-2859 desde otras normas: 14, 0 no resuelven. -/
-theorem «BOE-A-2019-2859».entrantes_remisiones : bienFormada «BOE-A-2019-2859».entrantes = true ∧ fallos «BOE-A-2019-2859».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-2862».entrantes : Norma := { «BOE-A-2019-2862» with citas := [
-    ⟨43859, 1280000000, none, true⟩,
-    ⟨16542, 7936000000, some 4, true⟩,
-    ⟨43707, 7936000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-2862 desde otras normas: 3, 0 no resuelven. -/
-theorem «BOE-A-2019-2862».entrantes_remisiones : bienFormada «BOE-A-2019-2862».entrantes = true ∧ fallos «BOE-A-2019-2862».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-2979».entrantes : Norma := { «BOE-A-2019-2979» with citas := [
-    ⟨46289, 2560000000, none, true⟩,
-    ⟨23292, 2944000000, some 3, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-2979 desde otras normas: 2, 0 no resuelven. -/
-theorem «BOE-A-2019-2979».entrantes_remisiones : bienFormada «BOE-A-2019-2979».entrantes = true ∧ fallos «BOE-A-2019-2979».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-2980».entrantes : Norma := { «BOE-A-2019-2980» with citas := [
-    ⟨29615, 1920000000, some 1, true⟩,
-    ⟨29617, 1920000000, some 1, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-2980 desde otras normas: 2, 0 no resuelven. -/
-theorem «BOE-A-2019-2980».entrantes_remisiones : bienFormada «BOE-A-2019-2980».entrantes = true ∧ fallos «BOE-A-2019-2980».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-3113».entrantes : Norma := { «BOE-A-2019-3113» with citas := [
-    ⟨35199, 512000000, some 2, true⟩,
-    ⟨35200, 512000000, some 2, true⟩,
-    ⟨35212, 512000000, none, true⟩,
-    ⟨35203, 1024000000, none, true⟩,
-    ⟨35222, 1664000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-3113 desde otras normas: 5, 0 no resuelven. -/
-theorem «BOE-A-2019-3113».entrantes_remisiones : bienFormada «BOE-A-2019-3113».entrantes = true ∧ fallos «BOE-A-2019-3113».entrantes = [] := by
-  decide +kernel
-
-def «BOE-A-2019-315».entrantes : Norma := { «BOE-A-2019-315» with citas := [
-    ⟨35268, 128000000, some 3, true⟩,
-    ⟨38576, 128000000, some 1, true⟩,
-    ⟨54832, 128000000, none, true⟩,
-    ⟨54864, 128000000, none, true⟩] }
-
-/-- Citas entrantes a BOE-A-2019-315 desde otras normas: 4, 0 no resuelven. -/
-theorem «BOE-A-2019-315».entrantes_remisiones : bienFormada «BOE-A-2019-315».entrantes = true ∧ fallos «BOE-A-2019-315».entrantes = [] := by
-  decide +kernel
-
 def «BOE-A-2019-3244».entrantes : Norma := { «BOE-A-2019-3244» with citas := [
-    ⟨26724, 256000000, none, true⟩] }
+    ⟨26663, 256000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-3244 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2019-3244».entrantes_remisiones : bienFormada «BOE-A-2019-3244».entrantes = true ∧ fallos «BOE-A-2019-3244».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-3481».entrantes : Norma := { «BOE-A-2019-3481» with citas := [
-    ⟨34393, 256000000, none, true⟩,
-    ⟨34394, 384000000, none, true⟩,
-    ⟨36408, 640000000, none, true⟩] }
+    ⟨34319, 256000000, none, true⟩,
+    ⟨34320, 384000000, none, true⟩,
+    ⟨36333, 640000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-3481 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2019-3481».entrantes_remisiones : bienFormada «BOE-A-2019-3481».entrantes = true ∧ fallos «BOE-A-2019-3481».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-3489».entrantes : Norma := { «BOE-A-2019-3489» with citas := [
-    ⟨57287, 1280000000, none, true⟩,
-    ⟨46511, 3200000000, none, true⟩,
-    ⟨57295, 8960000000, none, true⟩,
-    ⟨57285, 9984000000, none, true⟩,
-    ⟨34583, 14080000000, none, true⟩,
-    ⟨41006, 14080000000, none, true⟩] }
+    ⟨56849, 1280000000, none, true⟩,
+    ⟨46431, 3200000000, none, true⟩,
+    ⟨56857, 8960000000, none, true⟩,
+    ⟨56847, 9984000000, none, true⟩,
+    ⟨34509, 14080000000, none, true⟩,
+    ⟨40931, 14080000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-3489 desde otras normas: 6, 0 no resuelven. -/
 theorem «BOE-A-2019-3489».entrantes_remisiones : bienFormada «BOE-A-2019-3489».entrantes = true ∧ fallos «BOE-A-2019-3489».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-3491».entrantes : Norma := { «BOE-A-2019-3491» with citas := [
-    ⟨43179, 640000000, some 1, true⟩,
-    ⟨43181, 768000000, some 4, true⟩,
-    ⟨43180, 2176000000, some 10, true⟩] }
+    ⟨43104, 640000000, some 1, true⟩,
+    ⟨43106, 768000000, some 4, true⟩,
+    ⟨43105, 2176000000, some 10, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-3491 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2019-3491».entrantes_remisiones : bienFormada «BOE-A-2019-3491».entrantes = true ∧ fallos «BOE-A-2019-3491».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-3705».entrantes : Norma := { «BOE-A-2019-3705» with citas := [
-    ⟨48229, 896000000, some 3, true⟩,
-    ⟨48230, 896000000, some 3, true⟩,
-    ⟨51683, 1152000000, none, true⟩] }
+    ⟨48145, 896000000, some 3, true⟩,
+    ⟨48146, 896000000, some 3, true⟩,
+    ⟨51599, 1152000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-3705 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2019-3705».entrantes_remisiones : bienFormada «BOE-A-2019-3705».entrantes = true ∧ fallos «BOE-A-2019-3705».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-3814».entrantes : Norma := { «BOE-A-2019-3814» with citas := [
-    ⟨13301, 256000000, some 4, true⟩,
-    ⟨16361, 256000000, some 1, true⟩,
-    ⟨16362, 256000000, some 2, true⟩,
-    ⟨18855, 256000000, none, true⟩,
-    ⟨28271, 256000000, some 1, true⟩,
-    ⟨44340, 256000000, none, true⟩,
-    ⟨44342, 256000000, none, true⟩,
-    ⟨55612, 256000000, some 1, true⟩,
-    ⟨4029, 512000000, some 2, true⟩,
-    ⟨16514, 512000000, some 2, true⟩,
-    ⟨18851, 512000000, none, true⟩,
-    ⟨18865, 512000000, some 20, true⟩,
-    ⟨35387, 512000000, some 20, true⟩,
-    ⟨36548, 512000000, some 3, true⟩,
-    ⟨38604, 512000000, some 2, true⟩,
-    ⟨55162, 512000000, some 5, true⟩,
-    ⟨55163, 512000000, some 5, true⟩,
-    ⟨55639, 512000000, some 5, true⟩,
-    ⟨16516, 768000000, some 2, true⟩,
-    ⟨38192, 896000000, none, true⟩,
-    ⟨18856, 1152000000, none, true⟩,
-    ⟨29915, 1280000000, some 1, true⟩,
-    ⟨29916, 1280000000, some 2, true⟩,
-    ⟨29920, 1408000000, none, true⟩,
-    ⟨29922, 1408000000, some 6, true⟩,
-    ⟨29921, 1536000000, none, true⟩,
-    ⟨4031, 1792000000, some 1, true⟩,
-    ⟨18858, 1792000000, some 1, true⟩,
-    ⟨29911, 1792000000, some 1, true⟩,
-    ⟨29914, 1792000000, some 1, true⟩,
-    ⟨29923, 1792000000, some 1, true⟩,
-    ⟨35393, 1792000000, some 1, true⟩,
-    ⟨35394, 1792000000, none, true⟩,
-    ⟨35396, 1792000000, some 1, true⟩,
-    ⟨35398, 1792000000, none, true⟩,
-    ⟨35399, 1792000000, none, true⟩,
-    ⟨35395, 1920000000, none, true⟩,
-    ⟨35397, 1920000000, some 3, true⟩,
-    ⟨35400, 1920000000, none, true⟩,
-    ⟨18863, 2048000000, some 1, true⟩,
-    ⟨18864, 2048000000, some 4, true⟩,
-    ⟨28275, 2048000000, none, true⟩,
-    ⟨35390, 2048000000, none, true⟩,
-    ⟨35391, 2048000000, none, true⟩,
-    ⟨18868, 2176000000, some 4, true⟩,
-    ⟨29918, 2176000000, none, true⟩,
-    ⟨29919, 2176000000, some 7, true⟩,
-    ⟨35388, 2432000000, none, true⟩,
-    ⟨18861, 2560000000, some 3, true⟩,
-    ⟨44352, 2944000000, none, true⟩,
-    ⟨18866, 4224000000, none, true⟩,
-    ⟨35403, 4224000000, none, true⟩,
-    ⟨35389, 4480000000, some 1, true⟩,
-    ⟨35401, 4608000000, some 1, true⟩,
-    ⟨35406, 4736000000, some 2, true⟩,
-    ⟨55657, 5376000000, none, true⟩,
-    ⟨55658, 5376000000, none, true⟩,
-    ⟨55659, 5376000000, none, true⟩,
-    ⟨18867, 5504000000, none, true⟩,
-    ⟨35404, 5504000000, none, true⟩] }
+    ⟨18800, 256000000, none, true⟩,
+    ⟨44264, 256000000, none, true⟩,
+    ⟨44266, 256000000, none, true⟩,
+    ⟨4010, 512000000, some 2, true⟩,
+    ⟨16461, 512000000, some 2, true⟩,
+    ⟨18796, 512000000, none, true⟩,
+    ⟨18810, 512000000, some 20, true⟩,
+    ⟨35312, 512000000, some 20, true⟩,
+    ⟨36473, 512000000, some 3, true⟩,
+    ⟨38529, 512000000, some 2, true⟩,
+    ⟨55018, 512000000, some 5, true⟩,
+    ⟨55019, 512000000, some 5, true⟩,
+    ⟨16463, 768000000, some 2, true⟩,
+    ⟨38117, 896000000, none, true⟩,
+    ⟨18801, 1152000000, none, true⟩,
+    ⟨29841, 1280000000, some 1, true⟩,
+    ⟨29842, 1280000000, some 2, true⟩,
+    ⟨29846, 1408000000, none, true⟩,
+    ⟨29848, 1408000000, some 6, true⟩,
+    ⟨29847, 1536000000, none, true⟩,
+    ⟨4012, 1792000000, some 1, true⟩,
+    ⟨18803, 1792000000, some 1, true⟩,
+    ⟨29837, 1792000000, some 1, true⟩,
+    ⟨29840, 1792000000, some 1, true⟩,
+    ⟨29849, 1792000000, some 1, true⟩,
+    ⟨35318, 1792000000, some 1, true⟩,
+    ⟨35319, 1792000000, none, true⟩,
+    ⟨35321, 1792000000, some 1, true⟩,
+    ⟨35323, 1792000000, none, true⟩,
+    ⟨35324, 1792000000, none, true⟩,
+    ⟨35320, 1920000000, none, true⟩,
+    ⟨35322, 1920000000, some 3, true⟩,
+    ⟨35325, 1920000000, none, true⟩,
+    ⟨18808, 2048000000, some 1, true⟩,
+    ⟨18809, 2048000000, some 4, true⟩,
+    ⟨35315, 2048000000, none, true⟩,
+    ⟨35316, 2048000000, none, true⟩,
+    ⟨18813, 2176000000, some 4, true⟩,
+    ⟨29844, 2176000000, none, true⟩,
+    ⟨29845, 2176000000, some 7, true⟩,
+    ⟨35313, 2432000000, none, true⟩,
+    ⟨18806, 2560000000, some 3, true⟩,
+    ⟨44276, 2944000000, none, true⟩,
+    ⟨18811, 4224000000, none, true⟩,
+    ⟨35328, 4224000000, none, true⟩,
+    ⟨35314, 4480000000, some 1, true⟩,
+    ⟨35326, 4608000000, some 1, true⟩,
+    ⟨35331, 4736000000, some 2, true⟩,
+    ⟨18812, 5504000000, none, true⟩,
+    ⟨35329, 5504000000, none, true⟩] }
 
-/-- Citas entrantes a BOE-A-2019-3814 desde otras normas: 60, 0 no resuelven. -/
+/-- Citas entrantes a BOE-A-2019-3814 desde otras normas: 50, 0 no resuelven. -/
 theorem «BOE-A-2019-3814».entrantes_remisiones : bienFormada «BOE-A-2019-3814».entrantes = true ∧ fallos «BOE-A-2019-3814».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-4299».entrantes : Norma := { «BOE-A-2019-4299» with citas := [
-    ⟨46538, 256000000, some 1, true⟩,
-    ⟨54289, 256000000, some 1, true⟩,
-    ⟨54290, 256000000, some 1, true⟩,
-    ⟨49605, 2688000000, none, true⟩,
-    ⟨49606, 2816000000, none, true⟩,
-    ⟨49607, 2944000000, none, true⟩,
-    ⟨54288, 3584000000, none, true⟩,
-    ⟨39513, 8576000000, none, true⟩,
-    ⟨39514, 8704000000, none, true⟩,
-    ⟨49903, 15488000000, none, true⟩,
-    ⟨55074, 16128000000, none, true⟩] }
+    ⟨46458, 256000000, some 1, true⟩,
+    ⟨54203, 256000000, some 1, true⟩,
+    ⟨54204, 256000000, some 1, true⟩,
+    ⟨49521, 2688000000, none, true⟩,
+    ⟨49522, 2816000000, none, true⟩,
+    ⟨49523, 2944000000, none, true⟩,
+    ⟨54202, 3584000000, none, true⟩,
+    ⟨39438, 8576000000, none, true⟩,
+    ⟨39439, 8704000000, none, true⟩,
+    ⟨49819, 15488000000, none, true⟩,
+    ⟨54930, 16128000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-4299 desde otras normas: 11, 0 no resuelven. -/
 theorem «BOE-A-2019-4299».entrantes_remisiones : bienFormada «BOE-A-2019-4299».entrantes = true ∧ fallos «BOE-A-2019-4299».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-4671».entrantes : Norma := { «BOE-A-2019-4671» with citas := [
-    ⟨39490, 768000000, none, true⟩,
-    ⟨40476, 768000000, none, true⟩,
-    ⟨40486, 768000000, none, true⟩,
-    ⟨42555, 768000000, none, true⟩,
-    ⟨43622, 768000000, some 4, true⟩,
-    ⟨57730, 768000000, some 2, true⟩,
-    ⟨57810, 768000000, some 2, true⟩,
-    ⟨57847, 768000000, some 2, true⟩,
-    ⟨57910, 768000000, some 2, true⟩,
-    ⟨57976, 768000000, some 2, true⟩,
-    ⟨58037, 768000000, some 2, true⟩,
-    ⟨54061, 3840000000, none, true⟩,
-    ⟨54062, 3968000000, none, true⟩] }
+    ⟨39415, 768000000, none, true⟩,
+    ⟨40401, 768000000, none, true⟩,
+    ⟨40411, 768000000, none, true⟩,
+    ⟨42480, 768000000, none, true⟩,
+    ⟨43547, 768000000, some 4, true⟩,
+    ⟨57292, 768000000, some 2, true⟩,
+    ⟨57372, 768000000, some 2, true⟩,
+    ⟨57409, 768000000, some 2, true⟩,
+    ⟨57472, 768000000, some 2, true⟩,
+    ⟨57538, 768000000, some 2, true⟩,
+    ⟨57599, 768000000, some 2, true⟩,
+    ⟨53975, 3840000000, none, true⟩,
+    ⟨53976, 3968000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-4671 desde otras normas: 13, 2 no resuelven:
-* cita 54061: BOE-A-2026-10885 (Artículo 14. Publicidad.) → «artículos 30 y 31 Real Decreto 130/2019, de 8 de marzo»: `articuloNoExiste`
-* cita 54062: BOE-A-2026-10885 (Artículo 14. Publicidad.) → «artículos 30 y 31 Real Decreto 130/2019, de 8 de marzo»: `articuloNoExiste` -/
+* cita 53975: BOE-A-2026-10885 (Artículo 14. Publicidad.) → «artículos 30 y 31 Real Decreto 130/2019, de 8 de marzo»: `articuloNoExiste`
+* cita 53976: BOE-A-2026-10885 (Artículo 14. Publicidad.) → «artículos 30 y 31 Real Decreto 130/2019, de 8 de marzo»: `articuloNoExiste` -/
 theorem «BOE-A-2019-4671».entrantes_remisiones : bienFormada «BOE-A-2019-4671».entrantes = true ∧ fallos «BOE-A-2019-4671».entrantes = [
-      ⟨54061, .articuloNoExiste⟩,
-      ⟨54062, .articuloNoExiste⟩] := by
+      ⟨53975, .articuloNoExiste⟩,
+      ⟨53976, .articuloNoExiste⟩] := by
   decide +kernel
 
 def «BOE-A-2019-5089».entrantes : Norma := { «BOE-A-2019-5089» with citas := [
-    ⟨30232, 384000000, none, true⟩,
-    ⟨52446, 384000000, none, true⟩,
-    ⟨52447, 384000000, none, true⟩,
-    ⟨56123, 384000000, none, true⟩,
-    ⟨56378, 384000000, none, true⟩,
-    ⟨7762, 512000000, none, true⟩,
-    ⟨38555, 896000000, none, true⟩,
-    ⟨38723, 896000000, none, true⟩,
-    ⟨56119, 896000000, none, true⟩,
-    ⟨41210, 1024000000, none, true⟩,
-    ⟨56388, 1024000000, none, true⟩,
-    ⟨42710, 1664000000, some 7, true⟩] }
+    ⟨30158, 384000000, none, true⟩,
+    ⟨52362, 384000000, none, true⟩,
+    ⟨52363, 384000000, none, true⟩,
+    ⟨55699, 384000000, none, true⟩,
+    ⟨55954, 384000000, none, true⟩,
+    ⟨7741, 512000000, none, true⟩,
+    ⟨38480, 896000000, none, true⟩,
+    ⟨38648, 896000000, none, true⟩,
+    ⟨55695, 896000000, none, true⟩,
+    ⟨41135, 1024000000, none, true⟩,
+    ⟨55964, 1024000000, none, true⟩,
+    ⟨42635, 1664000000, some 7, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-5089 desde otras normas: 12, 0 no resuelven. -/
 theorem «BOE-A-2019-5089».entrantes_remisiones : bienFormada «BOE-A-2019-5089».entrantes = true ∧ fallos «BOE-A-2019-5089».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-5569».entrantes : Norma := { «BOE-A-2019-5569» with citas := [
-    ⟨27168, 256000000, some 3, true⟩,
-    ⟨49739, 384000000, none, true⟩,
-    ⟨49766, 384000000, none, true⟩,
-    ⟨54161, 384000000, none, true⟩] }
+    ⟨27107, 256000000, some 3, true⟩,
+    ⟨49655, 384000000, none, true⟩,
+    ⟨49682, 384000000, none, true⟩,
+    ⟨54075, 384000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-5569 desde otras normas: 4, 0 no resuelven. -/
 theorem «BOE-A-2019-5569».entrantes_remisiones : bienFormada «BOE-A-2019-5569».entrantes = true ∧ fallos «BOE-A-2019-5569».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-5577».entrantes : Norma := { «BOE-A-2019-5577» with citas := [
-    ⟨54514, 4224000000, none, true⟩,
-    ⟨33304, 6656000000, none, true⟩] }
+    ⟨54415, 4224000000, none, true⟩,
+    ⟨33230, 6656000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-5577 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2019-5577».entrantes_remisiones : bienFormada «BOE-A-2019-5577».entrantes = true ∧ fallos «BOE-A-2019-5577».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-5578».entrantes : Norma := { «BOE-A-2019-5578» with citas := [
-    ⟨48559, 256000000, none, true⟩,
-    ⟨48566, 1152000000, none, true⟩,
-    ⟨48570, 1152000000, none, true⟩,
-    ⟨48574, 1152000000, none, true⟩,
-    ⟨48563, 28672000000, none, true⟩] }
+    ⟨48475, 256000000, none, true⟩,
+    ⟨48482, 1152000000, none, true⟩,
+    ⟨48486, 1152000000, none, true⟩,
+    ⟨48490, 1152000000, none, true⟩,
+    ⟨48479, 28672000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-5578 desde otras normas: 5, 0 no resuelven. -/
 theorem «BOE-A-2019-5578».entrantes_remisiones : bienFormada «BOE-A-2019-5578».entrantes = true ∧ fallos «BOE-A-2019-5578».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-5579».entrantes : Norma := { «BOE-A-2019-5579» with citas := [
-    ⟨53137, 2560000000, none, true⟩,
-    ⟨53143, 2560000000, none, true⟩,
-    ⟨34901, 6144000000, none, true⟩] }
+    ⟨53053, 2560000000, none, true⟩,
+    ⟨53059, 2560000000, none, true⟩,
+    ⟨34826, 6144000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-5579 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2019-5579».entrantes_remisiones : bienFormada «BOE-A-2019-5579».entrantes = true ∧ fallos «BOE-A-2019-5579».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-5734».entrantes : Norma := { «BOE-A-2019-5734» with citas := [
-    ⟨46319, 7168000000, none, true⟩] }
+    ⟨46239, 7168000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-5734 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2019-5734».entrantes_remisiones : bienFormada «BOE-A-2019-5734».entrantes = true ∧ fallos «BOE-A-2019-5734».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-5738».entrantes : Norma := { «BOE-A-2019-5738» with citas := [
-    ⟨58175, 1536000000, none, true⟩] }
+    ⟨57737, 1536000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-5738 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2019-5738».entrantes_remisiones : bienFormada «BOE-A-2019-5738».entrantes = true ∧ fallos «BOE-A-2019-5738».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-6299».entrantes : Norma := { «BOE-A-2019-6299» with citas := [
-    ⟨28276, 640000000, none, true⟩,
-    ⟨18862, 896000000, none, true⟩] }
+    ⟨18807, 896000000, none, true⟩] }
 
-/-- Citas entrantes a BOE-A-2019-6299 desde otras normas: 2, 0 no resuelven. -/
+/-- Citas entrantes a BOE-A-2019-6299 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2019-6299».entrantes_remisiones : bienFormada «BOE-A-2019-6299».entrantes = true ∧ fallos «BOE-A-2019-6299».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-6351».entrantes : Norma := { «BOE-A-2019-6351» with citas := [
-    ⟨36376, 1024000000, none, true⟩,
-    ⟨36377, 1152000000, none, true⟩] }
+    ⟨36301, 1024000000, none, true⟩,
+    ⟨36302, 1152000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-6351 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2019-6351».entrantes_remisiones : bienFormada «BOE-A-2019-6351».entrantes = true ∧ fallos «BOE-A-2019-6351».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-6701».entrantes : Norma := { «BOE-A-2019-6701» with citas := [
-    ⟨29777, 1536000000, none, true⟩] }
+    ⟨29703, 1536000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-6701 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2019-6701».entrantes_remisiones : bienFormada «BOE-A-2019-6701».entrantes = true ∧ fallos «BOE-A-2019-6701».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-6772».entrantes : Norma := { «BOE-A-2019-6772» with citas := [
-    ⟨37219, 19072000000, none, true⟩,
-    ⟨58340, 19072000000, none, true⟩] }
+    ⟨37144, 19072000000, none, true⟩,
+    ⟨57902, 19072000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-6772 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2019-6772».entrantes_remisiones : bienFormada «BOE-A-2019-6772».entrantes = true ∧ fallos «BOE-A-2019-6772».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-6777».entrantes : Norma := { «BOE-A-2019-6777» with citas := [
-    ⟨33283, 512000000, some 1, true⟩,
-    ⟨49604, 2048000000, some 4, true⟩] }
+    ⟨33209, 512000000, some 1, true⟩,
+    ⟨49520, 2048000000, some 4, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-6777 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2019-6777».entrantes_remisiones : bienFormada «BOE-A-2019-6777».entrantes = true ∧ fallos «BOE-A-2019-6777».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-6995».entrantes : Norma := { «BOE-A-2019-6995» with citas := [
-    ⟨49787, 1280000000, some 2, true⟩,
-    ⟨35803, 3072000000, none, true⟩] }
+    ⟨49703, 1280000000, some 2, true⟩,
+    ⟨35728, 3072000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-6995 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2019-6995».entrantes_remisiones : bienFormada «BOE-A-2019-6995».entrantes = true ∧ fallos «BOE-A-2019-6995».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-7221».entrantes : Norma := { «BOE-A-2019-7221» with citas := [
-    ⟨43658, 3584000000, some 5, true⟩,
-    ⟨39921, 4352000000, some 4, true⟩,
-    ⟨43659, 4352000000, some 2, true⟩] }
+    ⟨43583, 3584000000, some 5, true⟩,
+    ⟨39846, 4352000000, some 4, true⟩,
+    ⟨43584, 4352000000, some 2, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-7221 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2019-7221».entrantes_remisiones : bienFormada «BOE-A-2019-7221».entrantes = true ∧ fallos «BOE-A-2019-7221».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-7782».entrantes : Norma := { «BOE-A-2019-7782» with citas := [
-    ⟨34208, 768000000, some 1, true⟩] }
+    ⟨34134, 768000000, some 1, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-7782 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2019-7782».entrantes_remisiones : bienFormada «BOE-A-2019-7782».entrantes = true ∧ fallos «BOE-A-2019-7782».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-7839».entrantes : Norma := { «BOE-A-2019-7839» with citas := [
-    ⟨39059, 1536000000, none, true⟩,
-    ⟨29877, 5632000000, none, true⟩] }
+    ⟨38984, 1536000000, none, true⟩,
+    ⟨29803, 5632000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-7839 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2019-7839».entrantes_remisiones : bienFormada «BOE-A-2019-7839».entrantes = true ∧ fallos «BOE-A-2019-7839».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-7957».entrantes : Norma := { «BOE-A-2019-7957» with citas := [
-    ⟨48187, 9472000000, none, true⟩] }
+    ⟨48103, 9472000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-7957 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2019-7957».entrantes_remisiones : bienFormada «BOE-A-2019-7957».entrantes = true ∧ fallos «BOE-A-2019-7957».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-8707».entrantes : Norma := { «BOE-A-2019-8707» with citas := [
-    ⟨50064, 9344000000, none, true⟩,
-    ⟨40039, 16768000000, none, true⟩,
-    ⟨43103, 16768000000, none, true⟩,
-    ⟨46708, 16768000000, none, true⟩] }
+    ⟨49980, 9344000000, none, true⟩,
+    ⟨39964, 16768000000, none, true⟩,
+    ⟨43028, 16768000000, none, true⟩,
+    ⟨46628, 16768000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-8707 desde otras normas: 4, 0 no resuelven. -/
 theorem «BOE-A-2019-8707».entrantes_remisiones : bienFormada «BOE-A-2019-8707».entrantes = true ∧ fallos «BOE-A-2019-8707».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-8792».entrantes : Norma := { «BOE-A-2019-8792» with citas := [
-    ⟨50195, 2048000000, none, true⟩,
-    ⟨50196, 2048000000, none, true⟩] }
+    ⟨50111, 2048000000, none, true⟩,
+    ⟨50112, 2048000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-8792 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2019-8792».entrantes_remisiones : bienFormada «BOE-A-2019-8792».entrantes = true ∧ fallos «BOE-A-2019-8792».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-8794».entrantes : Norma := { «BOE-A-2019-8794» with citas := [
-    ⟨48528, 640000000, none, true⟩,
-    ⟨48529, 3712000000, none, true⟩,
-    ⟨48532, 3712000000, none, true⟩] }
+    ⟨48444, 640000000, none, true⟩,
+    ⟨48445, 3712000000, none, true⟩,
+    ⟨48448, 3712000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-8794 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2019-8794».entrantes_remisiones : bienFormada «BOE-A-2019-8794».entrantes = true ∧ fallos «BOE-A-2019-8794».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-9513».entrantes : Norma := { «BOE-A-2019-9513» with citas := [
-    ⟨53758, 768000000, some 2, true⟩] }
+    ⟨53674, 768000000, some 2, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-9513 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2019-9513».entrantes_remisiones : bienFormada «BOE-A-2019-9513».entrantes = true ∧ fallos «BOE-A-2019-9513».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2019-964».entrantes : Norma := { «BOE-A-2019-964» with citas := [
-    ⟨36383, 384000000, none, true⟩,
-    ⟨35417, 640000000, some 1, true⟩,
-    ⟨35410, 768000000, none, true⟩,
-    ⟨35413, 768000000, none, true⟩,
-    ⟨35409, 896000000, some 1, true⟩,
-    ⟨35411, 896000000, some 1, true⟩,
-    ⟨35412, 896000000, some 1, true⟩,
-    ⟨35414, 896000000, none, true⟩] }
+    ⟨36308, 384000000, none, true⟩,
+    ⟨35342, 640000000, some 1, true⟩,
+    ⟨35335, 768000000, none, true⟩,
+    ⟨35338, 768000000, none, true⟩,
+    ⟨35334, 896000000, some 1, true⟩,
+    ⟨35336, 896000000, some 1, true⟩,
+    ⟨35337, 896000000, some 1, true⟩,
+    ⟨35339, 896000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2019-964 desde otras normas: 8, 0 no resuelven. -/
 theorem «BOE-A-2019-964».entrantes_remisiones : bienFormada «BOE-A-2019-964».entrantes = true ∧ fallos «BOE-A-2019-964».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-1066».entrantes : Norma := { «BOE-A-2020-1066» with citas := [
-    ⟨56680, 256000000, some 2, true⟩,
-    ⟨42065, 768000000, some 2, true⟩,
-    ⟨54824, 768000000, some 2, true⟩,
-    ⟨12590, 896000000, none, true⟩,
-    ⟨12591, 896000000, none, true⟩,
-    ⟨42066, 896000000, none, true⟩,
-    ⟨54825, 896000000, none, true⟩,
-    ⟨54827, 896000000, some 3, true⟩,
-    ⟨24864, 1152000000, some 5, true⟩,
-    ⟨24867, 1152000000, some 5, true⟩,
-    ⟨41213, 1152000000, some 4, true⟩,
-    ⟨44575, 1152000000, some 4, true⟩,
-    ⟨54826, 1408000000, none, true⟩] }
+    ⟨56256, 256000000, some 2, true⟩,
+    ⟨41990, 768000000, some 2, true⟩,
+    ⟨54697, 768000000, some 2, true⟩,
+    ⟨12563, 896000000, none, true⟩,
+    ⟨12564, 896000000, none, true⟩,
+    ⟨41991, 896000000, none, true⟩,
+    ⟨54698, 896000000, none, true⟩,
+    ⟨54700, 896000000, some 3, true⟩,
+    ⟨24805, 1152000000, some 5, true⟩,
+    ⟨24808, 1152000000, some 5, true⟩,
+    ⟨41138, 1152000000, some 4, true⟩,
+    ⟨44497, 1152000000, some 4, true⟩,
+    ⟨54699, 1408000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-1066 desde otras normas: 13, 0 no resuelven. -/
 theorem «BOE-A-2020-1066».entrantes_remisiones : bienFormada «BOE-A-2020-1066».entrantes = true ∧ fallos «BOE-A-2020-1066».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-11364».entrantes : Norma := { «BOE-A-2020-11364» with citas := [
-    ⟨35790, 1536000000, none, true⟩] }
+    ⟨35715, 1536000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-11364 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2020-11364».entrantes_remisiones : bienFormada «BOE-A-2020-11364».entrantes = true ∧ fallos «BOE-A-2020-11364».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-11415».entrantes : Norma := { «BOE-A-2020-11415» with citas := [
-    ⟨57825, 384000000, none, true⟩,
-    ⟨57827, 384000000, none, true⟩] }
+    ⟨57387, 384000000, none, true⟩,
+    ⟨57389, 384000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-11415 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2020-11415».entrantes_remisiones : bienFormada «BOE-A-2020-11415».entrantes = true ∧ fallos «BOE-A-2020-11415».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-11416».entrantes : Norma := { «BOE-A-2020-11416» with citas := [
-    ⟨36587, 128000000, none, true⟩,
-    ⟨36588, 256000000, none, true⟩,
-    ⟨39200, 256000000, some 1, true⟩,
-    ⟨39201, 256000000, some 2, true⟩,
-    ⟨39203, 256000000, none, true⟩,
-    ⟨39204, 256000000, none, true⟩,
-    ⟨39205, 256000000, none, true⟩,
-    ⟨39206, 256000000, some 1, true⟩,
-    ⟨39207, 256000000, some 3, true⟩,
-    ⟨39208, 256000000, none, true⟩,
-    ⟨39234, 256000000, some 3, true⟩,
-    ⟨40241, 256000000, none, true⟩,
-    ⟨40242, 256000000, some 3, true⟩,
-    ⟨40246, 256000000, none, true⟩,
-    ⟨40285, 256000000, none, true⟩,
-    ⟨42839, 256000000, some 1, true⟩,
-    ⟨42841, 256000000, some 1, true⟩,
-    ⟨42843, 256000000, some 1, true⟩,
-    ⟨42844, 256000000, some 2, true⟩,
-    ⟨42847, 256000000, none, true⟩,
-    ⟨42848, 256000000, none, true⟩,
-    ⟨42849, 256000000, none, true⟩,
-    ⟨42850, 256000000, some 1, true⟩,
-    ⟨42851, 256000000, some 3, true⟩,
-    ⟨42853, 256000000, none, true⟩,
-    ⟨42890, 256000000, some 3, true⟩,
-    ⟨39209, 384000000, none, true⟩,
-    ⟨39210, 384000000, some 4, true⟩,
-    ⟨39233, 384000000, none, true⟩,
-    ⟨42854, 384000000, none, true⟩,
-    ⟨42855, 384000000, some 4, true⟩,
-    ⟨42889, 384000000, none, true⟩,
-    ⟨39211, 512000000, none, true⟩,
-    ⟨39212, 512000000, none, true⟩,
-    ⟨40248, 512000000, none, true⟩,
-    ⟨40249, 512000000, none, true⟩,
-    ⟨42856, 512000000, none, true⟩,
-    ⟨42857, 512000000, none, true⟩,
-    ⟨39213, 640000000, none, true⟩,
-    ⟨40250, 640000000, none, true⟩,
-    ⟨42858, 640000000, none, true⟩,
-    ⟨39214, 896000000, none, true⟩,
-    ⟨40251, 896000000, none, true⟩,
-    ⟨42859, 896000000, none, true⟩,
-    ⟨39215, 1024000000, none, true⟩,
-    ⟨39216, 1024000000, some 7, true⟩,
-    ⟨39217, 1024000000, some 2, true⟩,
-    ⟨42862, 1024000000, none, true⟩,
-    ⟨42863, 1024000000, some 7, true⟩,
-    ⟨42864, 1024000000, some 2, true⟩,
-    ⟨39218, 1152000000, none, true⟩,
-    ⟨40258, 1152000000, some 1, true⟩,
-    ⟨40261, 1152000000, none, true⟩,
-    ⟨42865, 1152000000, none, true⟩,
-    ⟨42892, 1152000000, none, true⟩,
-    ⟨42893, 1152000000, none, true⟩,
-    ⟨57948, 1152000000, none, true⟩,
-    ⟨57951, 1152000000, none, true⟩,
-    ⟨39219, 1280000000, none, true⟩,
-    ⟨40256, 1280000000, none, true⟩,
-    ⟨42866, 1280000000, none, true⟩,
-    ⟨39220, 1408000000, none, true⟩,
-    ⟨40257, 1408000000, none, true⟩,
-    ⟨42867, 1408000000, none, true⟩,
-    ⟨39239, 1664000000, some 1, true⟩,
-    ⟨57790, 1664000000, none, true⟩,
-    ⟨57795, 1664000000, none, true⟩,
-    ⟨57800, 1664000000, none, true⟩,
-    ⟨57791, 1792000000, none, true⟩,
-    ⟨57796, 1792000000, none, true⟩,
-    ⟨57801, 1792000000, none, true⟩] }
+    ⟨36512, 128000000, none, true⟩,
+    ⟨36513, 256000000, none, true⟩,
+    ⟨39125, 256000000, some 1, true⟩,
+    ⟨39126, 256000000, some 2, true⟩,
+    ⟨39128, 256000000, none, true⟩,
+    ⟨39129, 256000000, none, true⟩,
+    ⟨39130, 256000000, none, true⟩,
+    ⟨39131, 256000000, some 1, true⟩,
+    ⟨39132, 256000000, some 3, true⟩,
+    ⟨39133, 256000000, none, true⟩,
+    ⟨39159, 256000000, some 3, true⟩,
+    ⟨40166, 256000000, none, true⟩,
+    ⟨40167, 256000000, some 3, true⟩,
+    ⟨40171, 256000000, none, true⟩,
+    ⟨40210, 256000000, none, true⟩,
+    ⟨42764, 256000000, some 1, true⟩,
+    ⟨42766, 256000000, some 1, true⟩,
+    ⟨42768, 256000000, some 1, true⟩,
+    ⟨42769, 256000000, some 2, true⟩,
+    ⟨42772, 256000000, none, true⟩,
+    ⟨42773, 256000000, none, true⟩,
+    ⟨42774, 256000000, none, true⟩,
+    ⟨42775, 256000000, some 1, true⟩,
+    ⟨42776, 256000000, some 3, true⟩,
+    ⟨42778, 256000000, none, true⟩,
+    ⟨42815, 256000000, some 3, true⟩,
+    ⟨39134, 384000000, none, true⟩,
+    ⟨39135, 384000000, some 4, true⟩,
+    ⟨39158, 384000000, none, true⟩,
+    ⟨42779, 384000000, none, true⟩,
+    ⟨42780, 384000000, some 4, true⟩,
+    ⟨42814, 384000000, none, true⟩,
+    ⟨39136, 512000000, none, true⟩,
+    ⟨39137, 512000000, none, true⟩,
+    ⟨40173, 512000000, none, true⟩,
+    ⟨40174, 512000000, none, true⟩,
+    ⟨42781, 512000000, none, true⟩,
+    ⟨42782, 512000000, none, true⟩,
+    ⟨39138, 640000000, none, true⟩,
+    ⟨40175, 640000000, none, true⟩,
+    ⟨42783, 640000000, none, true⟩,
+    ⟨39139, 896000000, none, true⟩,
+    ⟨40176, 896000000, none, true⟩,
+    ⟨42784, 896000000, none, true⟩,
+    ⟨39140, 1024000000, none, true⟩,
+    ⟨39141, 1024000000, some 7, true⟩,
+    ⟨39142, 1024000000, some 2, true⟩,
+    ⟨42787, 1024000000, none, true⟩,
+    ⟨42788, 1024000000, some 7, true⟩,
+    ⟨42789, 1024000000, some 2, true⟩,
+    ⟨39143, 1152000000, none, true⟩,
+    ⟨40183, 1152000000, some 1, true⟩,
+    ⟨40186, 1152000000, none, true⟩,
+    ⟨42790, 1152000000, none, true⟩,
+    ⟨42817, 1152000000, none, true⟩,
+    ⟨42818, 1152000000, none, true⟩,
+    ⟨57510, 1152000000, none, true⟩,
+    ⟨57513, 1152000000, none, true⟩,
+    ⟨39144, 1280000000, none, true⟩,
+    ⟨40181, 1280000000, none, true⟩,
+    ⟨42791, 1280000000, none, true⟩,
+    ⟨39145, 1408000000, none, true⟩,
+    ⟨40182, 1408000000, none, true⟩,
+    ⟨42792, 1408000000, none, true⟩,
+    ⟨39164, 1664000000, some 1, true⟩,
+    ⟨57352, 1664000000, none, true⟩,
+    ⟨57357, 1664000000, none, true⟩,
+    ⟨57362, 1664000000, none, true⟩,
+    ⟨57353, 1792000000, none, true⟩,
+    ⟨57358, 1792000000, none, true⟩,
+    ⟨57363, 1792000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-11416 desde otras normas: 71, 7 no resuelven:
-* cita 39239: BOE-A-2021-1130 (Disposición transitoria segunda. Prórroga de la prestación extraordinaria de cese de actividad para los trabajadores autónomos afectados por una suspensión temporal de toda la actividad como consecuencia de resolución de la autoridad competente como medida de contención de la propagación del virus COVID-19 contemplada en el apartado 1 del artículo 13 del Real Decreto-ley 30/2020, de 29 de septiembre, de medidas sociales en defensa del empleo.) → «artículo 13.1 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
-* cita 57790: BOJA-b-2020-90454 (Artículo 5. Personas beneficiarias.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
-* cita 57795: BOJA-b-2020-90454 (Artículo 7. Obligaciones de las personas beneficiarias.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
-* cita 57800: BOJA-b-2020-90454 (Artículo 9. Solicitud.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
-* cita 57791: BOJA-b-2020-90454 (Artículo 5. Personas beneficiarias.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
-* cita 57796: BOJA-b-2020-90454 (Artículo 7. Obligaciones de las personas beneficiarias.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
-* cita 57801: BOJA-b-2020-90454 (Artículo 9. Solicitud.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido` -/
+* cita 39164: BOE-A-2021-1130 (Disposición transitoria segunda. Prórroga de la prestación extraordinaria de cese de actividad para los trabajadores autónomos afectados por una suspensión temporal de toda la actividad como consecuencia de resolución de la autoridad competente como medida de contención de la propagación del virus COVID-19 contemplada en el apartado 1 del artículo 13 del Real Decreto-ley 30/2020, de 29 de septiembre, de medidas sociales en defensa del empleo.) → «artículo 13.1 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
+* cita 57352: BOJA-b-2020-90454 (Artículo 5. Personas beneficiarias.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
+* cita 57357: BOJA-b-2020-90454 (Artículo 7. Obligaciones de las personas beneficiarias.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
+* cita 57362: BOJA-b-2020-90454 (Artículo 9. Solicitud.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
+* cita 57353: BOJA-b-2020-90454 (Artículo 5. Personas beneficiarias.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
+* cita 57358: BOJA-b-2020-90454 (Artículo 7. Obligaciones de las personas beneficiarias.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido`
+* cita 57363: BOJA-b-2020-90454 (Artículo 9. Solicitud.) → «artículos 13 y 14 del Real Decreto-ley 30/2020, de 29 de septiembre»: `sinContenido` -/
 theorem «BOE-A-2020-11416».entrantes_remisiones : bienFormada «BOE-A-2020-11416».entrantes = true ∧ fallos «BOE-A-2020-11416».entrantes = [
-      ⟨39239, .sinContenido⟩,
-      ⟨57790, .sinContenido⟩,
-      ⟨57795, .sinContenido⟩,
-      ⟨57800, .sinContenido⟩,
-      ⟨57791, .sinContenido⟩,
-      ⟨57796, .sinContenido⟩,
-      ⟨57801, .sinContenido⟩] := by
+      ⟨39164, .sinContenido⟩,
+      ⟨57352, .sinContenido⟩,
+      ⟨57357, .sinContenido⟩,
+      ⟨57362, .sinContenido⟩,
+      ⟨57353, .sinContenido⟩,
+      ⟨57358, .sinContenido⟩,
+      ⟨57363, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2020-11417».entrantes : Norma := { «BOE-A-2020-11417» with citas := [
-    ⟨57759, 256000000, some 1, true⟩] }
+    ⟨57321, 256000000, some 1, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-11417 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2020-11417».entrantes_remisiones : bienFormada «BOE-A-2020-11417».entrantes = true ∧ fallos «BOE-A-2020-11417».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-11724».entrantes : Norma := { «BOE-A-2020-11724» with citas := [
-    ⟨48548, 2688000000, none, true⟩,
-    ⟨48549, 2816000000, none, true⟩] }
+    ⟨48464, 2688000000, none, true⟩,
+    ⟨48465, 2816000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-11724 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2020-11724».entrantes_remisiones : bienFormada «BOE-A-2020-11724».entrantes = true ∧ fallos «BOE-A-2020-11724».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-12214».entrantes : Norma := { «BOE-A-2020-12214» with citas := [
-    ⟨43550, 384000000, none, true⟩] }
+    ⟨43475, 384000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-12214 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2020-12214».entrantes_remisiones : bienFormada «BOE-A-2020-12214».entrantes = true ∧ fallos «BOE-A-2020-12214».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-12215».entrantes : Norma := { «BOE-A-2020-12215» with citas := [
-    ⟨51393, 384000000, none, true⟩,
-    ⟨6008, 512000000, none, true⟩,
-    ⟨44280, 640000000, some 5, true⟩,
-    ⟨47390, 640000000, none, true⟩,
-    ⟨55756, 640000000, none, true⟩,
-    ⟨47391, 768000000, none, true⟩,
-    ⟨52476, 768000000, none, true⟩,
-    ⟨55757, 768000000, none, true⟩] }
+    ⟨51309, 384000000, none, true⟩,
+    ⟨5989, 512000000, none, true⟩,
+    ⟨44204, 640000000, some 5, true⟩,
+    ⟨47310, 640000000, none, true⟩,
+    ⟨55450, 640000000, none, true⟩,
+    ⟨47311, 768000000, none, true⟩,
+    ⟨52392, 768000000, none, true⟩,
+    ⟨55451, 768000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-12215 desde otras normas: 8, 0 no resuelven. -/
 theorem «BOE-A-2020-12215».entrantes_remisiones : bienFormada «BOE-A-2020-12215».entrantes = true ∧ fallos «BOE-A-2020-12215».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-12355».entrantes : Norma := { «BOE-A-2020-12355» with citas := [
-    ⟨43117, 896000000, none, true⟩,
-    ⟨12746, 1024000000, none, true⟩,
-    ⟨12749, 1024000000, none, true⟩,
-    ⟨43138, 1280000000, none, true⟩] }
+    ⟨43042, 896000000, none, true⟩,
+    ⟨12719, 1024000000, none, true⟩,
+    ⟨12722, 1024000000, none, true⟩,
+    ⟨43063, 1280000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-12355 desde otras normas: 4, 0 no resuelven. -/
 theorem «BOE-A-2020-12355».entrantes_remisiones : bienFormada «BOE-A-2020-12355».entrantes = true ∧ fallos «BOE-A-2020-12355».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-12356».entrantes : Norma := { «BOE-A-2020-12356» with citas := [
-    ⟨42908, 768000000, none, true⟩] }
+    ⟨42833, 768000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-12356 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2020-12356».entrantes_remisiones : bienFormada «BOE-A-2020-12356».entrantes = true ∧ fallos «BOE-A-2020-12356».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-13115».entrantes : Norma := { «BOE-A-2020-13115» with citas := [
-    ⟨46102, 512000000, some 3, true⟩,
-    ⟨57083, 2688000000, none, true⟩,
-    ⟨54109, 9728000000, none, true⟩,
-    ⟨28918, 11008000000, none, true⟩,
-    ⟨54108, 15232000000, none, true⟩,
-    ⟨57077, 17024000000, none, true⟩,
-    ⟨57088, 17280000000, none, true⟩,
-    ⟨57079, 17792000000, none, true⟩] }
+    ⟨46022, 512000000, some 3, true⟩,
+    ⟨56659, 2688000000, none, true⟩,
+    ⟨54023, 9728000000, none, true⟩,
+    ⟨28844, 11008000000, none, true⟩,
+    ⟨54022, 15232000000, none, true⟩,
+    ⟨56653, 17024000000, none, true⟩,
+    ⟨56664, 17280000000, none, true⟩,
+    ⟨56655, 17792000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-13115 desde otras normas: 8, 0 no resuelven. -/
 theorem «BOE-A-2020-13115».entrantes_remisiones : bienFormada «BOE-A-2020-13115».entrantes = true ∧ fallos «BOE-A-2020-13115».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-13490».entrantes : Norma := { «BOE-A-2020-13490» with citas := [
-    ⟨36603, 128000000, none, true⟩,
-    ⟨39241, 256000000, none, true⟩,
-    ⟨39244, 256000000, none, true⟩,
-    ⟨40290, 256000000, none, true⟩,
-    ⟨42900, 256000000, none, true⟩,
-    ⟨42904, 256000000, none, true⟩,
-    ⟨45427, 256000000, none, true⟩,
-    ⟨39242, 384000000, none, true⟩,
-    ⟨39245, 384000000, none, true⟩,
-    ⟨40291, 384000000, none, true⟩,
-    ⟨42901, 384000000, none, true⟩,
-    ⟨42905, 384000000, none, true⟩,
-    ⟨45428, 384000000, none, true⟩,
-    ⟨39243, 512000000, none, true⟩,
-    ⟨39246, 512000000, none, true⟩,
-    ⟨40292, 512000000, none, true⟩,
-    ⟨42902, 512000000, none, true⟩,
-    ⟨42906, 512000000, none, true⟩,
-    ⟨45429, 512000000, none, true⟩] }
+    ⟨36528, 128000000, none, true⟩,
+    ⟨39166, 256000000, none, true⟩,
+    ⟨39169, 256000000, none, true⟩,
+    ⟨40215, 256000000, none, true⟩,
+    ⟨42825, 256000000, none, true⟩,
+    ⟨42829, 256000000, none, true⟩,
+    ⟨45347, 256000000, none, true⟩,
+    ⟨39167, 384000000, none, true⟩,
+    ⟨39170, 384000000, none, true⟩,
+    ⟨40216, 384000000, none, true⟩,
+    ⟨42826, 384000000, none, true⟩,
+    ⟨42830, 384000000, none, true⟩,
+    ⟨45348, 384000000, none, true⟩,
+    ⟨39168, 512000000, none, true⟩,
+    ⟨39171, 512000000, none, true⟩,
+    ⟨40217, 512000000, none, true⟩,
+    ⟨42827, 512000000, none, true⟩,
+    ⟨42831, 512000000, none, true⟩,
+    ⟨45349, 512000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-13490 desde otras normas: 19, 0 no resuelven. -/
 theorem «BOE-A-2020-13490».entrantes_remisiones : bienFormada «BOE-A-2020-13490».entrantes = true ∧ fallos «BOE-A-2020-13490».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-13495».entrantes : Norma := { «BOE-A-2020-13495» with citas := [
-    ⟨55024, 1280000000, some 3, true⟩,
-    ⟨55027, 1280000000, none, true⟩,
-    ⟨55025, 1408000000, some 3, true⟩,
-    ⟨55028, 1408000000, none, true⟩,
-    ⟨43522, 1920000000, some 1, true⟩] }
+    ⟨54886, 1280000000, some 3, true⟩,
+    ⟨54889, 1280000000, none, true⟩,
+    ⟨54887, 1408000000, some 3, true⟩,
+    ⟨54890, 1408000000, none, true⟩,
+    ⟨43447, 1920000000, some 1, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-13495 desde otras normas: 5, 1 no resuelven:
-* cita 43522: BOE-A-2022-12387 (Artículo 6. Principios y limitaciones de la publicidad de juego y actividades de patrocinio.) → «artículo 15.1 del Real Decreto 958/2020, de 3 de noviembre»: `sinContenido` -/
+* cita 43447: BOE-A-2022-12387 (Artículo 6. Principios y limitaciones de la publicidad de juego y actividades de patrocinio.) → «artículo 15.1 del Real Decreto 958/2020, de 3 de noviembre»: `sinContenido` -/
 theorem «BOE-A-2020-13495».entrantes_remisiones : bienFormada «BOE-A-2020-13495».entrantes = true ∧ fallos «BOE-A-2020-13495».entrantes = [
-      ⟨43522, .sinContenido⟩] := by
+      ⟨43447, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2020-13591».entrantes : Norma := { «BOE-A-2020-13591» with citas := [
-    ⟨36293, 256000000, some 2, true⟩,
-    ⟨36296, 384000000, some 2, true⟩,
-    ⟨36351, 384000000, some 2, true⟩,
-    ⟨36294, 896000000, some 3, true⟩,
-    ⟨36297, 1024000000, some 11, true⟩,
-    ⟨36301, 1024000000, some 6, true⟩,
-    ⟨36302, 1024000000, some 6, true⟩,
-    ⟨36303, 1024000000, some 2, true⟩,
-    ⟨36298, 1152000000, some 2, true⟩,
-    ⟨36350, 1536000000, none, true⟩,
-    ⟨55861, 1536000000, none, true⟩,
-    ⟨36334, 1664000000, none, true⟩,
-    ⟨36338, 1664000000, none, true⟩,
-    ⟨36342, 1664000000, none, true⟩,
-    ⟨36333, 1792000000, some 4, true⟩,
-    ⟨36340, 1792000000, none, true⟩,
-    ⟨36344, 1792000000, none, true⟩,
-    ⟨36335, 2176000000, none, true⟩,
-    ⟨36339, 2176000000, none, true⟩,
-    ⟨36343, 2176000000, none, true⟩,
-    ⟨36328, 2304000000, none, true⟩,
-    ⟨36336, 2304000000, none, true⟩,
-    ⟨36337, 2560000000, some 2, true⟩,
-    ⟨36341, 2560000000, some 6, true⟩,
-    ⟨36345, 2560000000, some 6, true⟩,
-    ⟨36346, 2560000000, some 6, true⟩,
-    ⟨36349, 2560000000, some 7, true⟩,
-    ⟨36304, 3200000000, none, true⟩,
-    ⟨36307, 3200000000, none, true⟩,
-    ⟨36311, 3200000000, some 4, true⟩,
-    ⟨50408, 3200000000, none, true⟩,
-    ⟨36306, 3328000000, none, true⟩,
-    ⟨36310, 3328000000, some 4, true⟩,
-    ⟨50401, 3328000000, some 3, true⟩,
-    ⟨36325, 3456000000, none, true⟩,
-    ⟨36319, 3584000000, none, true⟩,
-    ⟨36322, 3584000000, some 3, true⟩,
-    ⟨50397, 3584000000, none, true⟩,
-    ⟨50414, 3584000000, none, true⟩,
-    ⟨50417, 3712000000, none, true⟩] }
+    ⟨36218, 256000000, some 2, true⟩,
+    ⟨36221, 384000000, some 2, true⟩,
+    ⟨36276, 384000000, some 2, true⟩,
+    ⟨36219, 896000000, some 3, true⟩,
+    ⟨36222, 1024000000, some 11, true⟩,
+    ⟨36226, 1024000000, some 6, true⟩,
+    ⟨36227, 1024000000, some 6, true⟩,
+    ⟨36228, 1024000000, some 2, true⟩,
+    ⟨36223, 1152000000, some 2, true⟩,
+    ⟨36275, 1536000000, none, true⟩,
+    ⟨55526, 1536000000, none, true⟩,
+    ⟨36259, 1664000000, none, true⟩,
+    ⟨36263, 1664000000, none, true⟩,
+    ⟨36267, 1664000000, none, true⟩,
+    ⟨36258, 1792000000, some 4, true⟩,
+    ⟨36265, 1792000000, none, true⟩,
+    ⟨36269, 1792000000, none, true⟩,
+    ⟨36260, 2176000000, none, true⟩,
+    ⟨36264, 2176000000, none, true⟩,
+    ⟨36268, 2176000000, none, true⟩,
+    ⟨36253, 2304000000, none, true⟩,
+    ⟨36261, 2304000000, none, true⟩,
+    ⟨36262, 2560000000, some 2, true⟩,
+    ⟨36266, 2560000000, some 6, true⟩,
+    ⟨36270, 2560000000, some 6, true⟩,
+    ⟨36271, 2560000000, some 6, true⟩,
+    ⟨36274, 2560000000, some 7, true⟩,
+    ⟨36229, 3200000000, none, true⟩,
+    ⟨36232, 3200000000, none, true⟩,
+    ⟨36236, 3200000000, some 4, true⟩,
+    ⟨50324, 3200000000, none, true⟩,
+    ⟨36231, 3328000000, none, true⟩,
+    ⟨36235, 3328000000, some 4, true⟩,
+    ⟨50317, 3328000000, some 3, true⟩,
+    ⟨36250, 3456000000, none, true⟩,
+    ⟨36244, 3584000000, none, true⟩,
+    ⟨36247, 3584000000, some 3, true⟩,
+    ⟨50313, 3584000000, none, true⟩,
+    ⟨50330, 3584000000, none, true⟩,
+    ⟨50333, 3712000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-13591 desde otras normas: 40, 0 no resuelven. -/
 theorem «BOE-A-2020-13591».entrantes_remisiones : bienFormada «BOE-A-2020-13591».entrantes = true ∧ fallos «BOE-A-2020-13591».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-14046».entrantes : Norma := { «BOE-A-2020-14046» with citas := [
-    ⟨42229, 896000000, none, true⟩,
-    ⟨42683, 896000000, some 2, true⟩,
-    ⟨13700, 2432000000, some 2, true⟩] }
+    ⟨42154, 896000000, none, true⟩,
+    ⟨42608, 896000000, some 2, true⟩,
+    ⟨13669, 2432000000, some 2, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-14046 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2020-14046».entrantes_remisiones : bienFormada «BOE-A-2020-14046».entrantes = true ∧ fallos «BOE-A-2020-14046».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-14205».entrantes : Norma := { «BOE-A-2020-14205» with citas := [
-    ⟨39524, 896000000, some 2, true⟩,
-    ⟨39525, 896000000, some 4, true⟩,
-    ⟨39533, 896000000, some 3, true⟩,
-    ⟨39537, 896000000, some 2, true⟩,
-    ⟨39542, 1792000000, none, true⟩,
-    ⟨39527, 2048000000, some 1, true⟩,
-    ⟨39538, 2048000000, some 1, true⟩,
-    ⟨39526, 2176000000, none, true⟩,
-    ⟨39540, 2176000000, none, true⟩,
-    ⟨39529, 2304000000, none, true⟩,
-    ⟨39539, 2304000000, none, true⟩,
-    ⟨39528, 2432000000, none, true⟩,
-    ⟨39531, 2560000000, none, true⟩,
-    ⟨39530, 2688000000, none, true⟩,
-    ⟨39541, 2688000000, none, true⟩,
-    ⟨39522, 2944000000, none, true⟩,
-    ⟨39523, 2944000000, some 3, true⟩,
-    ⟨39534, 2944000000, some 5, true⟩,
-    ⟨39536, 2944000000, some 5, true⟩,
-    ⟨39532, 3200000000, none, true⟩,
-    ⟨39535, 3200000000, none, true⟩] }
+    ⟨39449, 896000000, some 2, true⟩,
+    ⟨39450, 896000000, some 4, true⟩,
+    ⟨39458, 896000000, some 3, true⟩,
+    ⟨39462, 896000000, some 2, true⟩,
+    ⟨39467, 1792000000, none, true⟩,
+    ⟨39452, 2048000000, some 1, true⟩,
+    ⟨39463, 2048000000, some 1, true⟩,
+    ⟨39451, 2176000000, none, true⟩,
+    ⟨39465, 2176000000, none, true⟩,
+    ⟨39454, 2304000000, none, true⟩,
+    ⟨39464, 2304000000, none, true⟩,
+    ⟨39453, 2432000000, none, true⟩,
+    ⟨39456, 2560000000, none, true⟩,
+    ⟨39455, 2688000000, none, true⟩,
+    ⟨39466, 2688000000, none, true⟩,
+    ⟨39447, 2944000000, none, true⟩,
+    ⟨39448, 2944000000, some 3, true⟩,
+    ⟨39459, 2944000000, some 5, true⟩,
+    ⟨39461, 2944000000, some 5, true⟩,
+    ⟨39457, 3200000000, none, true⟩,
+    ⟨39460, 3200000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-14205 desde otras normas: 21, 0 no resuelven. -/
 theorem «BOE-A-2020-14205».entrantes_remisiones : bienFormada «BOE-A-2020-14205».entrantes = true ∧ fallos «BOE-A-2020-14205».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-14368».entrantes : Norma := { «BOE-A-2020-14368» with citas := [
-    ⟨58066, 384000000, some 4, true⟩,
-    ⟨41175, 896000000, none, true⟩] }
+    ⟨57628, 384000000, some 4, true⟩,
+    ⟨41100, 896000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-14368 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2020-14368».entrantes_remisiones : bienFormada «BOE-A-2020-14368».entrantes = true ∧ fallos «BOE-A-2020-14368».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-14467».entrantes : Norma := { «BOE-A-2020-14467» with citas := [
-    ⟨20136, 896000000, none, true⟩,
-    ⟨42975, 4352000000, none, true⟩,
-    ⟨42976, 4352000000, none, true⟩] }
+    ⟨20077, 896000000, none, true⟩,
+    ⟨42900, 4352000000, none, true⟩,
+    ⟨42901, 4352000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-14467 desde otras normas: 3, 1 no resuelven:
-* cita 20136: BOE-A-2012-10610 (Disposición adicional cuarta. Régimen extraordinario de mejora de establecimientos turísticos en zonas turísticas de reconversión.) → «artículo 7 de la Ley 2/2020, de 15 de octubre»: `sinContenido` -/
+* cita 20077: BOE-A-2012-10610 (Disposición adicional cuarta. Régimen extraordinario de mejora de establecimientos turísticos en zonas turísticas de reconversión.) → «artículo 7 de la Ley 2/2020, de 15 de octubre»: `sinContenido` -/
 theorem «BOE-A-2020-14467».entrantes_remisiones : bienFormada «BOE-A-2020-14467».entrantes = true ∧ fallos «BOE-A-2020-14467».entrantes = [
-      ⟨20136, .sinContenido⟩] := by
+      ⟨20077, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2020-14962».entrantes : Norma := { «BOE-A-2020-14962» with citas := [
-    ⟨45865, 256000000, none, true⟩] }
+    ⟨45785, 256000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-14962 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2020-14962».entrantes_remisiones : bienFormada «BOE-A-2020-14962».entrantes = true ∧ fallos «BOE-A-2020-14962».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-1533».entrantes : Norma := { «BOE-A-2020-1533» with citas := [
-    ⟨46701, 1408000000, none, true⟩,
-    ⟨46702, 1664000000, none, true⟩] }
+    ⟨46621, 1408000000, none, true⟩,
+    ⟨46622, 1664000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-1533 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2020-1533».entrantes_remisiones : bienFormada «BOE-A-2020-1533».entrantes = true ∧ fallos «BOE-A-2020-1533».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-15872».entrantes : Norma := { «BOE-A-2020-15872» with citas := [
-    ⟨43708, 256000000, none, true⟩,
-    ⟨44533, 256000000, none, true⟩,
-    ⟨44537, 512000000, none, true⟩,
-    ⟨44484, 1664000000, none, true⟩,
-    ⟨44485, 1664000000, some 2, true⟩,
-    ⟨44535, 3840000000, none, true⟩,
-    ⟨44536, 3840000000, none, true⟩] }
+    ⟨43633, 256000000, none, true⟩,
+    ⟨44455, 256000000, none, true⟩,
+    ⟨44459, 512000000, none, true⟩,
+    ⟨44406, 1664000000, none, true⟩,
+    ⟨44407, 1664000000, some 2, true⟩,
+    ⟨44457, 3840000000, none, true⟩,
+    ⟨44458, 3840000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-15872 desde otras normas: 7, 0 no resuelven. -/
 theorem «BOE-A-2020-15872».entrantes_remisiones : bienFormada «BOE-A-2020-15872».entrantes = true ∧ fallos «BOE-A-2020-15872».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-15876».entrantes : Norma := { «BOE-A-2020-15876» with citas := [
-    ⟨51456, 640000000, some 2, true⟩,
-    ⟨51457, 768000000, none, true⟩] }
+    ⟨51372, 640000000, some 2, true⟩,
+    ⟨51373, 768000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-15876 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2020-15876».entrantes_remisiones : bienFormada «BOE-A-2020-15876».entrantes = true ∧ fallos «BOE-A-2020-15876».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-16350».entrantes : Norma := { «BOE-A-2020-16350» with citas := [
-    ⟨45717, 1152000000, none, true⟩,
-    ⟨56581, 1152000000, none, true⟩,
-    ⟨50786, 1280000000, none, true⟩] }
+    ⟨45637, 1152000000, none, true⟩,
+    ⟨56157, 1152000000, none, true⟩,
+    ⟨50702, 1280000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-16350 desde otras normas: 3, 0 no resuelven. -/
 theorem «BOE-A-2020-16350».entrantes_remisiones : bienFormada «BOE-A-2020-16350».entrantes = true ∧ fallos «BOE-A-2020-16350».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-1651».entrantes : Norma := { «BOE-A-2020-1651» with citas := [
-    ⟨40716, 128000000, none, true⟩,
-    ⟨40718, 128000000, none, true⟩,
-    ⟨40722, 256000000, none, true⟩,
-    ⟨24634, 640000000, some 1, true⟩,
-    ⟨40719, 640000000, some 2, true⟩,
-    ⟨37143, 3200000000, none, true⟩,
-    ⟨57881, 3200000000, none, true⟩,
-    ⟨30578, 8960000000, none, true⟩,
-    ⟨37159, 13952000000, none, true⟩,
-    ⟨45473, 14208000000, some 2, true⟩,
-    ⟨58112, 14208000000, some 2, true⟩,
-    ⟨37160, 14336000000, none, true⟩,
-    ⟨24628, 15232000000, none, true⟩,
-    ⟨24629, 15360000000, none, true⟩,
-    ⟨24631, 15360000000, some 1, true⟩,
-    ⟨42544, 24576000000, some 2, true⟩,
-    ⟨42545, 24576000000, some 3, true⟩] }
+    ⟨40641, 128000000, none, true⟩,
+    ⟨40643, 128000000, none, true⟩,
+    ⟨40647, 256000000, none, true⟩,
+    ⟨24575, 640000000, some 1, true⟩,
+    ⟨40644, 640000000, some 2, true⟩,
+    ⟨37068, 3200000000, none, true⟩,
+    ⟨57443, 3200000000, none, true⟩,
+    ⟨30504, 8960000000, none, true⟩,
+    ⟨37084, 13952000000, none, true⟩,
+    ⟨45393, 14208000000, some 2, true⟩,
+    ⟨57674, 14208000000, some 2, true⟩,
+    ⟨37085, 14336000000, none, true⟩,
+    ⟨24569, 15232000000, none, true⟩,
+    ⟨24570, 15360000000, none, true⟩,
+    ⟨24572, 15360000000, some 1, true⟩,
+    ⟨42469, 24576000000, some 2, true⟩,
+    ⟨42470, 24576000000, some 3, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-1651 desde otras normas: 17, 0 no resuelven. -/
 theorem «BOE-A-2020-1651».entrantes_remisiones : bienFormada «BOE-A-2020-1651».entrantes = true ∧ fallos «BOE-A-2020-1651».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-16823».entrantes : Norma := { «BOE-A-2020-16823» with citas := [
-    ⟨11595, 128000000, none, true⟩,
-    ⟨41953, 128000000, some 1, true⟩,
-    ⟨42898, 896000000, none, true⟩,
-    ⟨41036, 1280000000, none, true⟩] }
+    ⟨11561, 128000000, none, true⟩,
+    ⟨41878, 128000000, some 1, true⟩,
+    ⟨42823, 896000000, none, true⟩,
+    ⟨40961, 1280000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-16823 desde otras normas: 4, 0 no resuelven. -/
 theorem «BOE-A-2020-16823».entrantes_remisiones : bienFormada «BOE-A-2020-16823».entrantes = true ∧ fallos «BOE-A-2020-16823».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-17266».entrantes : Norma := { «BOE-A-2020-17266» with citas := [
-    ⟨39009, 1408000000, none, true⟩,
-    ⟨39010, 1920000000, some 1, true⟩] }
+    ⟨38934, 1408000000, none, true⟩,
+    ⟨38935, 1920000000, some 1, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-17266 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2020-17266».entrantes_remisiones : bienFormada «BOE-A-2020-17266».entrantes = true ∧ fallos «BOE-A-2020-17266».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-17278».entrantes : Norma := { «BOE-A-2020-17278» with citas := [
-    ⟨50498, 256000000, none, true⟩,
-    ⟨42953, 640000000, some 5, true⟩,
-    ⟨42967, 640000000, some 4, true⟩,
-    ⟨42968, 640000000, some 3, true⟩,
-    ⟨50524, 640000000, some 3, true⟩,
-    ⟨50529, 640000000, some 4, true⟩,
-    ⟨50533, 640000000, some 3, true⟩,
-    ⟨50534, 640000000, some 3, true⟩,
-    ⟨55428, 640000000, some 3, true⟩,
-    ⟨55429, 640000000, some 3, true⟩,
-    ⟨55432, 640000000, some 3, true⟩,
-    ⟨55434, 640000000, some 3, true⟩,
-    ⟨42950, 768000000, some 3, true⟩,
-    ⟨45013, 896000000, none, true⟩,
-    ⟨45743, 896000000, none, true⟩,
-    ⟨48423, 896000000, none, true⟩,
-    ⟨55863, 896000000, none, true⟩,
-    ⟨55865, 896000000, none, true⟩,
-    ⟨56675, 896000000, none, true⟩,
-    ⟨42955, 1280000000, none, true⟩,
-    ⟨50499, 1280000000, none, true⟩,
-    ⟨56589, 1280000000, none, true⟩,
-    ⟨50500, 1408000000, none, true⟩,
-    ⟨50503, 1408000000, some 6, true⟩,
-    ⟨42956, 1536000000, some 8, true⟩,
-    ⟨50504, 1536000000, none, true⟩,
-    ⟨50511, 1536000000, none, true⟩,
-    ⟨50501, 1664000000, none, true⟩,
-    ⟨53171, 1664000000, none, true⟩,
-    ⟨42969, 1792000000, some 9, true⟩,
-    ⟨50513, 1792000000, some 9, true⟩,
-    ⟨50526, 1792000000, some 9, true⟩,
-    ⟨50515, 1920000000, none, true⟩,
-    ⟨42954, 2048000000, none, true⟩,
-    ⟨50496, 2176000000, some 2, true⟩,
-    ⟨43238, 2432000000, some 1, true⟩,
-    ⟨43236, 2560000000, some 3, true⟩,
-    ⟨43237, 2560000000, some 6, true⟩,
-    ⟨44064, 2560000000, none, true⟩,
-    ⟨44065, 2560000000, none, true⟩,
-    ⟨45008, 2560000000, some 5, true⟩,
-    ⟨45742, 2560000000, some 5, true⟩,
-    ⟨45801, 2560000000, none, true⟩,
-    ⟨48422, 2560000000, some 5, true⟩,
-    ⟨55862, 2560000000, some 5, true⟩,
-    ⟨55864, 2560000000, some 5, true⟩,
-    ⟨56674, 2560000000, some 5, true⟩,
-    ⟨55586, 2560000064, none, true⟩,
-    ⟨48508, 2560000128, none, true⟩,
-    ⟨48507, 2560000192, some 1, true⟩,
-    ⟨50502, 2560000192, some 8, true⟩,
-    ⟨50525, 2560000192, some 1, true⟩,
-    ⟨55583, 2560000192, none, true⟩,
-    ⟨55584, 2560000192, none, true⟩,
-    ⟨55587, 2560000192, some 1, true⟩,
-    ⟨56587, 2560000192, none, true⟩,
-    ⟨56590, 2560000192, none, true⟩,
-    ⟨56591, 2560000192, none, true⟩,
-    ⟨42965, 2688000000, some 3, true⟩,
+    ⟨50414, 256000000, none, true⟩,
+    ⟨42878, 640000000, some 5, true⟩,
+    ⟨42892, 640000000, some 4, true⟩,
+    ⟨42893, 640000000, some 3, true⟩,
+    ⟨50440, 640000000, some 3, true⟩,
+    ⟨50445, 640000000, some 4, true⟩,
+    ⟨50449, 640000000, some 3, true⟩,
+    ⟨50450, 640000000, some 3, true⟩,
+    ⟨55221, 640000000, some 3, true⟩,
+    ⟨55222, 640000000, some 3, true⟩,
+    ⟨55225, 640000000, some 3, true⟩,
+    ⟨55227, 640000000, some 3, true⟩,
+    ⟨42875, 768000000, some 3, true⟩,
+    ⟨44934, 896000000, none, true⟩,
+    ⟨45663, 896000000, none, true⟩,
+    ⟨48339, 896000000, none, true⟩,
+    ⟨55528, 896000000, none, true⟩,
+    ⟨55530, 896000000, none, true⟩,
+    ⟨56251, 896000000, none, true⟩,
+    ⟨42880, 1280000000, none, true⟩,
+    ⟨50415, 1280000000, none, true⟩,
+    ⟨56165, 1280000000, none, true⟩,
+    ⟨50416, 1408000000, none, true⟩,
+    ⟨50419, 1408000000, some 6, true⟩,
+    ⟨42881, 1536000000, some 8, true⟩,
+    ⟨50420, 1536000000, none, true⟩,
+    ⟨50427, 1536000000, none, true⟩,
+    ⟨50417, 1664000000, none, true⟩,
+    ⟨53087, 1664000000, none, true⟩,
+    ⟨42894, 1792000000, some 9, true⟩,
+    ⟨50429, 1792000000, some 9, true⟩,
+    ⟨50442, 1792000000, some 9, true⟩,
+    ⟨50431, 1920000000, none, true⟩,
+    ⟨42879, 2048000000, none, true⟩,
+    ⟨50412, 2176000000, some 2, true⟩,
+    ⟨43163, 2432000000, some 1, true⟩,
+    ⟨43161, 2560000000, some 3, true⟩,
+    ⟨43162, 2560000000, some 6, true⟩,
+    ⟨43988, 2560000000, none, true⟩,
+    ⟨43989, 2560000000, none, true⟩,
+    ⟨44929, 2560000000, some 5, true⟩,
+    ⟨45662, 2560000000, some 5, true⟩,
+    ⟨45721, 2560000000, none, true⟩,
+    ⟨48338, 2560000000, some 5, true⟩,
+    ⟨55527, 2560000000, some 5, true⟩,
+    ⟨55529, 2560000000, some 5, true⟩,
+    ⟨56250, 2560000000, some 5, true⟩,
+    ⟨55346, 2560000064, none, true⟩,
+    ⟨48424, 2560000128, none, true⟩,
+    ⟨48423, 2560000192, some 1, true⟩,
+    ⟨50418, 2560000192, some 8, true⟩,
+    ⟨50441, 2560000192, some 1, true⟩,
+    ⟨55343, 2560000192, none, true⟩,
+    ⟨55344, 2560000192, none, true⟩,
+    ⟨55347, 2560000192, some 1, true⟩,
+    ⟨56163, 2560000192, none, true⟩,
+    ⟨56166, 2560000192, none, true⟩,
+    ⟨56167, 2560000192, none, true⟩,
+    ⟨42890, 2688000000, some 3, true⟩,
     ⟨162, 2944000000, none, true⟩,
-    ⟨42087, 2944000000, none, true⟩,
-    ⟨42951, 2944000000, none, true⟩,
-    ⟨45744, 2944000000, none, true⟩,
-    ⟨48504, 2944000000, none, true⟩,
-    ⟨50410, 2944000000, none, true⟩,
-    ⟨50412, 2944000000, none, true⟩,
-    ⟨53179, 2944000064, some 4, true⟩,
-    ⟨55585, 2944000064, none, true⟩,
-    ⟨56120, 2944000064, some 4, true⟩,
-    ⟨42970, 3200000000, some 1, true⟩,
-    ⟨50519, 3200000000, none, true⟩,
-    ⟨50520, 3200000000, some 1, true⟩,
-    ⟨50521, 3200000000, some 5, true⟩,
-    ⟨50527, 3200000000, some 1, true⟩,
-    ⟨48505, 3328000000, some 5, true⟩,
-    ⟨53178, 3328000000, some 5, true⟩,
-    ⟨56584, 3328000000, none, true⟩,
-    ⟨56678, 3328000000, none, true⟩,
-    ⟨25160, 3456000000, some 5, true⟩,
-    ⟨45012, 3456000000, none, true⟩,
-    ⟨25161, 3584000000, some 3, true⟩,
-    ⟨50518, 3712000000, none, true⟩] }
+    ⟨42012, 2944000000, none, true⟩,
+    ⟨42876, 2944000000, none, true⟩,
+    ⟨45664, 2944000000, none, true⟩,
+    ⟨48420, 2944000000, none, true⟩,
+    ⟨50326, 2944000000, none, true⟩,
+    ⟨50328, 2944000000, none, true⟩,
+    ⟨53095, 2944000064, some 4, true⟩,
+    ⟨55345, 2944000064, none, true⟩,
+    ⟨55696, 2944000064, some 4, true⟩,
+    ⟨42895, 3200000000, some 1, true⟩,
+    ⟨50435, 3200000000, none, true⟩,
+    ⟨50436, 3200000000, some 1, true⟩,
+    ⟨50437, 3200000000, some 5, true⟩,
+    ⟨50443, 3200000000, some 1, true⟩,
+    ⟨48421, 3328000000, some 5, true⟩,
+    ⟨53094, 3328000000, some 5, true⟩,
+    ⟨56160, 3328000000, none, true⟩,
+    ⟨56254, 3328000000, none, true⟩,
+    ⟨25099, 3456000000, some 5, true⟩,
+    ⟨44933, 3456000000, none, true⟩,
+    ⟨25100, 3584000000, some 3, true⟩,
+    ⟨50434, 3712000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-17278 desde otras normas: 82, 3 no resuelven:
-* cita 53179: BOE-A-2025-22434 (Disposición transitoria cuarta. Incorporación de los nuevos datos en las garantías relativas a los permisos de acceso de demanda.) → «artículo 23 bis.4 Real Decreto 1183/2020, de 29 de diciembre»: `sinContenido`
-* cita 55585: BOE-A-2026-24439 (Disposición adicional segunda. Renuncia de las solicitudes de acceso por parte de los centros de datos.) → «artículo 23 bis del Real Decreto 1183/2020, de 29 de diciembre»: `sinContenido`
-* cita 56120: BOE-A-2026-3212 (Disposición transitoria novena. Incorporación de los nuevos datos en las garantías relativas a los permisos de acceso de demanda.) → «artículo 23 bis.4 Real Decreto 1183/2020, de 29 de diciembre»: `sinContenido` -/
+* cita 53095: BOE-A-2025-22434 (Disposición transitoria cuarta. Incorporación de los nuevos datos en las garantías relativas a los permisos de acceso de demanda.) → «artículo 23 bis.4 Real Decreto 1183/2020, de 29 de diciembre»: `sinContenido`
+* cita 55345: BOE-A-2026-24439 (Disposición adicional segunda. Renuncia de las solicitudes de acceso por parte de los centros de datos.) → «artículo 23 bis del Real Decreto 1183/2020, de 29 de diciembre»: `sinContenido`
+* cita 55696: BOE-A-2026-3212 (Disposición transitoria novena. Incorporación de los nuevos datos en las garantías relativas a los permisos de acceso de demanda.) → «artículo 23 bis.4 Real Decreto 1183/2020, de 29 de diciembre»: `sinContenido` -/
 theorem «BOE-A-2020-17278».entrantes_remisiones : bienFormada «BOE-A-2020-17278».entrantes = true ∧ fallos «BOE-A-2020-17278».entrantes = [
-      ⟨53179, .sinContenido⟩,
-      ⟨55585, .sinContenido⟩,
-      ⟨56120, .sinContenido⟩] := by
+      ⟨53095, .sinContenido⟩,
+      ⟨55345, .sinContenido⟩,
+      ⟨55696, .sinContenido⟩] := by
   decide +kernel
 
 def «BOE-A-2020-17279».entrantes : Norma := { «BOE-A-2020-17279» with citas := [
-    ⟨40365, 1024000000, some 1, true⟩,
-    ⟨40360, 1408000000, some 3, true⟩,
-    ⟨40368, 1408000000, some 3, true⟩,
-    ⟨40369, 1408000000, some 1, true⟩,
-    ⟨43905, 1408000000, some 3, true⟩,
-    ⟨43908, 2432000000, some 5, true⟩] }
+    ⟨40290, 1024000000, some 1, true⟩,
+    ⟨40285, 1408000000, some 3, true⟩,
+    ⟨40293, 1408000000, some 3, true⟩,
+    ⟨40294, 1408000000, some 1, true⟩,
+    ⟨43830, 1408000000, some 3, true⟩,
+    ⟨43833, 2432000000, some 5, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-17279 desde otras normas: 6, 0 no resuelven. -/
 theorem «BOE-A-2020-17279».entrantes_remisiones : bienFormada «BOE-A-2020-17279».entrantes = true ∧ fallos «BOE-A-2020-17279».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-17339».entrantes : Norma := { «BOE-A-2020-17339» with citas := [
-    ⟨39496, 896000000, none, true⟩,
-    ⟨39503, 896000000, none, true⟩,
-    ⟨39584, 896000000, none, true⟩,
-    ⟨40505, 896000000, none, true⟩,
-    ⟨40507, 896000000, none, true⟩,
-    ⟨40509, 896000000, none, true⟩,
-    ⟨40516, 896000000, none, true⟩,
-    ⟨40521, 896000000, none, true⟩,
-    ⟨40525, 896000000, none, true⟩,
-    ⟨40533, 896000000, none, true⟩,
-    ⟨40537, 896000000, none, true⟩,
-    ⟨40546, 896000000, none, true⟩,
-    ⟨40551, 896000000, none, true⟩,
-    ⟨41674, 896000000, none, true⟩,
-    ⟨42560, 896000000, none, true⟩,
-    ⟨42567, 896000000, none, true⟩,
-    ⟨41225, 2304000000, none, true⟩,
-    ⟨41008, 2432000000, none, true⟩,
-    ⟨41178, 2432000000, none, true⟩,
-    ⟨41352, 4736000000, none, true⟩,
-    ⟨41353, 4736000000, none, true⟩,
-    ⟨41354, 4736000000, none, true⟩,
-    ⟨41355, 4736000000, none, true⟩,
-    ⟨41356, 4736000000, none, true⟩,
-    ⟨41358, 4864000000, none, true⟩,
-    ⟨41361, 5120000000, none, true⟩,
-    ⟨39259, 5248000000, none, true⟩,
-    ⟨41362, 5248000000, none, true⟩,
-    ⟨39260, 5376000000, none, true⟩,
-    ⟨39262, 5376000000, none, true⟩,
-    ⟨39263, 5504000000, none, true⟩,
-    ⟨39257, 5632000000, none, true⟩,
-    ⟨40906, 5888000000, none, true⟩,
-    ⟨41981, 5888000000, none, true⟩,
-    ⟨41984, 5888000000, none, true⟩,
-    ⟨41991, 5888000000, none, true⟩,
-    ⟨41380, 9472000000, none, true⟩,
-    ⟨48403, 10880000000, none, true⟩,
-    ⟨49948, 10880000000, none, true⟩,
-    ⟨41415, 11008000000, none, true⟩,
-    ⟨41418, 11008000000, none, true⟩,
-    ⟨44736, 11008000000, none, true⟩,
-    ⟨44739, 11008000000, none, true⟩,
-    ⟨41421, 11136000000, none, true⟩,
-    ⟨41429, 11136000000, none, true⟩,
-    ⟨44742, 11136000000, none, true⟩,
-    ⟨44750, 11136000000, none, true⟩,
-    ⟨44717, 11392000000, none, true⟩,
-    ⟨44718, 11776000000, none, true⟩,
-    ⟨44719, 12032000000, none, true⟩,
-    ⟨44720, 12160000000, none, true⟩,
-    ⟨44721, 12416000000, none, true⟩,
-    ⟨44722, 12800000000, none, true⟩,
-    ⟨44723, 13056000000, none, true⟩,
-    ⟨44724, 13312000000, none, true⟩,
-    ⟨43152, 14976000000, none, true⟩] }
+    ⟨39421, 896000000, none, true⟩,
+    ⟨39428, 896000000, none, true⟩,
+    ⟨39509, 896000000, none, true⟩,
+    ⟨40430, 896000000, none, true⟩,
+    ⟨40432, 896000000, none, true⟩,
+    ⟨40434, 896000000, none, true⟩,
+    ⟨40441, 896000000, none, true⟩,
+    ⟨40446, 896000000, none, true⟩,
+    ⟨40450, 896000000, none, true⟩,
+    ⟨40458, 896000000, none, true⟩,
+    ⟨40462, 896000000, none, true⟩,
+    ⟨40471, 896000000, none, true⟩,
+    ⟨40476, 896000000, none, true⟩,
+    ⟨41599, 896000000, none, true⟩,
+    ⟨42485, 896000000, none, true⟩,
+    ⟨42492, 896000000, none, true⟩,
+    ⟨41150, 2304000000, none, true⟩,
+    ⟨40933, 2432000000, none, true⟩,
+    ⟨41103, 2432000000, none, true⟩,
+    ⟨41277, 4736000000, none, true⟩,
+    ⟨41278, 4736000000, none, true⟩,
+    ⟨41279, 4736000000, none, true⟩,
+    ⟨41280, 4736000000, none, true⟩,
+    ⟨41281, 4736000000, none, true⟩,
+    ⟨41283, 4864000000, none, true⟩,
+    ⟨41286, 5120000000, none, true⟩,
+    ⟨39184, 5248000000, none, true⟩,
+    ⟨41287, 5248000000, none, true⟩,
+    ⟨39185, 5376000000, none, true⟩,
+    ⟨39187, 5376000000, none, true⟩,
+    ⟨39188, 5504000000, none, true⟩,
+    ⟨39182, 5632000000, none, true⟩,
+    ⟨40831, 5888000000, none, true⟩,
+    ⟨41906, 5888000000, none, true⟩,
+    ⟨41909, 5888000000, none, true⟩,
+    ⟨41916, 5888000000, none, true⟩,
+    ⟨41305, 9472000000, none, true⟩,
+    ⟨48319, 10880000000, none, true⟩,
+    ⟨49864, 10880000000, none, true⟩,
+    ⟨41340, 11008000000, none, true⟩,
+    ⟨41343, 11008000000, none, true⟩,
+    ⟨44658, 11008000000, none, true⟩,
+    ⟨44661, 11008000000, none, true⟩,
+    ⟨41346, 11136000000, none, true⟩,
+    ⟨41354, 11136000000, none, true⟩,
+    ⟨44664, 11136000000, none, true⟩,
+    ⟨44672, 11136000000, none, true⟩,
+    ⟨44639, 11392000000, none, true⟩,
+    ⟨44640, 11776000000, none, true⟩,
+    ⟨44641, 12032000000, none, true⟩,
+    ⟨44642, 12160000000, none, true⟩,
+    ⟨44643, 12416000000, none, true⟩,
+    ⟨44644, 12800000000, none, true⟩,
+    ⟨44645, 13056000000, none, true⟩,
+    ⟨44646, 13312000000, none, true⟩,
+    ⟨43077, 14976000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-17339 desde otras normas: 56, 0 no resuelven. -/
 theorem «BOE-A-2020-17339».entrantes_remisiones : bienFormada «BOE-A-2020-17339».entrantes = true ∧ fallos «BOE-A-2020-17339».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-17340».entrantes : Norma := { «BOE-A-2020-17340» with citas := [
-    ⟨41696, 256000000, none, true⟩,
-    ⟨42361, 256000000, none, true⟩,
-    ⟨43796, 256000000, none, true⟩,
-    ⟨40034, 384000000, none, true⟩,
-    ⟨40885, 384000000, none, true⟩,
-    ⟨43096, 384000000, none, true⟩,
-    ⟨45570, 1152000000, none, true⟩,
-    ⟨51508, 1152000000, none, true⟩,
-    ⟨45571, 1280000000, none, true⟩,
-    ⟨40415, 2560000000, none, true⟩,
-    ⟨39497, 4736000000, none, true⟩,
-    ⟨40412, 4736000000, none, true⟩,
-    ⟨40416, 4736000000, none, true⟩,
-    ⟨40771, 4736000000, some 4, true⟩,
-    ⟨42561, 4736000000, none, true⟩,
-    ⟨51094, 4736000000, some 4, true⟩,
-    ⟨51095, 4736000000, some 5, true⟩,
-    ⟨54270, 4736000000, none, true⟩,
-    ⟨54271, 4736000000, none, true⟩,
-    ⟨54273, 4736000000, none, true⟩,
-    ⟨58567, 4736000000, none, true⟩,
-    ⟨58568, 4992000000, none, true⟩,
-    ⟨39568, 5120000000, none, true⟩,
-    ⟨40748, 5120000000, none, true⟩,
-    ⟨40766, 5120000000, none, true⟩,
-    ⟨45500, 5248000000, none, true⟩,
-    ⟨45519, 5248000000, none, true⟩,
-    ⟨45522, 5248000000, none, true⟩,
-    ⟨44638, 5376000000, none, true⟩,
-    ⟨45510, 5376000000, none, true⟩,
-    ⟨40511, 5632000000, none, true⟩,
-    ⟨40754, 5632000000, none, true⟩,
-    ⟨40770, 5632000000, none, true⟩,
-    ⟨39498, 5888000000, none, true⟩,
-    ⟨40414, 5888000000, none, true⟩,
-    ⟨40417, 5888000000, some 7, true⟩,
-    ⟨40883, 5888000000, none, true⟩,
-    ⟨42562, 5888000000, none, true⟩,
-    ⟨43060, 5888000000, none, true⟩,
-    ⟨49980, 5888000000, none, true⟩,
-    ⟨58588, 5888000000, none, true⟩,
-    ⟨39935, 6400000000, none, true⟩,
-    ⟨40943, 6400000000, some 1, true⟩,
-    ⟨42362, 6400000000, none, true⟩,
-    ⟨57873, 6400000000, none, true⟩,
-    ⟨40877, 6912000000, none, true⟩,
-    ⟨58581, 7552000000, some 1, true⟩,
-    ⟨58582, 7552000000, some 3, true⟩,
-    ⟨39099, 7808000000, some 3, true⟩,
-    ⟨40534, 7808000000, some 3, true⟩,
-    ⟨40539, 7808000000, some 3, true⟩,
-    ⟨40547, 7808000000, some 3, true⟩,
-    ⟨40558, 7808000000, some 1, true⟩,
-    ⟨41187, 7808000000, some 3, true⟩,
-    ⟨41634, 7808000000, none, true⟩,
-    ⟨39095, 7936000000, some 1, true⟩,
-    ⟨41201, 7936000000, some 1, true⟩,
-    ⟨45806, 7936000000, none, true⟩,
-    ⟨58580, 7936000000, some 1, true⟩,
-    ⟨39097, 8064000000, none, true⟩,
-    ⟨39574, 8064000000, none, true⟩,
-    ⟨39587, 8064000000, none, true⟩,
-    ⟨40596, 8064000000, none, true⟩,
-    ⟨41202, 8064000000, none, true⟩,
-    ⟨41665, 8064000000, none, true⟩,
-    ⟨41670, 8064000000, none, true⟩,
-    ⟨41680, 8064000000, none, true⟩,
-    ⟨44353, 8064000000, none, true⟩,
-    ⟨40739, 8576000000, some 2, true⟩,
-    ⟨40740, 8576000000, some 2, true⟩,
-    ⟨40741, 8576000000, some 2, true⟩,
-    ⟨40742, 8576000000, some 2, true⟩,
-    ⟨42368, 8576000000, none, true⟩] }
+    ⟨41621, 256000000, none, true⟩,
+    ⟨42286, 256000000, none, true⟩,
+    ⟨43721, 256000000, none, true⟩,
+    ⟨39959, 384000000, none, true⟩,
+    ⟨40810, 384000000, none, true⟩,
+    ⟨43021, 384000000, none, true⟩,
+    ⟨45490, 1152000000, none, true⟩,
+    ⟨51424, 1152000000, none, true⟩,
+    ⟨45491, 1280000000, none, true⟩,
+    ⟨40340, 2560000000, none, true⟩,
+    ⟨39422, 4736000000, none, true⟩,
+    ⟨40337, 4736000000, none, true⟩,
+    ⟨40341, 4736000000, none, true⟩,
+    ⟨40696, 4736000000, some 4, true⟩,
+    ⟨42486, 4736000000, none, true⟩,
+    ⟨51010, 4736000000, some 4, true⟩,
+    ⟨51011, 4736000000, some 5, true⟩,
+    ⟨54184, 4736000000, none, true⟩,
+    ⟨54185, 4736000000, none, true⟩,
+    ⟨54187, 4736000000, none, true⟩,
+    ⟨58129, 4736000000, none, true⟩,
+    ⟨58130, 4992000000, none, true⟩,
+    ⟨39493, 5120000000, none, true⟩,
+    ⟨40673, 5120000000, none, true⟩,
+    ⟨40691, 5120000000, none, true⟩,
+    ⟨45420, 5248000000, none, true⟩,
+    ⟨45439, 5248000000, none, true⟩,
+    ⟨45442, 5248000000, none, true⟩,
+    ⟨44560, 5376000000, none, true⟩,
+    ⟨45430, 5376000000, none, true⟩,
+    ⟨40436, 5632000000, none, true⟩,
+    ⟨40679, 5632000000, none, true⟩,
+    ⟨40695, 5632000000, none, true⟩,
+    ⟨39423, 5888000000, none, true⟩,
+    ⟨40339, 5888000000, none, true⟩,
+    ⟨40342, 5888000000, some 7, true⟩,
+    ⟨40808, 5888000000, none, true⟩,
+    ⟨42487, 5888000000, none, true⟩,
+    ⟨42985, 5888000000, none, true⟩,
+    ⟨49896, 5888000000, none, true⟩,
+    ⟨58150, 5888000000, none, true⟩,
+    ⟨39860, 6400000000, none, true⟩,
+    ⟨40868, 6400000000, some 1, true⟩,
+    ⟨42287, 6400000000, none, true⟩,
+    ⟨57435, 6400000000, none, true⟩,
+    ⟨40802, 6912000000, none, true⟩,
+    ⟨58143, 7552000000, some 1, true⟩,
+    ⟨58144, 7552000000, some 3, true⟩,
+    ⟨39024, 7808000000, some 3, true⟩,
+    ⟨40459, 7808000000, some 3, true⟩,
+    ⟨40464, 7808000000, some 3, true⟩,
+    ⟨40472, 7808000000, some 3, true⟩,
+    ⟨40483, 7808000000, some 1, true⟩,
+    ⟨41112, 7808000000, some 3, true⟩,
+    ⟨41559, 7808000000, none, true⟩,
+    ⟨39020, 7936000000, some 1, true⟩,
+    ⟨41126, 7936000000, some 1, true⟩,
+    ⟨45726, 7936000000, none, true⟩,
+    ⟨58142, 7936000000, some 1, true⟩,
+    ⟨39022, 8064000000, none, true⟩,
+    ⟨39499, 8064000000, none, true⟩,
+    ⟨39512, 8064000000, none, true⟩,
+    ⟨40521, 8064000000, none, true⟩,
+    ⟨41127, 8064000000, none, true⟩,
+    ⟨41590, 8064000000, none, true⟩,
+    ⟨41595, 8064000000, none, true⟩,
+    ⟨41605, 8064000000, none, true⟩,
+    ⟨44277, 8064000000, none, true⟩,
+    ⟨40664, 8576000000, some 2, true⟩,
+    ⟨40665, 8576000000, some 2, true⟩,
+    ⟨40666, 8576000000, some 2, true⟩,
+    ⟨40667, 8576000000, some 2, true⟩,
+    ⟨42293, 8576000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-17340 desde otras normas: 73, 0 no resuelven. -/
 theorem «BOE-A-2020-17340».entrantes_remisiones : bienFormada «BOE-A-2020-17340».entrantes = true ∧ fallos «BOE-A-2020-17340».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-17346».entrantes : Norma := { «BOE-A-2020-17346» with citas := [
-    ⟨40370, 384000000, some 2, true⟩,
-    ⟨43906, 384000000, some 2, true⟩] }
+    ⟨40295, 384000000, some 2, true⟩,
+    ⟨43831, 384000000, some 2, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-17346 desde otras normas: 2, 0 no resuelven. -/
 theorem «BOE-A-2020-17346».entrantes_remisiones : bienFormada «BOE-A-2020-17346».entrantes = true ∧ fallos «BOE-A-2020-17346».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-2110».entrantes : Norma := { «BOE-A-2020-2110» with citas := [
-    ⟨44379, 1408000000, none, true⟩,
-    ⟨44382, 1408000000, none, true⟩,
-    ⟨44389, 2304000000, none, true⟩,
-    ⟨45311, 2304000000, none, true⟩] }
+    ⟨44303, 1408000000, none, true⟩,
+    ⟨44306, 1408000000, none, true⟩,
+    ⟨44312, 2304000000, none, true⟩,
+    ⟨45231, 2304000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-2110 desde otras normas: 4, 0 no resuelven. -/
 theorem «BOE-A-2020-2110».entrantes_remisiones : bienFormada «BOE-A-2020-2110».entrantes = true ∧ fallos «BOE-A-2020-2110».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-2613».entrantes : Norma := { «BOE-A-2020-2613» with citas := [
-    ⟨44168, 896000000, none, true⟩,
-    ⟨44169, 1152000000, none, true⟩,
-    ⟨44151, 3840000000, none, true⟩,
-    ⟨44156, 3840000000, none, true⟩,
-    ⟨44157, 3840000000, none, true⟩,
-    ⟨44158, 3840000000, none, true⟩,
-    ⟨44164, 3968000000, none, true⟩,
-    ⟨44166, 3968000000, none, true⟩,
-    ⟨44167, 3968000000, none, true⟩] }
+    ⟨44092, 896000000, none, true⟩,
+    ⟨44093, 1152000000, none, true⟩,
+    ⟨44075, 3840000000, none, true⟩,
+    ⟨44080, 3840000000, none, true⟩,
+    ⟨44081, 3840000000, none, true⟩,
+    ⟨44082, 3840000000, none, true⟩,
+    ⟨44088, 3968000000, none, true⟩,
+    ⟨44090, 3968000000, none, true⟩,
+    ⟨44091, 3968000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-2613 desde otras normas: 9, 0 no resuelven. -/
 theorem «BOE-A-2020-2613».entrantes_remisiones : bienFormada «BOE-A-2020-2613».entrantes = true ∧ fallos «BOE-A-2020-2613».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-3580».entrantes : Norma := { «BOE-A-2020-3580» with citas := [
-    ⟨38193, 1792000000, none, true⟩] }
+    ⟨38118, 1792000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-3580 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2020-3580».entrantes_remisiones : bienFormada «BOE-A-2020-3580».entrantes = true ∧ fallos «BOE-A-2020-3580».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-3824».entrantes : Norma := { «BOE-A-2020-3824» with citas := [
-    ⟨37538, 128000000, none, true⟩,
-    ⟨37741, 128000000, none, true⟩,
-    ⟨42098, 128000000, none, true⟩,
-    ⟨37537, 384000000, none, true⟩,
-    ⟨38280, 384000000, none, true⟩,
-    ⟨39313, 640000000, none, true⟩,
-    ⟨35794, 768000000, none, true⟩,
-    ⟨39236, 768000000, none, true⟩,
-    ⟨40289, 768000000, none, true⟩,
-    ⟨42899, 768000000, none, true⟩,
-    ⟨45426, 768000000, none, true⟩,
-    ⟨58509, 768000000, none, true⟩,
-    ⟨37534, 896000000, none, true⟩,
-    ⟨37535, 896000000, none, true⟩,
-    ⟨37541, 896000000, none, true⟩,
-    ⟨40157, 896000000, none, true⟩,
-    ⟨37594, 1536000000, none, true⟩,
-    ⟨3516, 1664000000, some 3, true⟩,
-    ⟨37544, 1664000000, none, true⟩,
-    ⟨37778, 1664000000, some 3, true⟩,
-    ⟨37779, 1664000000, some 3, true⟩,
-    ⟨37781, 1664000000, some 3, true⟩,
-    ⟨38167, 1664000000, some 3, true⟩,
-    ⟨37542, 2048000000, none, true⟩,
-    ⟨37547, 2048000000, none, true⟩,
-    ⟨40147, 2048000064, none, true⟩,
-    ⟨37536, 2048000128, none, true⟩,
-    ⟨38173, 2048000128, none, true⟩,
-    ⟨36585, 2176000000, none, true⟩,
-    ⟨37765, 2176000000, some 10, true⟩,
-    ⟨37775, 2176000000, none, true⟩,
-    ⟨37776, 2176000000, none, true⟩,
-    ⟨37865, 2176000000, none, true⟩,
-    ⟨37866, 2176000000, none, true⟩,
-    ⟨37867, 2176000000, none, true⟩,
-    ⟨38362, 2176000000, none, true⟩,
-    ⟨38363, 2176000000, none, true⟩,
-    ⟨38726, 2176000000, none, true⟩,
-    ⟨38730, 2176000000, none, true⟩,
-    ⟨40155, 2176000000, none, true⟩,
-    ⟨57513, 2176000000, none, true⟩,
-    ⟨57515, 2176000000, none, true⟩,
-    ⟨57517, 2176000000, none, true⟩,
-    ⟨57525, 2176000000, none, true⟩,
-    ⟨57834, 2176000000, none, true⟩,
-    ⟨57852, 2176000000, none, true⟩,
-    ⟨57899, 2176000000, none, true⟩,
-    ⟨57914, 2176000000, none, true⟩,
-    ⟨57965, 2176000000, none, true⟩,
-    ⟨57980, 2176000000, none, true⟩,
-    ⟨58023, 2176000000, none, true⟩,
-    ⟨58032, 2176000000, none, true⟩,
+    ⟨37463, 128000000, none, true⟩,
+    ⟨37666, 128000000, none, true⟩,
+    ⟨42023, 128000000, none, true⟩,
+    ⟨37462, 384000000, none, true⟩,
+    ⟨38205, 384000000, none, true⟩,
+    ⟨39238, 640000000, none, true⟩,
+    ⟨35719, 768000000, none, true⟩,
+    ⟨39161, 768000000, none, true⟩,
+    ⟨40214, 768000000, none, true⟩,
+    ⟨42824, 768000000, none, true⟩,
+    ⟨45346, 768000000, none, true⟩,
+    ⟨58071, 768000000, none, true⟩,
+    ⟨37459, 896000000, none, true⟩,
+    ⟨37460, 896000000, none, true⟩,
+    ⟨37466, 896000000, none, true⟩,
+    ⟨40082, 896000000, none, true⟩,
+    ⟨37519, 1536000000, none, true⟩,
+    ⟨37469, 1664000000, none, true⟩,
+    ⟨37703, 1664000000, some 3, true⟩,
+    ⟨37704, 1664000000, some 3, true⟩,
+    ⟨37706, 1664000000, some 3, true⟩,
+    ⟨38092, 1664000000, some 3, true⟩,
+    ⟨37467, 2048000000, none, true⟩,
+    ⟨37472, 2048000000, none, true⟩,
+    ⟨40072, 2048000064, none, true⟩,
+    ⟨37461, 2048000128, none, true⟩,
+    ⟨38098, 2048000128, none, true⟩,
+    ⟨36510, 2176000000, none, true⟩,
+    ⟨37690, 2176000000, some 10, true⟩,
+    ⟨37700, 2176000000, none, true⟩,
+    ⟨37701, 2176000000, none, true⟩,
+    ⟨37790, 2176000000, none, true⟩,
+    ⟨37791, 2176000000, none, true⟩,
+    ⟨37792, 2176000000, none, true⟩,
+    ⟨38287, 2176000000, none, true⟩,
+    ⟨38288, 2176000000, none, true⟩,
+    ⟨38651, 2176000000, none, true⟩,
+    ⟨38655, 2176000000, none, true⟩,
+    ⟨40080, 2176000000, none, true⟩,
+    ⟨57075, 2176000000, none, true⟩,
+    ⟨57077, 2176000000, none, true⟩,
+    ⟨57079, 2176000000, none, true⟩,
+    ⟨57087, 2176000000, none, true⟩,
+    ⟨57396, 2176000000, none, true⟩,
+    ⟨57414, 2176000000, none, true⟩,
+    ⟨57461, 2176000000, none, true⟩,
+    ⟨57476, 2176000000, none, true⟩,
+    ⟨57527, 2176000000, none, true⟩,
+    ⟨57542, 2176000000, none, true⟩,
+    ⟨57585, 2176000000, none, true⟩,
+    ⟨57594, 2176000000, none, true⟩,
+    ⟨35720, 2816000000, none, true⟩,
+    ⟨35722, 2816000000, none, true⟩,
+    ⟨35763, 2816000000, none, true⟩,
+    ⟨35771, 2816000000, none, true⟩,
+    ⟨35776, 2816000000, none, true⟩,
+    ⟨35784, 2816000000, none, true⟩,
+    ⟨35791, 2816000000, none, true⟩,
+    ⟨35792, 2816000000, none, true⟩,
     ⟨35795, 2816000000, none, true⟩,
-    ⟨35797, 2816000000, none, true⟩,
-    ⟨35838, 2816000000, none, true⟩,
-    ⟨35846, 2816000000, none, true⟩,
-    ⟨35851, 2816000000, none, true⟩,
-    ⟨35859, 2816000000, none, true⟩,
-    ⟨35866, 2816000000, none, true⟩,
-    ⟨35867, 2816000000, none, true⟩,
-    ⟨35870, 2816000000, none, true⟩,
-    ⟨36015, 2816000000, none, true⟩,
-    ⟨36586, 2816000000, none, true⟩,
-    ⟨37578, 2816000000, none, true⟩,
-    ⟨37584, 2816000000, none, true⟩,
-    ⟨37589, 2816000000, none, true⟩,
-    ⟨37591, 2816000000, none, true⟩,
-    ⟨37942, 2816000000, none, true⟩,
-    ⟨37943, 2816000000, none, true⟩,
-    ⟨37945, 2816000000, none, true⟩,
-    ⟨38206, 2816000000, none, true⟩,
-    ⟨38343, 2816000000, none, true⟩,
-    ⟨38345, 2816000000, none, true⟩,
-    ⟨38347, 2816000000, none, true⟩,
-    ⟨38350, 2816000000, none, true⟩,
-    ⟨38358, 2816000000, none, true⟩,
-    ⟨38382, 2816000000, none, true⟩,
-    ⟨39199, 2816000000, none, true⟩,
-    ⟨39228, 2816000000, none, true⟩,
-    ⟨39229, 2816000000, none, true⟩,
-    ⟨39231, 2816000000, none, true⟩,
-    ⟨39232, 2816000000, none, true⟩,
-    ⟨40243, 2816000000, none, true⟩,
-    ⟨40244, 2816000000, none, true⟩,
-    ⟨40259, 2816000000, none, true⟩,
-    ⟨42455, 2816000000, none, true⟩,
-    ⟨42457, 2816000000, none, true⟩,
-    ⟨42459, 2816000000, none, true⟩,
-    ⟨42461, 2816000000, none, true⟩,
-    ⟨42463, 2816000000, none, true⟩,
-    ⟨42465, 2816000000, none, true⟩,
-    ⟨42467, 2816000000, none, true⟩,
-    ⟨42469, 2816000000, none, true⟩,
-    ⟨42471, 2816000000, none, true⟩,
-    ⟨42838, 2816000000, none, true⟩,
-    ⟨42884, 2816000000, none, true⟩,
-    ⟨42885, 2816000000, none, true⟩,
-    ⟨42887, 2816000000, none, true⟩,
-    ⟨42888, 2816000000, none, true⟩,
-    ⟨57946, 2816000000, none, true⟩,
-    ⟨57949, 2816000000, none, true⟩,
-    ⟨35791, 2944000000, none, true⟩,
-    ⟨35796, 2944000000, none, true⟩,
-    ⟨35798, 2944000000, none, true⟩,
-    ⟨35845, 2944000000, none, true⟩,
-    ⟨35847, 2944000000, none, true⟩,
-    ⟨35852, 2944000000, none, true⟩,
-    ⟨35854, 2944000000, none, true⟩,
-    ⟨35855, 2944000000, none, true⟩,
-    ⟨35860, 2944000000, none, true⟩,
-    ⟨35868, 2944000000, none, true⟩,
-    ⟨36016, 2944000000, none, true⟩,
-    ⟨37585, 2944000000, none, true⟩,
-    ⟨37590, 2944000000, none, true⟩,
-    ⟨37592, 2944000000, none, true⟩,
-    ⟨37944, 2944000000, none, true⟩,
-    ⟨38207, 2944000000, none, true⟩,
-    ⟨38344, 2944000000, none, true⟩,
-    ⟨38348, 2944000000, none, true⟩,
-    ⟨38351, 2944000000, none, true⟩,
-    ⟨38352, 2944000000, none, true⟩,
-    ⟨38355, 2944000000, none, true⟩,
-    ⟨38359, 2944000000, none, true⟩,
-    ⟨38383, 2944000000, none, true⟩,
-    ⟨39230, 2944000000, none, true⟩,
-    ⟨40239, 2944000000, none, true⟩,
-    ⟨40240, 2944000000, none, true⟩,
-    ⟨40247, 2944000000, none, true⟩,
-    ⟨40260, 2944000000, none, true⟩,
-    ⟨42456, 2944000000, none, true⟩,
-    ⟨42458, 2944000000, none, true⟩,
-    ⟨42460, 2944000000, none, true⟩,
-    ⟨42464, 2944000000, none, true⟩,
-    ⟨42466, 2944000000, none, true⟩,
-    ⟨42468, 2944000000, none, true⟩,
-    ⟨42470, 2944000000, none, true⟩,
-    ⟨42472, 2944000000, none, true⟩,
-    ⟨42886, 2944000000, none, true⟩,
-    ⟨57947, 2944000000, none, true⟩,
-    ⟨57950, 2944000000, none, true⟩,
-    ⟨37553, 3072000000, none, true⟩,
-    ⟨38356, 3072000000, none, true⟩,
-    ⟨38385, 3072000000, none, true⟩,
-    ⟨42896, 3072000000, none, true⟩,
-    ⟨35850, 3200000000, none, true⟩,
-    ⟨35853, 3200000000, some 6, true⟩,
-    ⟨35856, 3200000000, some 1, true⟩,
-    ⟨35858, 3200000000, some 1, true⟩,
-    ⟨35861, 3200000000, some 6, true⟩,
-    ⟨35862, 3200000000, some 6, true⟩,
-    ⟨35864, 3200000000, some 1, true⟩,
-    ⟨36070, 3200000000, some 6, true⟩,
-    ⟨37946, 3200000000, none, true⟩,
-    ⟨37947, 3200000000, some 6, true⟩,
-    ⟨37952, 3200000000, some 1, true⟩,
-    ⟨38046, 3200000000, none, true⟩,
-    ⟨38058, 3200000000, none, true⟩,
-    ⟨38346, 3200000000, none, true⟩,
-    ⟨38349, 3200000000, some 6, true⟩,
-    ⟨38718, 3200000000, none, true⟩,
-    ⟨39238, 3200000000, some 6, true⟩,
-    ⟨40254, 3200000000, none, true⟩,
-    ⟨40263, 3200000000, some 6, true⟩,
-    ⟨37579, 3584000000, none, true⟩,
-    ⟨37559, 3712000000, none, true⟩,
-    ⟨37560, 3712000000, none, true⟩,
-    ⟨37761, 3712000000, none, true⟩,
-    ⟨37763, 3712000000, none, true⟩,
-    ⟨38163, 3712000000, none, true⟩,
-    ⟨41987, 3712000000, none, true⟩,
-    ⟨50676, 3712000000, none, true⟩,
-    ⟨37568, 4224000000, none, true⟩,
-    ⟨37574, 4224000000, none, true⟩,
-    ⟨37770, 4224000000, none, true⟩,
-    ⟨57487, 4224000000, none, true⟩,
-    ⟨36622, 4352000000, some 4, true⟩,
-    ⟨37794, 4352000000, some 1, true⟩,
-    ⟨37978, 4352000000, none, true⟩,
-    ⟨37983, 4352000000, none, true⟩,
-    ⟨37984, 4352000000, none, true⟩,
-    ⟨38029, 4352000000, none, true⟩,
-    ⟨38530, 4352000000, some 4, true⟩,
-    ⟨38531, 4352000000, none, true⟩,
-    ⟨38532, 4352000000, some 4, true⟩,
-    ⟨57489, 4352000000, some 1, true⟩,
-    ⟨57490, 4352000000, none, true⟩,
-    ⟨57692, 4352000000, some 4, true⟩,
-    ⟨37530, 4992000000, none, true⟩,
-    ⟨38178, 5120000000, none, true⟩,
-    ⟨38911, 5120000000, none, true⟩,
-    ⟨38912, 5120000000, none, true⟩,
-    ⟨38920, 5120000000, none, true⟩,
-    ⟨38179, 5248000000, none, true⟩,
-    ⟨38913, 5248000000, none, true⟩,
-    ⟨38915, 5248000000, some 1, true⟩] }
+    ⟨35940, 2816000000, none, true⟩,
+    ⟨36511, 2816000000, none, true⟩,
+    ⟨37503, 2816000000, none, true⟩,
+    ⟨37509, 2816000000, none, true⟩,
+    ⟨37514, 2816000000, none, true⟩,
+    ⟨37516, 2816000000, none, true⟩,
+    ⟨37867, 2816000000, none, true⟩,
+    ⟨37868, 2816000000, none, true⟩,
+    ⟨37870, 2816000000, none, true⟩,
+    ⟨38131, 2816000000, none, true⟩,
+    ⟨38268, 2816000000, none, true⟩,
+    ⟨38270, 2816000000, none, true⟩,
+    ⟨38272, 2816000000, none, true⟩,
+    ⟨38275, 2816000000, none, true⟩,
+    ⟨38283, 2816000000, none, true⟩,
+    ⟨38307, 2816000000, none, true⟩,
+    ⟨39124, 2816000000, none, true⟩,
+    ⟨39153, 2816000000, none, true⟩,
+    ⟨39154, 2816000000, none, true⟩,
+    ⟨39156, 2816000000, none, true⟩,
+    ⟨39157, 2816000000, none, true⟩,
+    ⟨40168, 2816000000, none, true⟩,
+    ⟨40169, 2816000000, none, true⟩,
+    ⟨40184, 2816000000, none, true⟩,
+    ⟨42380, 2816000000, none, true⟩,
+    ⟨42382, 2816000000, none, true⟩,
+    ⟨42384, 2816000000, none, true⟩,
+    ⟨42386, 2816000000, none, true⟩,
+    ⟨42388, 2816000000, none, true⟩,
+    ⟨42390, 2816000000, none, true⟩,
+    ⟨42392, 2816000000, none, true⟩,
+    ⟨42394, 2816000000, none, true⟩,
+    ⟨42396, 2816000000, none, true⟩,
+    ⟨42763, 2816000000, none, true⟩,
+    ⟨42809, 2816000000, none, true⟩,
+    ⟨42810, 2816000000, none, true⟩,
+    ⟨42812, 2816000000, none, true⟩,
+    ⟨42813, 2816000000, none, true⟩,
+    ⟨57508, 2816000000, none, true⟩,
+    ⟨57511, 2816000000, none, true⟩,
+    ⟨35716, 2944000000, none, true⟩,
+    ⟨35721, 2944000000, none, true⟩,
+    ⟨35723, 2944000000, none, true⟩,
+    ⟨35770, 2944000000, none, true⟩,
+    ⟨35772, 2944000000, none, true⟩,
+    ⟨35777, 2944000000, none, true⟩,
+    ⟨35779, 2944000000, none, true⟩,
+    ⟨35780, 2944000000, none, true⟩,
+    ⟨35785, 2944000000, none, true⟩,
+    ⟨35793, 2944000000, none, true⟩,
+    ⟨35941, 2944000000, none, true⟩,
+    ⟨37510, 2944000000, none, true⟩,
+    ⟨37515, 2944000000, none, true⟩,
+    ⟨37517, 2944000000, none, true⟩,
+    ⟨37869, 2944000000, none, true⟩,
+    ⟨38132, 2944000000, none, true⟩,
+    ⟨38269, 2944000000, none, true⟩,
+    ⟨38273, 2944000000, none, true⟩,
+    ⟨38276, 2944000000, none, true⟩,
+    ⟨38277, 2944000000, none, true⟩,
+    ⟨38280, 2944000000, none, true⟩,
+    ⟨38284, 2944000000, none, true⟩,
+    ⟨38308, 2944000000, none, true⟩,
+    ⟨39155, 2944000000, none, true⟩,
+    ⟨40164, 2944000000, none, true⟩,
+    ⟨40165, 2944000000, none, true⟩,
+    ⟨40172, 2944000000, none, true⟩,
+    ⟨40185, 2944000000, none, true⟩,
+    ⟨42381, 2944000000, none, true⟩,
+    ⟨42383, 2944000000, none, true⟩,
+    ⟨42385, 2944000000, none, true⟩,
+    ⟨42389, 2944000000, none, true⟩,
+    ⟨42391, 2944000000, none, true⟩,
+    ⟨42393, 2944000000, none, true⟩,
+    ⟨42395, 2944000000, none, true⟩,
+    ⟨42397, 2944000000, none, true⟩,
+    ⟨42811, 2944000000, none, true⟩,
+    ⟨57509, 2944000000, none, true⟩,
+    ⟨57512, 2944000000, none, true⟩,
+    ⟨37478, 3072000000, none, true⟩,
+    ⟨38281, 3072000000, none, true⟩,
+    ⟨38310, 3072000000, none, true⟩,
+    ⟨42821, 3072000000, none, true⟩,
+    ⟨35775, 3200000000, none, true⟩,
+    ⟨35778, 3200000000, some 6, true⟩,
+    ⟨35781, 3200000000, some 1, true⟩,
+    ⟨35783, 3200000000, some 1, true⟩,
+    ⟨35786, 3200000000, some 6, true⟩,
+    ⟨35787, 3200000000, some 6, true⟩,
+    ⟨35789, 3200000000, some 1, true⟩,
+    ⟨35995, 3200000000, some 6, true⟩,
+    ⟨37871, 3200000000, none, true⟩,
+    ⟨37872, 3200000000, some 6, true⟩,
+    ⟨37877, 3200000000, some 1, true⟩,
+    ⟨37971, 3200000000, none, true⟩,
+    ⟨37983, 3200000000, none, true⟩,
+    ⟨38271, 3200000000, none, true⟩,
+    ⟨38274, 3200000000, some 6, true⟩,
+    ⟨38643, 3200000000, none, true⟩,
+    ⟨39163, 3200000000, some 6, true⟩,
+    ⟨40179, 3200000000, none, true⟩,
+    ⟨40188, 3200000000, some 6, true⟩,
+    ⟨37504, 3584000000, none, true⟩,
+    ⟨37484, 3712000000, none, true⟩,
+    ⟨37485, 3712000000, none, true⟩,
+    ⟨37686, 3712000000, none, true⟩,
+    ⟨37688, 3712000000, none, true⟩,
+    ⟨38088, 3712000000, none, true⟩,
+    ⟨41912, 3712000000, none, true⟩,
+    ⟨50592, 3712000000, none, true⟩,
+    ⟨37493, 4224000000, none, true⟩,
+    ⟨37499, 4224000000, none, true⟩,
+    ⟨37695, 4224000000, none, true⟩,
+    ⟨57049, 4224000000, none, true⟩,
+    ⟨36547, 4352000000, some 4, true⟩,
+    ⟨37719, 4352000000, some 1, true⟩,
+    ⟨37903, 4352000000, none, true⟩,
+    ⟨37908, 4352000000, none, true⟩,
+    ⟨37909, 4352000000, none, true⟩,
+    ⟨37954, 4352000000, none, true⟩,
+    ⟨38455, 4352000000, some 4, true⟩,
+    ⟨38456, 4352000000, none, true⟩,
+    ⟨38457, 4352000000, some 4, true⟩,
+    ⟨57051, 4352000000, some 1, true⟩,
+    ⟨57052, 4352000000, none, true⟩,
+    ⟨57254, 4352000000, some 4, true⟩,
+    ⟨37455, 4992000000, none, true⟩,
+    ⟨38103, 5120000000, none, true⟩,
+    ⟨38836, 5120000000, none, true⟩,
+    ⟨38837, 5120000000, none, true⟩,
+    ⟨38845, 5120000000, none, true⟩,
+    ⟨38104, 5248000000, none, true⟩,
+    ⟨38838, 5248000000, none, true⟩,
+    ⟨38840, 5248000000, some 1, true⟩] }
 
-/-- Citas entrantes a BOE-A-2020-3824 desde otras normas: 195, 0 no resuelven. -/
+/-- Citas entrantes a BOE-A-2020-3824 desde otras normas: 194, 0 no resuelven. -/
 theorem «BOE-A-2020-3824».entrantes_remisiones : bienFormada «BOE-A-2020-3824».entrantes = true ∧ fallos «BOE-A-2020-3824».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-4208».entrantes : Norma := { «BOE-A-2020-4208» with citas := [
-    ⟨13929, 128000000, none, true⟩,
-    ⟨36607, 128000000, none, true⟩,
-    ⟨36609, 128000000, none, true⟩,
-    ⟨36611, 128000000, none, true⟩,
-    ⟨36616, 128000000, none, true⟩,
-    ⟨43119, 128000000, none, true⟩,
-    ⟨43121, 128000000, none, true⟩,
-    ⟨43125, 128000000, none, true⟩,
-    ⟨46730, 128000000, none, true⟩,
-    ⟨52582, 128000000, none, true⟩,
-    ⟨13930, 128000064, none, true⟩,
-    ⟨36608, 128000064, none, true⟩,
-    ⟨36610, 128000064, none, true⟩,
-    ⟨36612, 128000064, none, true⟩,
-    ⟨36617, 128000064, none, true⟩,
-    ⟨43120, 128000064, none, true⟩,
-    ⟨43122, 128000064, none, true⟩,
-    ⟨43126, 128000064, none, true⟩,
-    ⟨46731, 128000064, none, true⟩,
-    ⟨52583, 128000064, none, true⟩,
-    ⟨37669, 640000000, none, true⟩,
-    ⟨37671, 640000000, none, true⟩,
-    ⟨37667, 1152000000, none, true⟩,
-    ⟨37668, 1152000000, none, true⟩,
-    ⟨37672, 1152000000, none, true⟩,
-    ⟨37673, 1152000000, none, true⟩,
-    ⟨37674, 1152000000, none, true⟩,
-    ⟨37675, 1152000000, none, true⟩,
-    ⟨37771, 1152000000, none, true⟩,
-    ⟨37835, 1152000000, none, true⟩,
-    ⟨46423, 1152000000, none, true⟩,
-    ⟨37428, 2048000000, none, true⟩,
-    ⟨37429, 2176000000, none, true⟩,
-    ⟨37426, 2432000000, none, true⟩,
-    ⟨40158, 2688000000, none, true⟩,
-    ⟨3517, 3072000000, some 2, true⟩,
-    ⟨37780, 3072000000, some 2, true⟩,
-    ⟨37782, 3072000000, some 2, true⟩,
-    ⟨38168, 3072000000, some 2, true⟩,
-    ⟨58140, 3072000000, some 2, true⟩,
-    ⟨38169, 3200000000, none, true⟩,
-    ⟨40148, 3456000000, none, true⟩,
-    ⟨41996, 5248000000, none, true⟩,
-    ⟨38922, 5632000000, none, true⟩,
-    ⟨38909, 6016000000, none, true⟩,
-    ⟨38194, 6656000000, none, true⟩,
-    ⟨36200, 6912000000, none, true⟩] }
+    ⟨13898, 128000000, none, true⟩,
+    ⟨36532, 128000000, none, true⟩,
+    ⟨36534, 128000000, none, true⟩,
+    ⟨36536, 128000000, none, true⟩,
+    ⟨36541, 128000000, none, true⟩,
+    ⟨43044, 128000000, none, true⟩,
+    ⟨43046, 128000000, none, true⟩,
+    ⟨43050, 128000000, none, true⟩,
+    ⟨46650, 128000000, none, true⟩,
+    ⟨52498, 128000000, none, true⟩,
+    ⟨13899, 128000064, none, true⟩,
+    ⟨36533, 128000064, none, true⟩,
+    ⟨36535, 128000064, none, true⟩,
+    ⟨36537, 128000064, none, true⟩,
+    ⟨36542, 128000064, none, true⟩,
+    ⟨43045, 128000064, none, true⟩,
+    ⟨43047, 128000064, none, true⟩,
+    ⟨43051, 128000064, none, true⟩,
+    ⟨46651, 128000064, none, true⟩,
+    ⟨52499, 128000064, none, true⟩,
+    ⟨37594, 640000000, none, true⟩,
+    ⟨37596, 640000000, none, true⟩,
+    ⟨37592, 1152000000, none, true⟩,
+    ⟨37593, 1152000000, none, true⟩,
+    ⟨37597, 1152000000, none, true⟩,
+    ⟨37598, 1152000000, none, true⟩,
+    ⟨37599, 1152000000, none, true⟩,
+    ⟨37600, 1152000000, none, true⟩,
+    ⟨37696, 1152000000, none, true⟩,
+    ⟨37760, 1152000000, none, true⟩,
+    ⟨46343, 1152000000, none, true⟩,
+    ⟨37353, 2048000000, none, true⟩,
+    ⟨37354, 2176000000, none, true⟩,
+    ⟨37351, 2432000000, none, true⟩,
+    ⟨40083, 2688000000, none, true⟩,
+    ⟨37705, 3072000000, some 2, true⟩,
+    ⟨37707, 3072000000, some 2, true⟩,
+    ⟨38093, 3072000000, some 2, true⟩,
+    ⟨57702, 3072000000, some 2, true⟩,
+    ⟨38094, 3200000000, none, true⟩,
+    ⟨40073, 3456000000, none, true⟩,
+    ⟨41921, 5248000000, none, true⟩,
+    ⟨38847, 5632000000, none, true⟩,
+    ⟨38834, 6016000000, none, true⟩,
+    ⟨38119, 6656000000, none, true⟩,
+    ⟨36125, 6912000000, none, true⟩] }
 
-/-- Citas entrantes a BOE-A-2020-4208 desde otras normas: 47, 0 no resuelven. -/
+/-- Citas entrantes a BOE-A-2020-4208 desde otras normas: 46, 0 no resuelven. -/
 theorem «BOE-A-2020-4208».entrantes_remisiones : bienFormada «BOE-A-2020-4208».entrantes = true ∧ fallos «BOE-A-2020-4208».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-4255».entrantes : Norma := { «BOE-A-2020-4255» with citas := [
-    ⟨25702, 640000000, none, true⟩,
-    ⟨27191, 640000000, none, true⟩,
-    ⟨30146, 896000000, none, true⟩,
-    ⟨30301, 1024000000, none, true⟩] }
+    ⟨25641, 640000000, none, true⟩,
+    ⟨27130, 640000000, none, true⟩,
+    ⟨30072, 896000000, none, true⟩,
+    ⟨30227, 1024000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-4255 desde otras normas: 4, 0 no resuelven. -/
 theorem «BOE-A-2020-4255».entrantes_remisiones : bienFormada «BOE-A-2020-4255».entrantes = true ∧ fallos «BOE-A-2020-4255».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2020-4381».entrantes : Norma := { «BOE-A-2020-4381» with citas := [
-    ⟨37663, 1920000000, none, true⟩] }
+    ⟨37588, 1920000000, none, true⟩] }
 
 /-- Citas entrantes a BOE-A-2020-4381 desde otras normas: 1, 0 no resuelven. -/
 theorem «BOE-A-2020-4381».entrantes_remisiones : bienFormada «BOE-A-2020-4381».entrantes = true ∧ fallos «BOE-A-2020-4381».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-445».entrantes : Norma := { «BOE-A-2020-445» with citas := [
+    ⟨41136, 1408000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-445 desde otras normas: 1, 1 no resuelven:
+* cita 41136: BOE-A-2021-21113 (Disposición transitoria segunda. Procedimientos en trámite.) → «artículo 11 Decreto ley 16/2019, de 26 de noviembre»: `sinContenido` -/
+theorem «BOE-A-2020-445».entrantes_remisiones : bienFormada «BOE-A-2020-445».entrantes = true ∧ fallos «BOE-A-2020-445».entrantes = [
+      ⟨41136, .sinContenido⟩] := by
+  decide +kernel
+
+def «BOE-A-2020-4540».entrantes : Norma := { «BOE-A-2020-4540» with citas := [
+    ⟨37668, 1920000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4540 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2020-4540».entrantes_remisiones : bienFormada «BOE-A-2020-4540».entrantes = true ∧ fallos «BOE-A-2020-4540».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-4541».entrantes : Norma := { «BOE-A-2020-4541» with citas := [
+    ⟨37796, 384000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4541 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2020-4541».entrantes_remisiones : bienFormada «BOE-A-2020-4541».entrantes = true ∧ fallos «BOE-A-2020-4541».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-4554».entrantes : Norma := { «BOE-A-2020-4554» with citas := [
+    ⟨38451, 256000000, some 2, true⟩,
+    ⟨35936, 1664000000, none, true⟩,
+    ⟨38500, 1664000000, none, true⟩,
+    ⟨57107, 1664000000, none, true⟩,
+    ⟨45286, 3328000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4554 desde otras normas: 5, 3 no resuelven:
+* cita 35936: BOE-A-2020-12770 (Disposición adicional tercera. Medida extraordinaria para flexibilizar de forma temporal el uso del Fondo de Promoción y Formación de las cooperativas con la finalidad de paliar los efectos del COVID-19.) → «artículo 13 del Real Decreto-Ley 15/2020»: `sinContenido`
+* cita 38500: BOE-A-2020-7442 (Disposición final segunda. Medidas de flexibilización de los fines a los que puede destinarse el Fondo de Educación y Promoción, regulado en el artículo 84 de la Ley 9/2018, de 30 de octubre, de Sociedades Cooperativas de Extremadura.) → «artículo 13 del Real Decreto-ley 15/2020, de 21 de abril»: `sinContenido`
+* cita 57107: BOJA-b-2020-90135 (Artículo 15. Medidas de flexibilización de los fines a los que puede destinarse el Fondo de Formación y Sostenibilidad, regulados en el artículo 71 de la Ley 14/2011, de 23 de diciembre, de Sociedades Cooperativas Andaluzas.) → «artículo 13 del Real Decreto-ley 15/2020, de 21 de abril»: `sinContenido` -/
+theorem «BOE-A-2020-4554».entrantes_remisiones : bienFormada «BOE-A-2020-4554».entrantes = true ∧ fallos «BOE-A-2020-4554».entrantes = [
+      ⟨35936, .sinContenido⟩,
+      ⟨38500, .sinContenido⟩,
+      ⟨57107, .sinContenido⟩] := by
+  decide +kernel
+
+def «BOE-A-2020-4558».entrantes : Norma := { «BOE-A-2020-4558» with citas := [
+    ⟨37721, 640000000, none, true⟩,
+    ⟨37952, 640000000, none, true⟩,
+    ⟨38064, 640000000, some 1, true⟩,
+    ⟨37953, 1024000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4558 desde otras normas: 4, 0 no resuelven. -/
+theorem «BOE-A-2020-4558».entrantes_remisiones : bienFormada «BOE-A-2020-4558».entrantes = true ∧ fallos «BOE-A-2020-4558».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-4560».entrantes : Norma := { «BOE-A-2020-4560» with citas := [
+    ⟨39868, 384000000, some 1, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4560 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2020-4560».entrantes_remisiones : bienFormada «BOE-A-2020-4560».entrantes = true ∧ fallos «BOE-A-2020-4560».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-4666».entrantes : Norma := { «BOE-A-2020-4666» with citas := [
+    ⟨41029, 1408000000, none, true⟩,
+    ⟨53331, 1408000000, none, true⟩,
+    ⟨53332, 1536000000, none, true⟩,
+    ⟨53333, 1664000000, none, true⟩,
+    ⟨53334, 1792000000, none, true⟩,
+    ⟨42318, 2048000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4666 desde otras normas: 6, 0 no resuelven. -/
+theorem «BOE-A-2020-4666».entrantes_remisiones : bienFormada «BOE-A-2020-4666».entrantes = true ∧ fallos «BOE-A-2020-4666».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-4697».entrantes : Norma := { «BOE-A-2020-4697» with citas := [
+    ⟨47531, 256000000, some 4, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4697 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2020-4697».entrantes_remisiones : bienFormada «BOE-A-2020-4697».entrantes = true ∧ fallos «BOE-A-2020-4697».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-4794».entrantes : Norma := { «BOE-A-2020-4794» with citas := [
+    ⟨38369, 256000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4794 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2020-4794».entrantes_remisiones : bienFormada «BOE-A-2020-4794».entrantes = true ∧ fallos «BOE-A-2020-4794».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-4832».entrantes : Norma := { «BOE-A-2020-4832» with citas := [
+    ⟨35988, 256000000, none, true⟩,
+    ⟨35989, 256000000, none, true⟩,
+    ⟨35990, 256000000, none, true⟩,
+    ⟨35991, 256000000, none, true⟩,
+    ⟨35996, 256000000, none, true⟩,
+    ⟨35997, 256000000, none, true⟩,
+    ⟨38120, 256000000, none, true⟩,
+    ⟨42828, 256000000, none, true⟩,
+    ⟨35690, 1280000000, some 1, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4832 desde otras normas: 9, 0 no resuelven. -/
+theorem «BOE-A-2020-4832».entrantes_remisiones : bienFormada «BOE-A-2020-4832».entrantes = true ∧ fallos «BOE-A-2020-4832».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-4859».entrantes : Norma := { «BOE-A-2020-4859» with citas := [
+    ⟨35725, 640000000, some 1, true⟩,
+    ⟨6944, 640000064, none, true⟩,
+    ⟨18692, 640000064, none, true⟩,
+    ⟨43710, 896000000, none, true⟩,
+    ⟨43711, 1024000000, none, true⟩,
+    ⟨18693, 1920000000, none, true⟩,
+    ⟨10545, 2944000000, none, true⟩,
+    ⟨18668, 2944000000, none, true⟩,
+    ⟨22202, 2944000000, none, true⟩,
+    ⟨22203, 3072000000, some 1, true⟩,
+    ⟨22204, 3072000000, some 2, true⟩,
+    ⟨22205, 3072000000, some 3, true⟩,
+    ⟨22207, 3072000000, none, true⟩,
+    ⟨18675, 3200000116, none, true⟩,
+    ⟨22570, 3456000000, some 1, true⟩,
+    ⟨22571, 3456000000, some 1, true⟩,
+    ⟨43712, 3456000000, none, true⟩,
+    ⟨18660, 4480000000, some 2, true⟩,
+    ⟨18661, 4480000000, some 3, true⟩,
+    ⟨10548, 4736000000, none, true⟩,
+    ⟨22198, 4736000000, none, true⟩,
+    ⟨18662, 5504000000, some 2, true⟩,
+    ⟨18663, 5504000000, some 3, true⟩,
+    ⟨6945, 7296000000, some 3, true⟩,
+    ⟨18678, 7424000000, none, true⟩,
+    ⟨18679, 7552000064, none, true⟩,
+    ⟨18553, 8192000000, some 8, true⟩,
+    ⟨20979, 8192000000, some 6, true⟩,
+    ⟨18674, 8320000000, some 1, true⟩,
+    ⟨18666, 9088000000, some 1, true⟩,
+    ⟨18694, 9088000000, some 6, true⟩,
+    ⟨18695, 9088000000, some 7, true⟩,
+    ⟨24647, 9088000000, some 6, true⟩,
+    ⟨18665, 9216000000, some 2, true⟩,
+    ⟨18670, 9472000000, none, true⟩,
+    ⟨18664, 9600000000, some 2, true⟩,
+    ⟨18676, 9728000000, some 3, true⟩,
+    ⟨24646, 10752000000, some 2, true⟩,
+    ⟨25767, 10752000000, some 2, true⟩,
+    ⟨18667, 10880000000, some 2, true⟩,
+    ⟨3032, 11008000000, some 3, true⟩,
+    ⟨3299, 11008000000, some 3, true⟩,
+    ⟨18671, 11136000000, some 8, true⟩,
+    ⟨24644, 11776000000, none, true⟩,
+    ⟨25765, 11776000000, none, true⟩,
+    ⟨20486, 11904000000, none, true⟩,
+    ⟨20488, 11904000000, some 2, true⟩,
+    ⟨18669, 12032000000, some 4, true⟩,
+    ⟨28356, 12032000000, some 5, true⟩,
+    ⟨24645, 12800000000, some 5, true⟩,
+    ⟨25766, 12800000000, some 5, true⟩,
+    ⟨28354, 17920000000, none, true⟩,
+    ⟨28357, 17920000000, none, true⟩,
+    ⟨28355, 18176000000, none, true⟩,
+    ⟨18673, 19072000000, some 1, true⟩,
+    ⟨10549, 19328000000, none, true⟩,
+    ⟨22199, 19328000000, none, true⟩,
+    ⟨10550, 19456000000, none, true⟩,
+    ⟨18672, 19456000000, none, true⟩,
+    ⟨22200, 19456000000, none, true⟩,
+    ⟨10551, 19584000000, none, true⟩,
+    ⟨22201, 19584000000, none, true⟩,
+    ⟨45295, 21888000000, none, true⟩,
+    ⟨22196, 22016000000, some 2, true⟩,
+    ⟨18680, 22016000064, none, true⟩,
+    ⟨18682, 22784000000, none, true⟩,
+    ⟨18683, 22912000000, none, true⟩,
+    ⟨10547, 23168000000, some 4, true⟩,
+    ⟨22197, 23168000000, some 4, true⟩,
+    ⟨26055, 23168000000, none, true⟩,
+    ⟨26056, 23296000000, none, true⟩,
+    ⟨45296, 24192000000, none, true⟩,
+    ⟨18684, 24320000000, none, true⟩,
+    ⟨18685, 24448000000, none, true⟩,
+    ⟨18686, 24448000064, none, true⟩,
+    ⟨18687, 24448000180, none, true⟩,
+    ⟨18554, 25216000000, some 8, true⟩,
+    ⟨18688, 25216000000, some 4, true⟩,
+    ⟨18689, 25216000000, some 5, true⟩,
+    ⟨18690, 25216000000, some 6, true⟩,
+    ⟨40620, 28928000000, none, true⟩,
+    ⟨27557, 29696000000, some 3, true⟩,
+    ⟨22206, 29824000000, some 3, true⟩,
+    ⟨22569, 29824000000, some 1, true⟩,
+    ⟨22572, 29824000000, some 1, true⟩,
+    ⟨29032, 29824000000, some 1, true⟩,
+    ⟨22208, 30848000000, none, true⟩,
+    ⟨22209, 30848000000, none, true⟩,
+    ⟨22210, 30976000000, none, true⟩,
+    ⟨28543, 34432000000, some 3, true⟩,
+    ⟨40604, 34560000000, none, true⟩,
+    ⟨40607, 34560000000, none, true⟩,
+    ⟨28542, 35840000000, some 5, true⟩,
+    ⟨28544, 35968000000, none, true⟩,
+    ⟨28545, 35968000000, some 1, true⟩,
+    ⟨28546, 35968000000, some 1, true⟩,
+    ⟨43705, 74880000000, none, true⟩,
+    ⟨6943, 76800000000, none, true⟩,
+    ⟨50613, 78208000000, none, true⟩,
+    ⟨51023, 78208000000, none, true⟩,
+    ⟨17722, 78720000000, none, true⟩,
+    ⟨35724, 78976000000, none, true⟩,
+    ⟨43706, 88320000000, none, true⟩,
+    ⟨43708, 89216000000, none, true⟩,
+    ⟨43709, 92160000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4859 desde otras normas: 105, 25 no resuelven:
+* cita 6944: BOE-A-2000-323 (Artículo 568. Suspensión en caso de situaciones concursales o preconcursales.) → «artículo 5 bis Ley Concursal»: `articuloNoExiste`
+* cita 18692: BOE-A-2011-15938 (Disposición final tercera. Entrada en vigor.) → «artículo 5 bis Ley Concursal»: `articuloNoExiste`
+* cita 22205: BOE-A-2013-12630 (Artículo 10. Contenido de la sección segunda del Registro Público concursal.) → «apartados 1, 2 y 3 del artículo 24 Ley Concursal»: `apartadoNoExiste`
+* cita 18675: BOE-A-2011-15938 (Disposición transitoria octava. Concursos conexos.) → «artículos 25 bis y 25 ter Ley Concursal»: `articuloNoExiste`
+* cita 18661: BOE-A-2011-15938 (Disposición transitoria segunda. Administración concursal.) → «artículos 35.2 y 3 y 43.2 y 3 Ley Concursal»: `apartadoNoExiste`
+* cita 18679: BOE-A-2011-15938 (Disposición transitoria novena. Efectos del concurso respecto de las acciones individuales y de los créditos en particular.) → «artículos 58 y 59 bis Ley Concursal»: `articuloNoExiste`
+* cita 18694: BOE-A-2011-15938 (Disposición final tercera. Entrada en vigor.) → «artículo 71.6 y 7 Ley Concursal»: `apartadoNoExiste`
+* cita 18695: BOE-A-2011-15938 (Disposición final tercera. Entrada en vigor.) → «artículo 71.6 y 7 Ley Concursal»: `apartadoNoExiste`
+* cita 24647: BOE-A-2014-2485 (Disposición transitoria única. Régimen transitorio.) → «artículo 71.6 Ley Concursal»: `apartadoNoExiste`
+* cita 18676: BOE-A-2011-15938 (Disposición transitoria novena. Efectos del concurso respecto de las acciones individuales y de los créditos en particular.) → «apartado 3 del artículo 76 Ley Concursal»: `sinContenido`
+* cita 3032: BOE-A-1991-14463 (Artículo 33. Ejercicio del derecho a la deducción.) → «artículo 86.3 Ley Concursal»: `apartadoNoExiste`
+* cita 3299: BOE-A-1992-28740 (Artículo 99. Ejercicio del derecho a la deducción.) → «artículo 86.3 Ley Concursal»: `apartadoNoExiste`
+* cita 18671: BOE-A-2011-15938 (Disposición transitoria cuarta. Comunicación, reconocimiento y clasificación de créditos.) → «artículos 87.8, 96 bis, 97.1, 3 y 4, 97 bis y 97 ter Ley Concursal»: `apartadoNoExiste`
+* cita 18669: BOE-A-2011-15938 (Disposición transitoria cuarta. Comunicación, reconocimiento y clasificación de créditos.) → «artículos 94.4, 95.1 y 96.4 y 5 Ley Concursal»: `apartadoNoExiste`
+* cita 28356: BOE-A-2015-5744 (Disposición transitoria tercera. Régimen de los convenios concursales.) → «artículo 94.5 Ley Concursal»: `apartadoNoExiste`
+* cita 24645: BOE-A-2014-2485 (Disposición adicional segunda. Vigencia del régimen de los nuevos ingresos de tesorería.) → «artículo 100.5 Ley Concursal»: `apartadoNoExiste`
+* cita 25766: BOE-A-2014-9896 (Disposición adicional segunda. Vigencia del régimen de los nuevos ingresos de tesorería.) → «artículo 100.5 Ley Concursal»: `apartadoNoExiste`
+* cita 18680: BOE-A-2011-15938 (Disposición transitoria décima. Calificación concursal.) → «artículo 172 bis Ley Concursal»: `articuloNoExiste`
+* cita 18686: BOE-A-2011-15938 (Disposición transitoria duodécima. Procedimiento abreviado.) → «artículos 190, 191, 191 bis, 191 ter y 191 quáter Ley Concursal»: `articuloNoExiste`
+* cita 18687: BOE-A-2011-15938 (Disposición transitoria duodécima. Procedimiento abreviado.) → «artículos 190, 191, 191 bis, 191 ter y 191 quáter Ley Concursal»: `articuloNoExiste`
+* cita 18554: BOE-A-2011-15936 (Artículo 7. Salas de lo Social de los Tribunales Superiores de Justicia.) → «artículos 64.8 y 197.8 Ley Concursal»: `apartadoNoExiste`
+* cita 18688: BOE-A-2011-15938 (Disposición transitoria decimotercera. Régimen de recursos.) → «apartados 4, 5 y 6 del artículo 197 Ley Concursal»: `apartadoNoExiste`
+* cita 18689: BOE-A-2011-15938 (Disposición transitoria decimotercera. Régimen de recursos.) → «apartados 4, 5 y 6 del artículo 197 Ley Concursal»: `apartadoNoExiste`
+* cita 18690: BOE-A-2011-15938 (Disposición transitoria decimotercera. Régimen de recursos.) → «apartados 4, 5 y 6 del artículo 197 Ley Concursal»: `apartadoNoExiste`
+* cita 22206: BOE-A-2013-12630 (Artículo 10. Contenido de la sección segunda del Registro Público concursal.) → «apartado 3 del artículo 233 Ley Concursal»: `apartadoNoExiste` -/
+theorem «BOE-A-2020-4859».entrantes_remisiones : bienFormada «BOE-A-2020-4859».entrantes = true ∧ fallos «BOE-A-2020-4859».entrantes = [
+      ⟨6944, .articuloNoExiste⟩,
+      ⟨18692, .articuloNoExiste⟩,
+      ⟨22205, .apartadoNoExiste⟩,
+      ⟨18675, .articuloNoExiste⟩,
+      ⟨18661, .apartadoNoExiste⟩,
+      ⟨18679, .articuloNoExiste⟩,
+      ⟨18694, .apartadoNoExiste⟩,
+      ⟨18695, .apartadoNoExiste⟩,
+      ⟨24647, .apartadoNoExiste⟩,
+      ⟨18676, .sinContenido⟩,
+      ⟨3032, .apartadoNoExiste⟩,
+      ⟨3299, .apartadoNoExiste⟩,
+      ⟨18671, .apartadoNoExiste⟩,
+      ⟨18669, .apartadoNoExiste⟩,
+      ⟨28356, .apartadoNoExiste⟩,
+      ⟨24645, .apartadoNoExiste⟩,
+      ⟨25766, .apartadoNoExiste⟩,
+      ⟨18680, .articuloNoExiste⟩,
+      ⟨18686, .articuloNoExiste⟩,
+      ⟨18687, .articuloNoExiste⟩,
+      ⟨18554, .apartadoNoExiste⟩,
+      ⟨18688, .apartadoNoExiste⟩,
+      ⟨18689, .apartadoNoExiste⟩,
+      ⟨18690, .apartadoNoExiste⟩,
+      ⟨22206, .apartadoNoExiste⟩] := by
+  decide +kernel
+
+def «BOE-A-2020-4959».entrantes : Norma := { «BOE-A-2020-4959» with citas := [
+    ⟨38278, 512000000, some 2, true⟩,
+    ⟨38282, 512000000, none, true⟩,
+    ⟨38311, 512000000, none, true⟩,
+    ⟨42822, 512000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-4959 desde otras normas: 4, 0 no resuelven. -/
+theorem «BOE-A-2020-4959».entrantes_remisiones : bienFormada «BOE-A-2020-4959».entrantes = true ∧ fallos «BOE-A-2020-4959».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-5021».entrantes : Norma := { «BOE-A-2020-5021» with citas := [
+    ⟨36140, 1408000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-5021 desde otras normas: 1, 1 no resuelven:
+* cita 36140: BOE-A-2020-14467 (Artículo 38. Régimen aplicable a las donaciones que se hagan para hacer frente a la crisis sanitaria, social y económica provocada por la COVID-19.) → «artículo 11 del Decreto-ley 4/2020, de 20 de marzo»: `sinContenido` -/
+theorem «BOE-A-2020-5021».entrantes_remisiones : bienFormada «BOE-A-2020-5021».entrantes = true ∧ fallos «BOE-A-2020-5021».entrantes = [
+      ⟨36140, .sinContenido⟩] := by
+  decide +kernel
+
+def «BOE-A-2020-5163».entrantes : Norma := { «BOE-A-2020-5163» with citas := [
+    ⟨5599, 512000000, none, true⟩,
+    ⟨27593, 640000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-5163 desde otras normas: 2, 0 no resuelven. -/
+theorem «BOE-A-2020-5163».entrantes_remisiones : bienFormada «BOE-A-2020-5163».entrantes = true ∧ fallos «BOE-A-2020-5163».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-5190».entrantes : Norma := { «BOE-A-2020-5190» with citas := [
+    ⟨38623, 1152000000, some 4, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-5190 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2020-5190».entrantes_remisiones : bienFormada «BOE-A-2020-5190».entrantes = true ∧ fallos «BOE-A-2020-5190».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-5247».entrantes : Norma := { «BOE-A-2020-5247» with citas := [
+    ⟨38074, 384000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-5247 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2020-5247».entrantes_remisiones : bienFormada «BOE-A-2020-5247».entrantes = true ∧ fallos «BOE-A-2020-5247».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-5268».entrantes : Norma := { «BOE-A-2020-5268» with citas := [
+    ⟨36036, 640000000, some 2, true⟩,
+    ⟨38082, 768000000, some 2, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-5268 desde otras normas: 2, 0 no resuelven. -/
+theorem «BOE-A-2020-5268».entrantes_remisiones : bienFormada «BOE-A-2020-5268».entrantes = true ∧ fallos «BOE-A-2020-5268».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-5270».entrantes : Norma := { «BOE-A-2020-5270» with citas := [
+    ⟨38641, 640000000, some 3, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-5270 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2020-5270».entrantes_remisiones : bienFormada «BOE-A-2020-5270».entrantes = true ∧ fallos «BOE-A-2020-5270».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-5315».entrantes : Norma := { «BOE-A-2020-5315» with citas := [
+    ⟨36683, 512000000, none, true⟩,
+    ⟨41240, 512000000, none, true⟩,
+    ⟨44553, 512000000, none, true⟩,
+    ⟨36684, 640000000, none, true⟩,
+    ⟨41241, 640000000, none, true⟩,
+    ⟨44554, 640000000, none, true⟩,
+    ⟨40070, 768000000, none, true⟩,
+    ⟨40076, 768000000, some 3, true⟩,
+    ⟨40086, 768000000, none, true⟩,
+    ⟨37355, 896000000, none, true⟩,
+    ⟨37470, 896000000, none, true⟩,
+    ⟨57703, 896000000, none, true⟩,
+    ⟨37356, 1024000000, none, true⟩,
+    ⟨37471, 1024000000, none, true⟩,
+    ⟨40071, 1024000000, none, true⟩,
+    ⟨40087, 1024000000, none, true⟩,
+    ⟨38255, 1536000000, some 2, true⟩,
+    ⟨38256, 1536000000, some 1, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-5315 desde otras normas: 18, 0 no resuelven. -/
+theorem «BOE-A-2020-5315».entrantes_remisiones : bienFormada «BOE-A-2020-5315».entrantes = true ∧ fallos «BOE-A-2020-5315».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-5648».entrantes : Norma := { «BOE-A-2020-5648» with citas := [
+    ⟨38636, 640000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-5648 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2020-5648».entrantes_remisiones : bienFormada «BOE-A-2020-5648».entrantes = true ∧ fallos «BOE-A-2020-5648».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-614».entrantes : Norma := { «BOE-A-2020-614» with citas := [
+    ⟨39075, 1280000000, none, true⟩,
+    ⟨40286, 1408000000, none, true⟩,
+    ⟨39077, 1664000000, some 2, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-614 desde otras normas: 3, 0 no resuelven. -/
+theorem «BOE-A-2020-614».entrantes_remisiones : bienFormada «BOE-A-2020-614».entrantes = true ∧ fallos «BOE-A-2020-614».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-6232».entrantes : Norma := { «BOE-A-2020-6232» with citas := [
+    ⟨36985, 256000000, some 2, true⟩,
+    ⟨35692, 384000000, none, true⟩,
+    ⟨36149, 384000000, none, true⟩,
+    ⟨36150, 384000000, none, true⟩,
+    ⟨38581, 384000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-6232 desde otras normas: 5, 0 no resuelven. -/
+theorem «BOE-A-2020-6232».entrantes_remisiones : bienFormada «BOE-A-2020-6232».entrantes = true ∧ fallos «BOE-A-2020-6232».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-6422».entrantes : Norma := { «BOE-A-2020-6422» with citas := [
+    ⟨54837, 256000000, none, true⟩,
+    ⟨48551, 384000000, some 2, true⟩,
+    ⟨48552, 768000000, some 1, true⟩,
+    ⟨50371, 1024000000, some 1, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-6422 desde otras normas: 4, 0 no resuelven. -/
+theorem «BOE-A-2020-6422».entrantes_remisiones : bienFormada «BOE-A-2020-6422».entrantes = true ∧ fallos «BOE-A-2020-6422».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-6621».entrantes : Norma := { «BOE-A-2020-6621» with citas := [
+    ⟨401, 128000000, none, true⟩,
+    ⟨16989, 128000000, some 2, true⟩,
+    ⟨36611, 128000000, none, true⟩,
+    ⟨36612, 128000000, none, true⟩,
+    ⟨36613, 128000000, none, true⟩,
+    ⟨36625, 128000000, none, true⟩,
+    ⟨36626, 128000000, none, true⟩,
+    ⟨36629, 128000000, none, true⟩,
+    ⟨37650, 128000000, none, true⟩,
+    ⟨43164, 128000000, none, true⟩,
+    ⟨44940, 128000000, none, true⟩,
+    ⟨45648, 128000000, none, true⟩,
+    ⟨47036, 128000000, none, true⟩,
+    ⟨50331, 128000000, none, true⟩,
+    ⟨52369, 128000000, none, true⟩,
+    ⟨52370, 128000000, none, true⟩,
+    ⟨54693, 128000000, some 1, true⟩,
+    ⟨56846, 128000000, none, true⟩,
+    ⟨58088, 128000000, none, true⟩,
+    ⟨58090, 128000000, some 1, true⟩,
+    ⟨38821, 512000000, none, true⟩,
+    ⟨39007, 512000000, none, true⟩,
+    ⟨39010, 512000000, none, true⟩,
+    ⟨41896, 512000000, none, true⟩,
+    ⟨36524, 1280000000, none, true⟩,
+    ⟨36525, 1280000000, none, true⟩,
+    ⟨35808, 1408000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-6621 desde otras normas: 27, 0 no resuelven. -/
+theorem «BOE-A-2020-6621».entrantes_remisiones : bienFormada «BOE-A-2020-6621».entrantes = true ∧ fallos «BOE-A-2020-6621».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-682».entrantes : Norma := { «BOE-A-2020-682» with citas := [
+    ⟨48099, 1024000000, some 7, true⟩,
+    ⟨53848, 1024000000, some 4, true⟩,
+    ⟨39076, 2816000000, none, true⟩,
+    ⟨44289, 2816000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-682 desde otras normas: 4, 0 no resuelven. -/
+theorem «BOE-A-2020-682».entrantes_remisiones : bienFormada «BOE-A-2020-682».entrantes = true ∧ fallos «BOE-A-2020-682».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-6838».entrantes : Norma := { «BOE-A-2020-6838» with citas := [
+    ⟨35794, 512000000, some 2, true⟩,
+    ⟨35773, 640000000, none, true⟩,
+    ⟨35774, 768000000, none, true⟩,
+    ⟨40081, 1152000000, none, true⟩,
+    ⟨57354, 1152000000, none, true⟩,
+    ⟨57359, 1152000000, none, true⟩,
+    ⟨57364, 1152000000, none, true⟩,
+    ⟨57397, 1152000000, none, true⟩,
+    ⟨57415, 1152000000, none, true⟩,
+    ⟨57462, 1152000000, none, true⟩,
+    ⟨57477, 1152000000, none, true⟩,
+    ⟨57528, 1152000000, none, true⟩,
+    ⟨57543, 1152000000, none, true⟩,
+    ⟨57586, 1152000000, none, true⟩,
+    ⟨57595, 1152000000, none, true⟩,
+    ⟨57398, 1280000000, none, true⟩,
+    ⟨57416, 1280000000, none, true⟩,
+    ⟨57463, 1280000000, none, true⟩,
+    ⟨57478, 1280000000, none, true⟩,
+    ⟨57529, 1280000000, none, true⟩,
+    ⟨57544, 1280000000, none, true⟩,
+    ⟨57587, 1280000000, none, true⟩,
+    ⟨57596, 1280000000, none, true⟩,
+    ⟨36398, 1536000000, some 4, true⟩,
+    ⟨56186, 1792000000, none, true⟩,
+    ⟨36401, 1920000000, some 3, true⟩,
+    ⟨36402, 1920000000, some 8, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-6838 desde otras normas: 27, 0 no resuelven. -/
+theorem «BOE-A-2020-6838».entrantes_remisiones : bienFormada «BOE-A-2020-6838».entrantes = true ∧ fallos «BOE-A-2020-6838».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-7311».entrantes : Norma := { «BOE-A-2020-7311» with citas := [
+    ⟨36685, 128000000, none, true⟩,
+    ⟨41242, 128000000, none, true⟩,
+    ⟨41913, 128000000, none, true⟩,
+    ⟨44555, 128000000, none, true⟩,
+    ⟨50593, 128000000, none, true⟩,
+    ⟨40084, 384000000, none, true⟩,
+    ⟨57704, 384000000, none, true⟩,
+    ⟨40074, 1152000000, none, true⟩,
+    ⟨57705, 1152000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-7311 desde otras normas: 9, 0 no resuelven. -/
+theorem «BOE-A-2020-7311».entrantes_remisiones : bienFormada «BOE-A-2020-7311».entrantes = true ∧ fallos «BOE-A-2020-7311».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-7432».entrantes : Norma := { «BOE-A-2020-7432» with citas := [
+    ⟨35797, 2304000000, none, true⟩,
+    ⟨35800, 2304000000, none, true⟩,
+    ⟨35802, 2304000000, none, true⟩,
+    ⟨40085, 2304000000, none, true⟩,
+    ⟨35798, 2944000000, none, true⟩,
+    ⟨35801, 2944000000, none, true⟩,
+    ⟨35803, 2944000000, none, true⟩,
+    ⟨40075, 2944000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-7432 desde otras normas: 8, 0 no resuelven. -/
+theorem «BOE-A-2020-7432».entrantes_remisiones : bienFormada «BOE-A-2020-7432».entrantes = true ∧ fallos «BOE-A-2020-7432».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-7438».entrantes : Norma := { «BOE-A-2020-7438» with citas := [
+    ⟨33369, 256000000, none, true⟩,
+    ⟨45821, 256000000, none, true⟩,
+    ⟨47240, 256000000, none, true⟩,
+    ⟨53294, 640000000, none, true⟩,
+    ⟨52618, 768000000, some 1, true⟩,
+    ⟨33375, 896000000, some 2, true⟩,
+    ⟨33376, 896000000, some 2, true⟩,
+    ⟨33377, 896000000, some 2, true⟩,
+    ⟨40760, 896000000, some 2, true⟩,
+    ⟨45826, 896000000, some 2, true⟩,
+    ⟨45827, 896000000, some 2, true⟩,
+    ⟨45828, 896000000, some 2, true⟩,
+    ⟨50748, 896000000, none, true⟩,
+    ⟨47242, 1152000000, some 2, true⟩,
+    ⟨47450, 1152000000, some 1, true⟩,
+    ⟨53295, 1408000000, some 1, true⟩,
+    ⟨50600, 1792000000, none, true⟩,
+    ⟨53293, 2048000000, some 5, true⟩,
+    ⟨53296, 2048000000, some 4, true⟩,
+    ⟨47243, 2432000000, some 3, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-7438 desde otras normas: 20, 0 no resuelven. -/
+theorem «BOE-A-2020-7438».entrantes_remisiones : bienFormada «BOE-A-2020-7438».entrantes = true ∧ fallos «BOE-A-2020-7438».entrantes = [] := by
+  decide +kernel
+
+def «BOE-A-2020-7439».entrantes : Norma := { «BOE-A-2020-7439» with citas := [
+    ⟨55340, 896000000, none, true⟩] }
+
+/-- Citas entrantes a BOE-A-2020-7439 desde otras normas: 1, 0 no resuelven. -/
+theorem «BOE-A-2020-7439».entrantes_remisiones : bienFormada «BOE-A-2020-7439».entrantes = true ∧ fallos «BOE-A-2020-7439».entrantes = [] := by
   decide +kernel
 
 end EsLaw.Externas

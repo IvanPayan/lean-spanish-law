@@ -1,0 +1,15 @@
+{
+ "corte": "20261211",
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+ "teoremas": 14634,
+ "modulos": 92,
+ "textos_xml": 10045,
+ "textos_html": 10045,
+ "compilacion": {
+  "tiempo": "unos 100 s",
+  "nucleos": 10,
+  "memoria": "1,5 GB de memoria por proceso"
+ },
+ "ficheros_con_huella": 43
+}
