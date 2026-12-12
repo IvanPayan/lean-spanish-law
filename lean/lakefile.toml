@@ -1,0 +1,5 @@
+name = "boe"
+defaultTargets = ["BOE"]
+
+[[lean_lib]]
+name = "BOE"

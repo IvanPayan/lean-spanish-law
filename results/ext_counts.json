@@ -1,0 +1,19 @@
+{
+ "APARTADO_NO_EXISTE": 131,
+ "ARTICULO_CADUCADO": 14,
+ "ARTICULO_NO_EXISTE": 72,
+ "ARTICULO_SIN_CONTENIDO": 215,
+ "DESTINO_ANULADO": 14,
+ "DESTINO_CADUCADO": 50,
+ "DESTINO_DEROGADO": 13607,
+ "DESTINO_DEROGADO_ANTES_DE_LA_REDACCION": 1224,
+ "DESTINO_SIN_CONTENIDO": 1032,
+ "destino_vigencia_agotada": 394,
+ "enlace_a_publicacion_original": 27566,
+ "enlace_boe_a_otro_articulo": 343,
+ "enlaces": 153012,
+ "normas": 10045,
+ "ok_ancla": 55245,
+ "ok_norma": 47295,
+ "ok_texto": 5810
+}

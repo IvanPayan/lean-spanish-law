@@ -1,0 +1,22 @@
+{
+ "articulos": 139469,
+ "citas": 65230,
+ "externa_o_ambigua|no_comprobada": 22698,
+ "interna_explicita|APARTADO_NO_EXISTE": 28,
+ "interna_explicita|ARTICULO_CADUCADO": 1,
+ "interna_explicita|ARTICULO_NO_EXISTE": 10,
+ "interna_explicita|ARTICULO_NO_EXISTE_EN_NORMA_MODIFICADORA": 4,
+ "interna_explicita|ARTICULO_SIN_CONTENIDO": 107,
+ "interna_explicita|ok": 16623,
+ "interna_implicita|APARTADO_NO_EXISTE": 97,
+ "interna_implicita|APARTADO_NO_EXISTE_EN_NORMA_MODIFICADORA": 3,
+ "interna_implicita|ARTICULO_CADUCADO": 4,
+ "interna_implicita|ARTICULO_NO_EXISTE": 436,
+ "interna_implicita|ARTICULO_NO_EXISTE_EN_NORMA_MODIFICADORA": 96,
+ "interna_implicita|ARTICULO_SIN_CONTENIDO": 136,
+ "interna_implicita|norma_sin_articulos": 2,
+ "interna_implicita|ok": 24985,
+ "normas_analizadas": 3180,
+ "normas_sin_xml": 0,
+ "preceptos_excluidos": 8445
+}

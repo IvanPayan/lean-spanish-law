@@ -1,0 +1,16 @@
+# Textos descargados del BOE (se regeneran con tools/descargar*.py y tools/externas.py)
+data/xml/
+data/html/
+data/meta/
+data/catalogo.json
+data/cat_*.json
+*.log
+*.tmp
+
+# Lean
+lean/.lake/
+
+# Python y sistema
+__pycache__/
+*.pyc
+.DS_Store
