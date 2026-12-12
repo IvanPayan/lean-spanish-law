@@ -4,6 +4,13 @@ Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nu
 
 ## 12/12/2026
 
+- **La revisión de lean-ley-espanola no fue una lectura a mano.** El README decía que ese proyecto
+  «encontró leyendo 18 normas» sus 8 errores. En realidad, un script comprobó las 3.437 remisiones internas
+  de esas normas y sus autores triaron a mano los 97 candidatos. El contraste de exhaustividad sigue siendo
+  válido, pero es parcial: no cubre lo que su detector tampoco vio. También se precisa que juzgaron
+  intencionadas 13 remisiones, no 11: las 11 que se contrastan son las que citan un artículo. La sección
+  de proyectos relacionados añade dos proyectos españoles que faltaban, Ley Probada y Open World Audits.
+
 - **Origen de las remisiones externas.** `tools/fallos_unificados.py` buscaba el origen de cada fallo en
   `results/reformas.csv.gz` con el nombre de estado del texto (`ARTICULO_SIN_CONTENIDO`), pero
   `tools/reformas.py` llama `DESTINO_SIN_CONTENIDO` al mismo estado cuando lo ve a través del enlace. Además,

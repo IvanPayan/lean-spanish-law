@@ -1,7 +1,7 @@
 """Contraste con una revisión independiente hecha a mano: la de lean-ley-espanola.
 
-El proyecto lean-ley-espanola (https://github.com/PabloPC05/lean-ley-espanola, redaccion/INFORME.md) revisó
-a mano 18 normas y encontró 8 remisiones rotas y 13 remisiones a preceptos vacíos que son intencionadas (11 de ellas
+El proyecto lean-ley-espanola (https://github.com/PabloPC05/lean-ley-espanola, redaccion/INFORME.md) comprobó
+con un script las 3.437 remisiones internas de 18 normas, trió a mano los 97 candidatos y confirmó 8 remisiones rotas y 13 remisiones a preceptos vacíos que son intencionadas (11 de ellas
 a artículos, que son las que se contrastan aquí)
 («en su redacción vigente a 31 de diciembre de 2014»...). Es una medida de exhaustividad que no depende de
 nuestro detector: ¿cuántos de sus 8 errores encontramos?, ¿y marcamos como deliberadas las 13 intencionadas?
@@ -73,13 +73,13 @@ res = dict(fuente='https://github.com/PabloPC05/lean-ley-espanola/blob/main/reda
            intencionadas_con_marca=sum(1 for f in inte if f['detectado'] and (f['deliberada'] or f['transitoria'])),
            casos=filas)
 json.dump(res, open(R('results', 'contraste.json'), 'w'), ensure_ascii=False, indent=1)
-L = ['# Contraste con una revisión a mano independiente', '',
-     f"[lean-ley-espanola]({res['fuente']}) revisó a mano 18 normas estatales y publicó sus hallazgos. Generado por `tools/contraste.py`.", '',
+L = ['# Contraste con una revisión ajena', '',
+     f"[lean-ley-espanola]({res['fuente']}) comprobó con un script las 3.437 remisiones internas de 18 normas estatales y trió a mano los 97 candidatos: 8 errores, 2 dudosos, 13 intencionados y 74 falsos positivos. Generado por `tools/contraste.py`.", '',
      f"**Errores que encontró: {res['errores']}. Los encontramos: {res['errores_detectados']}.**", '',
      '| Caso | ¿Lo encontramos? | Cómo / por qué no |', '|---|---|---|']
 for f in err:
     L.append(f"| {f['caso']} | {'sí' if f['detectado'] else 'no'} | {('`' + f['tipo'] + '` (' + f['familia'] + ')') if f['detectado'] else f['por_que_no']} |")
-L += ['', f"**Remisiones a preceptos vacíos que juzgó intencionadas: {res['intencionadas']}.** Las marcamos como fallo: "
+L += ['', f"**Remisiones que juzgó intencionadas: 13, de ellas {res['intencionadas']} a un artículo** (las otras 2 citan una disposición, que no se comprueba). Las marcamos como fallo: "
       f"{res['intencionadas_marcadas_como_fallo']}; de ellas llevan la marca de disposición transitoria o de fórmula deliberada: "
       f"{res['intencionadas_con_marca']}.", '', '| Caso | ¿Fallo? | Marca |', '|---|---|---|']
 for f in inte:

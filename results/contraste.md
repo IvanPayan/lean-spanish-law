@@ -1,6 +1,6 @@
-# Contraste con una revisión a mano independiente
+# Contraste con una revisión ajena
 
-[lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola/blob/main/redaccion/INFORME.md) revisó a mano 18 normas estatales y publicó sus hallazgos. Generado por `tools/contraste.py`.
+[lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola/blob/main/redaccion/INFORME.md) comprobó con un script las 3.437 remisiones internas de 18 normas estatales y trió a mano los 97 candidatos: 8 errores, 2 dudosos, 13 intencionados y 74 falsos positivos. Generado por `tools/contraste.py`.
 
 **Errores que encontró: 8. Los encontramos: 7.**
 
@@ -15,7 +15,7 @@
 | LOPJ DA 1.ª.2 → art. 110 | sí | `sinContenido|implicita` (interna) |
 | RIRPF 72.2 → LIRPF art. 20.3 | no | se detecta, pero como cita a otra norma sin enlace del BOE: no se comprueba |
 
-**Remisiones a preceptos vacíos que juzgó intencionadas: 11.** Las marcamos como fallo: 4; de ellas llevan la marca de disposición transitoria o de fórmula deliberada: 3.
+**Remisiones que juzgó intencionadas: 13, de ellas 11 a un artículo** (las otras 2 citan una disposición, que no se comprueba). Las marcamos como fallo: 4; de ellas llevan la marca de disposición transitoria o de fórmula deliberada: 3.
 
 | Caso | ¿Fallo? | Marca |
 |---|---|---|

@@ -6,7 +6,7 @@ Lo que falta, de más a menos valor.
   las de «la disposición adicional tercera», «el anexo II» o «el capítulo IV» de la misma norma.
 - **Segunda revisión a ciegas y calibración.** Como hace el proyecto suizo: revisar otra vez una muestra
   de hallazgos sin ver el primer veredicto, y medir al revisor con hallazgos falsos plantados.
-- **Citas a otras normas sin enlace.** Es el único de los 8 errores de la revisión de lean-ley-espanola que
+- **Citas a otras normas sin enlace.** Es el único de los 8 errores de la lista de lean-ley-espanola que
   se escapa («del artículo 20.3 de la Ley del Impuesto», en el Reglamento del IRPF). El BOE no enlaza todas las remisiones a otras normas. Resolverlas
   por el título citado («Ley 39/2015») es posible, pero la experiencia holandesa (precisión del 8 al 15 %)
   aconseja medir antes de publicar.

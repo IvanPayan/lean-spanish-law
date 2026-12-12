@@ -50,8 +50,8 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   explícitas: nacerán rotas 1 y se romperán 3; hay además 10 y 12
   candidatas implícitas, entre ellas el art. 222-13.3 del Código civil de Cataluña. Se pueden corregir
   antes de que se apliquen ([`results/futuro.md`](results/futuro.md)).
-- **Exhaustividad medida contra una revisión a mano independiente:** de los 8 errores que
-  [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola) encontró leyendo 18 normas, este
+- **Exhaustividad medida contra una revisión ajena:** de los 8 errores que
+  [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola) confirmó a mano en 18 normas, este
   proyecto encuentra 7 ([`results/contraste.md`](results/contraste.md)).
 - **Todos los fallos en un solo fichero** (20.305), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
@@ -246,18 +246,22 @@ La lista, con la fecha en que entra en vigor cada cambio, está en [`results/fut
 Es el equivalente de lo que el proyecto canadiense hace con los proyectos de ley y el suizo con las
 consolidaciones programadas: avisar antes de que el error se aplique.
 
-### Exhaustividad: contraste con una revisión a mano
+### Exhaustividad: contraste con una revisión ajena
 
 Medir la precisión (cuántos de los fallos señalados son reales) es fácil; medir la exhaustividad
 (cuántos fallos reales se escapan) exige una lista hecha por otros. La de
 [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola/blob/main/redaccion/INFORME.md),
-que revisó a mano 18 normas, sirve: **de sus 8 errores, este proyecto encuentra 7**. El que
+sirve: su script comprobó las 3.437 remisiones internas de 18 normas estatales, y sus autores triaron a mano
+los 97 candidatos que no resolvían (8 errores, 2 dudosos, 13 intencionados y 74 falsos positivos).
+**De sus 8 errores, este proyecto encuentra 7**. Es una medida parcial: lo que su detector
+tampoco vio no está en la lista. El que
 falta es una remisión a otra norma sin enlace del BOE («del artículo 20.3 de la Ley del Impuesto»), que
 el proyecto todavía no comprueba ([`ROADMAP.md`](ROADMAP.md)). Tres de los ocho no se encontraban antes
 de este contraste: el detector no leía los números en letras («los artículos cuarenta y dos y cuarenta y
 cinco»), las llamadas «(\*)» del BOE ni los apartados «(Suprimido)»; ahora sí.
 
-De las 11 remisiones a preceptos vacíos que esa revisión juzgó **intencionadas** (una disposición
+De las 13 remisiones que esa revisión juzgó **intencionadas**, 11 citan un artículo (las otras dos,
+una disposición, que este proyecto aún no comprueba). De esas 11 (una disposición
 transitoria que cita «el artículo 20 en su redacción vigente a 31 de diciembre de 2014»), este proyecto
 señala 4 como fallo y marca 3 de ellas como disposición transitoria o fórmula
 deliberada. Es la razón de la columna `formula_deliberada`: no descarta el fallo, avisa de que puede ser
@@ -441,9 +445,14 @@ de cifras publicadas se registran en [`CORRECTIONS.md`](CORRECTIONS.md) y lo pen
 
 ## Proyectos relacionados
 
-- [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola): formalización del contenido de la
-  Constitución, el IRPF y la LGT, entre otras. Es complementario: allí se modela el contenido y aquí la
-  integridad de las remisiones de todo el corpus.
-- [boe2lean](https://github.com/alektebel/boe2lean): formalización con un LLM del Estatuto de los Trabajadores.
+Otros proyectos españoles en Lean, según sus README a 12/12/2026:
+
+| Proyecto | Qué normas | Qué hace | Relación con este |
+|---|---|---|---|
+| [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola) | La Constitución y sus leyes de desarrollo, el IRPF y el bloque tributario y de Hacienda (272 módulos), con textos de legalize-es | Reglas ejecutables con teoremas, criterios interpretativos parametrizados y notas de auditoría. Además, comprueba las remisiones internas de 18 normas y certifica en Lean los 8 errores que confirma a mano | Modela el contenido; su lista de errores es la base del contraste de exhaustividad |
+| [Ley Probada](https://github.com/mejiasd3v/spanish-law-lean) ([web](https://leyprobada.mejiasdev.com)) | 32 leyes estatales: la Constitución, 13 códigos y 16 normas tributarias | Remisiones entre esas leyes demostradas en Lean (6.346), 253 fallos (35 demostrados en Lean: remisiones a preceptos derogados o inexistentes, numeración duplicada, un paréntesis sin cerrar), calculadora del IRPF y un analizador que aplica cinco leyes de reforma ya aprobadas al texto anterior y señala las remisiones que rompieron | El más parecido: menos normas, pero con más tipos de fallo (preceptos declarados inconstitucionales, importes en pesetas, plazos vencidos) |
+| [Open World Audits](https://github.com/lefttocodify/open-world-audits) | Pensado para toda la legislación consolidada del BOE; a 12/12/2026 contiene 10 normas de prueba y se evaluó en una muestra de 168 | Remisiones a lo derogado o inexistente, fechas imposibles en los datos del BOE (una versión que entra en vigor antes que la anterior), numeración duplicada y profundidad de las cadenas de remisiones | El mismo objetivo; aún no ha publicado resultados de todo el corpus |
+| [boe2lean](https://github.com/alektebel/boe2lean) | Estatuto de los Trabajadores | Proyecto de investigación: un LLM formaliza los 125 artículos y se buscan conflictos y términos abiertos decisivos; anotaciones pendientes de revisión por un laboralista | Contenido, no remisiones |
+
 - [awesome-formal-law](https://github.com/lexifina/awesome-formal-law): directorio de proyectos de derecho formalizado.
 - [lean-law-map](https://lszoszk.github.io/lean-law-map/): mapa de los proyectos que formalizan derecho en Lean, con su enfoque, sus técnicas y el estado de su CI.
