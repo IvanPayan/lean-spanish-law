@@ -1,0 +1,165 @@
+{
+ "total": 1929,
+ "por_origen": {
+  "externa/cita_anterior_al_destino": 63,
+  "externa/reforma_posterior": 926,
+  "externa/sin_rastro": 198,
+  "externa/ya_mal_al_redactar": 327,
+  "interna/cita_anterior_al_destino": 3,
+  "interna/reforma_posterior": 223,
+  "interna/sin_rastro": 107,
+  "interna/ya_mal_al_redactar": 82
+ },
+ "reformas": [
+  {
+   "reforma": "BOE-A-2026-2548",
+   "titulo": "Real Decreto-ley 3/2026, de 3 de febrero, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+   "remisiones_rotas": 99,
+   "normas_afectadas": 27
+  },
+  {
+   "reforma": "BOE-A-2023-7052",
+   "titulo": "Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera.",
+   "remisiones_rotas": 50,
+   "normas_afectadas": 26
+  },
+  {
+   "reforma": "BOE-A-2015-11724",
+   "titulo": "Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social.",
+   "remisiones_rotas": 37,
+   "normas_afectadas": 27
+  },
+  {
+   "reforma": "BOE-A-2026-3212",
+   "titulo": "Real Decreto 88/2026, de 11 de febrero, por el que se aprueba el Reglamento general de suministro, comercialización y agregación de energía eléctrica.",
+   "remisiones_rotas": 30,
+   "normas_afectadas": 18
+  },
+  {
+   "reforma": "BOE-A-2002-25037",
+   "titulo": "",
+   "remisiones_rotas": 25,
+   "normas_afectadas": 20
+  },
+  {
+   "reforma": "BOE-A-2021-21096",
+   "titulo": "Real Decreto-ley 29/2021, de 21 de diciembre, por el que se adoptan medidas urgentes en el ámbito energético para el fomento de la movilidad eléctrica, el autoconsumo y el despliegue de energías renovables.",
+   "remisiones_rotas": 25,
+   "normas_afectadas": 2
+  },
+  {
+   "reforma": "BOE-A-2022-22128",
+   "titulo": "Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.",
+   "remisiones_rotas": 24,
+   "normas_afectadas": 17
+  },
+  {
+   "reforma": "BOE-A-2016-3407",
+   "titulo": "",
+   "remisiones_rotas": 21,
+   "normas_afectadas": 8
+  },
+  {
+   "reforma": "BOE-A-2025-76",
+   "titulo": "Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.",
+   "remisiones_rotas": 20,
+   "normas_afectadas": 15
+  },
+  {
+   "reforma": "BOE-A-2024-11613",
+   "titulo": "Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.",
+   "remisiones_rotas": 18,
+   "normas_afectadas": 14
+  },
+  {
+   "reforma": "BOE-A-2003-23936",
+   "titulo": "Ley 62/2003, de 30 de diciembre, de medidas fiscales, administrativas y del orden social.",
+   "remisiones_rotas": 17,
+   "normas_afectadas": 8
+  },
+  {
+   "reforma": "BOE-A-2013-5940",
+   "titulo": "Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia.",
+   "remisiones_rotas": 16,
+   "normas_afectadas": 7
+  },
+  {
+   "reforma": "BOE-A-2026-22083",
+   "titulo": "",
+   "remisiones_rotas": 16,
+   "normas_afectadas": 5
+  },
+  {
+   "reforma": "BOE-A-2010-16131",
+   "titulo": "Ley 36/2010, de 22 de octubre, del Fondo para la Promoción del Desarrollo.",
+   "remisiones_rotas": 14,
+   "normas_afectadas": 7
+  },
+  {
+   "reforma": "BOE-A-2020-4859",
+   "titulo": "Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.",
+   "remisiones_rotas": 14,
+   "normas_afectadas": 9
+  },
+  {
+   "reforma": "BOE-A-2003-10463",
+   "titulo": "Ley 13/2003, de 23 de mayo, reguladora del contrato de concesión de obras públicas.",
+   "remisiones_rotas": 13,
+   "normas_afectadas": 1
+  },
+  {
+   "reforma": "BOE-A-2013-13723",
+   "titulo": "Ley 26/2013, de 27 de diciembre, de cajas de ahorros y fundaciones bancarias.",
+   "remisiones_rotas": 13,
+   "normas_afectadas": 9
+  },
+  {
+   "reforma": "BOE-A-2023-625",
+   "titulo": "Real Decreto-ley 1/2023, de 10 de enero, de medidas urgentes en materia de incentivos a la contratación laboral y mejora de la protección social de las personas artistas.",
+   "remisiones_rotas": 13,
+   "normas_afectadas": 10
+  },
+  {
+   "reforma": "BOE-A-2026-21872",
+   "titulo": "Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales.",
+   "remisiones_rotas": 13,
+   "normas_afectadas": 13
+  },
+  {
+   "reforma": "BOE-A-2007-18874",
+   "titulo": "Ley 30/2007, de 30 de octubre, de Contratos del Sector Público.",
+   "remisiones_rotas": 12,
+   "normas_afectadas": 7
+  },
+  {
+   "reforma": "BOE-A-2013-7061",
+   "titulo": "",
+   "remisiones_rotas": 11,
+   "normas_afectadas": 4
+  },
+  {
+   "reforma": "BOE-A-1996-1579",
+   "titulo": "Real Decreto 2064/1995, de 22 de diciembre, por el que se aprueba el Reglamento General sobre Cotización y Liquidación de otros Derechos de la Seguridad Social.",
+   "remisiones_rotas": 11,
+   "normas_afectadas": 6
+  },
+  {
+   "reforma": "BOE-A-2003-13471",
+   "titulo": "Ley 19/2003, de 4 de julio, sobre régimen jurídico de los movimientos de capitales y de las transacciones económicas con el exterior y sobre determinadas medidas de prevención del blanqueo de capitales.",
+   "remisiones_rotas": 11,
+   "normas_afectadas": 4
+  },
+  {
+   "reforma": "BOE-A-2014-12327",
+   "titulo": "",
+   "remisiones_rotas": 11,
+   "normas_afectadas": 7
+  },
+  {
+   "reforma": "BOE-A-2015-11723",
+   "titulo": "Real Decreto Legislativo 7/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley de Suelo y Rehabilitación Urbana.",
+   "remisiones_rotas": 10,
+   "normas_afectadas": 6
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+"""Escribe README.md a partir de tools/README.plantilla.md y results/resumen.json.
+
+Ninguna cifra del README se escribe a mano: si cambia el análisis, se regenera.
+Uso: python3 -I tools/readme.py RAIZ   (después de tools/resultados.py)
+"""
+import os, sys, json, string
+
+raiz = sys.argv[1]
+r = json.load(open(os.path.join(raiz, 'results', 'resumen.json')))
+n = lambda x: f'{x:,}'.replace(',', '.')
+ie, ee, en = r['internas']['explicitas_por_estado'], r['externas_articulo']['por_estado'], r['enlaces']['por_estado']
+ip = r['internas']['por_estado']
+ro, rm = r['reformas']['por_origen'], r['revision_manual']
+suma = lambda d, k: sum(v for kk, v in d.items() if kk.endswith('/' + k))
+filas = ['| Reforma | Remisiones rotas | Normas afectadas |', '|---|---:|---:|']
+for x in r['reformas']['principales']:
+    filas.append(f"| [{x['titulo'] or x['reforma']}](https://www.boe.es/buscar/doc.php?id={x['reforma']}) | {n(x['remisiones_rotas'])} | {n(x['normas_afectadas'])} |")
+dup = r['duplicados']['por_revision']
+v = dict(
+    fecha=r['corpus']['fecha'], estatal=n(r['corpus']['estatal']), autonomico=n(r['corpus']['autonomico']),
+    normas=n(r['corpus']['estatal'] + r['corpus']['autonomico']), teoremas=n(r['lean']['teoremas']),
+    enlaces_comprobados=n(r['enlaces']['comprobados']), enl_fallos=n(r['enlaces']['fallos']),
+    enl_derog_antes=n(en.get('derogadaAntesDeLaRedaccion', 0)), enl_vacios=n(en.get('sinContenido', 0) + en.get('caducado', 0)),
+    enl_ancla=n(en.get('articuloNoExiste', 0)), enl_vacio=n(en.get('sinContenido', 0)), enl_caducado=n(en.get('caducado', 0)),
+    enl_derog_normas=n(r['enlaces']['normas_con_enlaces_tras_derogacion']), enl_anulada=n(en.get('anulada', 0)),
+    enl_agotada=n(en.get('vigenciaAgotada', 0)), enl_derog_despues=n(en.get('derogadaDespues', 0)),
+    enl_doc=n(r['enlaces']['a_publicacion_original']),
+    ext_total=n(r['externas_articulo']['total']), ext_destinos=n(r['externas_articulo']['destinos']),
+    ext_fallos=n(r['externas_articulo']['fallos']), ext_vacio=n(ee.get('sinContenido', 0)), ext_apartado=n(ee.get('apartadoNoExiste', 0)),
+    ext_articulo=n(ee.get('articuloNoExiste', 0)), ext_caducado=n(ee.get('caducado', 0)),
+    ext_muestra=rm['externas_muestra']['muestra'], ext_correctas=rm['externas_muestra']['correctas'],
+    int_total=n(r['internas']['total']), int_fallos=n(r['internas']['fallos']),
+    int_exp=n(r['internas']['explicitas']), int_exp_fallos=n(r['internas']['explicitas'] - ie.get('ok', 0)),
+    int_imp=n(r['internas']['total'] - r['internas']['explicitas']),
+    int_imp_fallos=n(r['internas']['fallos'] - (r['internas']['explicitas'] - ie.get('ok', 0))),
+    int_est_reales=rm['internas_estatal']['reales'], int_est_casos=rm['internas_estatal']['casos_unicos'],
+    int_est_prec=rm['internas_estatal']['precision'], int_aut_reales=rm['internas_autonomica']['reales'],
+    int_aut_cand=rm['internas_autonomica']['candidatas'], int_aut_prec=rm['internas_autonomica']['precision'],
+    ref_total=n(r['reformas']['total']), ref_reforma=n(suma(ro, 'reforma_posterior')), ref_mal=n(suma(ro, 'ya_mal_al_redactar')),
+    ref_anterior=n(suma(ro, 'cita_anterior_al_destino')), ref_sin_rastro=n(suma(ro, 'sin_rastro')),
+    tabla_reformas='\n'.join(filas),
+    dup_total=n(r['duplicados']['total']), dup_distintos=dup.get('dos artículos distintos', 0),
+    dup_repetido=dup.get('el mismo artículo repetido', 0), dup_falsos=dup.get('falso positivo', 0),
+    compilacion=rm['compilacion']['tiempo'], nucleos=rm['compilacion']['nucleos'], memoria=rm['compilacion']['memoria'])
+txt = string.Template(open(os.path.join(raiz, 'tools', 'README.plantilla.md'), encoding='utf-8').read()).substitute(v)
+open(os.path.join(raiz, 'README.md'), 'w', encoding='utf-8').write(txt)
+print('README.md:', len(txt), 'caracteres')

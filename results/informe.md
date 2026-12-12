@@ -11,7 +11,7 @@ Todo lo que sigue está también comprobado en Lean 4. El detalle está en `lean
   - 124.853 remisiones internas.
   - Cada norma es un dato de Lean, con sus artículos, apartados, artículos vacíos, caducados, renumerados y citas internas.
   - Cada norma tiene un teorema `«ID».remisiones` que fija la lista exacta de remisiones que no resuelven. Lo comprueba el kernel con `decide +kernel`. Solo usa el axioma `propext` y ningún `sorry`.
-- **Equivalencia demostrada:** `BOE.fallos_eq_fallosSpec` prueba que el comprobador eficiente, que recorre en paralelo dos listas ordenadas, da lo mismo que la definición sencilla por búsqueda lineal en cualquier norma bien formada.
+- **Equivalencia demostrada:** `EsLaw.fallos_eq_fallosSpec` prueba que el comprobador eficiente, que recorre en paralelo dos listas ordenadas, da lo mismo que la definición sencilla por búsqueda lineal en cualquier norma bien formada.
 - **Coste:** la compilación completa con `lake build` tarda unos 100 s en 10 núcleos, con 1 GB de memoria.
 - **Coincide con Python:** las 4.249 remisiones que no resuelven según el detector en Python (explícitas e implícitas) son exactamente las que calcula Lean. Ninguna norma discrepa.
 - **Un fallo que solo encontró Lean:** al traducir a Lean, la norma BOE-A-1979-25744 tenía artículos titulados «01», «02»… y también «1» y «10». La codificación numérica los confundía, y Lean lo detectó porque comprueba que las claves estén bien ordenadas. Ya está corregido.
@@ -241,6 +241,27 @@ He revisado a mano una muestra aleatoria de 40 candidatos (semilla 7, `results/e
 
 ## Comprobación en Lean
 
-- **Qué hay:** por cada norma de destino que recibe citas a artículos concretos (2.293 normas), un teorema `«ID».entrantes_remisiones` en `lean/BOE/Externas/`, con 58.650 citas en total. Lo comprueba el kernel con los mismos datos de artículos y el mismo comprobador que las remisiones internas. Solo usa el axioma `propext`.
+- **Qué hay:** por cada norma de destino que recibe citas a artículos concretos (2.293 normas), un teorema `«ID».entrantes_remisiones` en `lean/EsLaw/Externas/`, con 58.650 citas en total. Lo comprueba el kernel con los mismos datos de artículos y el mismo comprobador que las remisiones internas. Solo usa el axioma `propext`.
 - **Resultado:** 1.254 citas no resuelven: 1.005 a artículos sin contenido, 146 a apartados inexistentes, 80 a artículos inexistentes y 23 a artículos caducados. Coinciden una a una con Python.
 - **Qué queda fuera de Lean:** las comprobaciones que dependen del ancla del BOE (bloque existente, ancla que apunta a otro artículo) y el estado de derogación de las normas fuera del corpus.
+
+
+# Parte IV. Enlaces en Lean, origen de los fallos y numeración duplicada (12/12/2026)
+
+- **Todos los enlaces del BOE en Lean.** Los 125.446 enlaces `act.php` de preceptos vigentes están ahora
+  en `EsLaw.Enlaces`, con un teorema por norma de destino. Para los destinos vigentes se comprueba que el
+  ancla existe y que el bloque no está vacío ni caducado; para los no vigentes, el estado y, si están
+  derogados, si la redacción que enlaza es posterior a la derogación. Las listas que calculó Python
+  coinciden una a una con las de Lean. Cifras en `results/resumen.json` y lista en `results/enlaces_rotos.md`.
+- **Qué reforma rompió cada remisión** (`tools/reformas.py`, `results/reformas.csv.gz`). Comparando la fecha
+  de la redacción que cita con las versiones del precepto citado, cada fallo se clasifica en roto por una
+  reforma posterior (con la reforma), ya mal al redactarse, anterior a la norma de destino o sin rastro.
+  Caso verificado a mano: la disposición adicional cuarta de la Ley 42/2006 (tarifa de primas de
+  accidentes de trabajo) quedó derogada por el RDL 3/2026 con efectos del 1/1/2026, y la siguen citando al
+  menos 27 normas, entre órdenes de cotización y leyes de presupuestos.
+- **Numeración duplicada** (`tools/duplicados.py`, `results/duplicados.csv`). 15 casos de dos preceptos
+  seguidos con el mismo número, revisados a mano: 9 son dos artículos distintos con el mismo número (por
+  ejemplo, los dos artículos 4 de la Ley de Competencia Desleal), 4 son el mismo bloque repetido en la
+  consolidación y 2 son falsos positivos.
+- **Corrección.** La compilación del repositorio no incluía la demostración de equivalencia; véase
+  `CORRECTIONS.md`.

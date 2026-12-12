@@ -1,0 +1,29 @@
+{
+ "_nota": "Cifras escritas a mano: la revisión manual (results/informe.md) y la compilación medida el 12/12/2026 con /usr/bin/time -l.",
+ "internas_estatal": {
+  "candidatas": 41,
+  "casos_unicos": 32,
+  "reales": 21,
+  "precision": "~65 %"
+ },
+ "internas_autonomica": {
+  "candidatas": 38,
+  "reales": 26,
+  "precision": "~68 %"
+ },
+ "resolucion_piloto": {
+  "muestra": 40,
+  "correctas": 40
+ },
+ "externas_muestra": {
+  "muestra": 40,
+  "correctas": 38,
+  "semilla": 7,
+  "fichero": "results/ext_muestra.json"
+ },
+ "compilacion": {
+  "tiempo": "unos 100 s",
+  "nucleos": 10,
+  "memoria": "1,5 GB de memoria por proceso"
+ }
+}

@@ -16,7 +16,7 @@ for i, n in enumerate(normas):
     url = f'https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/{nid}/texto'
     for intento in range(3):
         try:
-            req = urllib.request.Request(url, headers={'Accept': 'application/xml', 'User-Agent': 'boe-remisiones-research/0.1'})
+            req = urllib.request.Request(url, headers={'Accept': 'application/xml', 'User-Agent': 'lean-spanish-law-research/0.1'})
             data = urllib.request.urlopen(req, timeout=120).read()
             with gzip.open(p + '.tmp', 'wb') as f:
                 f.write(data)

@@ -1,6 +1,5 @@
 #!/bin/sh
-# Reproduce el análisis completo a partir de las listas de data/*_vigente.json.
-# Descargas reanudables y con pausas (unas 2,5 h en total). Requiere python3 y elan (Lean 4.36).
+# Rehace el análisis completo a partir de data/*_vigente.json. Véase REPRODUCE.md.
 set -e
 cd "$(dirname "$0")"
 python3 -I tools/descargar.py .
@@ -11,4 +10,10 @@ python3 -I tools/descargar_html.py .
 python3 -I tools/externas.py .
 python3 -I tools/a_lean.py .
 python3 -I tools/a_lean_ext.py .
-cd lean && lake build
+python3 -I tools/a_lean_enlaces.py .
+(cd lean && lake build)
+tools/auditoria.sh
+python3 -I tools/reformas.py .
+python3 -I tools/duplicados.py .
+python3 -I tools/resultados.py .
+python3 -I tools/readme.py .

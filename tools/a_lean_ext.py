@@ -14,10 +14,10 @@ from a_lean import codigo, apartado, ESTADO, lit
 
 raiz = sys.argv[1]
 raras = json.load(open(os.path.join(raiz, 'lean', 'claves_raras.json')))
-modulos_normas = sorted(f[:-5] for f in os.listdir(os.path.join(raiz, 'lean', 'BOE', 'Normas')) if f.endswith('.lean'))
+modulos_normas = sorted(f[:-5] for f in os.listdir(os.path.join(raiz, 'lean', 'EsLaw', 'Normas')) if f.endswith('.lean'))
 definidas = set()
 for m in modulos_normas:
-    for l in open(os.path.join(raiz, 'lean', 'BOE', 'Normas', m + '.lean')):
+    for l in open(os.path.join(raiz, 'lean', 'EsLaw', 'Normas', m + '.lean')):
         if l.startswith('def «'): definidas.add(l[5:l.index('»')])
 
 ESTADO2 = dict(ESTADO, ARTICULO_RENUMERADO='numeroAntiguo')
@@ -38,7 +38,7 @@ for r in csv.DictReader(gzip.open(os.path.join(raiz, 'results', 'ext_enlaces.csv
                           estado_lean=ESTADO2[e], estado_enlace=r['estado'], contexto=r['contexto']))
         por_destino[r['destino']].append((cod(r['destino'], a), n, x, ESTADO2[e], r))
 
-dest_dir = os.path.join(raiz, 'lean', 'BOE', 'Externas'); os.makedirs(dest_dir, exist_ok=True)
+dest_dir = os.path.join(raiz, 'lean', 'EsLaw', 'Externas'); os.makedirs(dest_dir, exist_ok=True)
 for f in os.listdir(dest_dir):
     if f.endswith('.lean'): os.remove(os.path.join(dest_dir, f))
 bloques, actual, peso = [], [], 0
@@ -59,17 +59,17 @@ for d in sorted(por_destino):
     if peso > 6000:
         bloques.append(actual); actual, peso = [], 0
 if actual: bloques.append(actual)
-cab = ['import BOE.Nucleo'] + [f'import BOE.Normas.{m}' for m in modulos_normas] + \
+cab = ['import EsLaw.Nucleo'] + [f'import EsLaw.Normas.{m}' for m in modulos_normas] + \
       ['', '/-! Basado en datos de la Agencia Estatal Boletín Oficial del Estado (https://www.boe.es).',
        '    Textos consolidados de carácter meramente informativo; la Agencia Estatal BOE no participa en este proyecto. -/', '',
-       'set_option maxRecDepth 200000', 'set_option maxHeartbeats 0', 'namespace BOE.Externas', 'open BOE BOE.Normas', '']
+       'set_option maxRecDepth 200000', 'set_option maxHeartbeats 0', 'namespace EsLaw.Externas', 'open EsLaw EsLaw.Normas', '']
 nombres = []
 for i, b in enumerate(bloques, 1):
     nombre = f'Entrantes{i:03d}'; nombres.append(nombre)
-    open(os.path.join(dest_dir, nombre + '.lean'), 'w').write('\n'.join(cab) + '\n' + '\n'.join(b) + '\nend BOE.Externas\n')
-raiz_lean = open(os.path.join(raiz, 'lean', 'BOE.lean')).read().splitlines()
-raiz_lean = [l for l in raiz_lean if not l.startswith('import BOE.Externas.')] + [f'import BOE.Externas.{n}' for n in nombres]
-open(os.path.join(raiz, 'lean', 'BOE.lean'), 'w').write('\n'.join(raiz_lean) + '\n')
+    open(os.path.join(dest_dir, nombre + '.lean'), 'w').write('\n'.join(cab) + '\n' + '\n'.join(b) + '\nend EsLaw.Externas\n')
+raiz_lean = open(os.path.join(raiz, 'lean', 'EsLaw.lean')).read().splitlines()
+raiz_lean = [l for l in raiz_lean if not l.startswith('import EsLaw.Externas.')] + [f'import EsLaw.Externas.{n}' for n in nombres]
+open(os.path.join(raiz, 'lean', 'EsLaw.lean'), 'w').write('\n'.join(raiz_lean) + '\n')
 with gzip.open(os.path.join(raiz, 'lean', 'citas_externas_lean.csv.gz'), 'wt', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, list(filas[0])); w.writeheader(); w.writerows(filas)
 c = collections.Counter(x['estado_lean'] for x in filas)

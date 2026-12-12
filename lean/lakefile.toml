@@ -1,5 +1,5 @@
-name = "boe"
-defaultTargets = ["BOE"]
+name = "eslaw"
+defaultTargets = ["EsLaw"]
 
 [[lean_lib]]
-name = "BOE"
+name = "EsLaw"

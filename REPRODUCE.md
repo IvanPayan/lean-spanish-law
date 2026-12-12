@@ -1,0 +1,41 @@
+# Reproducir
+
+Hace falta Python 3.9 o posterior, solo con la biblioteca estándar, y
+[elan](https://github.com/leanprover/elan) para Lean 4.36. No usa Mathlib.
+
+## Solo comprobar las demostraciones
+
+Los datos de Lean están en el repositorio, así que no hace falta descargar nada:
+
+```bash
+cd lean && lake build      # unos 2 minutos en 10 núcleos
+cd .. && tools/auditoria.sh
+```
+
+## Rehacer el análisis completo
+
+```bash
+./reproducir.sh
+```
+
+Descarga el texto consolidado de las 10.045 normas del corpus (XML y HTML, unos 570 MB, unas 2,5 horas
+con pausas entre peticiones; `robots.txt` del BOE permite `/buscar/act.php`), lo analiza, regenera Lean,
+lo compila y escribe los resultados y el README. Las descargas se pueden interrumpir y reanudar.
+
+Paso a paso:
+
+| Paso | Orden | Escribe |
+|---|---|---|
+| Corpus (opcional) | `python3 -I tools/catalogo.py .` | `data/*_vigente.json` |
+| XML consolidado | `python3 -I tools/descargar.py .` y con `LISTA=autonomico_vigente.json LOG=descarga_auton.log` | `data/xml/` |
+| Remisiones internas | `python3 -I tools/corpus.py .` y con `LISTA=autonomico_vigente.json PREF=auton_` | `results/{,auton_}citas.csv.gz`, `candidatos.csv` |
+| HTML consolidado | `python3 -I tools/descargar_html.py .` | `data/html/` |
+| Enlaces a otras normas | `python3 -I tools/externas.py .` | `results/ext_*` |
+| Lean | `a_lean.py`, `a_lean_ext.py`, `a_lean_enlaces.py` | `lean/EsLaw/{Normas,Externas,Enlaces}/` y los CSV de `lean/` |
+| Origen de los fallos | `python3 -I tools/reformas.py .` | `results/reformas.*` |
+| Numeración duplicada | `python3 -I tools/duplicados.py .` | `results/duplicados.csv` |
+| Resultados y README | `python3 -I tools/resultados.py .` y `python3 -I tools/readme.py .` | `results/resumen.json`, `fallos.md`, `enlaces_rotos.md`, `teoremas.csv.gz`, `README.md` |
+
+`data/*_vigente.json` fija el corpus (11/12/2026). Si ejecutas `tools/catalogo.py`, tomarás el de hoy y
+las cifras cambiarán, porque el BOE actualiza la consolidación a diario. `REVISION` en
+`tools/duplicados.py` y `results/revision_manual.json` son revisiones a mano y no se regeneran.

@@ -1,118 +1,267 @@
-# Remisiones rotas en la legislación consolidada del BOE, comprobadas en Lean
+<!-- Generado desde tools/README.plantilla.md por tools/readme.py. Edita la plantilla. -->
+# lean-spanish-law
 
-Este proyecto revisa toda la legislación consolidada vigente del BOE, tanto estatal como autonómica, buscando remisiones que apuntan a artículos o apartados que no existen, que están vacíos o que han caducado. Por ejemplo: «conforme al apartado 5 del artículo 169», cuando el art. 169 solo tiene cuatro apartados.
+[![lean](https://github.com/IvanPayan/lean-spanish-law/actions/workflows/lean.yml/badge.svg)](https://github.com/IvanPayan/lean-spanish-law/actions/workflows/lean.yml)
 
-Cada norma se convierte en un dato de [Lean 4](https://lean-lang.org). Un teorema por norma fija la lista exacta de remisiones que no resuelven, y el kernel de Lean lo comprueba. Es el método de [lean-dutch-law](https://github.com/degrootruben/lean-dutch-law), [lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) y [lean-us-law](https://github.com/lexifina/lean-us-law), aplicado a España. Además, aprovecha que el BOE guarda **todas las versiones** de cada precepto, así que se puede ver qué reforma rompió cada remisión.
+Toda la legislación consolidada vigente del BOE, estatal y autonómica, convertida en datos de
+[Lean 4](https://lean-lang.org): su estructura y sus remisiones. El comprobador de Lean revisa cada
+remisión y demuestra, norma por norma, la lista exacta de las que apuntan a algo que no existe, está
+vacío o ha caducado. Y como el BOE guarda **todas las versiones** de cada precepto, dice además qué
+reforma rompió cada remisión.
 
-> **English summary.** Machine-checked audit of cross-references in all in-force consolidated Spanish legislation published by the BOE (6,865 state and 3,180 regional norms). 124,853 internal references and 58,650 article-level references between norms are encoded as Lean 4 data and checked by the kernel (`decide +kernel`, axioms: `propext` only). The fast checker is proven equivalent to a naive specification. Unlike other national projects, the BOE keeps every historical version, so we can tell which amendment broke each reference. Findings are hand-verified; see `results/informe.md` (Spanish).
+> [!IMPORTANT]
+> **Esto no es una versión oficial del derecho español.** Es un proyecto de investigación hecho con los
+> datos abiertos del BOE y puede contener errores. Los textos consolidados tienen carácter meramente
+> informativo; el texto con validez jurídica es el publicado en el diario oficial.
+> Basado en datos de la Agencia Estatal Boletín Oficial del Estado, que no participa en este proyecto.
 
-## Resultados (corpus del 11/12/2026)
+Las cifras de esta página las escribe `tools/readme.py` a partir de
+[`results/resumen.json`](results/resumen.json), que generan los scripts. Solo las de la revisión
+manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](results/revision_manual.json).
 
-| | Estatal | Autonómica |
-|---|---|---|
-| Normas vigentes consolidadas | 6.865 | 3.180 |
-| Remisiones internas explícitas («de esta Ley») que resuelven | 19.758 | 16.623 |
-| Candidatas a rotas (explícitas), revisadas a mano | 41 | 38 |
-| Precisión de la revisión manual | ~65 % | ~68 % |
+> **English summary.** Every in-force consolidated Spanish norm published by the BOE (6.865 state
+> and 3.180 regional, snapshot of 11/12/2026) as Lean 4 data. The Lean kernel checks
+> 14.691 theorems (`decide +kernel`, no `sorry`, no `native_decide`): every tagged BOE link to
+> another norm (125.446), every article-level reference between norms (58.650)
+> and every internal reference found by pattern (124.853). The fast checker is proven
+> equivalent to a linear-search specification. Because the BOE keeps every historical version of
+> every provision, each broken reference is also traced to the amendment that broke it.
+> Findings are hand-checked; see [`results/informe.md`](results/informe.md) (Spanish).
 
-| Remisiones a otras normas (enlaces del BOE) | |
-|---|---|
-| Enlaces en preceptos vigentes | 153.012 |
-| A un artículo vacío, caducado o inexistente, o a un apartado inexistente | 1.514 |
-| …rotas porque el destino cambió después | 1.034 |
-| …redactadas cuando el destino ya había cambiado | 332 |
-| Precisión en una muestra aleatoria de 40 | 38/40 |
-| Anclas del BOE que apuntan a un bloque inexistente | 0 |
+## En un minuto
 
-| Lean | |
-|---|---|
-| Teoremas | 8.929 normas (internas) + 2.293 normas de destino (externas) |
-| Remisiones comprobadas | 124.853 internas + 58.650 externas |
-| Compilación completa | ~2 min en 10 núcleos, 1 GB de memoria |
-| Axiomas | solo `propext` (y los tres estándar en el teorema de equivalencia); sin `sorry` ni `native_decide` |
+- **10.045 normas** vigentes y consolidadas: 6.865 estatales y 3.180 autonómicas, a 11/12/2026.
+- **14.691 teoremas** comprobados por el kernel de Lean, en tres capas:
+  - **125.446 enlaces del BOE** a otra norma (la remisión etiquetada en el dato oficial):
+    **2.714 no resuelven**. De ellos, 1.224 están en redacciones que entraron en vigor
+    *después* de que la norma enlazada quedara derogada, y 1.082 apuntan a un bloque vacío o caducado.
+  - **58.650 remisiones a un artículo concreto de otra norma**: 1.254 no resuelven.
+  - **124.853 remisiones internas** («el artículo 12», «el apartado 3 del artículo 5 de esta Ley»):
+    4.249 no resuelven, 448 de ellas en remisiones explícitas.
+- **1.149 remisiones rotas por una reforma posterior**, con la reforma identificada, y
+  409 que ya estaban mal cuando se escribieron.
+- Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),
+  [`results/fallos_externos.md`](results/fallos_externos.md), [`results/fallos_externos_vacios.md`](results/fallos_externos_vacios.md),
+  [`results/enlaces_rotos.md`](results/enlaces_rotos.md) y [`results/enlaces_derogadas.md`](results/enlaces_derogadas.md).
 
-### Algunos hallazgos verificados
+## ¿Qué es Lean y por qué usarlo para el derecho?
 
-Todos se han comprobado con el historial de versiones del BOE.
+[Lean](https://lean-lang.org) es un *comprobador de demostraciones*: un programa que solo acepta una
+afirmación si cada paso se puede verificar mecánicamente. Aquí hace un trabajo mucho más sencillo que
+en matemáticas. Una ley está llena de remisiones («conforme al apartado 5 del artículo 169»). Este
+proyecto escribe como datos la estructura de cada norma (qué artículos, apartados y bloques tiene, y
+cuáles están vacíos o caducados) y cada remisión. Después afirma, para cada norma, «estas son
+exactamente las remisiones que no resuelven», y Lean comprueba la afirmación contra los datos. Si
+falta una remisión en la lista, o sobra una que sí resuelve, la comprobación falla.
 
-- **LEC, art. 313** → «apartado 5 del artículo 169». El RDL 6/2023 reescribió el art. 313 y, en la misma norma, dejó el art. 169 con cuatro apartados.
-- **Código civil de Cataluña, art. 222-13.3** → «artículo 222-12.5». La Ley 13/2026 deja el art. 222-12 con cuatro apartados. **Aún no está en vigor (04/02/2027), así que se puede corregir antes de que se aplique.** Comprobado en el BOE original; falta contrastarlo con el DOGC.
-- **Estatuto de la víctima (Ley 4/2015), art. 13** → «artículo 78.3 del Código Penal». La LO 1/2015, publicada un mes antes, dejó el art. 78 con dos apartados.
-- **LEC, art. 49 bis** → «artículo 87 ter de la LOPJ». La LO 1/2025 reescribió el 49 bis y, en la misma ley, suprimió el 87 ter.
+¿Por qué no basta un script? Bastaría para encontrarlas. Lo que añade Lean es que la afirmación la
+comprueba un núcleo pequeño y muy estudiado, no el programa que la produjo, y que las afirmaciones son
+datos públicos que cualquiera puede volver a comprobar. Lean **no interpreta** el derecho: ve números
+y nombres, no significado.
+
+### Qué demuestra
+
+- Que una remisión que resuelve apunta a un precepto que **existe** en la versión vigente del destino.
+- Que una remisión de la lista apunta a algo que **no existe**, está **vacío** o ha **caducado**.
+- Que las listas son exactas: no falta ninguna ni sobra ninguna.
+- Que el comprobador rápido (un recorrido lineal sobre listas ordenadas) da lo mismo que una búsqueda
+  lineal ingenua (`EsLaw.fallos_eq_fallosSpec`).
+
+### Qué no demuestra
+
+- Que una remisión que resuelve apunte al precepto que el legislador **quería**.
+- Que la extracción sea correcta. Qué texto es una cita lo decide un detector en Python; por eso los
+  hallazgos están revisados a mano y la precisión está medida (abajo).
+- Nada sobre el contenido, la interpretación o la justicia de una norma.
+- Que el dato del BOE sea correcto. La comprobación es tan buena como la consolidación del BOE.
+
+## Resultados
+
+### 1. Enlaces del BOE (la remisión etiquetada)
+
+En el texto consolidado de www.boe.es, el BOE enlaza muchas remisiones a otra norma con
+`act.php?id=DESTINO#ancla`. Es el equivalente de las referencias etiquetadas de los proyectos holandés
+y canadiense. Se comprueban todos los de los preceptos vigentes (`EsLaw.Enlaces`, un teorema por norma
+de destino), salvo los preámbulos y las disposiciones que derogan o modifican otras normas, que
+remiten a la norma modificada tal como estaba entonces.
+
+| Clase | Enlaces |
+|---|---:|
+| Comprobados | **125.446** |
+| A un ancla que no existe en la versión vigente del destino | **0** |
+| A un bloque vacío, derogado o suprimido | **1.032** |
+| A un bloque caducado | **50** |
+| A una norma derogada, en una redacción posterior a la derogación | **1.224** (en 574 normas) |
+| A una norma anulada | **14** |
+| A una norma con la vigencia agotada | **394** |
+| **No resuelven en total** | **2.714** |
+| A una norma derogada después de la redacción que la cita (aparte: no es fallo) | 13.607 |
+| A la publicación original en el diario (`doc.php`, siempre existe; no se comprueba) | 27.566 |
+
+Que ningún ancla apunte a un bloque inexistente es un resultado: el BOE mantiene las anclas cuando
+reforma una norma. Lo que se rompe es el contenido del bloque enlazado.
+
+### 2. Remisiones a un artículo de otra norma
+
+Cuando el texto del enlace cita un artículo («artículo 13.3 de la Ley 30/1984»), se comprueba ese
+artículo y ese apartado en la norma de destino (`EsLaw.Externas`, mismo comprobador que las internas).
+
+| Estado | Remisiones |
+|---|---:|
+| Comprobadas | **58.650** (a 2.293 normas) |
+| A un artículo vacío | 1.005 |
+| A un apartado que no existe | 146 |
+| A un artículo que no existe | 80 |
+| A un artículo caducado | 23 |
+| **No resuelven** | **1.254** |
+
+Precisión en una muestra aleatoria de 40 candidatos revisados a mano: **38/40**.
+
+### 3. Remisiones internas
+
+El BOE no etiqueta las remisiones dentro de una misma norma, así que se detectan por patrón
+(`tools/corpus.py`) y se comprueban en Lean (`EsLaw.Normas`, un teorema por norma).
+
+| | Remisiones | No resuelven |
+|---|---:|---:|
+| Explícitas («…de esta Ley», «…del presente Reglamento») | 36.829 | 448 |
+| Implícitas («el artículo 12», sin decir de qué norma) | 88.024 | 3.801 |
+| **Total** | **124.853** | **4.249** |
+
+Las implícitas pueden ser citas a otra norma mencionada antes en la frase, así que sus fallos son
+candidatos, no hallazgos. En las explícitas a un artículo o apartado inexistente, la revisión a mano dio
+21 reales de 32 casos únicos en las estatales (~65 %) y 26
+de 38 en las autonómicas (~68 %).
+
+### Qué reforma rompió cada remisión
+
+Para los 1.929 fallos con un precepto de destino localizable, `tools/reformas.py` compara la fecha
+de la redacción que cita con las versiones del precepto citado:
+
+| Origen | Remisiones |
+|---|---:|
+| La rompió una reforma posterior (identificada) | **1.149** |
+| Ya estaba mal al redactarse | 409 |
+| Se escribió antes de que existiera la norma de destino | 66 |
+| El precepto citado no deja rastro en el XML | 305 |
+
+Las reformas que más remisiones rompieron:
+
+| Reforma | Remisiones rotas | Normas afectadas |
+|---|---:|---:|
+| [Real Decreto-ley 3/2026, de 3 de febrero, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2548) | 99 | 27 |
+| [Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera.](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-7052) | 50 | 26 |
+| [Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social.](https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11724) | 37 | 27 |
+| [Real Decreto 88/2026, de 11 de febrero, por el que se aprueba el Reglamento general de suministro, comercialización y agregación de energía eléctrica.](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-3212) | 30 | 18 |
+| [BOE-A-2002-25037](https://www.boe.es/buscar/doc.php?id=BOE-A-2002-25037) | 25 | 20 |
+| [Real Decreto-ley 29/2021, de 21 de diciembre, por el que se adoptan medidas urgentes en el ámbito energético para el fomento de la movilidad eléctrica, el autoconsumo y el despliegue de energías renovables.](https://www.boe.es/buscar/doc.php?id=BOE-A-2021-21096) | 25 | 2 |
+| [Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-22128) | 24 | 17 |
+| [BOE-A-2016-3407](https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3407) | 21 | 8 |
+| [Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-76) | 20 | 15 |
+| [Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-11613) | 18 | 14 |
+
+Esto es código, no demostración: la atribución es por fechas y a nivel de precepto.
+
+### Numeración duplicada
+
+15 casos de dos preceptos seguidos con el mismo número en la versión vigente
+(`tools/duplicados.py`, revisados a mano en [`results/duplicados.csv`](results/duplicados.csv)):
+9 son dos artículos distintos con el mismo número, 4 el mismo bloque repetido
+en la consolidación y 2 falsos positivos.
+
+### Comprobados a mano
+
+Todos verificados con el historial de versiones del BOE.
+
+- **LEC, art. 313** → «apartado 5 del artículo 169». El RDL 6/2023 reescribió el art. 313 y, en la
+  misma norma, dejó el art. 169 con cuatro apartados.
+- **Código civil de Cataluña, art. 222-13.3** → «artículo 222-12.5». La Ley 13/2026 deja el art. 222-12
+  con cuatro apartados. **Aún no está en vigor (04/02/2027), así que se puede corregir antes de que se
+  aplique.** Comprobado en el BOE; falta contrastarlo con el DOGC, que es la fuente oficial.
+- **Estatuto de la víctima (Ley 4/2015), art. 13** → «artículo 78.3 del Código Penal». La LO 1/2015,
+  publicada un mes antes, dejó el art. 78 con dos apartados.
+- **LEC, art. 49 bis** → «artículo 87 ter de la LOPJ». La LO 1/2025 reescribió el 49 bis y, en la
+  misma ley, suprimió el 87 ter.
 - **LISOS, arts. 46 bis, 47 y 52** → arts. 16.2, 48.4 y 48.5, que no existen desde 2015.
 - **Reglamentos de pesca reformados en 2025-2026** → arts. 26 a 28 de la Ley 3/2001, derogados en 2023.
+- **Órdenes de cotización y leyes de presupuestos** → disposición adicional cuarta de la Ley 42/2006
+  (tarifa de primas de accidentes de trabajo), derogada por el RDL 3/2026 con efectos del 1/1/2026.
 
-El informe completo, con tablas por comunidad autónoma, por tipo de error y con los falsos positivos conocidos, está en [`results/informe.md`](results/informe.md).
+El informe completo, con tablas por comunidad autónoma, tipos de error y falsos positivos conocidos,
+está en [`results/informe.md`](results/informe.md).
 
-## Qué demuestra Lean y qué no
+## Ficheros de resultados
 
-- **Demuestra** que, con los datos extraídos (artículos, apartados y artículos vacíos de cada norma, y a qué artículo apunta cada cita), las remisiones que no resuelven son exactamente las de la lista. También demuestra que el comprobador eficiente equivale a una búsqueda lineal sencilla (`BOE.fallos_eq_fallosSpec`).
-- **No demuestra** que la extracción sea correcta. Qué texto es una cita y si es interna o externa lo decide un detector en Python con expresiones regulares. Por eso los hallazgos que se publican están revisados a mano, y las cifras de precisión salen de esa revisión.
-- **Quedan fuera** las citas a otras normas que el BOE no enlaza, que son la mayoría, y el contenido de las normas: Lean comprueba la estructura de las remisiones, no interpreta la ley.
+| Fichero | Contiene |
+|---|---|
+| [`results/fallos.md`](results/fallos.md) | remisiones internas explícitas que no resuelven, con la reforma que las rompió, y numeración duplicada |
+| [`results/fallos_externos.md`](results/fallos_externos.md), [`results/fallos_externos_vacios.md`](results/fallos_externos_vacios.md) | remisiones a artículos de otras normas que no existen o están vacíos, con la reforma que las rompió |
+| [`results/enlaces_rotos.md`](results/enlaces_rotos.md), [`results/enlaces_derogadas.md`](results/enlaces_derogadas.md) | enlaces del BOE que no resuelven |
+| [`results/resumen.json`](results/resumen.json) | todas las cifras |
+| [`results/teoremas.csv.gz`](results/teoremas.csv.gz) | cada teorema, su capa y su número de fallos |
+| [`lean/enlaces_lean.csv.gz`](lean/enlaces_lean.csv.gz), [`lean/citas_externas_lean.csv.gz`](lean/citas_externas_lean.csv.gz), [`lean/citas_lean.csv.gz`](lean/citas_lean.csv.gz) | cada remisión comprobada en Lean, con su estado (el número de enlace o de cita es el de los teoremas) |
+| [`results/reformas.csv.gz`](results/reformas.csv.gz) | origen de cada fallo y reforma que lo causó |
+| [`results/duplicados.csv`](results/duplicados.csv) | numeración duplicada, revisada a mano |
+| `results/citas.csv.gz`, `results/ext_enlaces.csv.gz` | todas las citas detectadas y todos los enlaces, con su contexto |
 
-Hay más detalle en [`lean/README.md`](lean/README.md).
+## Cómo funciona
 
-## Estructura
+1. **Corpus.** `tools/catalogo.py` lista las normas consolidadas vigentes de la API de datos abiertos
+   del BOE; `tools/descargar.py` baja el XML consolidado de cada una, con todas sus versiones, y
+   `tools/descargar_html.py` el HTML, que es el único sitio donde están los enlaces entre normas.
+2. **Detección.** `tools/corpus.py` encuentra las remisiones internas y `tools/externas.py` resuelve
+   los enlaces a otras normas. Ambos dejan fuera notas, citas entre comillas, preámbulos y
+   disposiciones que modifican otras normas.
+3. **Lean.** `tools/a_lean.py`, `tools/a_lean_ext.py` y `tools/a_lean_enlaces.py` escriben cada norma
+   y cada remisión como datos de Lean, con un teorema que fija la lista exacta de fallos. La lista
+   esperada sale del análisis en Python; el kernel comprueba que coincide con lo que calcula el
+   comprobador de `lean/EsLaw/Nucleo.lean`.
+4. **Resultados.** `tools/reformas.py`, `tools/duplicados.py`, `tools/resultados.py` y `tools/readme.py`.
 
-```
-tools/
-  catalogo.py         catálogo de la API → data/*_vigente.json (definición del corpus)
-  descargar.py        texto consolidado XML de cada norma, con todas sus versiones → data/xml/
-  descargar_html.py   HTML consolidado (único sitio con los enlaces del BOE) → data/html/
-  corpus.py           detector de remisiones internas → results/{,auton_}candidatos.csv, citas.csv.gz
-  externas.py         resolución de los enlaces a otras normas → results/ext_*.csv(.gz)
-  a_lean.py           normas y remisiones internas → lean/BOE/Normas/
-  a_lean_ext.py       remisiones a otras normas → lean/BOE/Externas/
-  art.py, hist.py, ver.py, apts.py   consulta de artículos y de su historial de versiones
-  exploracion/        primeros prototipos (medición de enlaces y anclas en ET, LEC y LGT)
-lean/
-  BOE/Nucleo.lean     tipos y comprobador
-  BOE/Espec.lean      especificación y demostración de equivalencia
-  BOE/Normas/         una def y un teorema por norma
-  BOE/Externas/       un teorema por norma de destino con sus citas entrantes
-results/
-  informe.md          informe con los hallazgos verificados
-data/
-  estatal_vigente.json, autonomico_vigente.json   lista de normas del corpus (11/12/2026)
-```
+Compilar todo lleva unos 100 s en 10 núcleos, con un máximo de 1,5 GB de memoria por proceso. Detalles en
+[`lean/README.md`](lean/README.md), y cómo regenerarlo todo en [`REPRODUCE.md`](REPRODUCE.md).
 
-Los textos descargados (`data/xml`, `data/html` y `data/meta`, unos 570 MB) no están en el repositorio. Se regeneran con los scripts.
+## Comparación con los otros países
 
-## Reproducir
+| | [Países Bajos](https://github.com/degrootruben/lean-dutch-law) | [Canadá](https://github.com/richardsondx/lean-canadian-law) | [EE. UU.](https://github.com/lexifina/lean-us-law) | **España** |
+|---|---|---|---|---|
+| Corpus | normativa nacional | leyes y reglamentos federales | Código, CFR, sentencias y más | estatal **y autonómica** |
+| Referencias etiquetadas, demostradas en Lean | sí | sí | sí | sí (enlaces del BOE) |
+| Citas en texto libre | heurística, fuera de Lean | heurística, fuera de Lean | sí | sí, en Lean, con precisión medida |
+| Comprobador demostrado equivalente a una especificación | — | — | — | sí |
+| Qué reforma rompió cada remisión | — | — | — | sí |
+| Numeración duplicada | — | sí | sí | sí |
+| Fallos de redacción y lógicos, leídos a mano | — | — | sí | — |
 
-Hace falta Python 3.9 o posterior, solo con la biblioteca estándar, y [elan](https://github.com/leanprover/elan) para Lean 4.36. No usa Mathlib.
+«—»: no consta en su README a 12/12/2026.
 
-```bash
-./reproducir.sh          # descarga (~2,5 h, respetando robots.txt y con pausas), análisis y compilación en Lean
-```
+## Contribuir
 
-O paso a paso:
-
-```bash
-python3 -I tools/descargar.py .                                           # estatal
-LISTA=autonomico_vigente.json LOG=descarga_auton.log python3 -I tools/descargar.py .
-python3 -I tools/corpus.py .
-LISTA=autonomico_vigente.json PREF=auton_ python3 -I tools/corpus.py .
-python3 -I tools/descargar_html.py . && python3 -I tools/externas.py .
-python3 -I tools/a_lean.py . && python3 -I tools/a_lean_ext.py .
-cd lean && lake build
-```
-
-Para analizar el corpus de otra fecha, ejecuta antes `python3 -I tools/catalogo.py .`. Las cifras cambiarán, porque el BOE actualiza la consolidación a diario.
+Si encuentras un falso positivo o una remisión rota que se nos escapa, abre un *issue* con el
+identificador de la norma y el artículo. Véase [`CONTRIBUTING.md`](CONTRIBUTING.md); las correcciones
+de cifras publicadas se registran en [`CORRECTIONS.md`](CORRECTIONS.md) y lo pendiente, en
+[`ROADMAP.md`](ROADMAP.md).
 
 ## Fuentes y licencia
 
-- **Datos:** basado en datos de la [Agencia Estatal Boletín Oficial del Estado](https://www.boe.es), obtenidos de la API de datos abiertos de legislación consolidada y del texto consolidado en la web. Las condiciones de reutilización están en el [aviso legal del BOE](https://www.boe.es/informacion/aviso_legal/index.php).
-- **Carácter informativo:** los textos consolidados que se usan aquí tienen carácter meramente informativo. Solo la publicación en el diario oficial tiene validez jurídica. La Agencia Estatal BOE no participa en este proyecto, no lo patrocina ni lo respalda.
-- **Fechas:** cada norma lleva su fecha de última actualización en `data/*_vigente.json` y en la descripción de su `def` en Lean. El corpus es del 11/12/2026.
-- **Propiedad intelectual:** los textos legales no son objeto de propiedad intelectual (art. 13 de la Ley de Propiedad Intelectual).
-- **Fuente oficial:** para el derecho catalán, la fuente oficial es el DOGC. El BOE publica una traducción al castellano y no consolida todos los libros del Código civil de Cataluña.
-- **Código:** licencia MIT (ver [`LICENSE`](LICENSE)).
+- **Datos:** basado en datos de la [Agencia Estatal Boletín Oficial del Estado](https://www.boe.es),
+  obtenidos de la API de datos abiertos de legislación consolidada y del texto consolidado en la web.
+  Condiciones de reutilización: [aviso legal del BOE](https://www.boe.es/informacion/aviso_legal/index.php).
+- **Carácter informativo:** los textos consolidados tienen carácter meramente informativo; solo la
+  publicación en el diario oficial tiene validez jurídica. La Agencia Estatal BOE no participa en este
+  proyecto, no lo patrocina ni lo respalda.
+- **Fechas:** cada norma lleva su fecha de última actualización en `data/*_vigente.json` y en la
+  descripción de su `def` en Lean. El corpus es del 11/12/2026.
+- **Propiedad intelectual:** los textos legales no son objeto de propiedad intelectual (art. 13 de la
+  Ley de Propiedad Intelectual).
+- **Derecho autonómico:** la fuente oficial es el diario de cada comunidad (por ejemplo, el DOGC). El BOE
+  publica una traducción al castellano y no consolida todas las normas autonómicas.
+- **Código:** licencia MIT ([`LICENSE`](LICENSE)).
 
 ## Proyectos relacionados
 
-- [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola): formalización del contenido de la Constitución, el IRPF y la LGT, entre otras normas. Es complementario: allí se modela el contenido y aquí la integridad de las remisiones de todo el corpus.
+- [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola): formalización del contenido de la
+  Constitución, el IRPF y la LGT, entre otras. Es complementario: allí se modela el contenido y aquí la
+  integridad de las remisiones de todo el corpus.
 - [boe2lean](https://github.com/alektebel/boe2lean): formalización con un LLM del Estatuto de los Trabajadores.
 - [awesome-formal-law](https://github.com/lexifina/awesome-formal-law): directorio de proyectos de derecho formalizado.
-
-Si encuentras un falso positivo o una remisión rota que se nos escapa, abre un *issue* con el identificador de la norma y el artículo.

@@ -5,7 +5,7 @@ Para cada norma con artículos genera:
   theorem «ID».remisiones : bienFormada «ID» = true ∧ fallos «ID» = [...] := by decide +kernel
 
 La lista de fallos que figura en el teorema es la que predice el detector en Python (corpus.py).
-Lean la recalcula con su propia definición (BOE/Nucleo.lean): si no coinciden, el fichero no compila.
+Lean la recalcula con su propia definición (EsLaw/Nucleo.lean): si no coinciden, el fichero no compila.
 
 Uso: python3 -I tools/a_lean.py RAIZ
 """
@@ -99,7 +99,7 @@ def exportar(args):
 
 def main():
     raiz = sys.argv[1]
-    destino = os.path.join(raiz, 'lean', 'BOE', 'Normas')
+    destino = os.path.join(raiz, 'lean', 'EsLaw', 'Normas')
     os.makedirs(destino, exist_ok=True)
     trabajos, grupo = [], {}
     for lista, g in (('estatal_vigente.json', 'Estatal'), ('autonomico_vigente.json', 'Autonomico')):
@@ -124,13 +124,13 @@ def main():
             actual.append(r); peso += r['peso']
             if peso >= 12000 or j == len(normas) - 1:
                 k += 1; nombre = f'{g}{k:03d}'
-                cab = ['import BOE.Nucleo', '', '/-! Basado en datos de la Agencia Estatal Boletín Oficial del Estado (https://www.boe.es).',
+                cab = ['import EsLaw.Nucleo', '', '/-! Basado en datos de la Agencia Estatal Boletín Oficial del Estado (https://www.boe.es).',
                        '    Textos consolidados de carácter meramente informativo; la Agencia Estatal BOE no participa en este proyecto.',
                        '    La fecha de última actualización de cada norma figura en su descripción. -/', '', 'set_option maxRecDepth 200000', 'set_option maxHeartbeats 0',
-                       'namespace BOE.Normas', 'open BOE', '']
-                open(os.path.join(destino, nombre + '.lean'), 'w').write('\n'.join(cab) + '\n' + '\n'.join(x['lean'] for x in actual) + '\nend BOE.Normas\n')
+                       'namespace EsLaw.Normas', 'open EsLaw', '']
+                open(os.path.join(destino, nombre + '.lean'), 'w').write('\n'.join(cab) + '\n' + '\n'.join(x['lean'] for x in actual) + '\nend EsLaw.Normas\n')
                 modulos.append(nombre); actual, peso = [], 0
-    open(os.path.join(raiz, 'lean', 'BOE.lean'), 'w').write('import BOE.Nucleo\n' + ''.join(f'import BOE.Normas.{m}\n' for m in modulos))
+    open(os.path.join(raiz, 'lean', 'EsLaw.lean'), 'w').write('import EsLaw.Nucleo\nimport EsLaw.Espec\n' + ''.join(f'import EsLaw.Normas.{m}\n' for m in modulos))
     with gzip.open(os.path.join(raiz, 'lean', 'citas_lean.csv.gz'), 'wt', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, ['norma', 'cita', 'desde', 'texto', 'art', 'apt', 'ambito', 'estado_lean'])
         w.writeheader()

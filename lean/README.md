@@ -1,4 +1,4 @@
-# Remisiones internas del BOE comprobadas en Lean
+# Remisiones del BOE comprobadas en Lean
 
 Cada norma consolidada del BOE que tiene artículos se convierte en un dato de Lean. Para cada una, un teorema dice exactamente qué remisiones internas no resuelven («artículo 15.5 de esta Ley» cuando el art. 15 no tiene apartado 5, por ejemplo). El kernel de Lean comprueba el teorema (`decide +kernel`). Si la lista no es exactamente esa, porque falta o sobra algún fallo, el fichero no compila.
 
@@ -8,9 +8,11 @@ Es el mismo método que [lean-dutch-law](https://github.com/degrootruben/lean-du
 
 | Fichero | Contenido |
 |---|---|
-| `BOE/Nucleo.lean` | Tipos (`Norma`, `Articulo`, `Cita`, `Estado`) y el comprobador rápido `fallos`, que recorre en paralelo dos listas ordenadas |
-| `BOE/Espec.lean` | La especificación `fallosSpec` (búsqueda lineal, fácil de leer) y la demostración `fallos_eq_fallosSpec`: en toda norma bien formada, el comprobador rápido da exactamente lo mismo que la especificación |
-| `BOE/Normas/Estatal*.lean`, `Autonomico*.lean` | Una `def` y un `theorem «ID».remisiones` por norma, agrupadas en módulos de tamaño parecido |
+| `EsLaw/Nucleo.lean` | Tipos (`Norma`, `Articulo`, `Cita`, `Estado`) y el comprobador rápido `fallos`, que recorre en paralelo dos listas ordenadas |
+| `EsLaw/Espec.lean` | La especificación `fallosSpec` (búsqueda lineal, fácil de leer) y la demostración `fallos_eq_fallosSpec`: en toda norma bien formada, el comprobador rápido da exactamente lo mismo que la especificación |
+| `EsLaw/Normas/Estatal*.lean`, `Autonomico*.lean` | Una `def` y un `theorem «ID».remisiones` por norma, agrupadas en módulos de tamaño parecido |
+| `EsLaw/Externas/Entrantes*.lean` | Un teorema por norma de destino con las citas a sus artículos desde otras normas |
+| `EsLaw/Enlaces.lean`, `EsLaw/Enlaces/Enlaces*.lean` | La capa de los enlaces del BOE: un teorema por norma de destino con todos los enlaces que recibe |
 | `citas_lean.csv.gz` | Correspondencia entre el número de cita de cada teorema y su texto («apartado 5 del artículo 169»), el precepto de origen y su estado |
 
 Cada teorema afirma dos cosas:
@@ -51,7 +53,7 @@ Ejemplos: «15» = 15·1000·2000·64 = 1.920.000.000 y «15 bis» = 1.920.000.0
 
 ## Remisiones a otras normas
 
-`BOE/Externas/Entrantes*.lean` tiene, por cada norma de destino, la lista de citas que recibe desde otras normas a través de los enlaces del BOE, extraídas por `tools/externas.py`:
+`EsLaw/Externas/Entrantes*.lean` tiene, por cada norma de destino, la lista de citas que recibe desde otras normas a través de los enlaces del BOE, extraídas por `tools/externas.py`:
 
 ```lean
 def «BOE-A-1995-25444».entrantes : Norma := { «BOE-A-1995-25444» with citas := [...] }
@@ -62,24 +64,62 @@ theorem «BOE-A-1995-25444».entrantes_remisiones :
 
 Los artículos son exactamente los de la definición de la norma de destino, así que valen el mismo comprobador y el mismo teorema de equivalencia. `citas_externas_lean.csv.gz` da el origen y el texto de cada número de cita. Son 58.650 citas a 2.293 normas, y 1.254 no resuelven.
 
+## Enlaces del BOE
+
+El BOE marca las remisiones a otras normas con un enlace `act.php?id=DESTINO#ancla`: es la referencia
+etiquetada del dato oficial, como el `<intref>` holandés. `EsLaw/Enlaces/Enlaces*.lean` comprueba
+todos los de los preceptos vigentes, con un teorema por norma de destino (`tools/a_lean_enlaces.py`).
+
+- **Destino vigente.** Cada bloque del destino (artículo, disposición, anexo…) es un `Articulo` cuya
+  clave es su ancla codificada, y cada enlace con ancla es una `Cita`. Vale el mismo comprobador y el
+  mismo teorema de equivalencia. `articuloNoExiste` significa aquí que el ancla no es ningún bloque,
+  `sinContenido` que el bloque está vacío y `caducado` que ha caducado.
+
+  ```lean
+  theorem «BOE-A-2006-22865».enlaces : bienFormada «BOE-A-2006-22865».bloques = true ∧
+      fallos «BOE-A-2006-22865».bloques = [⟨…, .sinContenido⟩, …] := by decide +kernel
+  ```
+
+- **Destino no vigente** (derogado, anulado o con la vigencia agotada). Cada enlace lleva la fecha de
+  entrada en vigor de la redacción que lo contiene, y `falloNorma` la compara con la de derogación:
+  `derogadaAntesDeLaRedaccion` si la redacción es posterior a la derogación (remite a una norma que ya no
+  existía cuando se escribió) y `derogadaDespues` si no (no se cuenta como fallo).
+
+  ```lean
+  theorem «BORM-s-2005-90022».enlaces : fallosDestino «BORM-s-2005-90022».destino = [
+      (57767, .derogadaDespues), …, (81335, .derogadaAntesDeLaRedaccion)] := by decide +kernel
+  ```
+
+- **Anclas.** Para que el kernel compare números, cada ancla se codifica de forma inyectiva
+  (`EsLaw.Enlaces.ancla` la decodifica; véase el comentario de `Enlaces.lean`).
+- **Correspondencia.** `enlaces_lean.csv.gz` da, para cada número de enlace, la norma y el precepto de
+  origen, el destino, el ancla, la fecha de la redacción y su estado. La lista esperada de cada teorema
+  sale de la columna `estado_python`, que escribe `tools/externas.py`; el kernel comprueba que coincide
+  con lo que calcula Lean, enlace a enlace.
+- Estos teoremas no usan ningún axioma.
+
 ## Qué demuestra y qué no
 
 - **Demuestra**, con el kernel de Lean y sin `sorry`: con los datos extraídos (qué artículos tiene cada norma, sus apartados y a qué artículo apunta cada cita), estas son exactamente las remisiones internas que no resuelven. También demuestra que el algoritmo eficiente coincide con la definición sencilla.
 - **No demuestra** que la extracción sea correcta. La detección de citas en el texto, la separación entre internas y externas («de esta Ley» frente a «de la Ley 39/2015») y la lectura de los apartados la hace un detector en Python con expresiones regulares (`tools/corpus.py`). Es la parte en la que hay que confiar, la misma que en los proyectos neerlandés y canadiense. Por eso cada fallo publicado se ha revisado a mano contra el texto del BOE (ver `results/informe.md`).
-- Cubre las **remisiones internas** («de esta Ley» y citas sin norma) y las **remisiones a otras normas que el BOE enlaza**. Las citas a otras normas sin enlace no se comprueban todavía.
+- Cubre las **remisiones internas** («de esta Ley» y citas sin norma), **todos los enlaces del BOE** a otras normas y los **artículos** que cita el texto de esos enlaces. Las citas a otras normas sin enlace no se comprueban todavía.
 
 ## Cifras (11/12/2026)
 
-- 8.929 normas con artículos, repartidas en 45 módulos, y 124.853 remisiones internas.
-- 4.249 remisiones no resuelven. Coinciden una a una con las del detector en Python.
-- `lake build` completo: unos 100 s en 10 núcleos, con 1 GB de memoria y unos 1,4 GB de `.lake`.
-- Axiomas: los teoremas por norma solo usan `propext`; `fallos_eq_fallosSpec` usa `propext`, `Classical.choice` y `Quot.sound`. Ninguno usa `sorry` ni `native_decide`.
+Todas están en `results/resumen.json` y en `results/teoremas.csv.gz`.
+
+- Remisiones internas: 8.929 teoremas, uno por norma con artículos, y 124.853 remisiones, de las que 4.249 no resuelven.
+- Remisiones a artículos de otras normas: 2.293 teoremas y 58.650 remisiones, de las que 1.254 no resuelven.
+- Enlaces del BOE: 3.469 teoremas y 125.446 enlaces, de los que 2.714 no resuelven (más 13.607 a normas derogadas después de la redacción que las cita).
+- Cada lista coincide, una a una, con la del análisis en Python.
+- Axiomas: los teoremas de las normas y de las remisiones externas solo usan `propext`; los de los enlaces, ninguno; `fallos_eq_fallosSpec` usa `propext`, `Classical.choice` y `Quot.sound`. Ninguno usa `sorry` ni `native_decide`. `tools/auditoria.sh` lo comprueba.
 
 ## Reproducir
 
 ```bash
-python3 -I tools/a_lean.py .       # desde la raíz del proyecto: regenera BOE/Normas y citas_lean.csv.gz
+python3 -I tools/a_lean.py .       # desde la raíz del proyecto: regenera EsLaw/Normas y citas_lean.csv.gz
 python3 -I tools/descargar_html.py . && python3 -I tools/externas.py .   # enlaces del BOE (≈ 70 min la descarga)
-python3 -I tools/a_lean_ext.py .   # regenera BOE/Externas y citas_externas_lean.csv.gz
+python3 -I tools/a_lean_ext.py .   # regenera EsLaw/Externas y citas_externas_lean.csv.gz
+python3 -I tools/a_lean_enlaces.py .   # regenera EsLaw/Enlaces y enlaces_lean.csv.gz
 cd lean && lake build            # Lean 4.36, sin Mathlib
 ```
