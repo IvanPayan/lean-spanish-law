@@ -1,0 +1,959 @@
+n,art,clase,min,max,juridica,fuera,sin_excepcion,texto
+0,Artículo 33,prision,90,1800,False,False,False,prisión de tres meses hasta cinco años
+1,Artículo 33,residir,180,1800,False,False,False,"rivación del derecho a residir en determinados lugares o acudir a ellos, por tiempo de seis meses a cinco años"
+2,Artículo 33,trabajos,31,360,False,False,False,trabajos en beneficio de la comunidad de treinta y un días a un año
+3,Artículo 33,conducir,90,360,False,False,False,privación del derecho a conducir vehículos a motor y ciclomotores de tres meses a un año
+4,Artículo 33,armas,90,360,False,False,False,privación del derecho a la tenencia y porte de armas de tres meses a un año
+5,Artículo 33,localizacion,1,90,False,False,False,localización permanente de un día a tres meses
+6,Artículo 33,trabajos,1,30,False,False,False,trabajos en beneficio de la comunidad de uno a treinta días
+7,Artículo 40,suspension,90,2160,False,False,False,"suspensión de empleo o cargo público, de tres meses a seis años"
+8,Artículo 40,trabajos,1,360,False,False,False,trabajos en beneficio de la comunidad tendrá una duración de un día a un año
+9,Artículo 52,multa,720,1800,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de dos a cinco años
+10,Artículo 52,multa,360,1080,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de uno a tres años
+11,Artículo 52,multa,180,720,"<re.Match object; span=(0, 8), match='c) Multa'>",False,False,Multa de seis meses a dos años
+12,Artículo 70,prision,7200,10800,False,True,False,prisión de veinte a treinta años
+13,Artículo 138,prision,3600,5400,False,False,False,prisión de diez a quince años
+14,Artículo 139,prision,5400,9000,False,True,False,prisión de quince a veinticinco años
+15,Artículo 142,prision,360,1440,False,False,False,prisión de uno a cuatro años
+16,Artículo 142,conducir,360,2160,False,False,False,privación del derecho a conducir vehículos a motor y ciclomotores de uno a seis años
+17,Artículo 142,inhabEspecial,1080,2160,False,False,False,"inhabilitación especial para el ejercicio de la profesión, oficio o cargo por un periodo de tres a seis años"
+18,Artículo 142,multa,90,540,False,False,False,multa de tres meses a dieciocho meses
+19,Artículo 142,conducir,90,540,False,False,False,privación del derecho a conducir vehículos a motor y ciclomotores de tres a dieciocho meses
+20,Artículo 143,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+21,Artículo 143,prision,720,1800,False,False,False,prisión de dos a cinco años
+22,Artículo 143,prision,2160,3600,False,False,False,prisión de seis a diez años
+23,Artículo 143 bis,prision,360,1440,False,False,False,prisión de uno a cuatro años
+24,Artículo 144,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+25,Artículo 145,prision,360,1080,False,False,False,prisión de uno a tres años
+26,Artículo 145,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+27,Artículo 145 bis,multa,180,360,False,False,False,multa de seis a doce meses
+28,Artículo 146,prision,90,150,False,False,False,prisión de tres a cinco meses
+29,Artículo 146,inhabEspecial,360,1080,False,False,False,"inhabilitación especial para el ejercicio de la profesión, oficio o cargo por un período de uno a tres años"
+30,Artículo 147,prision,90,1080,False,False,False,prisión de tres meses a tres años
+31,Artículo 147,multa,180,360,False,False,False,multa de seis a doce meses
+32,Artículo 147,multa,30,90,False,False,False,multa de uno a tres meses
+33,Artículo 147,multa,30,60,False,False,False,multa de uno a dos meses
+34,Artículo 148,prision,720,1800,False,False,False,prisión de dos a cinco años
+35,Artículo 150,prision,1080,2160,False,False,False,prisión de tres a seis años
+36,Artículo 152,prision,90,180,False,False,False,prisión de tres a seis meses
+37,Artículo 152,multa,180,540,False,False,False,multa de seis a dieciocho meses
+38,Artículo 152,prision,360,1080,False,False,False,prisión de uno a tres años
+39,Artículo 152,prision,180,720,False,False,False,prisión de seis meses a dos años
+40,Artículo 152,conducir,360,1440,False,False,False,privación del derecho a conducir vehículos a motor y ciclomotores de uno a cuatro años
+41,Artículo 152,inhabEspecial,180,1440,False,False,False,"litación especial para el ejercicio de la profesión, oficio o cargo por un período de seis meses a cuatro años"
+42,Artículo 152,multa,30,60,False,False,False,multa de uno a dos meses
+43,Artículo 152,multa,90,360,False,False,False,multa de tres meses a doce meses
+44,Artículo 152,conducir,90,540,False,False,False,privación del derecho a conducir vehículos a motor y ciclomotores de tres a dieciocho meses
+45,Artículo 153,prision,180,360,False,False,False,prisión de seis meses a un año
+46,Artículo 153,prision,90,360,False,False,False,prisión de tres meses a un año
+47,Artículo 153,trabajos,31,80,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a ochenta días
+48,Artículo 154,prision,90,360,False,False,False,prisión de tres meses a un año
+49,Artículo 156 bis,prision,2160,4320,False,False,False,prisión de seis a doce años
+50,Artículo 156 bis,prision,1080,2160,False,False,False,prisión de tres a seis años
+51,Artículo 156 ter,prision,180,1080,False,False,False,prisión de seis meses a tres años
+52,Artículo 157,prision,360,1440,False,False,False,prisión de uno a cuatro años
+53,Artículo 158,prision,90,150,False,False,False,prisión de tres a cinco meses
+54,Artículo 158,inhabEspecial,180,720,False,False,False,"abilitación especial para el ejercicio de la profesión, oficio o cargo por un período de seis meses a dos años"
+55,Artículo 159,prision,720,2160,False,False,False,prisión de dos a seis años
+56,Artículo 159,inhabEspecial,2520,3600,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio de siete a diez años"
+57,Artículo 159,multa,180,450,False,False,False,multa de seis a quince meses
+58,Artículo 159,inhabEspecial,360,1080,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio de uno a tres años"
+59,Artículo 160,prision,1080,2520,False,False,False,prisión de tres a siete años
+60,Artículo 160,prision,360,1800,False,False,False,prisión de uno a cinco años
+61,Artículo 161,prision,720,2160,False,False,False,prisión de dos a seis años
+62,Artículo 161,inhabEspecial,360,1440,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio por tiempo de uno a cuatro años"
+63,Artículo 163,prision,1440,2160,False,False,False,prisión de cuatro a seis años
+64,Artículo 163,prision,1800,2880,False,False,False,prisión de cinco a ocho años
+65,Artículo 163,multa,90,180,False,False,False,multa de tres a seis meses
+66,Artículo 164,prision,2160,3600,False,False,False,prisión de seis a diez años
+67,Artículo 166,prision,3600,5400,False,False,False,prisión de diez a quince años
+68,Artículo 166,prision,7200,9000,False,True,False,"prisión, en el caso de detención ilegal, y de veinte a veinticinco años"
+69,Artículo 167,inhabAbsoluta,2880,4320,False,False,False,inhabilitación absoluta por tiempo de ocho a doce años
+70,Artículo 169,prision,360,1800,False,False,False,prisión de uno a cinco años
+71,Artículo 169,prision,180,1080,False,False,False,prisión de seis meses a tres años
+72,Artículo 169,prision,180,720,False,False,False,prisión de seis meses a dos años
+73,Artículo 170,prision,180,720,False,False,False,prisión de seis meses a dos años
+74,Artículo 171,prision,90,360,False,False,False,prisión de tres meses a un año
+75,Artículo 171,prision,720,1440,False,False,False,prisión de dos a cuatro años
+76,Artículo 171,prision,180,360,False,False,False,prisión de seis meses a un año
+77,Artículo 171,trabajos,31,80,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a ochenta días
+78,Artículo 171,prision,90,360,False,False,False,prisión de tres meses a un año
+79,Artículo 171,trabajos,31,80,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a ochenta días
+80,Artículo 171,armas,360,1080,False,False,False,privación del derecho a la tenencia y porte de armas de uno a tres años
+81,Artículo 171,multa,30,90,False,False,False,multa de uno a tres meses
+82,Artículo 171,localizacion,5,30,False,False,False,localización permanente de cinco a treinta días
+83,Artículo 171,trabajos,5,30,False,False,False,trabajos en beneficio de la comunidad de cinco a treinta días
+84,Artículo 171,multa,30,120,False,False,False,multa de uno a cuatro meses
+85,Artículo 172,prision,180,1080,False,False,False,prisión de seis meses a tres años
+86,Artículo 172,prision,180,360,False,False,False,prisión de seis meses a un año
+87,Artículo 172,trabajos,31,80,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a ochenta días
+88,Artículo 172,multa,30,90,False,False,False,multa de uno a tres meses
+89,Artículo 172,localizacion,5,30,False,False,False,localización permanente de cinco a treinta días
+90,Artículo 172,trabajos,5,30,False,False,False,trabajos en beneficio de la comunidad de cinco a treinta días
+91,Artículo 172,multa,30,120,False,False,False,multa de uno a cuatro meses
+92,Artículo 172 bis,prision,180,1080,False,False,False,prisión de seis meses a tres años
+93,Artículo 172 bis,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+94,Artículo 172 ter,prision,90,720,False,False,False,prisión de tres meses a dos años
+95,Artículo 172 ter,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+96,Artículo 172 ter,prision,180,720,False,False,False,prisión de seis meses a dos años
+97,Artículo 172 ter,prision,360,720,False,False,False,prisión de uno a dos años
+98,Artículo 172 ter,trabajos,60,120,False,False,False,trabajos en beneficio de la comunidad de sesenta a ciento veinte días
+99,Artículo 172 ter,prision,90,360,False,False,False,prisión de tres meses a un año
+100,Artículo 172 ter,multa,180,360,False,False,False,multa de seis a doce meses
+101,Artículo 172 quater,prision,90,360,False,False,False,prisión de tres meses a un año
+102,Artículo 172 quater,trabajos,31,80,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a ochenta días
+103,Artículo 173,prision,180,720,False,False,False,prisión de seis meses a dos años
+104,Artículo 173,multa,180,720,True,False,False,multa de seis meses a dos años
+105,Artículo 173,prision,180,1080,False,False,False,prisión de seis meses a tres años
+106,Artículo 173,armas,1080,1800,False,False,False,privación del derecho a la tenencia y porte de armas de tres a cinco años
+107,Artículo 173,localizacion,5,30,False,False,False,localización permanente de cinco a treinta días
+108,Artículo 173,trabajos,5,30,False,False,False,trabajos en beneficio de la comunidad de cinco a treinta días
+109,Artículo 173,multa,30,120,,False,False,multa de uno a cuatro meses
+110,Artículo 174,prision,720,2160,False,False,False,prisión de dos a seis años
+111,Artículo 174,prision,360,1080,False,False,False,prisión de uno a tres años
+112,Artículo 175,prision,720,1440,False,False,False,prisión de dos a cuatro años
+113,Artículo 175,prision,180,720,False,False,False,prisión de seis meses a dos años
+114,Artículo 175,inhabEspecial,720,1440,False,False,False,inhabilitación especial para empleo o cargo público de dos a cuatro años
+115,Artículo 177 bis,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta de seis a doce años
+116,Artículo 178,prision,360,1440,False,False,False,prisión de uno a cuatro años
+117,Artículo 178,multa,540,720,False,False,False,multa de dieciocho a veinticuatro meses
+118,Artículo 179,prision,1440,4320,False,False,False,prisión de cuatro a doce años
+119,Artículo 179,prision,2160,4320,False,False,False,prisión de seis a doce años
+120,Artículo 180,prision,720,2880,False,False,False,prisión de dos a ocho años
+121,Artículo 180,prision,1800,3600,False,False,False,prisión de cinco a diez años
+122,Artículo 180,prision,2520,5400,False,False,False,prisión de siete a quince años
+123,Artículo 180,prision,4320,5400,False,False,False,prisión de doce a quince años
+124,Artículo 180,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta de seis a doce años
+125,Artículo 181,prision,720,2160,False,False,False,prisión de dos a seis años
+126,Artículo 181,prision,1800,3600,False,False,False,prisión de cinco a diez años
+127,Artículo 181,prision,2880,4320,False,False,False,prisión de ocho a doce años
+128,Artículo 181,prision,4320,5400,False,False,False,prisión de doce a quince años
+129,Artículo 181,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta de seis a doce años
+130,Artículo 182,prision,180,720,False,False,False,prisión de seis meses a dos años
+131,Artículo 182,prision,360,1080,False,False,False,prisión de uno a tres años
+132,Artículo 183,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+133,Artículo 183,prision,180,720,False,False,False,prisión de seis meses a dos años
+134,Artículo 184,prision,180,360,False,False,False,prisión de seis a doce meses
+135,Artículo 184,multa,300,450,,False,False,multa de diez a quince meses
+136,Artículo 184,inhabEspecial,360,450,False,False,False,"inhabilitación especial para el ejercicio de la profesión, oficio o actividad de doce a quince meses"
+137,Artículo 184,prision,360,720,False,False,False,prisión de uno a dos años
+138,Artículo 184,inhabEspecial,540,720,False,False,False,"nhabilitación especial para el ejercicio de la profesión, oficio o actividad de dieciocho a veinticuatro meses"
+139,Artículo 184,prision,360,720,False,False,False,prisión de uno a dos años
+140,Artículo 184,inhabEspecial,540,720,False,False,False,"nhabilitación especial para el ejercicio de la profesión, oficio o actividad de dieciocho a veinticuatro meses"
+141,Artículo 184,multa,180,720,True,False,False,multa de seis meses a dos años
+142,Artículo 185,prision,180,360,False,False,False,prisión de seis meses a un año
+143,Artículo 186,prision,180,360,False,False,False,prisión de seis meses a un año
+144,Artículo 187,prision,720,1800,False,False,False,prisión de dos a cinco años
+145,Artículo 187,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+146,Artículo 187,prision,720,1440,False,False,False,prisión de dos a cuatro años
+147,Artículo 187,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+148,Artículo 187,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta de seis a doce años
+149,Artículo 188,prision,720,1800,False,False,False,prisión de dos a cinco años
+150,Artículo 188,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+151,Artículo 188,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+152,Artículo 188,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+153,Artículo 188,prision,1800,3600,False,False,False,prisión de cinco a diez años
+154,Artículo 188,prision,1440,2160,False,False,False,prisión de cuatro a seis años
+155,Artículo 188,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta de seis a doce años
+156,Artículo 189,prision,360,1800,False,False,False,prisión de uno a cinco años
+157,Artículo 189,prision,1800,3240,False,False,False,prisión de cinco a nueve años
+158,Artículo 189,multa,180,720,False,False,False,multa de seis meses a dos años
+159,Artículo 189,prision,90,180,False,False,False,prisión de tres a seis meses
+160,Artículo 189,multa,180,360,False,False,False,multa de seis a doce meses
+161,Artículo 189 bis,multa,180,360,False,False,False,multa de seis a doce meses
+162,Artículo 189 bis,prision,360,1080,False,False,False,prisión de uno a tres años
+163,Artículo 195,multa,90,360,False,False,False,multa de tres a doce meses
+164,Artículo 195,prision,180,1440,False,False,False,prisión de seis meses a cuatro años
+165,Artículo 196,inhabEspecial,180,1080,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio, por tiempo de seis meses a tres años"
+166,Artículo 197,prision,360,1440,False,False,False,prisión de uno a cuatro años
+167,Artículo 197,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+168,Artículo 197,prision,720,1800,False,False,False,prisión de dos a cinco años
+169,Artículo 197,prision,360,1080,False,False,False,prisión de uno a tres años
+170,Artículo 197,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+171,Artículo 197,prision,1080,1800,False,False,False,prisión de tres a cinco años
+172,Artículo 197,prision,1440,2520,False,False,False,prisión de cuatro a siete años
+173,Artículo 197,prision,90,360,False,False,False,prisión de tres meses a un año
+174,Artículo 197,multa,180,360,False,False,False,multa de seis a doce meses
+175,Artículo 197,multa,30,90,False,False,False,multa de uno a tres meses
+176,Artículo 197 bis,prision,180,720,False,False,False,prisión de seis meses a dos años
+177,Artículo 197 bis,prision,90,720,False,False,False,prisión de tres meses a dos años
+178,Artículo 197 bis,multa,90,360,False,False,False,multa de tres a doce meses
+179,Artículo 197 ter,prision,180,720,False,False,False,prisión de seis meses a dos años
+180,Artículo 197 ter,multa,90,540,False,False,False,multa de tres a dieciocho meses
+181,Artículo 197 quinquies,multa,180,720,True,False,False,multa de seis meses a dos años
+182,Artículo 198,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta por tiempo de seis a doce años
+183,Artículo 199,prision,360,1080,False,False,False,prisión de uno a tres años
+184,Artículo 199,multa,180,360,False,False,False,multa de seis a doce meses
+185,Artículo 199,prision,360,1440,False,False,False,prisión de uno a cuatro años
+186,Artículo 199,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+187,Artículo 199,inhabEspecial,720,2160,False,False,False,inhabilitación especial para dicha profesión por tiempo de dos a seis años
+188,Artículo 202,prision,180,720,False,False,False,prisión de seis meses a dos años
+189,Artículo 202,prision,360,1440,False,False,False,prisión de uno a cuatro años
+190,Artículo 202,multa,180,360,False,False,False,multa de seis a doce meses
+191,Artículo 203,prision,180,360,False,False,False,prisión de seis meses a un año
+192,Artículo 203,multa,180,300,,False,False,multa de seis a diez meses
+193,Artículo 203,multa,30,90,,False,False,multa de uno a tres meses
+194,Artículo 203,prision,180,1080,False,False,False,prisión de seis meses a tres años
+195,Artículo 204,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta de seis a doce años
+196,Artículo 206,prision,180,720,False,False,False,prisión de seis meses a dos años
+197,Artículo 209,multa,180,420,False,False,False,multa de seis a catorce meses
+198,Artículo 213,inhabEspecial,180,720,False,False,False,"bilitación especial prevista en los artículos 42 ó 45 del presente Código, por tiempo de seis meses a dos años"
+199,Artículo 217,prision,180,360,False,False,False,prisión de seis meses a un año
+200,Artículo 218,prision,180,720,False,False,False,prisión de seis meses a dos años
+201,Artículo 219,prision,180,720,False,False,False,prisión de seis meses a dos años
+202,Artículo 219,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público de dos a seis años
+203,Artículo 219,suspension,180,720,False,False,False,suspensión de empleo o cargo público de seis meses a dos años
+204,Artículo 220,prision,180,720,False,False,False,prisión de seis meses a dos años
+205,Artículo 220,prision,360,1800,False,False,False,prisión de uno a cinco años
+206,Artículo 220,prision,180,360,False,False,False,prisión de seis meses a un año
+207,Artículo 221,prision,360,1800,False,False,False,prisión de uno a cinco años
+208,Artículo 221,inhabEspecial,720,2160,False,False,False,inhabilitación especial para el ejercicio de las referidas actividades por tiempo de dos a seis años
+209,Artículo 222,inhabEspecial,720,2160,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio, de dos a seis años"
+210,Artículo 223,prision,180,720,False,False,False,prisión de seis meses a dos años
+211,Artículo 224,prision,180,720,False,False,False,prisión de seis meses a dos años
+212,Artículo 225,prision,90,360,False,False,False,prisión de tres meses a un año
+213,Artículo 225 bis,prision,720,1440,False,False,False,prisión de dos a cuatro años
+214,Artículo 225 bis,inhabEspecial,1440,3600,False,False,False,inhabilitación especial para el ejercicio del derecho de patria potestad por tiempo de cuatro a diez años
+215,Artículo 225 bis,prision,180,720,False,False,False,prisión de seis meses a dos años
+216,Artículo 226,prision,90,180,False,False,False,prisión de tres a seis meses
+217,Artículo 227,prision,90,360,False,False,False,prisión de tres meses a un año
+218,Artículo 229,prision,360,720,False,False,False,prisión de uno a dos años
+219,Artículo 229,prision,540,1080,False,False,False,prisión de dieciocho meses a tres años
+220,Artículo 229,prision,720,1440,False,False,False,prisión de dos a cuatro años
+221,Artículo 231,multa,180,360,False,False,False,multa de seis a doce meses
+222,Artículo 231,prision,180,720,False,False,False,prisión de seis meses a dos años
+223,Artículo 232,prision,180,360,False,False,False,prisión de seis meses a un año
+224,Artículo 232,prision,360,1440,False,False,False,prisión de uno a cuatro años
+225,Artículo 233,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de dos a seis años
+226,Artículo 234,prision,180,540,False,False,False,prisión de seis a dieciocho meses
+227,Artículo 234,multa,30,90,False,False,False,multa de uno a tres meses
+228,Artículo 235,prision,360,1080,False,False,False,prisión de uno a tres años
+229,Artículo 236,multa,90,360,False,False,False,multa de tres a doce meses
+230,Artículo 236,multa,30,90,False,False,False,multa de uno a tres meses
+231,Artículo 240,prision,360,1080,False,False,False,prisión de uno a tres años
+232,Artículo 240,prision,720,1800,False,False,False,prisión de dos a cinco años
+233,Artículo 241,prision,720,1800,False,False,False,prisión de dos a cinco años
+234,Artículo 241,prision,360,1800,False,False,False,prisión de uno a cinco años
+235,Artículo 242,prision,720,1800,False,False,False,prisión de dos a cinco años
+236,Artículo 243,prision,360,1800,False,False,False,prisión de uno a cinco años
+237,Artículo 244,trabajos,31,90,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a noventa días
+238,Artículo 244,multa,60,360,False,False,False,multa de dos a doce meses
+239,Artículo 245,prision,360,720,False,False,False,prisión de uno a dos años
+240,Artículo 245,multa,90,180,False,False,False,multa de tres a seis meses
+241,Artículo 246,multa,90,540,False,False,False,multa de tres a dieciocho meses
+242,Artículo 246,multa,30,90,False,False,False,multa de uno a tres meses
+243,Artículo 247,multa,90,180,False,False,False,multa de tres a seis meses
+244,Artículo 247,multa,30,90,False,False,False,multa de uno a tres meses
+245,Artículo 248,prision,180,1080,False,False,False,prisión de seis meses a tres años
+246,Artículo 248,multa,30,90,False,False,False,multa de uno a tres meses
+247,Artículo 249,prision,180,1080,False,False,False,prisión de seis meses a tres años
+248,Artículo 250,prision,360,2160,False,False,False,prisión de uno a seis años
+249,Artículo 250,multa,180,360,False,False,False,multa de seis a doce meses
+250,Artículo 250,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+251,Artículo 250,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+252,Artículo 251,prision,360,1440,False,False,False,prisión de uno a cuatro años
+253,Artículo 252,multa,30,90,False,False,False,multa de uno a tres meses
+254,Artículo 253,multa,30,90,False,False,False,multa de uno a tres meses
+255,Artículo 254,multa,90,180,False,False,False,multa de tres a seis meses
+256,Artículo 254,prision,180,720,False,False,False,prisión de seis meses a dos años
+257,Artículo 254,multa,30,60,False,False,False,multa de uno a dos meses
+258,Artículo 255,multa,90,360,False,False,False,multa de tres a doce meses
+259,Artículo 255,multa,30,90,False,False,False,multa de uno a tres meses
+260,Artículo 255,prision,180,540,False,False,False,prisión de seis a dieciocho meses
+261,Artículo 255,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+262,Artículo 256,multa,90,360,False,False,False,multa de tres a doce meses
+263,Artículo 256,multa,30,90,False,False,False,multa de uno a tres meses
+264,Artículo 257,prision,360,1440,False,False,False,prisión de uno a cuatro años
+265,Artículo 257,multa,360,720,,False,False,multa de doce a veinticuatro meses
+266,Artículo 257,prision,360,2160,False,False,False,prisión de uno a seis años
+267,Artículo 257,multa,360,720,,False,False,multa de doce a veinticuatro meses
+268,Artículo 258,prision,90,360,False,False,False,prisión de tres meses a un año
+269,Artículo 258,multa,180,540,False,False,False,multa de seis a dieciocho meses
+270,Artículo 258 bis,prision,90,180,False,False,False,prisión de tres a seis meses
+271,Artículo 258 bis,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+272,Artículo 258 ter,multa,720,1800,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de dos a cinco años
+273,Artículo 258 ter,multa,360,1080,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de uno a tres años
+274,Artículo 258 ter,multa,180,720,"<re.Match object; span=(0, 8), match='c) Multa'>",False,False,Multa de seis meses a dos años
+275,Artículo 259,prision,360,1440,False,False,False,prisión de uno a cuatro años
+276,Artículo 259,multa,240,720,False,False,False,multa de ocho a veinticuatro meses
+277,Artículo 259,prision,180,720,False,False,False,prisión de seis meses a dos años
+278,Artículo 259,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+279,Artículo 259 bis,prision,720,2160,False,False,False,prisión de dos a seis años
+280,Artículo 259 bis,multa,240,720,False,False,False,multa de ocho a veinticuatro meses
+281,Artículo 260,multa,240,720,False,False,False,multa de ocho a veinticuatro meses
+282,Artículo 260,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+283,Artículo 261,prision,360,720,False,False,False,prisión de uno a dos años
+284,Artículo 261 bis,multa,720,1800,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de dos a cinco años
+285,Artículo 261 bis,multa,360,1080,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de uno a tres años
+286,Artículo 261 bis,multa,180,720,"<re.Match object; span=(0, 8), match='c) Multa'>",False,False,Multa de seis meses a dos años
+287,Artículo 262,prision,360,1080,False,False,False,prisión de uno a tres años
+288,Artículo 263,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+289,Artículo 263,multa,30,90,False,False,False,multa de uno a tres meses
+290,Artículo 263,prision,360,1080,False,False,False,prisión de uno a tres años
+291,Artículo 263,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+292,Artículo 264,prision,180,1080,False,False,False,prisión de seis meses a tres años
+293,Artículo 264,prision,720,1800,False,False,False,prisión de dos a cinco años
+294,Artículo 264 bis,prision,180,1080,False,False,False,prisión de seis meses a tres años
+295,Artículo 264 bis,prision,1080,2880,False,False,False,prisión de tres a ocho años
+296,Artículo 264 ter,prision,180,720,False,False,False,prisión de seis meses a dos años
+297,Artículo 264 ter,multa,90,540,False,False,False,multa de tres a dieciocho meses
+298,Artículo 264 quater,multa,720,1800,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de dos a cinco años
+299,Artículo 264 quater,multa,360,1080,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de uno a tres años
+300,Artículo 265,prision,720,1440,False,False,False,prisión de dos a cuatro años
+301,Artículo 266,prision,360,1080,False,False,False,prisión de uno a tres años
+302,Artículo 266,prision,1080,1800,False,False,False,prisión de tres a cinco años
+303,Artículo 266,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+304,Artículo 266,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+305,Artículo 267,multa,90,270,False,False,False,multa de tres a nueve meses
+306,Artículo 270,prision,180,1440,False,False,False,prisión de seis meses a cuatro años
+307,Artículo 270,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+308,Artículo 270,prision,180,720,False,False,False,prisión de seis meses a dos años
+309,Artículo 270,multa,30,180,False,False,False,multa de uno a seis meses
+310,Artículo 270,trabajos,31,60,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a sesenta días
+311,Artículo 270,prision,180,1080,False,False,False,prisión de seis meses a tres años
+312,Artículo 271,prision,720,2160,False,False,False,prisión de dos a seis años
+313,Artículo 271,multa,540,1080,False,True,True,multa de dieciocho a treinta y seis meses
+314,Artículo 271,inhabEspecial,720,1800,False,False,False,"ecial para el ejercicio de la profesión relacionada con el delito cometido, por un período de dos a cinco años"
+315,Artículo 273,prision,180,720,False,False,False,prisión de seis meses a dos años
+316,Artículo 274,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+317,Artículo 274,prision,180,720,False,False,False,prisión de seis meses a dos años
+318,Artículo 274,multa,30,180,False,False,False,multa de uno a seis meses
+319,Artículo 274,trabajos,31,60,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a sesenta días
+320,Artículo 276,prision,720,2160,False,False,False,prisión de dos a seis años
+321,Artículo 276,multa,540,1080,False,True,True,multa de dieciocho a treinta y seis meses
+322,Artículo 276,inhabEspecial,720,1800,False,False,False,"ecial para el ejercicio de la profesión relacionada con el delito cometido, por un período de dos a cinco años"
+323,Artículo 277,prision,180,720,False,False,False,prisión de seis meses a dos años
+324,Artículo 277,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+325,Artículo 278,prision,720,1440,False,False,False,prisión de dos a cuatro años
+326,Artículo 278,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+327,Artículo 278,prision,1080,1800,False,False,False,prisión de tres a cinco años
+328,Artículo 278,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+329,Artículo 279,prision,720,1440,False,False,False,prisión de dos a cuatro años
+330,Artículo 279,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+331,Artículo 280,prision,360,1080,False,False,False,prisión de uno a tres años
+332,Artículo 280,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+333,Artículo 281,prision,360,1800,False,False,False,prisión de uno a cinco años
+334,Artículo 281,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+335,Artículo 282,prision,180,360,False,False,False,prisión de seis meses a un año
+336,Artículo 282 bis,prision,360,1440,False,False,False,prisión de uno a cuatro años
+337,Artículo 282 bis,multa,180,360,False,False,False,multa de seis a doce meses
+338,Artículo 283,prision,180,360,False,False,False,prisión de seis meses a un año
+339,Artículo 283,multa,180,540,False,False,False,multa de seis a dieciocho meses
+340,Artículo 284,prision,180,2160,False,False,False,prisión de seis meses a seis años
+341,Artículo 284,multa,720,1800,False,True,True,multa de dos a cinco años
+342,Artículo 285,prision,180,2160,False,False,False,prisión de seis meses a seis años
+343,Artículo 285,multa,720,1800,False,True,True,multa de dos a cinco años
+344,Artículo 285,inhabEspecial,720,1800,False,False,False,inhabilitación especial para el ejercicio de la profesión o actividad de dos a cinco años
+345,Artículo 285 bis,prision,180,1440,False,False,False,prisión de seis meses a cuatro años
+346,Artículo 285 bis,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+347,Artículo 285 bis,inhabEspecial,360,1080,False,False,False,inhabilitación especial para el ejercicio de la profesión o actividad de uno a tres años
+348,Artículo 286,prision,180,720,False,False,False,prisión de seis meses a dos años
+349,Artículo 286 bis,prision,180,1440,False,False,False,prisión de seis meses a cuatro años
+350,Artículo 286 bis,inhabEspecial,360,2160,False,False,False,inhabilitación especial para el ejercicio de industria o comercio por tiempo de uno a seis años
+351,Artículo 286 ter,prision,1080,2160,False,False,False,prisión de tres a seis años
+352,Artículo 286 ter,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+353,Artículo 288,multa,720,1800,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de dos a cinco años
+354,Artículo 288,multa,180,720,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de seis meses a dos años
+355,Artículo 289,prision,90,150,False,False,False,prisión de tres a cinco meses
+356,Artículo 290,prision,360,1080,False,False,False,prisión de uno a tres años
+357,Artículo 290,multa,180,360,True,False,False,multa de seis a doce meses
+358,Artículo 291,prision,180,1080,False,False,False,prisión de seis meses a tres años
+359,Artículo 293,multa,180,360,False,False,False,multa de seis a doce meses
+360,Artículo 294,prision,180,1080,False,False,False,prisión de seis meses a tres años
+361,Artículo 294,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+362,Artículo 298,prision,180,720,False,False,False,prisión de seis meses a dos años
+363,Artículo 298,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+364,Artículo 298,inhabEspecial,720,1800,False,False,False,"inhabilitación especial para el ejercicio de su profesión o industria, por tiempo de dos a cinco años"
+365,Artículo 301,prision,180,2160,False,False,False,prisión de seis meses a seis años
+366,Artículo 301,inhabEspecial,360,1080,False,False,False,inhabilitación especial para el ejercicio de su profesión o industria por tiempo de uno a tres años
+367,Artículo 301,prision,180,720,False,False,False,prisión de seis meses a dos años
+368,Artículo 302,multa,720,1800,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de dos a cinco años
+369,Artículo 302,multa,180,720,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de seis meses a dos años
+370,Artículo 303,inhabEspecial,1080,3600,False,False,False,"bilitación especial para empleo o cargo público, profesión u oficio, industria o comercio, de tres a diez años"
+371,Artículo 303,inhabAbsoluta,3600,7200,False,False,False,inhabilitación absoluta de diez a veinte años
+372,Artículo 304 bis,prision,180,1440,False,False,False,prisión de seis meses a cuatro años
+373,Artículo 304 ter,prision,360,1800,False,False,False,prisión de uno a cinco años
+374,Artículo 305,prision,360,1800,False,False,False,prisión de uno a cinco años
+375,Artículo 305,prision,90,360,False,False,False,prisión de tres meses a un año
+376,Artículo 305 bis,prision,720,2160,False,False,False,prisión de dos a seis años
+377,Artículo 306,prision,360,1800,False,False,False,prisión de uno a cinco años
+378,Artículo 306,prision,90,360,False,False,False,prisión de tres meses a un año
+379,Artículo 307,prision,360,1800,False,False,False,prisión de uno a cinco años
+380,Artículo 307 bis,prision,720,2160,False,False,False,prisión de dos a seis años
+381,Artículo 307 ter,prision,720,2160,False,False,False,prisión de dos a seis años
+382,Artículo 308,prision,360,1800,False,False,False,prisión de uno a cinco años
+383,Artículo 308,prision,90,360,False,False,False,prisión de tres meses a un año
+384,Artículo 310,prision,150,210,False,False,False,prisión de cinco a siete meses
+385,Artículo 310 bis,multa,180,360,"<re.Match object; span=(0, 8), match='c) Multa'>",False,False,Multa de seis meses a un año
+386,Artículo 311,prision,180,2160,False,False,False,prisión de seis meses a seis años
+387,Artículo 311,multa,180,360,False,False,False,multa de seis a doce meses
+388,Artículo 311 bis,prision,90,540,False,False,False,prisión de tres a dieciocho meses
+389,Artículo 311 bis,multa,360,900,False,True,True,multa de doce a treinta meses
+390,Artículo 312,prision,720,1800,False,False,False,prisión de dos a cinco años
+391,Artículo 312,multa,180,360,False,False,False,multa de seis a doce meses
+392,Artículo 314,prision,180,720,False,False,False,prisión de seis meses a dos años
+393,Artículo 314,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+394,Artículo 315,prision,180,720,False,False,False,prisión de seis meses a dos años
+395,Artículo 315,multa,180,360,False,False,False,multa de seis a doce meses
+396,Artículo 315,multa,540,720,False,False,False,multa de dieciocho meses a veinticuatro meses
+397,Artículo 316,prision,180,1080,False,False,False,prisión de seis meses a tres años
+398,Artículo 316,multa,180,360,False,False,False,multa de seis a doce meses
+399,Artículo 318 bis,multa,90,360,,False,False,multa de tres a doce meses
+400,Artículo 318 bis,prision,90,360,False,False,False,prisión de tres meses a un año
+401,Artículo 318 bis,multa,90,360,,False,False,multa de tres a doce meses
+402,Artículo 318 bis,prision,90,360,False,False,False,prisión de tres meses a un año
+403,Artículo 318 bis,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+404,Artículo 318 bis,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta de seis a doce años
+405,Artículo 318 bis,multa,720,1800,True,False,False,multa de dos a cinco años
+406,Artículo 319,multa,360,720,,False,False,multa de doce a veinticuatro meses
+407,Artículo 319,inhabEspecial,360,1440,False,False,False,inhabilitación especial para profesión u oficio por tiempo de uno a cuatro años
+408,Artículo 319,prision,360,1080,False,False,False,prisión de uno a tres años
+409,Artículo 319,multa,360,720,,False,False,multa de doce a veinticuatro meses
+410,Artículo 319,inhabEspecial,360,1440,False,False,False,inhabilitación especial para profesión u oficio por tiempo de uno a cuatro años
+411,Artículo 319,multa,360,1080,True,False,False,multa de uno a tres años
+412,Artículo 320,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+413,Artículo 321,prision,180,1080,False,False,False,prisión de seis meses a tres años
+414,Artículo 321,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+415,Artículo 321,inhabEspecial,360,1800,False,False,False,inhabilitación especial para profesión u oficio por tiempo de uno a cinco años
+416,Artículo 322,prision,180,720,False,False,False,prisión de seis meses a dos años
+417,Artículo 322,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+418,Artículo 323,prision,180,1080,False,False,False,prisión de seis meses a tres años
+419,Artículo 323,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+420,Artículo 325,prision,180,720,False,False,False,prisión de seis meses a dos años
+421,Artículo 325,multa,300,420,False,False,False,multa de diez a catorce meses
+422,Artículo 325,inhabEspecial,360,720,False,False,False,inhabilitación especial para profesión u oficio por tiempo de uno a dos años
+423,Artículo 325,prision,720,1800,False,False,False,prisión de dos a cinco años
+424,Artículo 325,multa,240,720,False,False,False,multa de ocho a veinticuatro meses
+425,Artículo 325,inhabEspecial,360,1080,False,False,False,inhabilitación especial para profesión u oficio por tiempo de uno a tres años
+426,Artículo 326,multa,180,540,False,False,False,multa de seis a dieciocho meses
+427,Artículo 326,inhabEspecial,90,360,False,False,False,inhabilitación especial para profesión u oficio por tiempo de tres meses a un año
+428,Artículo 328,multa,360,1080,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de uno a tres años
+429,Artículo 328,multa,180,720,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de seis meses a dos años
+430,Artículo 329,prision,180,1080,False,False,False,prisión de seis meses a tres años
+431,Artículo 329,multa,240,720,False,False,False,multa de ocho a veinticuatro meses
+432,Artículo 330,prision,360,1440,False,False,False,prisión de uno a cuatro años
+433,Artículo 330,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+434,Artículo 332,prision,180,720,False,False,False,prisión de seis meses a dos años
+435,Artículo 332,multa,240,720,False,False,False,multa de ocho a veinticuatro meses
+436,Artículo 332,inhabEspecial,180,720,False,False,False,inhabilitación especial para profesión u oficio por tiempo de seis meses a dos años
+437,Artículo 332,prision,90,360,False,False,False,prisión de tres meses a un año
+438,Artículo 332,multa,120,240,False,False,False,multa de cuatro a ocho meses
+439,Artículo 332,inhabEspecial,90,720,False,False,False,inhabilitación especial para profesión u oficio por tiempo de tres meses a dos años
+440,Artículo 333,prision,120,720,False,False,False,prisión de cuatro meses a dos años
+441,Artículo 333,multa,240,720,False,False,False,multa de ocho a veinticuatro meses
+442,Artículo 333,inhabEspecial,360,1080,False,False,False,inhabilitación especial para profesión u oficio por tiempo de uno a tres años
+443,Artículo 334,prision,180,720,False,False,False,prisión de seis meses a dos años
+444,Artículo 334,multa,240,720,False,False,False,multa de ocho a veinticuatro meses
+445,Artículo 334,inhabEspecial,720,1440,False,False,False,inhabilitación especial para el ejercicio del derecho de cazar o pescar por tiempo de dos a cuatro años
+446,Artículo 334,prision,90,360,False,False,False,prisión de tres meses a un año
+447,Artículo 334,multa,120,240,False,False,False,multa de cuatro a ocho meses
+448,Artículo 334,inhabEspecial,90,720,False,False,False,inhabilitación especial para el ejercicio del derecho de cazar o pescar por tiempo de tres meses a dos años
+449,Artículo 335,multa,240,360,False,False,False,multa de ocho a doce meses
+450,Artículo 335,inhabEspecial,720,1800,False,False,False,inhabilitación especial para el ejercicio del derecho de cazar o pescar por tiempo de dos a cinco años
+451,Artículo 335,multa,120,240,False,False,False,multa de cuatro a ocho meses
+452,Artículo 335,prision,180,720,False,False,False,prisión de seis meses a dos años
+453,Artículo 336,prision,120,720,False,False,False,prisión de cuatro meses a dos años
+454,Artículo 336,multa,240,720,False,False,False,multa de ocho a veinticuatro meses
+455,Artículo 336,inhabEspecial,360,1080,False,False,False,inhabilitación especial para el ejercicio del derecho a cazar o pescar por tiempo de uno a tres años
+456,Artículo 340 bis,prision,90,540,False,False,False,prisión de tres a dieciocho meses
+457,Artículo 340 bis,multa,180,360,False,False,False,multa de seis a doce meses
+458,Artículo 340 bis,inhabEspecial,360,1080,False,False,False,inhabilitación especial de uno a tres años
+459,Artículo 340 bis,prision,90,360,False,False,False,prisión de tres a doce meses
+460,Artículo 340 bis,multa,90,180,False,False,False,multa de tres a seis meses
+461,Artículo 340 bis,inhabEspecial,360,1080,False,False,False,inhabilitación especial de uno a tres años
+462,Artículo 340 bis,prision,360,720,False,False,False,prisión de doce a veinticuatro meses
+463,Artículo 340 bis,inhabEspecial,720,1440,False,False,False,inhabilitación especial de dos a cuatro años
+464,Artículo 340 bis,prision,180,540,False,False,False,prisión de seis a dieciocho meses
+465,Artículo 340 bis,multa,540,720,False,False,False,multa de dieciocho a veinticuatro meses
+466,Artículo 340 bis,inhabEspecial,720,1440,False,False,False,inhabilitación especial de dos a cuatro años
+467,Artículo 340 bis,multa,30,60,False,False,False,multa de uno a dos meses
+468,Artículo 340 bis,trabajos,1,30,False,False,False,trabajos en beneficio de la comunidad de uno a treinta días
+469,Artículo 340 bis,inhabEspecial,90,360,False,False,False,inhabilitación especial de tres meses a un año
+470,Artículo 340 ter,multa,30,180,False,False,False,multa de uno a seis meses
+471,Artículo 340 ter,trabajos,31,90,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a noventa días
+472,Artículo 340 ter,inhabEspecial,360,1080,False,False,False,inhabilitación especial de uno a tres años
+473,Artículo 340 quater ,multa,360,1080,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de uno a tres años
+474,Artículo 340 quater ,multa,180,720,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de seis meses a dos años
+475,Artículo 341,prision,5400,7200,False,False,False,prisión de quince a veinte años
+476,Artículo 341,inhabEspecial,3600,7200,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio por tiempo de diez a veinte años"
+477,Artículo 342,prision,1440,3600,False,False,False,prisión de cuatro a diez años
+478,Artículo 342,inhabEspecial,2160,3600,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio por tiempo de seis a diez años"
+479,Artículo 343,prision,2160,4320,False,False,False,prisión de seis a doce años
+480,Artículo 343,inhabEspecial,2160,3600,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio por tiempo de seis a diez años"
+481,Artículo 343,multa,720,1800,True,False,False,multa de dos a cinco años
+482,Artículo 345,prision,360,1800,False,False,False,prisión de uno a cinco años
+483,Artículo 345,multa,180,540,False,False,False,multa de seis a dieciocho meses
+484,Artículo 345,inhabEspecial,360,1080,False,False,False,inhabilitación especial para profesión u oficio por tiempo de uno a tres años
+485,Artículo 346,prision,3600,7200,False,False,False,prisión de diez a veinte años
+486,Artículo 347,prision,360,1440,False,False,False,prisión de uno a cuatro años
+487,Artículo 348,prision,180,1080,False,False,False,prisión de seis meses a tres años
+488,Artículo 348,multa,360,720,,False,False,multa de doce a veinticuatro meses
+489,Artículo 348,inhabEspecial,2160,4320,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio por tiempo de seis a doce años"
+490,Artículo 348,prision,180,1080,False,False,False,prisión de seis meses a tres años
+491,Artículo 348,multa,360,720,,False,False,multa de doce a veinticuatro meses
+492,Artículo 348,inhabEspecial,2160,4320,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio de seis a doce años"
+493,Artículo 348,multa,360,1080,True,False,False,multa de uno a tres años
+494,Artículo 348,prision,180,360,False,False,False,prisión de seis meses a un año
+495,Artículo 348,multa,180,360,,False,False,multa de seis a doce meses
+496,Artículo 348,inhabEspecial,1080,2160,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio por tiempo de tres a seis años"
+497,Artículo 349,prision,180,720,False,False,False,prisión de seis meses a dos años
+498,Artículo 349,multa,180,360,False,False,False,multa de seis a doce meses
+499,Artículo 349,inhabEspecial,1080,2160,False,False,False,"inhabilitación especial para el empleo o cargo público, profesión u oficio por tiempo de tres a seis años"
+500,Artículo 351,prision,3600,7200,False,False,False,prisión de diez a veinte años
+501,Artículo 352,prision,360,1800,False,False,False,prisión de uno a cinco años
+502,Artículo 352,multa,360,540,False,False,False,multa de doce a dieciocho meses
+503,Artículo 352,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+504,Artículo 353,prision,1080,2160,False,False,False,prisión de tres a seis años
+505,Artículo 353,multa,540,720,False,False,False,multa de dieciocho a veinticuatro meses
+506,Artículo 354,prision,180,360,False,False,False,prisión de seis meses a un año
+507,Artículo 354,multa,180,360,False,False,False,multa de seis a doce meses
+508,Artículo 356,prision,180,720,False,False,False,prisión de seis meses a dos años
+509,Artículo 356,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+510,Artículo 357,prision,360,1440,False,False,False,prisión de uno a cuatro años
+511,Artículo 359,prision,180,1080,False,False,False,prisión de seis meses a tres años
+512,Artículo 359,multa,180,360,False,False,False,multa de seis a doce meses
+513,Artículo 359,inhabEspecial,180,720,False,False,False,inhabilitación especial para profesión o industria por tiempo de seis meses a dos años
+514,Artículo 360,multa,180,360,False,False,False,multa de seis a doce meses
+515,Artículo 361,prision,180,1080,False,False,False,prisión de seis meses a tres años
+516,Artículo 361,multa,180,360,False,False,False,multa de seis a doce meses
+517,Artículo 361,inhabEspecial,180,1080,False,False,False,inhabilitación especial para profesión u oficio de seis meses a tres años
+518,Artículo 361 bis,multa,180,360,False,False,False,multa de seis a doce meses
+519,Artículo 361 bis,prision,360,1080,False,False,False,prisión de uno a tres años
+520,Artículo 362,prision,180,1440,False,False,False,prisión de seis meses a cuatro años
+521,Artículo 362,multa,180,540,False,False,False,multa de seis a dieciocho meses
+522,Artículo 362,inhabEspecial,360,1080,False,False,False,inhabilitación especial para profesión u oficio de uno a tres años
+523,Artículo 362 bis,prision,180,1440,False,False,False,prisión de seis meses a cuatro años
+524,Artículo 362 bis,multa,180,540,False,False,False,multa de seis a dieciocho meses
+525,Artículo 362 bis,inhabEspecial,360,1080,False,False,False,inhabilitación especial para profesión u oficio de uno a tres años
+526,Artículo 362 ter,multa,180,360,False,False,False,multa de seis a doce meses
+527,Artículo 362 ter,inhabEspecial,180,720,False,False,False,inhabilitación especial para profesión u oficio de seis meses a dos años
+528,Artículo 362 quinquies,prision,180,720,False,False,False,prisión de seis meses a dos años
+529,Artículo 362 quinquies,multa,180,540,False,False,False,multa de seis a dieciocho meses
+530,Artículo 362 quinquies,inhabEspecial,720,1800,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio, de dos a cinco años"
+531,Artículo 363,prision,360,1440,False,False,False,prisión de uno a cuatro años
+532,Artículo 363,multa,180,360,False,False,False,multa de seis a doce meses
+533,Artículo 363,inhabEspecial,1080,2160,False,False,False,"inhabilitación especial para profesión, oficio, industria o comercio por tiempo de tres a seis años"
+534,Artículo 364,inhabEspecial,2160,3600,False,False,False,"inhabilitación especial para profesión, oficio, industria o comercio de seis a diez años"
+535,Artículo 365,prision,720,2160,False,False,False,prisión de dos a seis años
+536,Artículo 366,multa,360,1080,True,False,False,multa de uno a tres años
+537,Artículo 368,prision,1080,2160,False,False,False,prisión de tres a seis años
+538,Artículo 368,prision,360,1080,False,False,False,prisión de uno a tres años
+539,Artículo 369 bis,prision,3240,4320,False,False,False,prisión de nueve a doce años
+540,Artículo 369 bis,multa,720,1800,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de dos a cinco años
+541,Artículo 369 bis,multa,360,1080,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de uno a tres años
+542,Artículo 371,prision,1080,2160,False,False,False,prisión de tres a seis años
+543,Artículo 371,inhabEspecial,1080,2160,False,False,False,inhabilitación especial del reo para el ejercicio de su profesión o industria por tiempo de tres a seis años
+544,Artículo 372,inhabEspecial,1080,3600,False,False,False,"bilitación especial para empleo o cargo público, profesión u oficio, industria o comercio, de tres a diez años"
+545,Artículo 372,inhabAbsoluta,3600,7200,False,False,False,inhabilitación absoluta de diez a veinte años
+546,Artículo 379,prision,90,180,False,False,False,prisión de tres a seis meses
+547,Artículo 379,multa,180,360,False,False,False,multa de seis a doce meses
+548,Artículo 379,trabajos,31,90,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a noventa días
+549,Artículo 380,prision,180,720,False,False,False,prisión de seis meses a dos años
+550,Artículo 381,prision,720,1800,False,False,False,prisión de dos a cinco años
+551,Artículo 381,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+552,Artículo 381,conducir,2160,3600,False,False,False,privación del derecho a conducir vehículos a motor y ciclomotores durante un período de seis a diez años
+553,Artículo 381,prision,360,720,False,False,False,prisión de uno a dos años
+554,Artículo 381,multa,180,360,False,False,False,multa de seis a doce meses
+555,Artículo 382 bis,prision,180,1440,False,False,False,prisión de seis meses a cuatro años
+556,Artículo 382 bis,conducir,360,1440,False,False,False,privación del derecho a conducir vehículos a motor y ciclomotores de uno a cuatro años
+557,Artículo 382 bis,conducir,180,720,False,False,False,privación del derecho a conducir vehículos a motor y ciclomotores de seis meses a dos años
+558,Artículo 383,prision,180,360,False,False,False,prisión de seis meses a un año
+559,Artículo 384,prision,90,180,False,False,False,prisión de tres a seis meses
+560,Artículo 384,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+561,Artículo 384,trabajos,31,90,False,False,False,trabajos en beneficio de la comunidad de treinta y uno a noventa días
+562,Artículo 385,prision,180,720,False,False,False,prisión de seis meses a dos años
+563,Artículo 385,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+564,Artículo 385,trabajos,10,40,False,False,False,trabajos en beneficio de la comunidad de diez a cuarenta días
+565,Artículo 386,prision,2880,4320,False,False,False,prisión de ocho a doce años
+566,Artículo 386,prision,90,180,False,False,False,prisión de tres a seis meses
+567,Artículo 386,multa,180,720,,False,False,multa de seis a veinticuatro meses
+568,Artículo 386,multa,30,90,,False,False,multa de uno a tres meses
+569,Artículo 389,prision,180,1080,False,False,False,prisión de seis meses a tres años
+570,Artículo 389,prision,90,180,False,False,False,prisión de tres a seis meses
+571,Artículo 389,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+572,Artículo 389,multa,30,90,False,False,False,multa de uno a tres meses
+573,Artículo 390,prision,1080,2160,False,False,False,prisión de tres a seis años
+574,Artículo 390,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+575,Artículo 390,inhabEspecial,720,2160,False,False,False,inhabilitación especial por tiempo de dos a seis años
+576,Artículo 391,multa,180,360,False,False,False,multa de seis a doce meses
+577,Artículo 391,suspension,180,360,False,False,False,suspensión de empleo o cargo público por tiempo de seis meses a un año
+578,Artículo 392,prision,180,1080,False,False,False,prisión de seis meses a tres años
+579,Artículo 392,multa,180,360,False,False,False,multa de seis a doce meses
+580,Artículo 392,prision,180,360,False,False,False,prisión de seis meses a un año
+581,Artículo 392,multa,90,180,False,False,False,multa de tres a seis meses
+582,Artículo 394,prision,180,1080,False,False,False,prisión de seis meses a tres años
+583,Artículo 394,inhabEspecial,720,2160,False,False,False,inhabilitación especial por tiempo de dos a seis años
+584,Artículo 395,prision,180,720,False,False,False,prisión de seis meses a dos años
+585,Artículo 397,multa,90,360,False,False,False,multa de tres a doce meses
+586,Artículo 399,multa,90,180,False,False,False,multa de tres a seis meses
+587,Artículo 399 bis,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+588,Artículo 399 bis,multa,720,1800,True,False,False,multa de dos a cinco años
+589,Artículo 399 bis,prision,720,1800,False,False,False,prisión de dos a cinco años
+590,Artículo 399 bis,prision,360,720,False,False,False,prisión de uno a dos años
+591,Artículo 401,prision,180,1080,False,False,False,prisión de seis meses a tres años
+592,Artículo 402,prision,360,1080,False,False,False,prisión de uno a tres años
+593,Artículo 402 bis,multa,30,90,False,False,False,multa de uno a tres meses
+594,Artículo 403,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+595,Artículo 403,multa,180,360,False,False,False,multa de seis a doce meses
+596,Artículo 403,prision,180,720,False,False,False,prisión de seis meses a dos años
+597,Artículo 405,multa,90,240,False,False,False,multa de tres a ocho meses
+598,Artículo 405,suspension,360,1080,False,False,False,suspensión de empleo o cargo público por tiempo de uno a tres años
+599,Artículo 407,prision,360,1440,False,False,False,prisión de uno a cuatro años
+600,Artículo 407,inhabAbsoluta,2160,3600,False,False,False,inhabilitación absoluta para empleo o cargo público por tiempo de seis a diez años
+601,Artículo 407,inhabEspecial,360,1080,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de uno a tres años
+602,Artículo 408,inhabEspecial,180,720,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de seis meses a dos años
+603,Artículo 409,multa,240,360,False,False,False,multa de ocho a doce meses
+604,Artículo 409,suspension,180,720,False,False,False,suspensión de empleo o cargo público por tiempo de seis meses a dos años
+605,Artículo 409,multa,240,360,False,False,False,multa de ocho a doce meses
+606,Artículo 410,multa,90,360,False,False,False,multa de tres a doce meses
+607,Artículo 410,inhabEspecial,180,720,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de seis meses a dos años
+608,Artículo 411,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+609,Artículo 411,inhabEspecial,360,1080,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de uno a tres años
+610,Artículo 412,multa,90,360,False,False,False,multa de tres a doce meses
+611,Artículo 412,suspension,180,720,False,False,False,suspensión de empleo o cargo público por tiempo de seis meses a dos años
+612,Artículo 412,multa,360,540,False,False,False,multa de doce a dieciocho meses
+613,Artículo 412,suspension,720,1080,False,False,False,suspensión de empleo o cargo público por tiempo de dos a tres años
+614,Artículo 412,multa,540,720,False,False,False,multa de dieciocho a veinticuatro meses
+615,Artículo 412,inhabEspecial,1080,2160,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de tres a seis años
+616,Artículo 412,multa,360,540,False,False,False,multa de doce a dieciocho meses
+617,Artículo 412,suspension,360,1080,False,False,False,suspensión de empleo o cargo público de uno a tres años
+618,Artículo 412,multa,90,360,False,False,False,multa de tres a doce meses
+619,Artículo 412,suspension,180,720,False,False,False,suspensión de empleo o cargo público por tiempo de seis meses a dos años
+620,Artículo 413,prision,360,1440,False,False,False,prisión de uno a cuatro años
+621,Artículo 413,multa,210,720,False,False,False,multa de siete a veinticuatro meses
+622,Artículo 413,inhabEspecial,1080,2160,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de tres a seis años
+623,Artículo 414,prision,180,360,False,False,False,prisión de seis meses a un año
+624,Artículo 414,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+625,Artículo 414,inhabEspecial,360,1080,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de uno a tres años
+626,Artículo 414,multa,180,540,False,False,False,multa de seis a dieciocho meses
+627,Artículo 415,multa,180,360,False,False,False,multa de seis a doce meses
+628,Artículo 415,inhabEspecial,360,1080,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de uno a tres años
+629,Artículo 417,multa,360,540,False,False,False,multa de doce a dieciocho meses
+630,Artículo 417,inhabEspecial,360,1080,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de uno a tres años
+631,Artículo 417,prision,360,1080,False,False,False,prisión de uno a tres años
+632,Artículo 417,inhabEspecial,1080,1800,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de tres a cinco años
+633,Artículo 417,prision,720,1440,False,False,False,prisión de dos a cuatro años
+634,Artículo 417,multa,360,540,False,False,False,multa de doce a dieciocho meses
+635,Artículo 417,suspension,360,1080,False,False,False,suspensión de empleo o cargo público por tiempo de uno a tres años
+636,Artículo 418,prision,360,2160,False,False,False,prisión de uno a seis años
+637,Artículo 419,prision,1080,2160,False,False,False,prisión de tres a seis años
+638,Artículo 419,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+639,Artículo 420,prision,720,1440,False,False,False,prisión de dos a cuatro años
+640,Artículo 420,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+641,Artículo 422,prision,180,360,False,False,False,prisión de seis meses a un año
+642,Artículo 425,prision,180,360,False,False,False,prisión de seis meses a un año
+643,Artículo 427 bis,multa,720,1800,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de dos a cinco años
+644,Artículo 427 bis,multa,360,1080,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de uno a tres años
+645,Artículo 427 bis,multa,180,720,"<re.Match object; span=(0, 8), match='c) Multa'>",False,False,Multa de seis meses a dos años
+646,Artículo 428,prision,180,720,False,False,False,prisión de seis meses a dos años
+647,Artículo 429,prision,180,720,False,False,False,prisión de seis meses a dos años
+648,Artículo 430,prision,180,360,False,False,False,prisión de seis meses a un año
+649,Artículo 430,multa,180,720,True,False,False,multa de seis meses a dos años
+650,Artículo 432,prision,720,2160,False,False,False,prisión de dos a seis años
+651,Artículo 432,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+652,Artículo 432,inhabAbsoluta,3600,7200,False,False,False,inhabilitación absoluta por tiempo de diez a veinte años
+653,Artículo 432,prision,360,720,False,False,False,prisión de uno a dos años
+654,Artículo 432,inhabEspecial,360,1800,False,False,False,nhabilitación especial para cargo o empleo público y derecho de sufragio pasivo por tiempo de uno a cinco años
+655,Artículo 432 bis,prision,180,1080,False,False,False,prisión de seis meses a tres años
+656,Artículo 432 bis,suspension,360,1440,False,False,False,suspensión de empleo o cargo público de uno a cuatro años
+657,Artículo 433,prision,360,1440,False,False,False,prisión de uno a cuatro años
+658,Artículo 433,inhabEspecial,720,2160,False,False,False,inhabilitación especial de empleo o cargo público de dos a seis años
+659,Artículo 433,multa,90,360,False,False,False,multa de tres a doce meses
+660,Artículo 433 bis,inhabEspecial,360,3600,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de uno a diez años
+661,Artículo 433 bis,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+662,Artículo 433 bis,prision,360,1440,False,False,False,prisión de uno a cuatro años
+663,Artículo 433 bis,inhabEspecial,1080,3600,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de tres a diez años
+664,Artículo 433 bis,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+665,Artículo 435,multa,720,1800,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de dos a cinco años
+666,Artículo 435,multa,360,1080,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de uno a tres años
+667,Artículo 435,multa,180,720,"<re.Match object; span=(0, 8), match='c) Multa'>",False,False,Multa de seis meses a dos años
+668,Artículo 436,prision,720,2160,False,False,False,prisión de dos a seis años
+669,Artículo 437,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+670,Artículo 437,suspension,180,1440,False,False,False,suspensión de empleo o cargo público por tiempo de seis meses a cuatro años
+671,Artículo 438 bis,prision,180,1080,False,False,False,prisión de seis meses a tres años
+672,Artículo 439,prision,180,720,False,False,False,prisión de seis meses a dos años
+673,Artículo 439,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+674,Artículo 440,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+675,Artículo 441,multa,180,360,False,False,False,multa de seis a doce meses
+676,Artículo 441,suspension,720,1800,False,False,False,suspensión de empleo o cargo público por tiempo de dos a cinco años
+677,Artículo 442,prision,360,1080,False,False,False,prisión de uno a tres años
+678,Artículo 442,prision,360,2160,False,False,False,prisión de uno a seis años
+679,Artículo 443,prision,360,720,False,False,False,prisión de uno a dos años
+680,Artículo 443,prision,360,1440,False,False,False,prisión de uno a cuatro años
+681,Artículo 443,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta por tiempo de seis a doce años
+682,Artículo 446,prision,360,1440,False,False,False,prisión de uno a cuatro años
+683,Artículo 446,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+684,Artículo 446,inhabAbsoluta,3600,7200,False,False,False,inhabilitación absoluta por tiempo de diez a veinte años
+685,Artículo 446,multa,180,360,False,False,False,multa de seis a doce meses
+686,Artículo 446,inhabEspecial,2160,3600,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de seis a diez años
+687,Artículo 446,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+688,Artículo 446,inhabEspecial,3600,7200,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de diez a veinte años
+689,Artículo 447,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de dos a seis años
+690,Artículo 448,inhabEspecial,180,1440,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de seis meses a cuatro años
+691,Artículo 450,prision,180,720,False,False,False,prisión de seis meses a dos años
+692,Artículo 450,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+693,Artículo 451,prision,180,1080,False,False,False,prisión de seis meses a tres años
+694,Artículo 451,inhabEspecial,720,1440,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de dos a cuatro años
+695,Artículo 451,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta por tiempo de seis a doce años
+696,Artículo 452,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+697,Artículo 455,multa,180,360,False,False,False,multa de seis a doce meses
+698,Artículo 456,prision,180,720,False,False,False,prisión de seis meses a dos años
+699,Artículo 456,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+700,Artículo 456,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+701,Artículo 456,multa,90,180,False,False,False,multa de tres a seis meses
+702,Artículo 457,multa,180,360,False,False,False,multa de seis a doce meses
+703,Artículo 458,prision,180,720,False,False,False,prisión de seis meses a dos años
+704,Artículo 458,multa,90,180,False,False,False,multa de tres a seis meses
+705,Artículo 458,prision,360,1080,False,False,False,prisión de uno a tres años
+706,Artículo 458,multa,180,360,False,False,False,multa de seis a doce meses
+707,Artículo 459,inhabEspecial,2160,4320,False,False,False,"inhabilitación especial para profesión u oficio, empleo o cargo público, por tiempo de seis a doce años"
+708,Artículo 460,multa,180,360,False,False,False,multa de seis a doce meses
+709,Artículo 460,suspension,180,1080,False,False,False,"suspensión de empleo o cargo público, profesión u oficio, de seis meses a tres años"
+710,Artículo 461,inhabEspecial,720,1440,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio, por tiempo de dos a cuatro años"
+711,Artículo 463,prision,90,180,False,False,False,prisión de tres a seis meses
+712,Artículo 463,inhabEspecial,720,1440,False,False,False,"inhabilitación especial para empleo o cargo público, profesión u oficio, por tiempo de dos a cuatro años"
+713,Artículo 463,prision,90,180,False,False,False,prisión de tres a seis meses
+714,Artículo 463,inhabEspecial,720,1440,False,False,False,inhabilitación especial por tiempo de dos a cuatro años
+715,Artículo 464,prision,360,1440,False,False,False,prisión de uno a cuatro años
+716,Artículo 464,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+717,Artículo 465,prision,180,720,False,False,False,prisión de seis meses a dos años
+718,Artículo 465,multa,210,360,False,False,False,multa de siete a doce meses
+719,Artículo 465,inhabEspecial,1080,2160,False,False,False,"inhabilitación especial para su profesión, empleo o cargo público de tres a seis años"
+720,Artículo 465,multa,90,180,False,False,False,multa de tres a seis meses
+721,Artículo 466,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+722,Artículo 466,inhabEspecial,360,1440,False,False,False,"inhabilitación especial para empleo, cargo público, profesión u oficio de uno a cuatro años"
+723,Artículo 467,multa,180,360,False,False,False,multa de seis a doce meses
+724,Artículo 467,inhabEspecial,720,1440,False,False,False,inhabilitación especial para su profesión de dos a cuatro años
+725,Artículo 467,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+726,Artículo 467,inhabEspecial,360,1440,False,False,False,"inhabilitación especial para empleo, cargo público, profesión u oficio de uno a cuatro años"
+727,Artículo 467,multa,180,360,False,False,False,multa de seis a doce meses
+728,Artículo 467,inhabEspecial,180,720,False,False,False,inhabilitación especial para su profesión de seis meses a dos años
+729,Artículo 468,prision,180,360,False,False,False,prisión de seis meses a un año
+730,Artículo 468,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+731,Artículo 468,prision,180,360,False,False,False,prisión de seis meses a un año
+732,Artículo 468,multa,180,360,False,False,False,multa de seis a doce meses
+733,Artículo 469,prision,180,1440,False,False,False,prisión de seis meses a cuatro años
+734,Artículo 470,prision,180,360,False,False,False,prisión de seis meses a un año
+735,Artículo 470,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+736,Artículo 470,prision,180,1440,False,False,False,prisión de seis meses a cuatro años
+737,Artículo 470,multa,90,180,False,False,False,multa de tres a seis meses
+738,Artículo 471,inhabEspecial,2160,3600,False,False,False,inhabilitación especial para empleo o cargo público de seis a diez años
+739,Artículo 471,inhabEspecial,1080,2160,False,False,False,inhabilitación especial para empleo o cargo público de tres a seis años
+740,Artículo 471 bis,prision,180,720,False,False,False,prisión de seis meses a dos años
+741,Artículo 471 bis,prision,720,1440,False,False,False,prisión de dos a cuatro años
+742,Artículo 471 bis,prision,1440,1800,False,False,False,prisión de cuatro a cinco años
+743,Artículo 471 bis,prision,180,720,False,False,False,prisión de seis meses a dos años
+744,Artículo 471 bis,prision,360,1440,False,False,False,prisión de uno a cuatro años
+745,Artículo 471 bis,prision,360,1440,False,False,False,prisión de uno a cuatro años
+746,Artículo 471 bis,prision,360,1440,False,False,False,prisión de uno a cuatro años
+747,Artículo 471 bis,prision,720,1800,False,False,False,prisión de dos a cinco años
+748,Artículo 473,prision,5400,9000,False,True,False,prisión de quince a veinticinco años
+749,Artículo 473,prision,3600,5400,False,False,False,prisión de diez a quince años
+750,Artículo 473,inhabAbsoluta,3600,5400,False,False,False,inhabilitación absoluta de diez a quince años
+751,Artículo 473,prision,1800,3600,False,False,False,prisión de cinco a diez años
+752,Artículo 473,inhabEspecial,2160,3600,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de seis a diez años
+753,Artículo 473,prision,9000,10800,False,True,False,"prisión serán, respectivamente, de veinticinco a treinta años"
+754,Artículo 475,prision,1800,3600,False,False,False,prisión de cinco a diez años
+755,Artículo 475,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta por tiempo de seis a doce años
+756,Artículo 476,prision,720,1800,False,False,False,prisión de dos a cinco años
+757,Artículo 476,inhabAbsoluta,2160,3600,False,False,False,inhabilitación absoluta de seis a diez años
+758,Artículo 478,inhabAbsoluta,5400,7200,False,False,False,inhabilitación absoluta por tiempo de quince a veinte años
+759,Artículo 482,inhabAbsoluta,4320,7200,False,False,False,inhabilitación absoluta de doce a veinte años
+760,Artículo 483,inhabEspecial,2160,4320,False,False,False,inhabilitación especial para empleo o cargo público de seis a doce años
+761,Artículo 484,inhabAbsoluta,2160,4320,False,False,False,inhabilitación absoluta de seis a doce años
+762,Artículo 485,prision,7200,9000,False,True,False,prisión de veinte a veinticinco años
+763,Artículo 485,prision,9000,10800,False,True,False,prisión de veinticinco a treinta años
+764,Artículo 486,prision,5400,7200,False,False,False,prisión de quince a veinte años
+765,Artículo 486,prision,2880,5400,False,False,False,prisión de ocho a quince años
+766,Artículo 486,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+767,Artículo 487,prision,5400,7200,False,False,False,prisión de quince a veinte años
+768,Artículo 489,prision,2880,4320,False,False,False,prisión de ocho a doce años
+769,Artículo 490,prision,1080,2160,False,False,False,prisión de tres a seis años
+770,Artículo 490,prision,1080,2160,False,False,False,prisión de tres a seis años
+771,Artículo 490,prision,360,1080,False,False,False,prisión de uno a tres años
+772,Artículo 490,prision,180,720,False,False,False,prisión de seis meses a dos años
+773,Artículo 490,multa,180,360,False,False,False,multa de seis a doce meses
+774,Artículo 491,multa,120,600,False,False,False,multa de cuatro a veinte meses
+775,Artículo 491,multa,180,720,False,False,False,multa de seis a veinticuatro meses
+776,Artículo 492,prision,3600,5400,False,False,False,prisión de diez a quince años
+777,Artículo 492,inhabAbsoluta,3600,5400,False,False,False,inhabilitación absoluta por tiempo de diez a quince años
+778,Artículo 493,prision,1080,1800,False,False,False,prisión de tres a cinco años
+779,Artículo 494,prision,180,360,False,False,False,prisión de seis meses a un año
+780,Artículo 494,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+781,Artículo 495,prision,1080,1800,False,False,False,prisión de tres a cinco años
+782,Artículo 496,multa,360,540,False,False,False,multa de doce a dieciocho meses
+783,Artículo 497,prision,180,360,False,False,False,prisión de seis meses a un año
+784,Artículo 497,multa,180,360,False,False,False,multa de seis a doce meses
+785,Artículo 498,prision,1080,1800,False,False,False,prisión de tres a cinco años
+786,Artículo 499,inhabEspecial,3600,7200,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de diez a veinte años
+787,Artículo 500,inhabEspecial,2160,4320,False,False,False,inhabilitación especial para empleo o cargo público de seis a doce años
+788,Artículo 501,inhabEspecial,3600,7200,False,False,False,inhabilitación especial para empleo o cargo público de diez a veinte años
+789,Artículo 502,suspension,180,720,False,False,False,suspensión de empleo o cargo público por tiempo de seis meses a dos años
+790,Artículo 502,prision,180,360,False,False,False,prisión de seis meses a un año
+791,Artículo 503,prision,720,1440,False,False,False,prisión de dos a cuatro años
+792,Artículo 504,multa,360,540,False,False,False,multa de doce a dieciocho meses
+793,Artículo 504,prision,1080,1800,False,False,False,prisión de tres a cinco años
+794,Artículo 504,multa,360,540,False,False,False,multa de doce a dieciocho meses
+795,Artículo 505,prision,180,360,False,False,False,prisión de seis meses a un año
+796,Artículo 506,prision,360,1080,False,False,False,prisión de uno a tres años
+797,Artículo 506,multa,180,360,False,False,False,multa de seis a doce meses
+798,Artículo 506,inhabEspecial,2160,4320,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de seis a doce años
+799,Artículo 507,prision,180,360,False,False,False,prisión de seis meses a un año
+800,Artículo 507,multa,90,180,False,False,False,multa de tres a seis meses
+801,Artículo 507,suspension,360,1080,False,False,False,suspensión de empleo o cargo público por tiempo de uno a tres años
+802,Artículo 508,prision,180,360,False,False,False,prisión de seis meses a un año
+803,Artículo 508,multa,90,240,False,False,False,multa de tres a ocho meses
+804,Artículo 508,suspension,360,1080,False,False,False,suspensión de empleo o cargo público por tiempo de uno a tres años
+805,Artículo 508,prision,360,720,False,False,False,prisión de uno a dos años
+806,Artículo 508,multa,120,300,False,False,False,multa de cuatro a diez meses
+807,Artículo 508,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de dos a seis años
+808,Artículo 509,multa,90,300,False,False,False,multa de tres a diez meses
+809,Artículo 509,inhabEspecial,180,360,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de seis meses a un año
+810,Artículo 510,prision,360,1440,False,False,False,prisión de uno a cuatro años
+811,Artículo 510,multa,180,360,False,False,False,multa de seis a doce meses
+812,Artículo 510,prision,180,720,False,False,False,prisión de seis meses a dos años
+813,Artículo 510,multa,180,360,False,False,False,multa de seis a doce meses
+814,Artículo 510,multa,180,360,False,False,False,multa de seis a doce meses
+815,Artículo 510 bis,multa,720,1800,True,False,False,multa de dos a cinco años
+816,Artículo 511,prision,180,720,False,False,False,prisión de seis meses a dos años
+817,Artículo 511,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+818,Artículo 511,inhabEspecial,360,1080,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de uno a tres años
+819,Artículo 511,inhabEspecial,720,1440,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de dos a cuatro años
+820,Artículo 511,inhabEspecial,360,1080,False,False,False,inhabilitación especial tendrá una duración de uno a tres años
+821,Artículo 514,prision,360,1080,False,False,False,prisión de uno a tres años
+822,Artículo 514,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+823,Artículo 514,prision,360,720,False,False,False,prisión de uno a dos años
+824,Artículo 514,multa,180,360,False,False,False,multa de seis a doce meses
+825,Artículo 514,prision,720,1080,False,False,False,prisión de dos a tres años
+826,Artículo 514,prision,90,180,False,False,False,prisión de tres a seis meses
+827,Artículo 514,prision,180,360,False,False,False,prisión de seis meses a un año
+828,Artículo 514,multa,180,360,False,False,False,multa de seis a doce meses
+829,Artículo 517,prision,720,1440,False,False,False,prisión de dos a cuatro años
+830,Artículo 517,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+831,Artículo 517,inhabEspecial,2160,4320,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de seis a doce años
+832,Artículo 517,prision,360,1080,False,False,False,prisión de uno a tres años
+833,Artículo 517,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+834,Artículo 518,prision,360,1080,False,False,False,prisión de uno a tres años
+835,Artículo 518,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+836,Artículo 521,inhabAbsoluta,3600,5400,False,False,False,inhabilitación absoluta de diez a quince años
+837,Artículo 522,multa,120,300,False,False,False,multa de cuatro a diez meses
+838,Artículo 523,prision,180,2160,False,False,False,prisión de seis meses a seis años
+839,Artículo 523,multa,120,300,False,False,False,multa de cuatro a diez meses
+840,Artículo 524,prision,180,360,False,False,False,prisión de seis meses a un año
+841,Artículo 525,multa,240,360,False,False,False,multa de ocho a doce meses
+842,Artículo 526,prision,90,150,False,False,False,prisión de tres a cinco meses
+843,Artículo 529,inhabEspecial,180,720,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de seis meses a dos años
+844,Artículo 530,inhabEspecial,1440,2880,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de cuatro a ocho años
+845,Artículo 531,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de dos a seis años
+846,Artículo 532,suspension,180,720,False,False,False,suspensión de empleo o cargo público por tiempo de seis meses a dos años
+847,Artículo 533,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de dos a seis años
+848,Artículo 534,multa,180,360,False,False,False,multa de seis a doce meses
+849,Artículo 534,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público de dos a seis años
+850,Artículo 534,inhabEspecial,2160,4320,False,False,False,inhabilitación especial para empleo o cargo público de seis a doce años
+851,Artículo 534,multa,360,720,False,False,False,multa de doce a veinticuatro meses
+852,Artículo 534,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de dos a seis años
+853,Artículo 535,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público de dos a seis años
+854,Artículo 535,multa,180,540,False,False,False,multa de seis a dieciocho meses
+855,Artículo 536,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público de dos a seis años
+856,Artículo 536,multa,180,540,False,False,False,multa de seis a dieciocho meses
+857,Artículo 537,multa,120,300,False,False,False,multa de cuatro a diez meses
+858,Artículo 537,inhabEspecial,720,1440,False,False,False,inhabilitación especial para empleo o cargo público de dos a cuatro años
+859,Artículo 538,inhabAbsoluta,2160,3600,False,False,False,inhabilitación absoluta de seis a diez años
+860,Artículo 539,inhabEspecial,2880,4320,False,False,False,inhabilitación especial para empleo o cargo público de ocho a doce años
+861,Artículo 539,multa,180,360,False,False,False,multa de seis a doce meses
+862,Artículo 540,inhabEspecial,1440,2880,False,False,False,inhabilitación especial para empleo o cargo público de cuatro a ocho años
+863,Artículo 540,multa,180,270,False,False,False,multa de seis a nueve meses
+864,Artículo 541,inhabEspecial,360,1440,False,False,False,inhabilitación especial para empleo o cargo público de uno a cuatro años
+865,Artículo 541,multa,180,360,False,False,False,multa de seis a doce meses
+866,Artículo 542,inhabEspecial,360,1440,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de uno a cuatro años
+867,Artículo 543,multa,210,360,False,False,False,multa de siete a doce meses
+868,Artículo 550,prision,360,1440,False,False,False,prisión de uno a cuatro años
+869,Artículo 550,multa,90,180,False,False,False,multa de tres a seis meses
+870,Artículo 550,prision,180,1080,False,False,False,prisión de seis meses a tres años
+871,Artículo 550,prision,360,2160,False,False,False,prisión de uno a seis años
+872,Artículo 550,multa,180,360,False,False,False,multa de seis a doce meses
+873,Artículo 556,prision,90,360,False,False,False,prisión de tres meses a un año
+874,Artículo 556,multa,180,540,False,False,False,multa de seis a dieciocho meses
+875,Artículo 556,multa,30,90,False,False,False,multa de uno a tres meses
+876,Artículo 557,prision,180,1080,False,False,False,prisión de seis meses a tres años
+877,Artículo 557,prision,1080,1800,False,False,False,prisión de tres a cinco años
+878,Artículo 557,prision,180,720,False,False,False,prisión de seis meses a dos años
+879,Artículo 557 bis,prision,90,180,False,False,False,prisión de tres a seis meses
+880,Artículo 557 bis,multa,180,360,True,False,False,multa de seis a doce meses
+881,Artículo 558,prision,90,180,False,False,False,prisión de tres a seis meses
+882,Artículo 560,prision,360,1800,False,False,False,prisión de uno a cinco años
+883,Artículo 561,multa,90,540,False,False,False,multa de tres a dieciocho meses
+884,Artículo 562,inhabAbsoluta,3600,5400,False,False,False,inhabilitación absoluta por tiempo de diez a quince años
+885,Artículo 563,prision,360,1080,False,False,False,prisión de uno a tres años
+886,Artículo 564,prision,360,720,False,False,False,prisión de uno a dos años
+887,Artículo 564,prision,180,360,False,False,False,prisión de seis meses a un año
+888,Artículo 564,prision,720,1080,False,False,False,prisión de dos a tres años
+889,Artículo 566,prision,1800,3600,False,False,False,prisión de cinco a diez años
+890,Artículo 566,prision,1080,1800,False,False,False,prisión de tres a cinco años
+891,Artículo 566,prision,720,1440,False,False,False,prisión de dos a cuatro años
+892,Artículo 566,prision,180,720,False,False,False,prisión de seis meses a dos años
+893,Artículo 568,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+894,Artículo 568,prision,1080,1800,False,False,False,prisión de tres a cinco años
+895,Artículo 570 bis,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+896,Artículo 570 bis,prision,1080,2160,False,False,False,prisión de tres a seis años
+897,Artículo 570 bis,prision,720,1800,False,False,False,prisión de dos a cinco años
+898,Artículo 570 bis,prision,360,1080,False,False,False,prisión de uno a tres años
+899,Artículo 570 ter,prision,360,1080,False,False,False,prisión si se trata de uno o más delitos graves y con la de uno a tres años
+900,Artículo 572,prision,2880,5400,False,False,False,prisión de ocho a quince años
+901,Artículo 572,prision,2160,4320,False,False,False,prisión de seis a doce años
+902,Artículo 573 bis,prision,7200,9000,False,True,False,prisión de veinte a veinticinco años
+903,Artículo 573 bis,prision,5400,7200,False,False,False,prisión de quince a veinte años
+904,Artículo 573 bis,prision,3600,5400,False,False,False,prisión de diez a quince años
+905,Artículo 574,prision,2880,5400,False,False,False,prisión de ocho a quince años
+906,Artículo 575,prision,720,1800,False,False,False,prisión de dos a cinco años
+907,Artículo 576,prision,1800,3600,False,False,False,prisión de cinco a diez años
+908,Artículo 577,prision,1800,3600,False,False,False,prisión de cinco a diez años
+909,Artículo 577,multa,540,720,False,False,False,multa de dieciocho a veinticuatro meses
+910,Artículo 577,prision,180,540,False,False,False,prisión de seis a dieciocho meses
+911,Artículo 577,multa,180,360,False,False,False,multa de seis a doce meses
+912,Artículo 578,prision,360,1080,False,False,False,prisión de uno a tres años
+913,Artículo 578,multa,360,540,False,False,False,multa de doce a dieciocho meses
+914,Artículo 580 bis,multa,720,1800,"<re.Match object; span=(0, 8), match='a) Multa'>",False,False,Multa de dos a cinco años
+915,Artículo 580 bis,multa,180,720,"<re.Match object; span=(0, 8), match='b) Multa'>",False,False,Multa de seis meses a dos años
+916,Artículo 581,prision,5400,7200,False,False,False,prisión de quince a veinte años
+917,Artículo 582,prision,4320,7200,False,False,False,prisión de doce a veinte años
+918,Artículo 583,prision,4320,7200,False,False,False,prisión de doce a veinte años
+919,Artículo 584,prision,2160,4320,False,False,False,prisión de seis a doce años
+920,Artículo 588,prision,5400,7200,False,False,False,prisión de quince a veinte años
+921,Artículo 589,prision,360,1080,False,False,False,prisión de uno a tres años
+922,Artículo 590,prision,2880,5400,False,False,False,prisión de ocho a quince años
+923,Artículo 592,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+924,Artículo 593,prision,2880,5400,False,False,False,prisión de ocho a quince años
+925,Artículo 594,prision,180,720,False,False,False,prisión de seis meses a dos años
+926,Artículo 595,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+927,Artículo 596,prision,360,1800,False,False,False,prisión de uno a cinco años
+928,Artículo 596,prision,2880,5400,False,False,False,prisión de ocho a quince años
+929,Artículo 597,multa,180,360,False,False,False,multa de seis a doce meses
+930,Artículo 598,prision,360,1440,False,False,False,prisión de uno a cuatro años
+931,Artículo 600,prision,180,1080,False,False,False,prisión de seis meses a tres años
+932,Artículo 601,prision,180,360,False,False,False,prisión de seis meses a un año
+933,Artículo 602,prision,180,1080,False,False,False,prisión de seis meses a tres años
+934,Artículo 603,prision,720,1800,False,False,False,prisión de dos a cinco años
+935,Artículo 603,inhabEspecial,1080,2160,False,False,False,inhabilitación especial de empleo o cargo público por tiempo de tres a seis años
+936,Artículo 605,prision,5400,7200,False,False,False,prisión de quince a veinte años
+937,Artículo 605,prision,2880,5400,False,False,False,prisión de ocho a quince años
+938,Artículo 606,prision,180,1080,False,False,False,prisión de seis meses a tres años
+939,Artículo 607,prision,2880,5400,False,False,False,prisión de ocho a quince años
+940,Artículo 607,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+941,Artículo 607 bis,prision,1440,2160,False,False,False,"prisión de 12 a 15 años si cometieran una violación, y de cuatro a seis años"
+942,Artículo 607 bis,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+943,Artículo 607 bis,prision,2160,2880,False,False,False,prisión de seis a ocho años
+944,Artículo 607 bis,prision,4320,5400,False,False,False,prisión de doce a quince años
+945,Artículo 607 bis,prision,720,2160,False,False,False,prisión de dos a seis años
+946,Artículo 607 bis,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+947,Artículo 607 bis,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+948,Artículo 609,prision,1440,2880,False,False,False,prisión de cuatro a ocho años
+949,Artículo 611,prision,3600,5400,False,False,False,prisión de diez a quince años
+950,Artículo 612,prision,1080,2520,False,False,False,prisión de tres a siete años
+951,Artículo 613,prision,1440,2160,False,False,False,prisión de cuatro a seis años
+952,Artículo 614,prision,180,720,False,False,False,prisión de seis meses a dos años
+953,Artículo 615 bis,inhabEspecial,720,2160,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de dos a seis años
+954,Artículo 616,inhabAbsoluta,3600,7200,False,False,False,inhabilitación absoluta por tiempo de diez a veinte años
+955,Artículo 616,inhabEspecial,360,3600,False,False,False,inhabilitación especial para empleo o cargo público por tiempo de uno a diez años
+956,Artículo 616 ter,prision,3600,5400,False,False,False,prisión de diez a quince años
+957,Artículo 616 quáter,prision,360,1080,False,False,False,prisión de uno a tres años

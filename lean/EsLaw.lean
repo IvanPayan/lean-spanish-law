@@ -126,3 +126,5 @@ import EsLaw.Texto.Fechas022
 import EsLaw.Texto.Fechas023
 import EsLaw.Texto.Fechas024
 import EsLaw.Texto.Fechas025
+import EsLaw.Penas
+import EsLaw.Jerarquia

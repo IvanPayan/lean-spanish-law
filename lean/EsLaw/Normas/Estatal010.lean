@@ -517,9 +517,9 @@ def «BOE-A-2003-20976» : Norma where
     ⟨11, 58720256000, some 4, false⟩,
     ⟨4, 65011712000, none, false⟩,
     ⟨14, 312475648000, some 1, false⟩,
-    ⟨15, 312475648000, some 20, false⟩,
-    ⟨16, 312475648000, some 21, false⟩,
-    ⟨17, 312475648000, some 24, false⟩]
+    ⟨15, 312475648000, some 1, false⟩,
+    ⟨16, 312475648000, some 1, false⟩,
+    ⟨17, 312475648000, some 1, false⟩]
 
 /-- Ley 37/2003, de 17 de noviembre, del Ruido.
 

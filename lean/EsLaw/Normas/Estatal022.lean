@@ -772,21 +772,21 @@ def «BOE-A-2021-21097» : Norma where
     ⟨4194304000, [1, 2], false, true⟩,
     ⟨6291456000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨8388608000, [1, 2, 3, 4], false, true⟩,
-    ⟨10485760000, [1, 2, 3, 4, 5, 7, 8, 9, 10], false, true⟩,
+    ⟨10485760000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], false, true⟩,
     ⟨12582912000, [1, 2, 3, 4, 5, 6], false, true⟩,
-    ⟨14680064000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16], false, true⟩,
+    ⟨14680064000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], false, true⟩,
     ⟨16777216000, [1, 2, 3, 4], false, true⟩,
     ⟨18874368000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨20971520000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨23068672000, [1, 2, 3, 4], false, true⟩,
-    ⟨25165824000, [1, 2, 4, 5, 6], false, true⟩,
-    ⟨27262976000, [1, 2, 3, 4, 6, 7, 8], false, true⟩,
+    ⟨25165824000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨27262976000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨29360128000, [1, 2, 3, 4], false, true⟩,
     ⟨31457280000, [1, 2], false, true⟩,
-    ⟨33554432000, [1, 2, 3, 5], false, true⟩,
+    ⟨33554432000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨35651584000, [1, 2, 3, 4], false, true⟩,
     ⟨37748736000, [], false, true⟩,
-    ⟨39845888000, [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12], false, true⟩,
+    ⟨39845888000, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], false, true⟩,
     ⟨41943040000, [1, 2, 3, 4], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
     ⟨46137344000, [], false, true⟩,
@@ -795,14 +795,14 @@ def «BOE-A-2021-21097» : Norma where
     ⟨52428800000, [], false, true⟩,
     ⟨54525952000, [1, 2, 3, 4], false, true⟩,
     ⟨56623104000, [1, 2], false, true⟩,
-    ⟨58720256000, [1, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
+    ⟨58720256000, [1, 2, 3, 4, 5, 6, 7, 8, 9], false, true⟩,
     ⟨60817408000, [1, 2, 3, 4, 5, 6], false, true⟩,
     ⟨62914560000, [], false, true⟩,
     ⟨65011712000, [1, 2, 3], false, true⟩,
     ⟨67108864000, [1, 2], false, true⟩,
     ⟨69206016000, [1, 2], false, true⟩,
     ⟨71303168000, [1, 2], false, true⟩,
-    ⟨73400320000, [1, 2, 3, 4, 5, 6], false, true⟩,
+    ⟨73400320000, [1, 2, 3, 4, 5, 6, 7], false, true⟩,
     ⟨75497472000, [1, 2, 3, 4, 5], false, true⟩,
     ⟨77594624000, [1, 2], false, true⟩,
     ⟨79691776000, [1, 2, 3], false, true⟩,
@@ -995,28 +995,8 @@ def «BOE-A-2021-21097» : Norma where
 
 /-- Instrumento de ratificación del Convenio multilateral para aplicar las medidas relacionadas con los tratados fiscales para prevenir la erosión de las bases imponibles y el traslado de beneficios, hecho en París el 24 de noviembre de 2016.
 
-184 remisiones internas, 10 no resuelven:
-* cita 31: Artículo 24 → «apartado 4 del artículo 19» (implícita): `apartadoNoExiste`
-* cita 174: Artículo 36 → «apartado 2 del artículo 28» (implícita): `apartadoNoExiste`
-* cita 86: Artículo 28 → «apartado 7 del artículo 35» (implícita): `apartadoNoExiste`
-* cita 88: Artículo 29 → «apartado 7 del artículo 35» (implícita): `apartadoNoExiste`
-* cita 112: Artículo 29 → «apartado 7 del artículo 35» (implícita): `apartadoNoExiste`
-* cita 131: Artículo 35 → «apartado 7 del artículo 35» (implícita): `apartadoNoExiste`
-* cita 137: Artículo 35 → «apartado 7 del artículo 35» (implícita): `apartadoNoExiste`
-* cita 143: Artículo 35 → «apartado 7 del artículo 35» (implícita): `apartadoNoExiste`
-* cita 148: Artículo 35 → «apartado 7 del artículo 35» (implícita): `apartadoNoExiste`
-* cita 156: Artículo 35 → «apartado 7 del artículo 35» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2021-21097».remisiones : bienFormada «BOE-A-2021-21097» = true ∧ fallos «BOE-A-2021-21097» = [
-      ⟨31, .apartadoNoExiste⟩,
-      ⟨174, .apartadoNoExiste⟩,
-      ⟨86, .apartadoNoExiste⟩,
-      ⟨88, .apartadoNoExiste⟩,
-      ⟨112, .apartadoNoExiste⟩,
-      ⟨131, .apartadoNoExiste⟩,
-      ⟨137, .apartadoNoExiste⟩,
-      ⟨143, .apartadoNoExiste⟩,
-      ⟨148, .apartadoNoExiste⟩,
-      ⟨156, .apartadoNoExiste⟩] := by
+184 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2021-21097».remisiones : bienFormada «BOE-A-2021-21097» = true ∧ fallos «BOE-A-2021-21097» = [] := by
   decide +kernel
 
 /-- Real Decreto 1124/2021, de 21 de diciembre, por el que se aprueba la concesión directa a las comunidades autónomas y a las ciudades de Ceuta y Melilla de ayudas para la ejecución de los programas de incentivos para la implantación de instalaciones de energías renovables térmicas en diferentes sectores de la economía, en el marco del Plan de Recuperación, Transformación y Resiliencia. (Real Decreto; texto consolidado actualizado el 20/12/2025) -/

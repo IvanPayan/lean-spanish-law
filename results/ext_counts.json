@@ -1,5 +1,5 @@
 {
- "APARTADO_NO_EXISTE": 144,
+ "APARTADO_NO_EXISTE": 140,
  "ARTICULO_CADUCADO": 14,
  "ARTICULO_NO_EXISTE": 72,
  "ARTICULO_SIN_CONTENIDO": 215,
@@ -15,5 +15,5 @@
  "normas": 10045,
  "ok_ancla": 54759,
  "ok_norma": 46778,
- "ok_texto": 5782
+ "ok_texto": 5786
 }

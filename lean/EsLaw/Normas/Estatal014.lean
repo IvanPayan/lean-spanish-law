@@ -221,7 +221,7 @@ def «BOE-A-2010-1083» : Norma where
     ⟨33554432000, [], false, true⟩,
     ⟨35651584000, [1, 2, 3], false, true⟩,
     ⟨37748736000, [], false, true⟩,
-    ⟨39845888000, [3], false, true⟩,
+    ⟨39845888000, [1, 2, 3], false, true⟩,
     ⟨41943040000, [], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
     ⟨46137344000, [1, 2], false, true⟩,
@@ -272,10 +272,8 @@ def «BOE-A-2010-1083» : Norma where
 
 /-- Convenio entre el Reino de España y la República de Serbia para evitar la doble imposición en materia de Impuestos sobre la Renta y sobre el Patrimonio, y Protocolo, hecho en Madrid el 9 de marzo de 2009.
 
-35 remisiones internas, 1 no resuelven:
-* cita 17: Artículo 18 → «apartado 2 del artículo 19» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2010-1083».remisiones : bienFormada «BOE-A-2010-1083» = true ∧ fallos «BOE-A-2010-1083» = [
-      ⟨17, .apartadoNoExiste⟩] := by
+35 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2010-1083».remisiones : bienFormada «BOE-A-2010-1083» = true ∧ fallos «BOE-A-2010-1083» = [] := by
   decide +kernel
 
 /-- Real Decreto-ley 11/2010, de 9 de julio, de órganos de gobierno y otros aspectos del régimen jurídico de las Cajas de Ahorros. (Real Decreto-ley; texto consolidado actualizado el 19/12/2025) -/
@@ -8408,7 +8406,7 @@ def «BOE-A-2011-1013» : Norma where
     ⟨5, 6291456000, none, true⟩,
     ⟨9, 6291456000, some 2, true⟩,
     ⟨10, 6291456000, some 2, true⟩,
-    ⟨11, 6291456000, none, true⟩,
+    ⟨11, 6291456000, some 2, true⟩,
     ⟨17, 6291456000, some 2, true⟩,
     ⟨4, 10485760000, some 5, false⟩,
     ⟨6, 10485760000, some 5, false⟩,
@@ -9096,7 +9094,7 @@ def «BOE-A-2011-11425» : Norma where
     ⟨33554432000, [], false, true⟩,
     ⟨35651584000, [1, 2], false, true⟩,
     ⟨37748736000, [], false, true⟩,
-    ⟨39845888000, [3], false, true⟩,
+    ⟨39845888000, [1, 2, 3], false, true⟩,
     ⟨41943040000, [], false, true⟩,
     ⟨44040192000, [1, 2, 3], false, true⟩,
     ⟨46137344000, [1, 2, 3, 4, 5], false, true⟩,
@@ -9142,10 +9140,8 @@ def «BOE-A-2011-11425» : Norma where
 
 /-- Convenio entre el Reino de España y la República de Panamá para evitar la doble imposición en materia de impuestos sobre la renta y sobre el patrimonio y prevenir la evasión fiscal, hecho en Madrid el 7 de octubre de 2010.
 
-31 remisiones internas, 1 no resuelven:
-* cita 14: Artículo 18 → «apartado 2 del artículo 19» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2011-11425».remisiones : bienFormada «BOE-A-2011-11425» = true ∧ fallos «BOE-A-2011-11425» = [
-      ⟨14, .apartadoNoExiste⟩] := by
+31 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2011-11425».remisiones : bienFormada «BOE-A-2011-11425» = true ∧ fallos «BOE-A-2011-11425» = [] := by
   decide +kernel
 
 /-- Real Decreto 843/2011, de 17 de junio, por el que se establecen los criterios básicos sobre la organización de recursos para desarrollar la actividad sanitaria de los servicios de prevención. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -10958,7 +10954,7 @@ def «BOE-A-2011-14659» : Norma where
     ⟨33554432000, [], false, true⟩,
     ⟨35651584000, [1, 2, 3], false, true⟩,
     ⟨37748736000, [], false, true⟩,
-    ⟨39845888000, [3], false, true⟩,
+    ⟨39845888000, [1, 2, 3], false, true⟩,
     ⟨41943040000, [], false, true⟩,
     ⟨44040192000, [], false, true⟩,
     ⟨46137344000, [1, 2], false, true⟩,
@@ -11009,10 +11005,8 @@ def «BOE-A-2011-14659» : Norma where
 
 /-- Convenio entre el Reino de España y Barbados para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta, hecho en Bridgetown el 1 de diciembre de 2010.
 
-35 remisiones internas, 1 no resuelven:
-* cita 16: Artículo 18 → «apartado 2 del artículo 19» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2011-14659».remisiones : bienFormada «BOE-A-2011-14659» = true ∧ fallos «BOE-A-2011-14659» = [
-      ⟨16, .apartadoNoExiste⟩] := by
+35 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2011-14659».remisiones : bienFormada «BOE-A-2011-14659» = true ∧ fallos «BOE-A-2011-14659» = [] := by
   decide +kernel
 
 /-- Orden ITC/2451/2011, de 12 de septiembre, por la que se derogan diversas órdenes ministeriales que regulan instrumentos de medida. (Orden; texto consolidado actualizado el 19/12/2025) -/
@@ -11529,7 +11523,7 @@ def «BOE-A-2011-15628» : Norma where
     ⟨10485760000, [1, 2, 3], false, true⟩]
   citas := [
     ⟨0, 312475648000, some 1, false⟩,
-    ⟨1, 312475648000, some 30, false⟩]
+    ⟨1, 312475648000, some 1, false⟩]
 
 /-- Orden EDU/2645/2011, de 23 de septiembre, por la que se establece la formación equivalente a la formación pedagógica y didáctica exigida para aquellas personas que estando en posesión de una titulación declarada equivalente a efectos de docencia no pueden realizar los estudios de máster.
 

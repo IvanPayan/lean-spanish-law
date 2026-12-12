@@ -12,6 +12,10 @@ T=$(mktemp -d)/Auditoria.lean
   echo '#print axioms EsLaw.fallos_eq_fallosSpec'
   echo '#print axioms EsLaw.Texto.mem_fallosCitada'
   echo '#print axioms EsLaw.Texto.mem_fallosFechas'
+  echo '#print axioms EsLaw.Penas.mem_sinExcepcion'
+  echo '#print axioms EsLaw.Penas.sinExcepcion_cp'
+  echo '#print axioms EsLaw.Jerarquia.mem_sinCobertura'
+  echo '#print axioms EsLaw.Jerarquia.sinCobertura_corpus'
   for f in EsLaw/Normas/*.lean EsLaw/Externas/*.lean EsLaw/Enlaces/*.lean EsLaw/Texto/*.lean; do
     ns=$(grep -m1 '^namespace' "$f" | cut -d' ' -f2)
     th=$(grep -m1 '^theorem' "$f" | cut -d' ' -f2)

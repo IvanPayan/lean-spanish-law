@@ -1531,7 +1531,7 @@ def «BOE-A-2013-13035» : Norma where
     ⟨9, 4194304000, none, false⟩,
     ⟨0, 94371840000, none, false⟩,
     ⟨10, 312475648000, some 1, false⟩,
-    ⟨11, 312475648000, some 25, false⟩]
+    ⟨11, 312475648000, some 1, false⟩]
 
 /-- Real Decreto-ley 15/2013, de 13 de diciembre, sobre reestructuración de la entidad pública empresarial "Administrador de Infraestructuras Ferroviarias" (ADIF) y otras medidas urgentes en el orden económico.
 
@@ -4752,7 +4752,7 @@ def «BOE-A-2013-5942» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2, 3], false, true⟩,
     ⟨35651584000, [], false, true⟩,
-    ⟨37748736000, [3], false, true⟩,
+    ⟨37748736000, [1, 2, 3], false, true⟩,
     ⟨39845888000, [1], false, true⟩,
     ⟨41943040000, [1, 2], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
@@ -4792,10 +4792,8 @@ def «BOE-A-2013-5942» : Norma where
 
 /-- Convenio entre el Reino de España y el Estado de Kuwait para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y sobre el patrimonio, hecho en Kuwait el 26 de mayo de 2008.
 
-24 remisiones internas, 1 no resuelven:
-* cita 14: Artículo 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2013-5942».remisiones : bienFormada «BOE-A-2013-5942» = true ∧ fallos «BOE-A-2013-5942» = [
-      ⟨14, .apartadoNoExiste⟩] := by
+24 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2013-5942».remisiones : bienFormada «BOE-A-2013-5942» = true ∧ fallos «BOE-A-2013-5942» = [] := by
   decide +kernel
 
 /-- Ley 5/2013, de 11 de junio, por la que se modifican la Ley 16/2002, de 1 de julio, de prevención y control integrados de la contaminación y la Ley 22/2011, de 28 de julio, de residuos y suelos contaminados. (Ley; texto consolidado actualizado el 19/12/2025) -/

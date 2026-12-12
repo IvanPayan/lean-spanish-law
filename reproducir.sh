@@ -19,6 +19,8 @@ python3 -I tools/a_lean.py .
 python3 -I tools/a_lean_ext.py .
 python3 -I tools/a_lean_enlaces.py .
 python3 -I tools/a_lean_texto.py .
+python3 -I tools/penas_cp.py .
+python3 -I tools/jerarquia.py .
 python3 -I tools/revision_implicitas.py
 (cd lean && lake build)
 tools/auditoria.sh

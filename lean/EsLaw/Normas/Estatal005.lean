@@ -5151,47 +5151,33 @@ def «BOE-A-1991-628» : Norma where
     ⟨12, 65011712000, none, false⟩,
     ⟨13, 67108864000, some 1, false⟩,
     ⟨14, 67108864000, some 1, false⟩,
-    ⟨15, 67108864000, some 5, false⟩,
+    ⟨15, 67108864000, some 1, false⟩,
     ⟨16, 67108864000, some 1, false⟩,
     ⟨17, 67108864000, some 1, false⟩,
-    ⟨18, 67108864000, some 5, false⟩,
+    ⟨18, 67108864000, some 1, false⟩,
     ⟨19, 67108864000, some 1, false⟩,
     ⟨20, 67108864000, some 1, false⟩,
-    ⟨21, 67108864000, some 4, false⟩,
+    ⟨21, 67108864000, some 1, false⟩,
     ⟨22, 67108864000, some 1, false⟩,
     ⟨23, 67108864000, some 1, false⟩,
-    ⟨24, 67108864000, some 4, false⟩,
+    ⟨24, 67108864000, some 1, false⟩,
     ⟨25, 67108864000, none, false⟩,
     ⟨26, 67108864000, some 1, false⟩,
     ⟨27, 67108864000, some 1, false⟩,
-    ⟨28, 67108864000, some 4, false⟩,
+    ⟨28, 67108864000, some 1, false⟩,
     ⟨29, 67108864000, none, false⟩,
     ⟨30, 67108864000, some 1, false⟩,
     ⟨31, 67108864000, some 2, false⟩,
-    ⟨32, 67108864000, some 4, false⟩,
+    ⟨32, 67108864000, some 2, false⟩,
     ⟨34, 67108864000, some 1, false⟩,
     ⟨35, 67108864000, some 2, false⟩,
-    ⟨36, 67108864000, some 4, false⟩,
+    ⟨36, 67108864000, some 2, false⟩,
     ⟨37, 77594624000, some 4, false⟩]
 
 /-- Ley 3/1991, de 10 de enero, de Competencia Desleal.
 
-38 remisiones internas, 7 no resuelven:
-* cita 15: Artículo 33 → «artículo 32.1, 1.ª a 5.ª» (implícita): `apartadoNoExiste`
-* cita 18: Artículo 33 → «artículo 32.1, 1.ª a 5.ª» (implícita): `apartadoNoExiste`
-* cita 21: Artículo 33 → «artículo 32.1, 1.ª a 4.ª» (implícita): `apartadoNoExiste`
-* cita 24: Artículo 33 → «artículo 32.1, 1.ª a 4.ª» (implícita): `apartadoNoExiste`
-* cita 28: Artículo 34 → «artículo 32.1, 1.ª a 4.ª» (implícita): `apartadoNoExiste`
-* cita 32: Artículo 38 → «artículo 32.1, 2.ª y 4.ª» (implícita): `apartadoNoExiste`
-* cita 36: Artículo 39 → «artículo 32.1, 2.ª y 4.ª» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-1991-628».remisiones : bienFormada «BOE-A-1991-628» = true ∧ fallos «BOE-A-1991-628» = [
-      ⟨15, .apartadoNoExiste⟩,
-      ⟨18, .apartadoNoExiste⟩,
-      ⟨21, .apartadoNoExiste⟩,
-      ⟨24, .apartadoNoExiste⟩,
-      ⟨28, .apartadoNoExiste⟩,
-      ⟨32, .apartadoNoExiste⟩,
-      ⟨36, .apartadoNoExiste⟩] := by
+38 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-1991-628».remisiones : bienFormada «BOE-A-1991-628» = true ∧ fallos «BOE-A-1991-628» = [] := by
   decide +kernel
 
 /-- Ley Orgánica 3/1991, de 13 de marzo, de reforma del artículo 25.3 de la Ley Orgánica 7/1981, de 30 de diciembre, de Estatuto de Autonomía de Asturias. (Ley Orgánica; texto consolidado actualizado el 17/12/2025) -/

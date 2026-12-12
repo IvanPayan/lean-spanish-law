@@ -289,6 +289,45 @@ $dup_total casos de dos preceptos seguidos con el mismo número en la versión v
 $dup_distintos son dos artículos distintos con el mismo número, $dup_repetido el mismo bloque repetido
 en la consolidación y $dup_falsos falsos positivos.
 
+### Más allá de las remisiones: penas del Código Penal y jerarquía normativa
+
+Dos primeros pasos hacia el contenido, cada uno con su módulo de Lean.
+
+**Penas del Código Penal frente a su parte general** ([`results/penas_cp.md`](results/penas_cp.md),
+`lean/EsLaw/Penas.lean`). El Código Penal es la norma más fácil de pasar a Lean: sus penas siguen una
+sintaxis fija («prisión de dos a cinco años») y la parte general fija límites cerrados (arts. 36, 37, 40 y
+50). Se extraen 958 penas «de X a Y». Ninguna tiene el mínimo mayor que el máximo, y 13 se salen de los
+límites generales. Ocho son prisiones de más de 20 años, que el art. 36.2 permite «excepcionalmente». Las
+otras cinco son multas que el art. 50.3 no permite, porque fija la multa entre diez días y dos años sin
+excepción: arts. 271 y 276 (de 18 a 36 meses, por encima incluso del tope de 30 meses del art. 70.3.9.º),
+284 y 285 (de dos a cinco años, abuso de mercado, LO 1/2019) y 311 bis (de 12 a 30 meses). Lean demuestra
+que, con esos datos, esas cinco son exactamente las que quedan fuera sin excepción posible.
+
+**Modificaciones hechas por normas de rango inferior** ([`results/jerarquia.md`](results/jerarquia.md),
+`lean/EsLaw/Jerarquia.lean`). Cada versión de un precepto en el XML dice qué norma la introdujo. Hay 242
+versiones introducidas por una norma de rango inferior a la modificada, con nota «Se modifica…» que la cita;
+las anotaciones «Véase» o «Téngase en cuenta» no cuentan. Casi todas tienen explicación:
+
+- 124 son preceptos que la propia ley orgánica declara ordinarios;
+- 20 son la cesión de tributos de los estatutos de autonomía, que el propio estatuto permite cambiar por ley;
+- 7 tienen una habilitación expresa;
+- 17 se explican en la revisión a mano ([`data/revision_jerarquia.tsv`](data/revision_jerarquia.tsv));
+- 51 tienen una habilitación solo genérica.
+
+Quedan **23 sin cobertura encontrada**, 15 de ellas en la redacción vigente. Son candidatas, no
+infracciones probadas:
+
+- leyes ordinarias o decretos-leyes que modificaron preceptos orgánicos:
+  - el RDL 6/2020 añadió un párrafo a la LO 3/1986 de salud pública;
+  - la Ley 26/2015 modificó los arts. 5.1 y 10.2 de la LO 1/1996 del menor;
+  - la Ley 1/2004 derogó los arts. 2 y 3 de la LO 2/1996;
+  - las leyes de presupuestos de 2017 y 2018 modificaron la DT 8.ª de la LO 7/2015;
+- el RD 776/2011, que suprimió órganos colegiados creados por ley (Leyes 16/2003, 21/2003 y 44/2003, entre otras);
+- una resolución de 1995 que deja sin efecto artículos de un decreto de 1966.
+
+Lean demuestra que todas son de rango inferior y que la lista sin cobertura es exacta para esos datos. No
+demuestra que la cobertura no exista en otra norma.
+
 ### Comprobados a mano
 
 Todos verificados con el historial de versiones del BOE.
@@ -304,6 +343,8 @@ Todos verificados con el historial de versiones del BOE.
   misma ley, suprimió el 87 ter.
 - **LISOS, arts. 46 bis, 47 y 52** → arts. 16.2, 48.4 y 48.5, que no existen desde 2015.
 - **Reglamentos de pesca reformados en 2025-2026** → arts. 26 a 28 de la Ley 3/2001, derogados en 2023.
+- **Código Penal, art. 371.2** → «las demás medidas previstas en el artículo 369.2». La LO 5/2010 suprimió el
+  art. 369.2 (en vigor desde el 23/12/2010) y no tocó la remisión. No está en Ley Probada.
 - **Órdenes de cotización y leyes de presupuestos** → disposición adicional cuarta de la Ley 42/2006
   (tarifa de primas de accidentes de trabajo), derogada por el RDL 3/2026 con efectos del 1/1/2026.
 
@@ -320,6 +361,8 @@ está en [`results/informe.md`](results/informe.md).
 | [`results/contraste.md`](results/contraste.md) | exhaustividad frente a la revisión a mano de lean-ley-espanola |
 | [`results/contraste_ajenos.md`](results/contraste_ajenos.md) | los hallazgos de Ley Probada frente a los nuestros |
 | [`results/revision_implicitas.md`](results/revision_implicitas.md) | revisión de todas las remisiones internas implícitas candidatas, con veredicto por fila |
+| [`results/penas_cp.md`](results/penas_cp.md), [`.csv`](results/penas_cp.csv) | penas del Código Penal frente a los límites de su parte general |
+| [`results/jerarquia.md`](results/jerarquia.md), [`.csv`](results/jerarquia.csv) | modificaciones hechas por normas de rango inferior, con su cobertura |
 | [`results/mutaciones.json`](results/mutaciones.json) | pruebas de mutación: teoremas y datos alterados que Lean debe rechazar |
 | [`SHA256SUMS`](SHA256SUMS), [`data/SHA256_corpus.txt`](data/SHA256_corpus.txt), [`results/build.json`](results/build.json) | huellas de cada fichero publicado y de cada texto descargado del BOE, y datos de la compilación |
 | [`results/fallos.md`](results/fallos.md) | remisiones internas explícitas que no resuelven, con la reforma que las rompió, y numeración duplicada |
@@ -346,7 +389,7 @@ está en [`results/informe.md`](results/informe.md).
    esperada sale del análisis en Python; el kernel comprueba que coincide con lo que calcula el
    comprobador de `lean/EsLaw/Nucleo.lean` (y, en los fallos de texto, de `lean/EsLaw/Texto.lean`).
 4. **Resultados.** `tools/reformas.py`, `tools/duplicados.py`, `tools/futuro.py`, `tools/resultados.py`,
-   `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas.
+   `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas; `tools/penas_cp.py` y `tools/jerarquia.py` escriben los módulos de penas y de jerarquía.
 5. **Controles.** `tools/auditoria.sh` comprueba que no hay `sorry`, `native_decide` ni axiomas propios.
    `tools/mutaciones.py` altera teoremas y datos de Lean (calla un fallo, inventa otro, cambia su
    estado, vacía un artículo citado, cambia la fecha de una cita o escribe una fecha imposible) y comprueba que Lean rechaza los $mut_n cambios
@@ -357,9 +400,17 @@ Compilar todo lleva $compilacion en $nucleos núcleos, con un máximo de $memori
 
 ## Límites
 
-- **Remisiones y erratas mecánicas.** Además de las remisiones, solo se comprueban fechas y palabras
-  repetidas. El proyecto no comprueba contradicciones, lagunas, importes ni plazos, ni compara el
-  contenido de las normas. Una remisión que resuelve puede apuntar al precepto equivocado.
+- **Remisiones y erratas mecánicas.** Además de las remisiones, se comprueban fechas, palabras
+  repetidas, las penas «de X a Y» del Código Penal y el rango de quien modifica cada precepto. No se
+  comprueban lagunas, importes ni plazos, ni la mayoría de las contradicciones de contenido. Una remisión
+  que resuelve puede apuntar al precepto equivocado.
+- **Penas.** Solo las de la forma «de X a Y». No se leen las proporcionales («del tanto al triplo»), las
+  que se fijan por grados («la pena superior en grado») ni la relación entre penas alternativas.
+- **Jerarquía.** Solo se ve el rango de la norma modificadora cuando consta en los catálogos del BOE o en
+  la nota, así que las 242 modificaciones son un mínimo. Las listas de preceptos orgánicos se leen en su
+  redacción vigente, que puede no ser la de la fecha de la reforma. La habilitación se busca solo en la
+  norma modificada. No se comprueba la competencia entre el Estado y las comunidades.
+- **Letras.** Se comprueban artículos y apartados, no letras («art. 11.1.i»).
 - **El detector decide qué es una cita.** Lean comprueba los datos que se le dan; si el detector no ve
   una cita, o ve una que no lo es, Lean no lo sabe. Por eso hay precisión medida a mano, contraste de
   exhaustividad y la lista de falsos positivos conocidos en [`results/informe.md`](results/informe.md).

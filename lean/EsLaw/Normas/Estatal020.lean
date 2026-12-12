@@ -8538,7 +8538,7 @@ def «BOE-A-2019-4809» : Norma where
   citas := [
     ⟨0, 4194304000, some 1, false⟩,
     ⟨1, 4194304000, some 1, false⟩,
-    ⟨2, 4194304000, none, false⟩,
+    ⟨2, 4194304000, some 1, false⟩,
     ⟨3, 4194304000, some 1, false⟩,
     ⟨6, 31457280000, some 5, false⟩,
     ⟨4, 33554432000, none, false⟩,
@@ -11265,7 +11265,7 @@ def «BOE-A-2020-13685» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2, 3], false, true⟩,
     ⟨35651584000, [], false, true⟩,
-    ⟨37748736000, [3], false, true⟩,
+    ⟨37748736000, [1, 2, 3], false, true⟩,
     ⟨39845888000, [], false, true⟩,
     ⟨41943040000, [1, 2], false, true⟩,
     ⟨44040192000, [1, 2, 3, 4, 5], false, true⟩,
@@ -11309,10 +11309,8 @@ def «BOE-A-2020-13685» : Norma where
 
 /-- Convenio entre el Reino de España y la República de Azerbaiyán para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y sobre el patrimonio y su Protocolo, hecho en Bakú el 23 de abril de 2014.
 
-29 remisiones internas, 1 no resuelven:
-* cita 12: Artículo 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2020-13685».remisiones : bienFormada «BOE-A-2020-13685» = true ∧ fallos «BOE-A-2020-13685» = [
-      ⟨12, .apartadoNoExiste⟩] := by
+29 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2020-13685».remisiones : bienFormada «BOE-A-2020-13685» = true ∧ fallos «BOE-A-2020-13685» = [] := by
   decide +kernel
 
 /-- Real Decreto 970/2020, de 10 de noviembre, por el que se modifican el Reglamento General de Circulación, aprobado por Real Decreto 1428/2003, de 21 de noviembre y el Reglamento General de Vehículos, aprobado por Real Decreto 2822/1998, de 23 de diciembre, en materia de medidas urbanas de tráfico. (Real Decreto; texto consolidado actualizado el 26/06/2026) -/
@@ -11889,7 +11887,7 @@ def «BOE-A-2020-15493» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2, 3], false, true⟩,
     ⟨35651584000, [], false, true⟩,
-    ⟨37748736000, [3], false, true⟩,
+    ⟨37748736000, [1, 2, 3], false, true⟩,
     ⟨39845888000, [], false, true⟩,
     ⟨41943040000, [1, 2], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
@@ -11936,10 +11934,8 @@ def «BOE-A-2020-15493» : Norma where
 
 /-- Convenio entre el Reino de España y Rumanía para eliminar la doble imposición en relación con los impuestos sobre la renta y prevenir la evasión y elusión fiscales y su Protocolo, hecho en Bucarest el 18 de octubre de 2017.
 
-32 remisiones internas, 1 no resuelven:
-* cita 12: Artículo 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2020-15493».remisiones : bienFormada «BOE-A-2020-15493» = true ∧ fallos «BOE-A-2020-15493» = [
-      ⟨12, .apartadoNoExiste⟩] := by
+32 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2020-15493».remisiones : bienFormada «BOE-A-2020-15493» = true ∧ fallos «BOE-A-2020-15493» = [] := by
   decide +kernel
 
 /-- Orden DEF/1153/2020, de 2 de diciembre, sobre la formación y la capacitación, así como el establecimiento de las directrices necesarias para la obtención de la aptitud del personal militar no facultativo en cometidos de apoyo a la atención sanitaria en operaciones. (Orden; texto consolidado actualizado el 20/12/2025) -/

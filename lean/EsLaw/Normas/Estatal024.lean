@@ -1168,7 +1168,7 @@ def «BOE-A-2023-5364» : Norma where
     ⟨2097152000, [], false, true⟩]
   citas := [
     ⟨0, 312475648000, some 1, false⟩,
-    ⟨1, 312475648000, some 17, false⟩]
+    ⟨1, 312475648000, some 1, false⟩]
 
 /-- Ley Orgánica 1/2023, de 28 de febrero, por la que se modifica la Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo.
 

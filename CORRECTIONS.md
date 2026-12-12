@@ -2,6 +2,30 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 12/12/2026 (revisión adversarial, penas del Código Penal y jerarquía)
+
+- **Filas repetidas en `fallos_todos`.** El CSV tenía 21.762 filas para 20.198 identificadores: 1.486 copias
+  idénticas y 78 filas que solo cambiaban en el contexto, el tipo o la fórmula deliberada. Seis eran
+  colisiones entre una remisión explícita y una implícita con el mismo identificador, que se calculaba
+  antes de añadir el tipo. Ahora el identificador incluye el tipo y se eliminan las repeticiones antes de
+  escribir: un fallo por fila.
+- **Apartados sin texto en la misma línea.** Un párrafo que es solo «2.» (con el texto en el párrafo
+  siguiente, como en varios convenios de doble imposición) no se contaba como apartado. Daba falsos
+  «apartado inexistente», p. ej. en el art. 19 del convenio BOE-A-2009-19767.
+- **«152.1.2.º o 3.º».** El segundo ordinal se leía como art. 3 en vez de párrafo 3.º del mismo apartado.
+  Daba dos falsos fallos en los arts. 142 bis y 152 bis del Código Penal. Lo mismo con listas como
+  «49.1.4.ª, 9.ª, 12.ª».
+- **Efecto conjunto.** Desaparecen 37 fallos, todos «apartado inexistente» (28 internos y 9 a otras
+  normas), y no aparece ninguno: los fallos únicos pasan de 20.198 a 20.136, las remisiones internas que no
+  resuelven de 3.857 a 3.814 y las remisiones a otras normas de 1.265 a 1.256.
+- **Contraste con la web del BOE.** Se compararon los fallos con el HTML de la web, no solo con el XML: de
+  2.049 «artículo inexistente» coinciden 2.029. De 552 «apartado inexistente» coinciden 504; casi todas
+  las diferencias venían del error de los apartados sin texto. De 1.693 «sin contenido» coinciden 1.685.
+  Las demás son diferencias entre el XML y la web del propio BOE.
+- **Las reformas no son anotaciones.** El BOE crea versiones nuevas para las notas «Véase» o «Téngase en
+  cuenta». Se comprobó que ninguna de las 1.172 reformas a las que se atribuye una remisión rota es una
+  versión de ese tipo.
+
 ## 12/12/2026 (revisión de las implícitas y contraste con Ley Probada)
 
 - **Tres errores del detector de remisiones internas**, encontrados al revisar a mano las implícitas y al

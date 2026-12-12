@@ -851,7 +851,7 @@ def «BOE-A-2008-17209» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2], false, true⟩,
     ⟨35651584000, [], false, true⟩,
-    ⟨37748736000, [3], false, true⟩,
+    ⟨37748736000, [1, 2, 3], false, true⟩,
     ⟨39845888000, [], false, true⟩,
     ⟨41943040000, [1, 2], false, true⟩,
     ⟨44040192000, [1, 2, 3, 4], false, true⟩,
@@ -898,10 +898,8 @@ def «BOE-A-2008-17209» : Norma where
 
 /-- Instrumento de ratificación del Convenio entre el Reino de España y la República de Colombia para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y el patrimonio, hecho en Bogotá el 31 de marzo de 2005.
 
-31 remisiones internas, 1 no resuelven:
-* cita 12: Artículo 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2008-17209».remisiones : bienFormada «BOE-A-2008-17209» = true ∧ fallos «BOE-A-2008-17209» = [
-      ⟨12, .apartadoNoExiste⟩] := by
+31 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2008-17209».remisiones : bienFormada «BOE-A-2008-17209» = true ∧ fallos «BOE-A-2008-17209» = [] := by
   decide +kernel
 
 /-- Orden EHA/3118/2008, de 31 de octubre, por la que se desarrolla el Real Decreto-ley 6/2008, de 10 de octubre, por el que se crea el Fondo para la Adquisición de Activos Financieros. (Orden; texto consolidado actualizado el 19/12/2025) -/
@@ -3263,8 +3261,8 @@ def «BOE-A-2008-2485» : Norma where
     ⟨17, 20971520000, some 3, false⟩,
     ⟨18, 20971520000, some 2, false⟩,
     ⟨19, 20971520000, some 4, false⟩,
-    ⟨20, 20971520000, some 5, false⟩,
-    ⟨21, 20971520000, some 6, false⟩,
+    ⟨20, 20971520000, some 4, false⟩,
+    ⟨21, 20971520000, some 4, false⟩,
     ⟨22, 20971520000, some 2, false⟩,
     ⟨23, 20971520000, some 6, true⟩]
 
@@ -8197,7 +8195,7 @@ theorem «BOE-A-2009-18734».remisiones : bienFormada «BOE-A-2009-18734» = tru
 /-- Orden ARM/3145/2009, de 19 de noviembre, por la que se regula la implantación del registro y transmisión electrónicos de los datos de la actividad de los buques pesqueros españoles. (Orden; texto consolidado actualizado el 19/12/2025) -/
 def «BOE-A-2009-18735» : Norma where
   articulos := [
-    ⟨2097152000, [1, 4], false, true⟩,
+    ⟨2097152000, [1, 2, 4], false, true⟩,
     ⟨4194304000, [1, 2, 3, 4, 5, 6, 7, 8], false, true⟩,
     ⟨6291456000, [1, 2, 3, 4], false, true⟩,
     ⟨8388608000, [1, 2], false, true⟩,
@@ -8486,7 +8484,7 @@ def «BOE-A-2009-19767» : Norma where
     ⟨33554432000, [], false, true⟩,
     ⟨35651584000, [1, 2, 3], false, true⟩,
     ⟨37748736000, [], false, true⟩,
-    ⟨39845888000, [1, 3], false, true⟩,
+    ⟨39845888000, [1, 2, 3], false, true⟩,
     ⟨41943040000, [], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
     ⟨46137344000, [1, 2], false, true⟩,
@@ -8526,10 +8524,8 @@ def «BOE-A-2009-19767» : Norma where
 
 /-- Convenio entre el Reino de España y la República de Trinidad y Tobago para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta, y Protocolo, hecho en Puerto España el 17 de febrero de 2009.
 
-25 remisiones internas, 1 no resuelven:
-* cita 9: Artículo 18 → «apartado 2 del artículo 19» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2009-19767».remisiones : bienFormada «BOE-A-2009-19767» = true ∧ fallos «BOE-A-2009-19767» = [
-      ⟨9, .apartadoNoExiste⟩] := by
+25 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2009-19767».remisiones : bienFormada «BOE-A-2009-19767» = true ∧ fallos «BOE-A-2009-19767» = [] := by
   decide +kernel
 
 /-- Real Decreto 1826/2009, de 27 de noviembre, por el que se modifica el Reglamento de instalaciones térmicas en los edificios, aprobado por Real Decreto 1027/2007, de 20 de julio. (Real Decreto; texto consolidado actualizado el 04/12/2026) -/
@@ -11125,7 +11121,7 @@ def «BOE-A-2009-9325» : Norma where
     ⟨33554432000, [], false, true⟩,
     ⟨35651584000, [1, 2, 3], false, true⟩,
     ⟨37748736000, [], false, true⟩,
-    ⟨39845888000, [3], false, true⟩,
+    ⟨39845888000, [1, 2, 3], false, true⟩,
     ⟨41943040000, [], false, true⟩,
     ⟨44040192000, [], false, true⟩,
     ⟨46137344000, [1, 2, 3], false, true⟩,
@@ -11170,10 +11166,8 @@ def «BOE-A-2009-9325» : Norma where
 
 /-- Convenio entre el Reino de España y la República de El Salvador para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y sobre el patrimonio, hecho en Madrid el 7 de julio de 2008.
 
-29 remisiones internas, 1 no resuelven:
-* cita 14: Artículo 18 → «apartado 2 del artículo 19» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2009-9325».remisiones : bienFormada «BOE-A-2009-9325» = true ∧ fallos «BOE-A-2009-9325» = [
-      ⟨14, .apartadoNoExiste⟩] := by
+29 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2009-9325».remisiones : bienFormada «BOE-A-2009-9325» = true ∧ fallos «BOE-A-2009-9325» = [] := by
   decide +kernel
 
 /-- Real Decreto 818/2009, de 8 de mayo, por el que se aprueba el Reglamento General de Conductores. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/

@@ -5295,7 +5295,7 @@ def «BOE-A-2017-14765» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2, 3], false, true⟩,
     ⟨35651584000, [1, 2], false, true⟩,
-    ⟨37748736000, [3], false, true⟩,
+    ⟨37748736000, [1, 2, 3], false, true⟩,
     ⟨39845888000, [1, 2], false, true⟩,
     ⟨41943040000, [], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
@@ -5336,10 +5336,8 @@ def «BOE-A-2017-14765» : Norma where
 
 /-- Convenio entre el Reino de España y el Estado de Catar para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y su Protocolo, hechos en Madrid el 10 de septiembre de 2015.
 
-26 remisiones internas, 1 no resuelven:
-* cita 12: Artículo 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2017-14765».remisiones : bienFormada «BOE-A-2017-14765» = true ∧ fallos «BOE-A-2017-14765» = [
-      ⟨12, .apartadoNoExiste⟩] := by
+26 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2017-14765».remisiones : bienFormada «BOE-A-2017-14765» = true ∧ fallos «BOE-A-2017-14765» = [] := by
   decide +kernel
 
 /-- Orden APM/1265/2017, de 13 de diciembre, por la que se aprueban los Estatutos del Consejo Regulador de la Indicación Geográfica Protegida "Carne de Ávila". (Orden; texto consolidado actualizado el 19/12/2025) -/

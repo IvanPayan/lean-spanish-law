@@ -22,7 +22,7 @@ sqlite3 results/fallos_todos.sqlite \
 
 | Columna | Contenido |
 |---|---|
-| `id` | 12 caracteres hexadecimales, estable entre ejecuciones: SHA-1 de familia, tipo, norma, desde, cita, destino y ancla |
+| `id` | 12 caracteres hexadecimales, estable entre ejecuciones: SHA-1 de familia, tipo (con su sufijo `\|explicita` o `\|implicita`), norma, desde, cita, destino y ancla; cada identificador aparece una sola vez |
 | `familia` | `interna` (remisión dentro de la misma norma), `externa_articulo` (a un artículo de otra norma, comprobada en Lean), `enlace` (enlace del BOE a otra norma, comprobado en Lean), `numeracion` (dos preceptos con el mismo número), `texto` (erratas en la redacción vigente: `tools/texto.py`), `futuro` (cambio que traerá una reforma publicada y aún no en vigor) |
 | `tipo` | estado del fallo. En Lean: `articuloNoExiste`, `apartadoNoExiste` (incluye los apartados «(Suprimido)»), `sinContenido`, `caducado`, `derogadaAntesDeLaRedaccion`, `derogadaDespues`, `anulada`, `vigenciaAgotada`. En las internas se añade `\|explicita` («…de esta Ley») o `\|implicita` (sin decir de qué norma; pueden ser citas a otra norma). En `numeracion`, `numero_duplicado:` y el resultado de la revisión a mano. En `texto`, `fechaCitaErronea` (la fecha de la norma citada no coincide; en Lean), `fechaImposible` (en Lean) o `palabraRepetida` (mecánico). En `futuro`, `nace_rota:`, `se_rompera:` o `se_arreglara:` y el estado futuro |
 | `como_se_sabe` | `demostrado_en_lean`: el kernel de Lean comprueba el estado a partir de los datos extraídos (lo que no comprueba es la extracción: véase el README); `mecanico`: comprobación ejecutable fuera de Lean; `+revisado_a_mano` si además se revisó cada caso |

@@ -963,19 +963,19 @@ def «BOE-A-2015-11724».entrantes : Norma := { «BOE-A-2015-11724» with citas 
     ⟨3564, 352321536000, none, true⟩,
     ⟨6441, 354418688000, some 1, true⟩,
     ⟨6442, 354418688000, some 1, true⟩,
-    ⟨6443, 354418688000, some 2, true⟩,
-    ⟨6444, 354418688000, some 4, true⟩,
-    ⟨6445, 354418688000, some 5, true⟩,
+    ⟨6443, 354418688000, some 1, true⟩,
+    ⟨6444, 354418688000, some 1, true⟩,
+    ⟨6445, 354418688000, some 1, true⟩,
     ⟨6473, 354418688000, some 1, true⟩,
     ⟨6474, 354418688000, some 1, true⟩,
-    ⟨6475, 354418688000, some 2, true⟩,
-    ⟨6476, 354418688000, some 4, true⟩,
-    ⟨6477, 354418688000, some 5, true⟩,
+    ⟨6475, 354418688000, some 1, true⟩,
+    ⟨6476, 354418688000, some 1, true⟩,
+    ⟨6477, 354418688000, some 1, true⟩,
     ⟨6483, 354418688000, some 1, true⟩,
     ⟨6484, 354418688000, some 1, true⟩,
-    ⟨6485, 354418688000, some 2, true⟩,
-    ⟨6486, 354418688000, some 4, true⟩,
-    ⟨6487, 354418688000, some 5, true⟩,
+    ⟨6485, 354418688000, some 1, true⟩,
+    ⟨6486, 354418688000, some 1, true⟩,
+    ⟨6487, 354418688000, some 1, true⟩,
     ⟨18414, 354418688000, some 1, true⟩,
     ⟨49852, 354418688000, some 1, true⟩,
     ⟨55676, 354418688000, some 1, true⟩,
@@ -1493,7 +1493,7 @@ def «BOE-A-2015-11724».entrantes : Norma := { «BOE-A-2015-11724» with citas 
     ⟨40709, 769654784000, none, true⟩,
     ⟨56855, 775946240000, none, true⟩] }
 
-/-- Citas entrantes a BOE-A-2015-11724 desde otras normas: 1059, 58 no resuelven:
+/-- Citas entrantes a BOE-A-2015-11724 desde otras normas: 1059, 52 no resuelven:
 * cita 4612: BOE-A-1996-1579 (Artículo 91. Impugnación de los actos de liquidación.) → «artículo 30.5 texto refundido de la Ley General de la Seguridad Social»: `apartadoNoExiste`
 * cita 4553: BOE-A-1996-1579 (Artículo 19. Control de las liquidaciones.) → «artículo 32 bis texto refundido de la Ley General de la Seguridad Social»: `articuloNoExiste`
 * cita 4876: BOE-A-1996-4447 (Artículo 53. Reserva de datos, derecho a la información y protección de los datos personales automatizados.) → «apartados 6 y 7 del artículo 36 texto refundido de la Ley General de la Seguridad Social»: `apartadoNoExiste`
@@ -1529,12 +1529,6 @@ def «BOE-A-2015-11724».entrantes : Norma := { «BOE-A-2015-11724» with citas 
 * cita 20903: BOE-A-2012-15765 (Artículo 3. Cuantía de la pensión.) → «artículo 161 bis Ley General de la Seguridad Social»: `articuloNoExiste`
 * cita 20904: BOE-A-2012-15765 (Artículo 6. Duración y efectos.) → «artículo 161 bis.1 Ley General de la Seguridad Social»: `articuloNoExiste`
 * cita 41221: BOE-A-2021-21652 (Disposición adicional cuarta. Mejora del marco regulador del acceso a la pensión de jubilación de las personas con discapacidad.) → «artículo 161 bis Ley General de la Seguridad Social»: `articuloNoExiste`
-* cita 6444: BOE-A-2000-11121 (Artículo 18. Situación de incapacidad temporal.) → «artículo 169.1.a), 1.ª, 2.ª, 4.ª y 5.ª texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre»: `apartadoNoExiste`
-* cita 6445: BOE-A-2000-11121 (Artículo 18. Situación de incapacidad temporal.) → «artículo 169.1.a), 1.ª, 2.ª, 4.ª y 5.ª texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre»: `apartadoNoExiste`
-* cita 6476: BOE-A-2000-12139 (Artículo 19. Régimen de la incapacidad temporal.) → «artículo 169.1.a),1.ª,2.ª, 4.ª y 5.ª texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre»: `apartadoNoExiste`
-* cita 6477: BOE-A-2000-12139 (Artículo 19. Régimen de la incapacidad temporal.) → «artículo 169.1.a),1.ª,2.ª, 4.ª y 5.ª texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre»: `apartadoNoExiste`
-* cita 6486: BOE-A-2000-12140 (Artículo 19. Situación de incapacidad temporal.) → «artículo 169.1.a), 1.ª, 2.ª, 4.ª y 5.ª texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre»: `apartadoNoExiste`
-* cita 6487: BOE-A-2000-12140 (Artículo 19. Situación de incapacidad temporal.) → «artículo 169.1.a), 1.ª, 2.ª, 4.ª y 5.ª texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre»: `apartadoNoExiste`
 * cita 809: BOE-A-1966-21116 (Artículo treinta y ocho. Incremento de las pensiones de orfandad y de las indemnizaciones especiales a tanto alzado.) → «apartado 4 del artículo 179 Ley General de la Seguridad Social»: `apartadoNoExiste`
 * cita 9180: BOE-A-2004-12010 (Artículo 3. Sistema de protección por desempleo.) → «artículo 211.3 texto refundido de la Ley General de la Seguridad Social»: `sinContenido`
 * cita 10793: BOE-A-2005-21525 (Artículo 110. Bases y tipos de cotización a la Seguridad Social, Desempleo, Fondo de Garantía Salarial y Formación Profesional durante el año 2006.) → «apartado 1 del artículo 211 texto refundido de la Ley General de la Seguridad Social»: `sinContenido`
@@ -1588,12 +1582,6 @@ theorem «BOE-A-2015-11724».entrantes_remisiones : bienFormada «BOE-A-2015-117
       ⟨20903, .articuloNoExiste⟩,
       ⟨20904, .articuloNoExiste⟩,
       ⟨41221, .articuloNoExiste⟩,
-      ⟨6444, .apartadoNoExiste⟩,
-      ⟨6445, .apartadoNoExiste⟩,
-      ⟨6476, .apartadoNoExiste⟩,
-      ⟨6477, .apartadoNoExiste⟩,
-      ⟨6486, .apartadoNoExiste⟩,
-      ⟨6487, .apartadoNoExiste⟩,
       ⟨809, .apartadoNoExiste⟩,
       ⟨9180, .sinContenido⟩,
       ⟨10793, .sinContenido⟩,

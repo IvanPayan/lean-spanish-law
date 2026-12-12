@@ -3016,9 +3016,9 @@ def «BOE-A-2009-442» : Norma where
   citas := [
     ⟨4, 20971520000, some 3, false⟩,
     ⟨0, 310378496000, some 1, false⟩,
-    ⟨1, 310378496000, some 17, false⟩,
-    ⟨2, 310378496000, some 20, false⟩,
-    ⟨3, 310378496000, some 21, false⟩]
+    ⟨1, 310378496000, some 1, false⟩,
+    ⟨2, 310378496000, some 1, false⟩,
+    ⟨3, 310378496000, some 1, false⟩]
 
 /-- Ley 15/2008, de 5 de diciembre, de integración de las personas inmigrantes en la Comunitat Valenciana.
 

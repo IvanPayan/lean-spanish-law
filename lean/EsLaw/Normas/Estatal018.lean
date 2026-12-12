@@ -8245,8 +8245,8 @@ def «BOE-A-2015-8147» : Norma where
     ⟨91, 33554432000, some 1, false⟩,
     ⟨205, 33554432000, some 1, false⟩,
     ⟨206, 33554432000, some 2, false⟩,
-    ⟨207, 33554432000, some 3, false⟩,
-    ⟨208, 33554432000, some 4, false⟩,
+    ⟨207, 33554432000, some 2, false⟩,
+    ⟨208, 33554432000, some 2, false⟩,
     ⟨48, 35651584000, none, false⟩,
     ⟨56, 35651584000, none, false⟩,
     ⟨64, 35651584000, none, false⟩,
@@ -8381,13 +8381,9 @@ def «BOE-A-2015-8147» : Norma where
 
 /-- Ley 22/2015, de 20 de julio, de Auditoría de Cuentas.
 
-218 remisiones internas, 3 no resuelven:
-* cita 207: Disposición transitoria segunda → «artículo 16.1 a), 2.º, 3.º y 4.º» (implícita): `apartadoNoExiste`
-* cita 208: Disposición transitoria segunda → «artículo 16.1 a), 2.º, 3.º y 4.º» (implícita): `apartadoNoExiste`
+218 remisiones internas, 1 no resuelven:
 * cita 2: Artículo 5 → «artículo 540.4» (implícita): `articuloNoExiste` -/
 theorem «BOE-A-2015-8147».remisiones : bienFormada «BOE-A-2015-8147» = true ∧ fallos «BOE-A-2015-8147» = [
-      ⟨207, .apartadoNoExiste⟩,
-      ⟨208, .apartadoNoExiste⟩,
       ⟨2, .articuloNoExiste⟩] := by
   decide +kernel
 
@@ -10308,7 +10304,7 @@ def «BOE-A-2015-9736» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2, 3], false, true⟩,
     ⟨35651584000, [], false, true⟩,
-    ⟨37748736000, [3], false, true⟩,
+    ⟨37748736000, [1, 2, 3], false, true⟩,
     ⟨39845888000, [], false, true⟩,
     ⟨41943040000, [1, 2], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
@@ -10353,10 +10349,8 @@ def «BOE-A-2015-9736» : Norma where
 
 /-- Convenio entre el Reino de España y la República de Uzbekistán para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y sobre el patrimonio y su Protocolo, hecho en Madrid el 8 de julio de 2013.
 
-29 remisiones internas, 1 no resuelven:
-* cita 12: Artículo 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2015-9736».remisiones : bienFormada «BOE-A-2015-9736» = true ∧ fallos «BOE-A-2015-9736» = [
-      ⟨12, .apartadoNoExiste⟩] := by
+29 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2015-9736».remisiones : bienFormada «BOE-A-2015-9736» = true ∧ fallos «BOE-A-2015-9736» = [] := by
   decide +kernel
 
 /-- Ley Orgánica 10/2015, de 10 de septiembre, por la que se regula el acceso y publicidad de determinada información contenida en las sentencias dictadas en materia de fraude fiscal. (Ley Orgánica; texto consolidado actualizado el 19/12/2025) -/

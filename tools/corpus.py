@@ -121,7 +121,7 @@ def vacios(paras):
 def apartados_de(paras, clave=''):
     """Números de apartado de un artículo: «1. …», y también la numeración decimal «7.1 …», «7.1.1 …» del artículo 7
     (códigos internacionales publicados por resolución), en la que el apartado es el segundo número."""
-    aps = {a for p in paras for a in re.findall(r'^\s*(\d+)\.(?:\s|[A-Za-z]|\d+\.)', p)}
+    aps = {a for p in paras for a in re.findall(r'^\s*(\d+)\.(?:\s|$|[A-Za-z]|\d+\.)', p)}
     n = re.match(r'(\d+)', clave or '')
     if n:
         aps |= {a for p in paras for a in re.findall(rf'^\s*{n.group(1)}\.(\d+)\b(?!,\d)', p)}
@@ -180,6 +180,9 @@ def items(lst):
         if not m: continue
         art, apt = norm_art(m.group(1)), (m.group(3).split('.')[1] if m.group(3) else None)
         if m.group(2): art = f'{art} {m.group(2)}'
+        # "152.1.2.º o 3.º": ordinal suelto tras otro ordinal dentro de un apartado -> mismo apartado (es el párrafo 3.º)
+        if prev and prev[1] and prev[2] and not m.group(3) and not m.group(2) and re.search(r'[ºª]\s*$', it):
+            out.append((prev[0], prev[1], m.group(4))); continue
         # "34.3 y 4": número suelto menor que el artículo anterior -> apartado de ese artículo
         if prev and prev[1] and not m.group(3) and not m.group(2) and art.isdigit() and ('-' in prev[0] or (prev[0].split()[0].isdigit() and int(art) < int(prev[0].split()[0]))):
             art, apt = prev[0], art

@@ -109,6 +109,7 @@ for r in leer(R('lean', 'citas_lean.csv.gz')):
          cita=r['texto'], destino='', contexto=ctx.get((r['norma'], r['desde'], r['texto'], r['art'], r['apt']), ''),
          _tipo_ref='interna', _estado_ref=est, _art=num_precepto(r['art']), ancla=f"{r['art']}" + (f".{r['apt']}" if r['apt'] else ''))
     filas[-1]['tipo'] += '|' + ('explicita' if r['ambito'] == 'interna_explicita' else 'implicita')
+    filas[-1]['id'] = hashlib.sha1('|'.join(filas[-1][c] for c in ('familia', 'tipo', 'norma', 'desde', 'cita', 'destino', 'ancla')).encode()).hexdigest()[:12]
 for r in leer(R('lean', 'citas_externas_lean.csv.gz')):
     if r['estado_lean'] == 'ok': continue
     est = LEAN2PY.get(r['estado_lean'], r['estado_lean'])
@@ -142,6 +143,11 @@ for r in leer(R('results', 'futuro.csv')):
          fecha=r['fecha'], contexto=r['contexto'])
 
 campos = list(filas[0])
+vistos = set(); unicos = []
+for x in filas:
+    if x['id'] in vistos: continue      # la misma remisión repetida en el mismo precepto
+    vistos.add(x['id']); unicos.append(x)
+filas = unicos                          # CSV, JSON Lines y SQLite con las mismas filas
 with gzip.open(R('results', 'fallos_todos.csv.gz'), 'wt', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, campos); w.writeheader(); w.writerows(filas)
 with gzip.open(R('results', 'fallos_todos.jsonl.gz'), 'wt', encoding='utf-8') as f:
@@ -150,10 +156,6 @@ db = R('results', 'fallos_todos.sqlite')
 if os.path.exists(db): os.remove(db)
 con = sqlite3.connect(db)
 con.execute(f"create table fallos ({', '.join(c + ' text' for c in campos)}, primary key (id))")
-vistos = set(); unicos = []
-for x in filas:
-    if x['id'] in vistos: continue      # la misma remisión repetida en el mismo precepto
-    vistos.add(x['id']); unicos.append(x)
 con.executemany(f"insert into fallos values ({', '.join('?' * len(campos))})", [tuple(x[c] for c in campos) for x in unicos])
 for c in ('familia', 'tipo', 'norma', 'destino', 'reforma'): con.execute(f'create index i_{c} on fallos({c})')
 con.commit(); con.execute('vacuum'); con.close()

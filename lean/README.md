@@ -14,6 +14,8 @@ Es el mismo método que [lean-dutch-law](https://github.com/degrootruben/lean-du
 | `EsLaw/Externas/Entrantes*.lean` | Un teorema por norma de destino con las citas a sus artículos desde otras normas |
 | `EsLaw/Enlaces.lean`, `EsLaw/Enlaces/Enlaces*.lean` | La capa de los enlaces del BOE: un teorema por norma de destino con todos los enlaces que recibe |
 | `EsLaw/Texto.lean`, `EsLaw/Texto/{Citadas,Fechas}*.lean` | La capa de los fallos de texto: un teorema por norma citada con las citas cuya fecha no coincide, y uno por norma con las fechas imposibles que escribe |
+| `EsLaw/Penas.lean` | Las 958 penas «de X a Y» del Código Penal, los límites de su parte general (arts. 36, 37, 40 y 50) y los teoremas que dan las penas fuera de límites y las que no admiten excepción |
+| `EsLaw/Jerarquia.lean` | Los rangos normativos, las 242 modificaciones hechas por una norma de rango inferior y su cobertura, y los teoremas que dan la lista exacta de las que no tienen cobertura |
 | `citas_lean.csv.gz` | Correspondencia entre el número de cita de cada teorema y su texto («apartado 5 del artículo 169»), el precepto de origen y su estado |
 
 Cada teorema afirma dos cosas:

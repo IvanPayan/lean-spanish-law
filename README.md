@@ -35,17 +35,17 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   - **124.406 enlaces del BOE** a otra norma (la remisión etiquetada en el dato oficial):
     **2.692 no resuelven**. De ellos, 1.206 están en redacciones que entraron en vigor
     *después* de que la norma enlazada quedara derogada, y 1.078 apuntan a un bloque vacío o caducado.
-  - **58.215 remisiones a un artículo concreto de otra norma**: 1.265 no resuelven.
+  - **58.215 remisiones a un artículo concreto de otra norma**: 1.256 no resuelven.
   - **123.401 remisiones internas** («el artículo 12», «el apartado 3 del artículo 5 de esta Ley»):
-    3.857 no resuelven, 474 de ellas en remisiones explícitas.
+    3.814 no resuelven, 474 de ellas en remisiones explícitas.
   - **32.688 citas con fecha** a 2.115 normas estatales y **155.164 fechas** escritas:
     **191 citas con la fecha equivocada** («Real Decreto 939/2005, de 29 de junio», que es de 29 de
     julio) y **5 fechas imposibles** («31 de septiembre», «31 de noviembre»). Fuera de Lean, 95
     palabras repetidas («del del»).
-- **Desde cuándo:** de los 3.482 fallos con fecha conocida, la mitad lleva así más de **5,9 años**,
-  1.383 más de diez y 464 más de veinte.
+- **Desde cuándo:** de los 3.479 fallos con fecha conocida, la mitad lleva así más de **6,1 años**,
+  1.389 más de diez y 466 más de veinte.
 - **1.172 remisiones rotas por una reforma posterior**, con la reforma identificada, y
-  415 que ya estaban mal cuando se escribieron.
+  411 que ya estaban mal cuando se escribieron.
 - **Reformas ya publicadas que aún no están en vigor**, comprobadas en enlaces y remisiones
   explícitas: nacerán rotas 1 y se romperán 3; hay además 10 y 12
   candidatas implícitas, entre ellas el art. 222-13.3 del Código civil de Cataluña. Se pueden corregir
@@ -56,7 +56,7 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   De las 31 remisiones rotas que publica [Ley Probada](https://github.com/mejiasd3v/spanish-law-lean)
   (en 11 de sus 32 leyes), encontramos 27 como fallo y 2 como remisión a una ley derogada después; las otras
   dos citan una letra anulada, y no comprobamos letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
-- **Todos los fallos en un solo fichero** (20.198), en CSV, JSON Lines y SQLite, con un
+- **Todos los fallos en un solo fichero** (20.136), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),
   [`results/fallos_externos.md`](results/fallos_externos.md), [`results/fallos_externos_vacios.md`](results/fallos_externos_vacios.md),
@@ -128,10 +128,10 @@ artículo y ese apartado en la norma de destino (`EsLaw.Externas`, mismo comprob
 |---|---:|
 | Comprobadas | **58.215** (a 2.280 normas) |
 | A un artículo vacío | 1.001 |
-| A un apartado que no existe | 161 |
+| A un apartado que no existe | 152 |
 | A un artículo que no existe | 80 |
 | A un artículo caducado | 23 |
-| **No resuelven** | **1.265** |
+| **No resuelven** | **1.256** |
 
 Precisión en una muestra aleatoria de 40 candidatos revisados a mano: **38/40**.
 
@@ -143,16 +143,16 @@ El BOE no etiqueta las remisiones dentro de una misma norma, así que se detecta
 | | Remisiones | No resuelven |
 |---|---:|---:|
 | Explícitas («…de esta Ley», «…del presente Reglamento») | 37.064 | 474 |
-| Implícitas («el artículo 12», sin decir de qué norma) | 86.337 | 3.383 |
-| **Total** | **123.401** | **3.857** |
+| Implícitas («el artículo 12», sin decir de qué norma) | 86.337 | 3.340 |
+| **Total** | **123.401** | **3.814** |
 
 Las implícitas pueden ser citas a otra norma mencionada antes en la frase, así que sus fallos son
 candidatos, no hallazgos. **Se han revisado todos** ([`results/revision_implicitas.md`](results/revision_implicitas.md)):
-de los 3.383 candidatos, 2.516 se descartan por el propio texto (otra norma nombrada en la frase, una
+de los 3.340 candidatos, 2.516 se descartan por el propio texto (otra norma nombrada en la frase, una
 sigla, texto que modifica otra norma, un número mayor que cualquier artículo de la norma), con muestras
-leídas a mano en cada clase. Los 867 restantes, en 701 grupos, se leyeron uno a uno: **512 son
-fallos reales**, 136 remisiones de disposiciones transitorias ya agotadas o deliberadas, 125 citas a otra
-norma, 72 errores del detector, 4 citas reformateadas pero reconocibles y 18 dudosas. El
+leídas a mano en cada clase. Los 824 restantes, en 701 grupos, se leyeron uno a uno: **512 son
+fallos reales**, 136 remisiones de disposiciones transitorias ya agotadas o deliberadas, 122 citas a otra
+norma, 32 errores del detector, 4 citas reformateadas pero reconocibles y 18 dudosas. El
 veredicto de cada fila está en [`results/revision_implicitas.csv.gz`](results/revision_implicitas.csv.gz).
 
 En las explícitas a un artículo o apartado inexistente, la revisión a mano dio
@@ -191,13 +191,13 @@ en [`results/texto.csv.gz`](results/texto.csv.gz) y en el explorador.
 
 ### Qué reforma rompió cada remisión
 
-Para los 1.963 fallos con un precepto de destino localizable, `tools/reformas.py` compara la fecha
+Para los 1.959 fallos con un precepto de destino localizable, `tools/reformas.py` compara la fecha
 de la redacción que cita con las versiones del precepto citado:
 
 | Origen | Remisiones |
 |---|---:|
 | La rompió una reforma posterior (identificada) | **1.172** |
-| Ya estaba mal al redactarse | 415 |
+| Ya estaba mal al redactarse | 411 |
 | Se escribió antes de que existiera la norma de destino | 66 |
 | El precepto citado no deja rastro en el XML | 310 |
 
@@ -228,11 +228,11 @@ fragmento sigue en el texto sin interrupción. Años contados hasta la fecha de 
 
 | Familia | Con fecha | Mediana | Más de 10 años | Más de 20 años | Máximo |
 |---|---:|---:|---:|---:|---:|
-| Remisiones internas | 355 de 3.533 | 12,0 | 206 | 78 | 42,3 |
-| Remisiones a un artículo de otra norma | 823 de 1.197 | 8,4 | 389 | 157 | 45,3 |
+| Remisiones internas | 361 de 3.480 | 12,1 | 212 | 80 | 42,3 |
+| Remisiones a un artículo de otra norma | 814 de 1.188 | 8,4 | 389 | 157 | 45,3 |
 | Enlaces del BOE | 2.024 de 2.413 | 4,9 | 637 | 180 | 45,3 |
 | Fallos de texto | 280 de 281 | 11,1 | 151 | 49 | 78,2 |
-| **Todas** | 3.482 de 7.439 | 5,9 | 1.383 | 464 | 78,2 |
+| **Todas** | 3.479 de 7.377 | 6,1 | 1.389 | 466 | 78,2 |
 
 No hay fecha cuando el destino cambió sin dejar rastro, cuando el enlace apunta a un bloque que no existe
 o a una norma anulada o con la vigencia agotada, ni en las remisiones internas implícitas, para las que
@@ -304,6 +304,45 @@ que sustituyó a la citada. Es una muestra pequeña: da el orden de magnitud, no
 9 son dos artículos distintos con el mismo número, 4 el mismo bloque repetido
 en la consolidación y 2 falsos positivos.
 
+### Más allá de las remisiones: penas del Código Penal y jerarquía normativa
+
+Dos primeros pasos hacia el contenido, cada uno con su módulo de Lean.
+
+**Penas del Código Penal frente a su parte general** ([`results/penas_cp.md`](results/penas_cp.md),
+`lean/EsLaw/Penas.lean`). El Código Penal es la norma más fácil de pasar a Lean: sus penas siguen una
+sintaxis fija («prisión de dos a cinco años») y la parte general fija límites cerrados (arts. 36, 37, 40 y
+50). Se extraen 958 penas «de X a Y». Ninguna tiene el mínimo mayor que el máximo, y 13 se salen de los
+límites generales. Ocho son prisiones de más de 20 años, que el art. 36.2 permite «excepcionalmente». Las
+otras cinco son multas que el art. 50.3 no permite, porque fija la multa entre diez días y dos años sin
+excepción: arts. 271 y 276 (de 18 a 36 meses, por encima incluso del tope de 30 meses del art. 70.3.9.º),
+284 y 285 (de dos a cinco años, abuso de mercado, LO 1/2019) y 311 bis (de 12 a 30 meses). Lean demuestra
+que, con esos datos, esas cinco son exactamente las que quedan fuera sin excepción posible.
+
+**Modificaciones hechas por normas de rango inferior** ([`results/jerarquia.md`](results/jerarquia.md),
+`lean/EsLaw/Jerarquia.lean`). Cada versión de un precepto en el XML dice qué norma la introdujo. Hay 242
+versiones introducidas por una norma de rango inferior a la modificada, con nota «Se modifica…» que la cita;
+las anotaciones «Véase» o «Téngase en cuenta» no cuentan. Casi todas tienen explicación:
+
+- 124 son preceptos que la propia ley orgánica declara ordinarios;
+- 20 son la cesión de tributos de los estatutos de autonomía, que el propio estatuto permite cambiar por ley;
+- 7 tienen una habilitación expresa;
+- 17 se explican en la revisión a mano ([`data/revision_jerarquia.tsv`](data/revision_jerarquia.tsv));
+- 51 tienen una habilitación solo genérica.
+
+Quedan **23 sin cobertura encontrada**, 15 de ellas en la redacción vigente. Son candidatas, no
+infracciones probadas:
+
+- leyes ordinarias o decretos-leyes que modificaron preceptos orgánicos:
+  - el RDL 6/2020 añadió un párrafo a la LO 3/1986 de salud pública;
+  - la Ley 26/2015 modificó los arts. 5.1 y 10.2 de la LO 1/1996 del menor;
+  - la Ley 1/2004 derogó los arts. 2 y 3 de la LO 2/1996;
+  - las leyes de presupuestos de 2017 y 2018 modificaron la DT 8.ª de la LO 7/2015;
+- el RD 776/2011, que suprimió órganos colegiados creados por ley (Leyes 16/2003, 21/2003 y 44/2003, entre otras);
+- una resolución de 1995 que deja sin efecto artículos de un decreto de 1966.
+
+Lean demuestra que todas son de rango inferior y que la lista sin cobertura es exacta para esos datos. No
+demuestra que la cobertura no exista en otra norma.
+
 ### Comprobados a mano
 
 Todos verificados con el historial de versiones del BOE.
@@ -319,6 +358,8 @@ Todos verificados con el historial de versiones del BOE.
   misma ley, suprimió el 87 ter.
 - **LISOS, arts. 46 bis, 47 y 52** → arts. 16.2, 48.4 y 48.5, que no existen desde 2015.
 - **Reglamentos de pesca reformados en 2025-2026** → arts. 26 a 28 de la Ley 3/2001, derogados en 2023.
+- **Código Penal, art. 371.2** → «las demás medidas previstas en el artículo 369.2». La LO 5/2010 suprimió el
+  art. 369.2 (en vigor desde el 23/12/2010) y no tocó la remisión. No está en Ley Probada.
 - **Órdenes de cotización y leyes de presupuestos** → disposición adicional cuarta de la Ley 42/2006
   (tarifa de primas de accidentes de trabajo), derogada por el RDL 3/2026 con efectos del 1/1/2026.
 
@@ -335,6 +376,8 @@ está en [`results/informe.md`](results/informe.md).
 | [`results/contraste.md`](results/contraste.md) | exhaustividad frente a la revisión a mano de lean-ley-espanola |
 | [`results/contraste_ajenos.md`](results/contraste_ajenos.md) | los hallazgos de Ley Probada frente a los nuestros |
 | [`results/revision_implicitas.md`](results/revision_implicitas.md) | revisión de todas las remisiones internas implícitas candidatas, con veredicto por fila |
+| [`results/penas_cp.md`](results/penas_cp.md), [`.csv`](results/penas_cp.csv) | penas del Código Penal frente a los límites de su parte general |
+| [`results/jerarquia.md`](results/jerarquia.md), [`.csv`](results/jerarquia.csv) | modificaciones hechas por normas de rango inferior, con su cobertura |
 | [`results/mutaciones.json`](results/mutaciones.json) | pruebas de mutación: teoremas y datos alterados que Lean debe rechazar |
 | [`SHA256SUMS`](SHA256SUMS), [`data/SHA256_corpus.txt`](data/SHA256_corpus.txt), [`results/build.json`](results/build.json) | huellas de cada fichero publicado y de cada texto descargado del BOE, y datos de la compilación |
 | [`results/fallos.md`](results/fallos.md) | remisiones internas explícitas que no resuelven, con la reforma que las rompió, y numeración duplicada |
@@ -361,7 +404,7 @@ está en [`results/informe.md`](results/informe.md).
    esperada sale del análisis en Python; el kernel comprueba que coincide con lo que calcula el
    comprobador de `lean/EsLaw/Nucleo.lean` (y, en los fallos de texto, de `lean/EsLaw/Texto.lean`).
 4. **Resultados.** `tools/reformas.py`, `tools/duplicados.py`, `tools/futuro.py`, `tools/resultados.py`,
-   `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas.
+   `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas; `tools/penas_cp.py` y `tools/jerarquia.py` escriben los módulos de penas y de jerarquía.
 5. **Controles.** `tools/auditoria.sh` comprueba que no hay `sorry`, `native_decide` ni axiomas propios.
    `tools/mutaciones.py` altera teoremas y datos de Lean (calla un fallo, inventa otro, cambia su
    estado, vacía un artículo citado, cambia la fecha de una cita o escribe una fecha imposible) y comprueba que Lean rechaza los 15 cambios
@@ -372,9 +415,17 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
 
 ## Límites
 
-- **Remisiones y erratas mecánicas.** Además de las remisiones, solo se comprueban fechas y palabras
-  repetidas. El proyecto no comprueba contradicciones, lagunas, importes ni plazos, ni compara el
-  contenido de las normas. Una remisión que resuelve puede apuntar al precepto equivocado.
+- **Remisiones y erratas mecánicas.** Además de las remisiones, se comprueban fechas, palabras
+  repetidas, las penas «de X a Y» del Código Penal y el rango de quien modifica cada precepto. No se
+  comprueban lagunas, importes ni plazos, ni la mayoría de las contradicciones de contenido. Una remisión
+  que resuelve puede apuntar al precepto equivocado.
+- **Penas.** Solo las de la forma «de X a Y». No se leen las proporcionales («del tanto al triplo»), las
+  que se fijan por grados («la pena superior en grado») ni la relación entre penas alternativas.
+- **Jerarquía.** Solo se ve el rango de la norma modificadora cuando consta en los catálogos del BOE o en
+  la nota, así que las 242 modificaciones son un mínimo. Las listas de preceptos orgánicos se leen en su
+  redacción vigente, que puede no ser la de la fecha de la reforma. La habilitación se busca solo en la
+  norma modificada. No se comprueba la competencia entre el Estado y las comunidades.
+- **Letras.** Se comprueban artículos y apartados, no letras («art. 11.1.i»).
 - **El detector decide qué es una cita.** Lean comprueba los datos que se le dan; si el detector no ve
   una cita, o ve una que no lo es, Lean no lo sabe. Por eso hay precisión medida a mano, contraste de
   exhaustividad y la lista de falsos positivos conocidos en [`results/informe.md`](results/informe.md).

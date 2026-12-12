@@ -5460,7 +5460,7 @@ def «BOE-A-2011-6551» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2, 3], false, true⟩,
     ⟨35651584000, [], false, true⟩,
-    ⟨37748736000, [3], false, true⟩,
+    ⟨37748736000, [1, 2, 3], false, true⟩,
     ⟨39845888000, [], false, true⟩,
     ⟨41943040000, [1, 2], false, true⟩,
     ⟨44040192000, [1, 2, 3, 4, 5], false, true⟩,
@@ -5508,10 +5508,8 @@ def «BOE-A-2011-6551» : Norma where
 
 /-- Convenio entre el Reino de España y la República Oriental del Uruguay para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y sobre el patrimonio y su Protocolo, hecho en Madrid el 9 de octubre de 2009.
 
-32 remisiones internas, 1 no resuelven:
-* cita 13: Artículo 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2011-6551».remisiones : bienFormada «BOE-A-2011-6551» = true ∧ fallos «BOE-A-2011-6551» = [
-      ⟨13, .apartadoNoExiste⟩] := by
+32 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2011-6551».remisiones : bienFormada «BOE-A-2011-6551» = true ∧ fallos «BOE-A-2011-6551» = [] := by
   decide +kernel
 
 /-- Resolución de 5 de abril de 2011, de la Mutualidad General Judicial, por la que se crea y regula el Registro electrónico del Organismo. (Resolución; texto consolidado actualizado el 19/12/2025) -/
@@ -6022,7 +6020,7 @@ def «BOE-A-2011-8456» : Norma where
     ⟨33554432000, [], false, true⟩,
     ⟨35651584000, [1, 2, 3], false, true⟩,
     ⟨37748736000, [], false, true⟩,
-    ⟨39845888000, [3], false, true⟩,
+    ⟨39845888000, [1, 2, 3], false, true⟩,
     ⟨41943040000, [], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
     ⟨46137344000, [1, 2], false, true⟩,
@@ -6064,10 +6062,8 @@ def «BOE-A-2011-8456» : Norma where
 
 /-- Convenio entre el Reino de España y la República Islámica de Pakistán para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta, hecho en Madrid el 2 de junio de 2010.
 
-28 remisiones internas, 1 no resuelven:
-* cita 13: Artículo 18 → «apartado 2 del artículo 19» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2011-8456».remisiones : bienFormada «BOE-A-2011-8456» = true ∧ fallos «BOE-A-2011-8456» = [
-      ⟨13, .apartadoNoExiste⟩] := by
+28 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2011-8456».remisiones : bienFormada «BOE-A-2011-8456» = true ∧ fallos «BOE-A-2011-8456» = [] := by
   decide +kernel
 
 /-- Orden EHA/1217/2011, de 9 de mayo, por la que se regula el procedimiento de entrada y presentación de mercancías introducidas en el territorio aduanero comunitario y la declaración sumaria de depósito temporal, así como la declaración sumaria de salida y la notificación de reexportación en el marco de los procedimientos de salida de las mercancías de dicho territorio. (Orden; texto consolidado actualizado el 19/12/2025) -/
@@ -6970,7 +6966,7 @@ def «BOE-A-2012-10212» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2, 3], false, true⟩,
     ⟨35651584000, [1, 2, 3, 4, 5], false, true⟩,
-    ⟨37748736000, [3, 4], false, true⟩,
+    ⟨37748736000, [1, 2, 3, 4], false, true⟩,
     ⟨39845888000, [1, 2], false, true⟩,
     ⟨41943040000, [1, 2, 3], false, true⟩,
     ⟨44040192000, [1, 2, 3, 4, 5], false, true⟩,
@@ -7046,10 +7042,8 @@ def «BOE-A-2012-10212» : Norma where
 
 /-- Instrumento de Ratificación del Convenio entre el Reino de España y la República Federal de Alemania para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y sobre el patrimonio y su protocolo, hecho en Madrid el 3 de febrero de 2011.
 
-57 remisiones internas, 1 no resuelven:
-* cita 12: ARTÍCULO 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2012-10212».remisiones : bienFormada «BOE-A-2012-10212» = true ∧ fallos «BOE-A-2012-10212» = [
-      ⟨12, .apartadoNoExiste⟩] := by
+57 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2012-10212».remisiones : bienFormada «BOE-A-2012-10212» = true ∧ fallos «BOE-A-2012-10212» = [] := by
   decide +kernel
 
 /-- Real Decreto 200/2012, de 23 de enero, por el que se desarrolla la estructura orgánica básica del Ministerio de Sanidad, Servicios Sociales e Igualdad y se modifica el Real Decreto 1887/2011, de 30 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales. (Real Decreto; texto consolidado actualizado el 19/12/2025) -/
@@ -10386,7 +10380,7 @@ def «BOE-A-2012-5179» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2, 3], false, true⟩,
     ⟨35651584000, [], false, true⟩,
-    ⟨37748736000, [3], false, true⟩,
+    ⟨37748736000, [1, 2, 3], false, true⟩,
     ⟨39845888000, [], false, true⟩,
     ⟨41943040000, [], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
@@ -10431,10 +10425,8 @@ def «BOE-A-2012-5179» : Norma where
 
 /-- Convenio entre el Reino de España y la República de Armenia para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y el patrimonio, hecho en Madrid el 16 de diciembre de 2010.
 
-29 remisiones internas, 1 no resuelven:
-* cita 12: Artículo 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2012-5179».remisiones : bienFormada «BOE-A-2012-5179» = true ∧ fallos «BOE-A-2012-5179» = [
-      ⟨12, .apartadoNoExiste⟩] := by
+29 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2012-5179».remisiones : bienFormada «BOE-A-2012-5179» = true ∧ fallos «BOE-A-2012-5179» = [] := by
   decide +kernel
 
 /-- Real Decreto-ley 15/2012, de 20 de abril, de modificación del régimen de administración de la Corporación RTVE, previsto en la Ley 17/2006, de 5 de junio. (Real Decreto-ley; texto consolidado actualizado el 19/12/2025) -/

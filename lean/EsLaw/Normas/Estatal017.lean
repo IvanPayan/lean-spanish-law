@@ -2454,7 +2454,7 @@ def «BOE-A-2014-5171» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2], false, true⟩,
     ⟨35651584000, [], false, true⟩,
-    ⟨37748736000, [3], false, true⟩,
+    ⟨37748736000, [1, 2, 3], false, true⟩,
     ⟨39845888000, [], false, true⟩,
     ⟨41943040000, [1, 2, 3, 4], false, true⟩,
     ⟨44040192000, [1, 2, 3, 4, 5], false, true⟩,
@@ -2503,10 +2503,8 @@ def «BOE-A-2014-5171» : Norma where
 
 /-- Convenio entre el Reino de España y el Reino Unido de Gran Bretaña e Irlanda del Norte para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y sobre el patrimonio y su Protocolo, hechos en Londres el 14 de marzo de 2013.
 
-33 remisiones internas, 1 no resuelven:
-* cita 14: Artículo 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2014-5171».remisiones : bienFormada «BOE-A-2014-5171» = true ∧ fallos «BOE-A-2014-5171» = [
-      ⟨14, .apartadoNoExiste⟩] := by
+33 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2014-5171».remisiones : bienFormada «BOE-A-2014-5171» = true ∧ fallos «BOE-A-2014-5171» = [] := by
   decide +kernel
 
 /-- Orden HAP/800/2014, de 9 de mayo, por la que se establecen normas específicas sobre sistemas de identificación y autenticación por medios electrónicos con la Agencia Estatal de Administración Tributaria. (Orden; texto consolidado actualizado el 19/12/2025) -/
@@ -9433,7 +9431,7 @@ def «BOE-A-2015-11723» : Norma where
     ⟨39, 136314880000, none, false⟩,
     ⟨12, 142606336000, none, false⟩,
     ⟨48, 312475648000, some 1, false⟩,
-    ⟨49, 312475648000, some 18, false⟩]
+    ⟨49, 312475648000, some 1, false⟩]
 
 /-- Real Decreto Legislativo 7/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley de Suelo y Rehabilitación Urbana.
 

@@ -1178,7 +1178,7 @@ def «BOE-A-2026-9286» : Norma where
     ⟨3, 8388608000, none, false⟩,
     ⟨4, 10485760000, none, false⟩,
     ⟨5, 312475648000, some 1, false⟩,
-    ⟨6, 312475648000, some 17, false⟩]
+    ⟨6, 312475648000, some 1, false⟩]
 
 /-- Real Decreto-ley 10/2026, de 28 de abril, por el que se aprueban medidas tributarias urgentes y otras medidas de apoyo en respuesta a los daños causados a las víctimas de siniestros de la DANA y otras situaciones de emergencia.
 

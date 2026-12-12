@@ -1805,10 +1805,14 @@ def «BOE-A-2007-21228».entrantes : Norma := { «BOE-A-2007-21228» with citas 
     ⟨46672, 12582912000, some 1, true⟩,
     ⟨46675, 12582912000, some 1, true⟩,
     ⟨46676, 12582912000, some 1, true⟩,
-    ⟨46677, 12582912000, some 2, true⟩,
-    ⟨46678, 12582912000, some 3, true⟩,
-    ⟨46679, 12582912000, some 4, true⟩,
-    ⟨46680, 12582912000, some 5, true⟩,
+    ⟨46677, 12582912000, some 1, true⟩,
+    ⟨46678, 12582912000, some 1, true⟩,
+    ⟨46679, 12582912000, some 1, true⟩,
+    ⟨46680, 12582912000, some 1, true⟩,
+    ⟨46681, 12582912000, some 1, true⟩,
+    ⟨46682, 12582912000, some 1, true⟩,
+    ⟨46683, 12582912000, some 1, true⟩,
+    ⟨46684, 12582912000, some 1, true⟩,
     ⟨46685, 12582912000, some 1, true⟩,
     ⟨46686, 12582912000, some 1, true⟩,
     ⟨46687, 12582912000, some 1, true⟩,
@@ -1834,20 +1838,10 @@ def «BOE-A-2007-21228».entrantes : Norma := { «BOE-A-2007-21228» with citas 
     ⟨42445, 14680064000, none, true⟩,
     ⟨42452, 14680064000, some 2, true⟩,
     ⟨42453, 14680064000, some 2, true⟩,
-    ⟨46681, 14680064000, none, true⟩,
-    ⟨16193, 16777216000, none, true⟩,
-    ⟨46682, 16777216000, none, true⟩,
-    ⟨46683, 18874368000, none, true⟩,
-    ⟨46684, 20971520000, none, true⟩] }
+    ⟨16193, 16777216000, none, true⟩] }
 
-/-- Citas entrantes a BOE-A-2007-21228 desde otras normas: 47, 3 no resuelven:
-* cita 46678: BOE-A-2023-12914 (Segundo. Órganos centrales de recaudación.) → «artículo 6.1.d), 1.º, 2.º, 3.º, 4.º, 5.º, 7.º, 8.º, 9.º y 10.º Orden PRE/3581/2007»: `apartadoNoExiste`
-* cita 46679: BOE-A-2023-12914 (Segundo. Órganos centrales de recaudación.) → «artículo 6.1.d), 1.º, 2.º, 3.º, 4.º, 5.º, 7.º, 8.º, 9.º y 10.º Orden PRE/3581/2007»: `apartadoNoExiste`
-* cita 46680: BOE-A-2023-12914 (Segundo. Órganos centrales de recaudación.) → «artículo 6.1.d), 1.º, 2.º, 3.º, 4.º, 5.º, 7.º, 8.º, 9.º y 10.º Orden PRE/3581/2007»: `apartadoNoExiste` -/
-theorem «BOE-A-2007-21228».entrantes_remisiones : bienFormada «BOE-A-2007-21228».entrantes = true ∧ fallos «BOE-A-2007-21228».entrantes = [
-      ⟨46678, .apartadoNoExiste⟩,
-      ⟨46679, .apartadoNoExiste⟩,
-      ⟨46680, .apartadoNoExiste⟩] := by
+/-- Citas entrantes a BOE-A-2007-21228 desde otras normas: 47, 0 no resuelven. -/
+theorem «BOE-A-2007-21228».entrantes_remisiones : bienFormada «BOE-A-2007-21228».entrantes = true ∧ fallos «BOE-A-2007-21228».entrantes = [] := by
   decide +kernel
 
 def «BOE-A-2007-21490».entrantes : Norma := { «BOE-A-2007-21490» with citas := [

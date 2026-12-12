@@ -1633,10 +1633,10 @@ def «BOE-A-2020-17340» : Norma where
     ⟨52, 142606336000, some 2, false⟩,
     ⟨53, 142606336000, some 3, false⟩,
     ⟨15, 312475648000, some 1, false⟩,
-    ⟨16, 312475648000, some 14, false⟩,
-    ⟨17, 312475648000, some 15, false⟩,
-    ⟨18, 312475648000, some 18, false⟩,
-    ⟨19, 312475648000, some 23, false⟩,
+    ⟨16, 312475648000, some 1, false⟩,
+    ⟨17, 312475648000, some 1, false⟩,
+    ⟨18, 312475648000, some 1, false⟩,
+    ⟨19, 312475648000, some 1, false⟩,
     ⟨14, 673185792000, some 2, false⟩]
 
 /-- Real Decreto-ley 36/2020, de 30 de diciembre, por el que se aprueban medidas urgentes para la modernización de la Administración Pública y para la ejecución del Plan de Recuperación, Transformación y Resiliencia.
@@ -2367,9 +2367,9 @@ def «BOE-A-2020-3824» : Norma where
     ⟨25, 83886080000, some 6, false⟩,
     ⟨24, 98566144000, some 2, false⟩,
     ⟨42, 312475648000, some 1, false⟩,
-    ⟨43, 312475648000, some 6, false⟩,
-    ⟨44, 312475648000, some 7, false⟩,
-    ⟨45, 312475648000, some 8, false⟩]
+    ⟨43, 312475648000, some 1, false⟩,
+    ⟨44, 312475648000, some 1, false⟩,
+    ⟨45, 312475648000, some 1, false⟩]
 
 /-- Real Decreto-ley 8/2020, de 17 de marzo, de medidas urgentes extraordinarias para hacer frente al impacto económico y social del COVID-19.
 
@@ -4578,7 +4578,7 @@ def «BOE-A-2020-6621» : Norma where
     ⟨2, 39845888000, none, false⟩,
     ⟨0, 203423744000, some 5, false⟩,
     ⟨9, 312475648000, some 1, false⟩,
-    ⟨10, 312475648000, some 18, false⟩]
+    ⟨10, 312475648000, some 1, false⟩]
 
 /-- Real Decreto-ley 23/2020, de 23 de junio, por el que se aprueban medidas en materia de energía y en otros ámbitos para la reactivación económica.
 
@@ -5201,7 +5201,7 @@ def «BOE-A-2020-7432» : Norma where
     ⟨6, 71303168000, none, false⟩,
     ⟨1, 178257920000, none, false⟩,
     ⟨7, 312475648000, some 1, false⟩,
-    ⟨8, 312475648000, some 16, false⟩]
+    ⟨8, 312475648000, some 1, false⟩]
 
 /-- Real Decreto-ley 26/2020, de 7 de julio, de medidas de reactivación económica para hacer frente al impacto del COVID-19 en los ámbitos de transportes y vivienda.
 

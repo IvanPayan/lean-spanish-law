@@ -1,10 +1,10 @@
 {
- "total": 1963,
+ "total": 1959,
  "por_origen": {
   "externa/cita_anterior_al_destino": 63,
   "externa/reforma_posterior": 931,
   "externa/sin_rastro": 198,
-  "externa/ya_mal_al_redactar": 331,
+  "externa/ya_mal_al_redactar": 327,
   "interna/cita_anterior_al_destino": 3,
   "interna/reforma_posterior": 241,
   "interna/sin_rastro": 112,

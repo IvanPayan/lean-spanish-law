@@ -6902,7 +6902,7 @@ def «BOE-A-1997-8874» : Norma where
     ⟨10, 4194304000, some 3, false⟩,
     ⟨33, 4194304000, some 3, false⟩,
     ⟨3, 6291456000, some 1, false⟩,
-    ⟨4, 8388608000, none, false⟩,
+    ⟨4, 6291456000, some 1, false⟩,
     ⟨17, 14680064000, none, true⟩,
     ⟨29, 14680064000, none, false⟩,
     ⟨30, 14680064000, some 1, false⟩,

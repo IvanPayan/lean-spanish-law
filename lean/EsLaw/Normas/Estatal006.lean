@@ -6967,9 +6967,9 @@ def «BOE-A-1995-25444» : Norma where
     ⟨526, 314572800000, none, false⟩,
     ⟨527, 314572800000, none, false⟩,
     ⟨125, 318767104000, some 1, false⟩,
-    ⟨126, 318767104000, some 3, false⟩,
+    ⟨126, 318767104000, some 1, false⟩,
     ⟨134, 318767104000, some 1, false⟩,
-    ⟨135, 318767104000, some 3, false⟩,
+    ⟨135, 318767104000, some 1, false⟩,
     ⟨151, 320864256000, none, false⟩,
     ⟨503, 329252864000, none, false⟩,
     ⟨504, 331350016000, none, false⟩,
@@ -7227,16 +7227,12 @@ def «BOE-A-1995-25444» : Norma where
 
 /-- Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal.
 
-544 remisiones internas, 5 no resuelven:
+544 remisiones internas, 3 no resuelven:
 * cita 63: Artículo 94 → «artículo 88» (implícita): `sinContenido`
-* cita 126: Artículo 142 bis → «artículo 152.1.2.º o 3.º» (implícita): `apartadoNoExiste`
-* cita 135: Artículo 152 bis → «artículo 152.1.2.º o 3.º» (implícita): `apartadoNoExiste`
 * cita 397: Artículo 371 → «artículo 369.2» (implícita): `apartadoNoExiste`
 * cita 537: Disposición adicional tercera → «artículos 267 y 621» (explícita): `sinContenido` -/
 theorem «BOE-A-1995-25444».remisiones : bienFormada «BOE-A-1995-25444» = true ∧ fallos «BOE-A-1995-25444» = [
       ⟨63, .sinContenido⟩,
-      ⟨126, .apartadoNoExiste⟩,
-      ⟨135, .apartadoNoExiste⟩,
       ⟨397, .apartadoNoExiste⟩,
       ⟨537, .sinContenido⟩] := by
   decide +kernel
@@ -10347,7 +10343,7 @@ def «BOE-A-1996-17533» : Norma where
     ⟨301989888000, [], false, true⟩,
     ⟨304087040000, [1, 2, 3], false, true⟩,
     ⟨306184192000, [1, 2], false, true⟩,
-    ⟨308281344000, [], false, true⟩,
+    ⟨308281344000, [1, 2], false, true⟩,
     ⟨310378496000, [], false, true⟩,
     ⟨312475648000, [1, 2, 3], false, true⟩,
     ⟨314572800000, [], false, true⟩,

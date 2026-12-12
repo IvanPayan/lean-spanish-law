@@ -3029,8 +3029,8 @@ def «BOE-A-2005-19005» : Norma where
   citas := [
     ⟨0, 157286400000, none, false⟩,
     ⟨1, 312475648000, some 1, false⟩,
-    ⟨2, 312475648000, some 8, false⟩,
-    ⟨3, 312475648000, some 18, false⟩]
+    ⟨2, 312475648000, some 1, false⟩,
+    ⟨3, 312475648000, some 1, false⟩]
 
 /-- Ley 24/2005, de 18 de noviembre, de reformas para el impulso a la productividad.
 
@@ -5867,7 +5867,7 @@ def «BOE-A-2006-12440» : Norma where
     ⟨33554432000, [], false, true⟩,
     ⟨35651584000, [1, 2, 3], false, true⟩,
     ⟨37748736000, [1, 2], false, true⟩,
-    ⟨39845888000, [3], false, true⟩,
+    ⟨39845888000, [1, 2, 3], false, true⟩,
     ⟨41943040000, [], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
     ⟨46137344000, [1, 2, 3, 4, 5, 6], false, true⟩,
@@ -5916,10 +5916,8 @@ def «BOE-A-2006-12440» : Norma where
 
 /-- Convenio entre el Reino de España y la República Árabe de Egipto para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y el patrimonio, hecho en Madrid el 10 de junio de 2005.
 
-34 remisiones internas, 1 no resuelven:
-* cita 17: Artículo 18 → «apartado 2 del artículo 19» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2006-12440».remisiones : bienFormada «BOE-A-2006-12440» = true ∧ fallos «BOE-A-2006-12440» = [
-      ⟨17, .apartadoNoExiste⟩] := by
+34 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2006-12440».remisiones : bienFormada «BOE-A-2006-12440» = true ∧ fallos «BOE-A-2006-12440» = [] := by
   decide +kernel
 
 /-- Real Decreto 806/2006, de 30 de junio, por el que se establece el calendario de aplicación de la nueva ordenación del sistema educativo, establecida por la Ley Orgánica 2/2006, de 3 de mayo, de Educación. (Real Decreto; texto consolidado actualizado el 05/06/2026) -/
@@ -7471,7 +7469,7 @@ def «BOE-A-2006-17160» : Norma where
     ⟨33554432000, [], false, true⟩,
     ⟨35651584000, [1, 2, 3], false, true⟩,
     ⟨37748736000, [], false, true⟩,
-    ⟨39845888000, [3], false, true⟩,
+    ⟨39845888000, [1, 2, 3], false, true⟩,
     ⟨41943040000, [1, 2], false, true⟩,
     ⟨44040192000, [1, 2], false, true⟩,
     ⟨46137344000, [1, 2, 3, 4], false, true⟩,
@@ -7524,10 +7522,8 @@ def «BOE-A-2006-17160» : Norma where
 
 /-- Instrumento de ratificación del Acuerdo entre el Reino de España y la República Islámica del Irán para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y sobre el patrimonio, hecho en Teherán el 19 de julio de 2003.
 
-38 remisiones internas, 1 no resuelven:
-* cita 20: Artículo 18 → «apartado 2 del artículo 19» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2006-17160».remisiones : bienFormada «BOE-A-2006-17160» = true ∧ fallos «BOE-A-2006-17160» = [
-      ⟨20, .apartadoNoExiste⟩] := by
+38 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2006-17160».remisiones : bienFormada «BOE-A-2006-17160» = true ∧ fallos «BOE-A-2006-17160» = [] := by
   decide +kernel
 
 /-- Real Decreto 1113/2006, de 29 de septiembre, por el que se aprueban las normas de calidad para quesos y quesos fundidos. (Real Decreto; texto consolidado actualizado el 22/04/2026) -/
@@ -10034,7 +10030,7 @@ def «BOE-A-2006-22950» : Norma where
     ⟨6, 2097152000, none, false⟩,
     ⟨0, 6291456000, none, true⟩,
     ⟨4, 312475648000, some 1, false⟩,
-    ⟨5, 312475648000, some 6, false⟩]
+    ⟨5, 312475648000, some 1, false⟩]
 
 /-- Ley 44/2006, de 29 de diciembre, de mejora de la protección de los consumidores y usuarios.
 
@@ -10412,7 +10408,7 @@ def «BOE-A-2006-35» : Norma where
     ⟨31457280000, [], false, true⟩,
     ⟨33554432000, [1, 2], false, true⟩,
     ⟨35651584000, [], false, true⟩,
-    ⟨37748736000, [3], false, true⟩,
+    ⟨37748736000, [1, 2, 3], false, true⟩,
     ⟨39845888000, [], false, true⟩,
     ⟨41943040000, [1, 2], false, true⟩,
     ⟨44040192000, [1, 2, 3, 4], false, true⟩,
@@ -10456,10 +10452,8 @@ def «BOE-A-2006-35» : Norma where
 
 /-- Convenio entre el Gobierno español y el Gobierno macedonio para evitar la doble imposición y prevenir la evasión fiscal en materia de impuestos sobre la renta y el patrimonio, hecho en Madrid el 20 de junio de 2005.
 
-29 remisiones internas, 1 no resuelven:
-* cita 12: Artículo 17 → «apartado 2 del artículo 18» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2006-35».remisiones : bienFormada «BOE-A-2006-35» = true ∧ fallos «BOE-A-2006-35» = [
-      ⟨12, .apartadoNoExiste⟩] := by
+29 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2006-35».remisiones : bienFormada «BOE-A-2006-35» = true ∧ fallos «BOE-A-2006-35» = [] := by
   decide +kernel
 
 /-- Real Decreto 202/2006, de 17 de febrero, por el que se regula la composición y funcionamiento de las mesas de diálogo social, previstas en el artículo 14 de la Ley 1/2005, de 9 de marzo, por la que se regula el régimen de comercio de derechos de emisión de gases de efecto invernadero. (Real Decreto; texto consolidado actualizado el 18/12/2025) -/

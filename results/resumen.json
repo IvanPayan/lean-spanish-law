@@ -12,14 +12,14 @@
    "Normas": 8900,
    "Texto": 10672
   },
-  "teoremas_con_fallos": 2715
+  "teoremas_con_fallos": 2692
  },
  "internas": {
   "total": 123401,
   "por_estado": {
-   "ok": 119544,
+   "ok": 119587,
    "articuloNoExiste": 2491,
-   "apartadoNoExiste": 437,
+   "apartadoNoExiste": 394,
    "numeroAntiguo": 1,
    "sinContenido": 909,
    "caducado": 19
@@ -33,23 +33,23 @@
    "articuloNoExiste": 55,
    "caducado": 10
   },
-  "fallos": 3857
+  "fallos": 3814
  },
  "externas_articulo": {
   "total": 58215,
   "destinos": 2280,
   "por_estado": {
-   "ok": 56950,
+   "ok": 56959,
    "sinContenido": 1001,
    "articuloNoExiste": 80,
-   "apartadoNoExiste": 161,
+   "apartadoNoExiste": 152,
    "caducado": 23
   },
-  "fallos": 1265,
-  "candidatos": 1523,
-  "normas_con_candidatos": 750,
+  "fallos": 1256,
+  "candidatos": 1519,
+  "normas_con_candidatos": 747,
   "por_relacion": {
-   "redactada_tras": 336,
+   "redactada_tras": 332,
    "rota_por_cambio": 1039,
    "anterior": 99,
    "sin_fecha": 49
@@ -74,12 +74,12 @@
   "enlace_boe_a_otro_articulo": 343
  },
  "reformas": {
-  "total": 1963,
+  "total": 1959,
   "por_origen": {
    "externa/cita_anterior_al_destino": 63,
    "externa/reforma_posterior": 931,
    "externa/sin_rastro": 198,
-   "externa/ya_mal_al_redactar": 331,
+   "externa/ya_mal_al_redactar": 327,
    "interna/cita_anterior_al_destino": 3,
    "interna/reforma_posterior": 241,
    "interna/sin_rastro": 112,

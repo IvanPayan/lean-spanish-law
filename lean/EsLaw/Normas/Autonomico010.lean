@@ -916,20 +916,14 @@ def «BOE-A-2012-13775» : Norma where
     ⟨111149056000, [], false, true⟩]
   citas := [
     ⟨0, 102760448000, some 1, false⟩,
-    ⟨1, 102760448000, some 9, false⟩,
-    ⟨2, 102760448000, some 12, false⟩,
-    ⟨3, 102760448000, some 23, false⟩]
+    ⟨1, 102760448000, some 1, false⟩,
+    ⟨2, 102760448000, some 1, false⟩,
+    ⟨3, 102760448000, some 1, false⟩]
 
 /-- Ley 4/2012, de 15 de octubre, por la que se aprueba la Carta de Derechos Sociales de la Comunitat Valenciana.
 
-4 remisiones internas, 3 no resuelven:
-* cita 1: Disposición final primera → «artículos 49.1.4.ª, 9.ª, 12.ª, 23.ª» (implícita): `apartadoNoExiste`
-* cita 2: Disposición final primera → «artículos 49.1.4.ª, 9.ª, 12.ª, 23.ª» (implícita): `apartadoNoExiste`
-* cita 3: Disposición final primera → «artículos 49.1.4.ª, 9.ª, 12.ª, 23.ª» (implícita): `apartadoNoExiste` -/
-theorem «BOE-A-2012-13775».remisiones : bienFormada «BOE-A-2012-13775» = true ∧ fallos «BOE-A-2012-13775» = [
-      ⟨1, .apartadoNoExiste⟩,
-      ⟨2, .apartadoNoExiste⟩,
-      ⟨3, .apartadoNoExiste⟩] := by
+4 remisiones internas, 0 no resuelven. -/
+theorem «BOE-A-2012-13775».remisiones : bienFormada «BOE-A-2012-13775» = true ∧ fallos «BOE-A-2012-13775» = [] := by
   decide +kernel
 
 /-- Ley 5/2012, de 15 de octubre, de Uniones de Hecho Formalizadas de la Comunitat Valenciana. (Ley; texto consolidado actualizado el 19/12/2025) -/
