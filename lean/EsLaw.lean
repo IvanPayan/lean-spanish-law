@@ -128,3 +128,9 @@ import EsLaw.Texto.Fechas024
 import EsLaw.Texto.Fechas025
 import EsLaw.Penas
 import EsLaw.Jerarquia
+import EsLaw.Escalas
+import EsLaw.Clasificacion
+import EsLaw.Plazos
+import EsLaw.Irpf
+import EsLaw.Legitimas
+import EsLaw.Definiciones

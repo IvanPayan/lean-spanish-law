@@ -77,8 +77,9 @@ comprueba un núcleo pequeño y muy estudiado, no el programa que la produjo, y 
 datos públicos que cualquiera puede volver a comprobar. Lean **no interpreta** el derecho: ve números
 y nombres, no significado.
 
-Dos textos lo desarrollan: [para qué sirve Lean en el derecho](docs/para-que-sirve-lean.md) y [por qué no
-es el camino hacia un derecho más justo](docs/lean-y-la-justicia.md).
+Tres textos lo desarrollan: [para qué sirve Lean en el derecho](docs/para-que-sirve-lean.md), [qué se puede
+formalizar del derecho español y qué no](docs/que-formalizar.md) y [por qué no es el camino hacia un derecho
+más justo](docs/lean-y-la-justicia.md).
 
 ### Qué demuestra
 
@@ -349,6 +350,39 @@ infracciones probadas:
 Lean demuestra que todas son de rango inferior y que la lista sin cobertura es exacta para esos datos. No
 demuestra que la cobertura no exista en otra norma.
 
+### Reglas ejecutables: escalas, prescripción, plazos, IRPF, legítimas y definiciones
+
+Las técnicas del [Lean Law Map](https://lszoszk.github.io/lean-law-map/) que tienen sentido para el derecho
+español, aplicadas a nuestra jurisdicción ([qué se puede formalizar y qué no](docs/que-formalizar.md)). En los
+módulos de reglas escritas a mano, el programa que los genera comprueba en cada ejecución que las frases del BOE
+en que se apoyan siguen ahí literalmente; si una reforma las cambia, se detiene.
+
+- **Escalas de gravamen de todo el corpus** ([`results/escalas.md`](results/escalas.md), `lean/EsLaw/Escalas.lean`).
+  De 136 escalas de cuatro columnas en 56 normas estatales y autonómicas, 127 cuadran y **9 no cuadran con
+  ninguna de las ocho lecturas posibles de sus columnas**: erratas en el texto consolidado o en la norma. Por
+  ejemplo, un tramo de la Ley 14/1996 que dice 1.300.000 donde la cuota exige 1.350.000, o una tarifa de tasas
+  mineras de Aragón cuya columna de resto no se actualizó al cambiar las bases.
+- **Clasificación y prescripción en el Código Penal** ([`results/clasificacion_cp.md`](results/clasificacion_cp.md),
+  `lean/EsLaw/Clasificacion.lean`). Para cualquier duración: el art. 33 **deja sin categoría la localización
+  permanente de más de tres meses**, que el art. 37.1 permite hasta seis, así que el art. 133 tampoco dice cuándo
+  prescribe; no hay otro hueco; ninguna pena prescribe antes que su delito; la prescripción crece con la pena. De
+  las 890 penas de la parte especial, 158 cruzan la frontera entre categorías y las resuelve el art. 13.4.
+- **Plazos** ([`results/plazos.md`](results/plazos.md), `lean/EsLaw/Plazos.lean`). Para cualquier calendario: el
+  mismo plazo vence antes o a la vez en el cómputo civil que en el administrativo, y en este que en el procesal;
+  la LOPJ y la LEC definen los mismos días inhábiles. Las dos lecturas del art. 30.4 de la Ley 39/2015 para los
+  plazos en meses divergen en los últimos días de cada mes. Si no se sabe si una actuación es urgente, el
+  vencimiento es «desconocido».
+- **IRPF, reducción por rendimientos del trabajo** ([`results/irpf.md`](results/irpf.md), `lean/EsLaw/Irpf.lean`).
+  Sin saltos entre tramos ni tipo marginal negativo, pero **un céntimo más de otras rentas por encima de 6.500
+  euros puede subir la base en 7.302 euros**.
+- **Legítimas** ([`results/legitimas.md`](results/legitimas.md), `lean/EsLaw/Legitimas.lean`). Código civil frente a
+  Cataluña, Aragón, Galicia, Baleares, País Vasco y Navarra. En Baleares, **el quinto hijo sube la legítima de
+  cada hijo** de 1/12 a 1/10; en el País Vasco y en Mallorca y Menorca la cuota del viudo supera la legítima de los
+  hijos.
+- **Definiciones divergentes** ([`results/definiciones.md`](results/definiciones.md), `lean/EsLaw/Definiciones.lean`).
+  2.111 términos se definen en dos o más normas y 1.545 tienen más de una definición distinta; «autoridad
+  competente», 53 en 65 normas. Es la crítica de que la misma palabra significa cosas distintas, medida.
+
 ### Comprobados a mano
 
 Todos verificados con el historial de versiones del BOE.
@@ -384,6 +418,10 @@ está en [`results/informe.md`](results/informe.md).
 | [`results/revision_implicitas.md`](results/revision_implicitas.md) | revisión de todas las remisiones internas implícitas candidatas, con veredicto por fila |
 | [`results/penas_cp.md`](results/penas_cp.md), [`.csv`](results/penas_cp.csv) | penas del Código Penal frente a los límites de su parte general |
 | [`results/jerarquia.md`](results/jerarquia.md), [`.csv`](results/jerarquia.csv) | modificaciones hechas por normas de rango inferior, con su cobertura |
+| [`results/escalas.md`](results/escalas.md), [`.csv`](results/escalas.csv) | escalas de gravamen del corpus y las que no cuadran |
+| [`results/clasificacion_cp.md`](results/clasificacion_cp.md), [`.csv`](results/clasificacion_cp.csv) | categoría y prescripción de cada pena de la parte especial del Código Penal |
+| [`results/plazos.md`](results/plazos.md), [`results/irpf.md`](results/irpf.md), [`results/legitimas.md`](results/legitimas.md) | plazos, reducción del art. 20 del IRPF y legítimas |
+| [`results/definiciones.md`](results/definiciones.md), [`.csv`](results/definiciones.csv) | términos definidos en varias normas y sus definiciones |
 | [`results/mutaciones.json`](results/mutaciones.json) | pruebas de mutación: teoremas y datos alterados que Lean debe rechazar |
 | [`SHA256SUMS`](SHA256SUMS), [`data/SHA256_corpus.txt`](data/SHA256_corpus.txt), [`results/build.json`](results/build.json) | huellas de cada fichero publicado y de cada texto descargado del BOE, y datos de la compilación |
 | [`results/fallos.md`](results/fallos.md) | remisiones internas explícitas que no resuelven, con la reforma que las rompió, y numeración duplicada |
@@ -410,10 +448,10 @@ está en [`results/informe.md`](results/informe.md).
    esperada sale del análisis en Python; el kernel comprueba que coincide con lo que calcula el
    comprobador de `lean/EsLaw/Nucleo.lean` (y, en los fallos de texto, de `lean/EsLaw/Texto.lean`).
 4. **Resultados.** `tools/reformas.py`, `tools/duplicados.py`, `tools/futuro.py`, `tools/resultados.py`,
-   `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas; `tools/penas_cp.py` y `tools/jerarquia.py` escriben los módulos de penas y de jerarquía.
+   `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/contraste_ajenos.py`, `tools/sumas.py` y `tools/readme.py`; `tools/revision_implicitas.py` clasifica las implícitas candidatas; `tools/penas_cp.py` y `tools/jerarquia.py` escriben los módulos de penas y de jerarquía; `tools/escalas.py`, `tools/clasificacion_cp.py`, `tools/plazos.py`, `tools/irpf.py`, `tools/legitimas.py` y `tools/definiciones.py`, los de reglas ejecutables (con `tools/vigente.py`, que comprueba sus citas contra el BOE).
 5. **Controles.** `tools/auditoria.sh` comprueba que no hay `sorry`, `native_decide` ni axiomas propios.
    `tools/mutaciones.py` altera teoremas y datos de Lean (calla un fallo, inventa otro, cambia su
-   estado, vacía un artículo citado, cambia la fecha de una cita o escribe una fecha imposible) y comprueba que Lean rechaza los 15 cambios
+   estado, vacía un artículo citado, cambia la fecha de una cita o escribe una fecha imposible) y comprueba que Lean rechaza los 21 cambios
    (todas rechazadas).
 
 Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memoria por proceso. Detalles en
@@ -422,8 +460,9 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
 ## Límites
 
 - **Remisiones y erratas mecánicas.** Además de las remisiones, se comprueban fechas, palabras
-  repetidas, las penas «de X a Y» del Código Penal y el rango de quien modifica cada precepto. No se
-  comprueban lagunas, importes ni plazos, ni la mayoría de las contradicciones de contenido. Una remisión
+  repetidas, las penas «de X a Y» del Código Penal, el rango de quien modifica cada precepto y las reglas
+  ejecutables de la sección anterior. No se comprueban la mayoría de las lagunas ni de las contradicciones
+  de contenido. Una remisión
   que resuelve puede apuntar al precepto equivocado.
 - **Penas.** Solo las de la forma «de X a Y». No se leen las proporcionales («del tanto al triplo»), las
   que se fijan por grados («la pena superior en grado») ni la relación entre penas alternativas.
@@ -431,6 +470,11 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
   la nota, así que las 242 modificaciones son un mínimo. Las listas de preceptos orgánicos se leen en su
   redacción vigente, que puede no ser la de la fecha de la reforma. La habilitación se busca solo en la
   norma modificada. No se comprueba la competencia entre el Estado y las comunidades.
+- **Reglas ejecutables.** Las reglas de clasificación, prescripción, plazos, IRPF y legítimas están escritas a
+  mano: Lean demuestra sus propiedades, no que la regla escrita sea la única lectura del precepto. Por eso cada
+  una cita literalmente el BOE y cada informe dice qué queda fuera (horas y presentación electrónica en los
+  plazos, cálculo del caudal en las legítimas, el resto del IRPF). Las escalas que no cuadran hay que mirarlas en
+  el diario oficial original antes de llamarlas erratas. En definiciones, Lean solo cuenta.
 - **Letras.** Se comprueban artículos y apartados, no letras («art. 11.1.i»).
 - **El detector decide qué es una cita.** Lean comprueba los datos que se le dan; si el detector no ve
   una cita, o ve una que no lo es, Lean no lo sabe. Por eso hay precisión medida a mano, contraste de

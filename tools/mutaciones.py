@@ -87,8 +87,27 @@ for capa in ('Normas', 'Externas', 'Enlaces', 'Texto'):
         ok, err = compila(texto, f'{nombre}_{tipo}')
         resultados.append(dict(capa=capa, modulo=os.path.relpath(mod, raiz), mutacion=tipo, teorema=th, debe='fallar',
                                compila=ok, correcto=not ok))
+# Módulos de reglas ejecutables: una mutación de la regla o de los datos por módulo, que el teorema indicado debe
+# rechazar (el control sin cambios es la propia compilación del proyecto).
+def muta(mod, viejo, nuevo, teorema, tipo):
+    f = os.path.join(lean, 'EsLaw', mod + '.lean'); t = open(f, encoding='utf-8').read()
+    assert viejo in t, (mod, viejo)
+    ok, err = compila(t.replace(viejo, nuevo, 1), f'{mod}_{tipo.split()[0]}')
+    resultados.append(dict(capa=mod, modulo=os.path.relpath(f, raiz), mutacion=tipo, teorema=teorema, debe='fallar',
+                           compila=ok, correcto=not ok))
+et = open(os.path.join(lean, 'EsLaw', 'Escalas.lean'), encoding='utf-8').read()
+malas = {int(x) for x in re.search(r'theorem noCuadran_corpus : noCuadran = \[([^\]]*)\]', et).group(1).split(',') if x.strip()}
+m = next(x for x in re.finditer(r'^  ⟨(\d+), ⟨[^⟩]*⟩, \[⟨\d+, \d+, [^⟩]*⟩, ⟨(\d+), (\d+), ', et, re.M) if int(x.group(1)) not in malas)
+muta('Escalas', m.group(0), m.group(0)[:-len(m.group(3)) - 2] + str(int(m.group(3)) + 100000) + ', ', 'noCuadran_corpus', 'dato (cuota +1.000 €)')
+muta('Clasificacion', "| .localizacion => if 1 ≤ d ∧ d ≤ 90 then", "| .localizacion => if 1 ≤ d ∧ d ≤ 180 then", 'huecos_localizacion', 'regla (art. 33.4 h)')
+muta('Plazos', "finde z || fest z || (!urgente && (navidad z || agosto z))", "finde z || fest z || (!urgente && navidad z)", 'lopj_eq_lec', 'regla (sin agosto en la LEC)')
+muta('Irpf', "else if r ≤ 1767352 then 73020000 - 175 * (r - 1485200)", "else if r ≤ 1767352 then 73020000 - 170 * (r - 1485200)", 'salto_otras_rentas / retirada', 'regla (1,70 en vez de 1,75)')
+muta('Legitimas', "| .mallorcaMenorca, h => if h ≤ 4 then", "| .mallorcaMenorca, h => if h ≤ 5 then", 'baleares_quinto_hijo', 'regla (umbral de 5 hijos)')
+dt_ = open(os.path.join(lean, 'EsLaw', 'Definiciones.lean'), encoding='utf-8').read()
+m = re.search(r'^  ⟨"([^"]*)", (\d+), (\d+)⟩', dt_, re.M)
+muta('Definiciones', m.group(0), f'  ⟨"{m.group(1)}", {m.group(2)}, 1⟩', 'divergentes_total', 'dato (una sola definición)')
 for r in resultados:
-    print(f"{'bien' if r['correcto'] else 'MAL '}  {r['capa']:9} {r['mutacion']:22} {r['teorema'][:50]}")
+    print(f"{'bien' if r['correcto'] else 'MAL '}  {r['capa']:13} {r['mutacion']:28} {r['teorema'][:50]}")
 json.dump(dict(semilla=semilla, pruebas=resultados, todas_correctas=all(r['correcto'] for r in resultados)),
           open(os.path.join(raiz, 'results', 'mutaciones.json'), 'w'), ensure_ascii=False, indent=1)
 sys.exit(0 if all(r['correcto'] for r in resultados) else 1)

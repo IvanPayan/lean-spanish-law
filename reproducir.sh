@@ -21,6 +21,13 @@ python3 -I tools/a_lean_enlaces.py .
 python3 -I tools/a_lean_texto.py .
 python3 -I tools/penas_cp.py .
 python3 -I tools/jerarquia.py .
+# reglas ejecutables y comparaciones (citas comprobadas contra el BOE en cada ejecución)
+python3 -I tools/escalas.py .
+python3 -I tools/clasificacion_cp.py .
+python3 -I tools/plazos.py .
+python3 -I tools/irpf.py .
+python3 -I tools/legitimas.py .
+python3 -I tools/definiciones.py .
 python3 -I tools/revision_implicitas.py
 (cd lean && lake build)
 tools/auditoria.sh

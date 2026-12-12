@@ -15,6 +15,12 @@ Es el mismo método que [lean-dutch-law](https://github.com/degrootruben/lean-du
 | `EsLaw/Enlaces.lean`, `EsLaw/Enlaces/Enlaces*.lean` | La capa de los enlaces del BOE: un teorema por norma de destino con todos los enlaces que recibe |
 | `EsLaw/Texto.lean`, `EsLaw/Texto/{Citadas,Fechas}*.lean` | La capa de los fallos de texto: un teorema por norma citada con las citas cuya fecha no coincide, y uno por norma con las fechas imposibles que escribe |
 | `EsLaw/Penas.lean` | Las 958 penas «de X a Y» del Código Penal, los límites de su parte general (arts. 36, 37, 40 y 50) y los teoremas que dan las penas fuera de límites y las que no admiten excepción |
+| `EsLaw/Escalas.lean` | Las 136 escalas de gravamen de cuatro columnas del corpus, las ocho lecturas posibles de sus columnas y los teoremas que dan las que no cuadran |
+| `EsLaw/Clasificacion.lean` | Clasificación de las penas (arts. 13 y 33 CP) y prescripción de delitos y penas (arts. 131 y 133): huecos, solapes, monotonía y relación entre ambas para cualquier duración |
+| `EsLaw/Plazos.lean` | Cómputo de plazos del Código civil, la LEC, la LOPJ y la Ley 39/2015, con teoremas para cualquier calendario |
+| `EsLaw/Irpf.lean` | Reducción por rendimientos del trabajo (art. 20 de la Ley del IRPF): continuidad, monotonía y el salto de las otras rentas |
+| `EsLaw/Legitimas.lean` | Legítimas del Código civil y de seis derechos civiles autonómicos, comparadas |
+| `EsLaw/Definiciones.lean` | Términos definidos en dos o más normas y cuántas definiciones distintas tienen |
 | `EsLaw/Jerarquia.lean` | Los rangos normativos, las 242 modificaciones hechas por una norma de rango inferior y su cobertura, y los teoremas que dan la lista exacta de las que no tienen cobertura |
 | `citas_lean.csv.gz` | Correspondencia entre el número de cita de cada teorema y su texto («apartado 5 del artículo 169»), el precepto de origen y su estado |
 

@@ -171,6 +171,60 @@
    "debe": "fallar",
    "compila": false,
    "correcto": true
+  },
+  {
+   "capa": "Escalas",
+   "modulo": "lean/EsLaw/Escalas.lean",
+   "mutacion": "dato (cuota +1.000 €)",
+   "teorema": "noCuadran_corpus",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Clasificacion",
+   "modulo": "lean/EsLaw/Clasificacion.lean",
+   "mutacion": "regla (art. 33.4 h)",
+   "teorema": "huecos_localizacion",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Plazos",
+   "modulo": "lean/EsLaw/Plazos.lean",
+   "mutacion": "regla (sin agosto en la LEC)",
+   "teorema": "lopj_eq_lec",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Irpf",
+   "modulo": "lean/EsLaw/Irpf.lean",
+   "mutacion": "regla (1,70 en vez de 1,75)",
+   "teorema": "salto_otras_rentas / retirada",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Legitimas",
+   "modulo": "lean/EsLaw/Legitimas.lean",
+   "mutacion": "regla (umbral de 5 hijos)",
+   "teorema": "baleares_quinto_hijo",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Definiciones",
+   "modulo": "lean/EsLaw/Definiciones.lean",
+   "mutacion": "dato (una sola definición)",
+   "teorema": "divergentes_total",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
   }
  ],
  "todas_correctas": true
