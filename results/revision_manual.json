@@ -22,7 +22,7 @@
   "fichero": "results/ext_muestra.json"
  },
  "compilacion": {
-  "tiempo": "unos 100 s",
+  "tiempo": "unos 130 s",
   "nucleos": 10,
   "memoria": "1,5 GB de memoria por proceso"
  }

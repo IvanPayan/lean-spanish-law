@@ -229,6 +229,63 @@
      "nota": "corrección de errores de otra norma («donde dice… debe decir»)"
     }
    ]
+  },
+  "texto": {
+   "muestra": 10,
+   "reales": 10,
+   "deliberadas": 0,
+   "casos": [
+    {
+     "id": "7e24b7723f6e",
+     "veredicto": "real",
+     "nota": "cita el RD 1164/2001 «de 26 de diciembre»; es de 26 de octubre"
+    },
+    {
+     "id": "141b97385323",
+     "veredicto": "real",
+     "nota": "«titulares de de las instalaciones»"
+    },
+    {
+     "id": "83177d05b827",
+     "veredicto": "real",
+     "nota": "cita la LO 15/1999 «de 13 de noviembre»; es de 13 de diciembre"
+    },
+    {
+     "id": "5b08ee92137f",
+     "veredicto": "real",
+     "nota": "cita la LO 2/2002 «de 7 de mayo»; es de 6 de mayo"
+    },
+    {
+     "id": "970ced30c536",
+     "veredicto": "real",
+     "nota": "«supervisión de de dichas autoridades»"
+    },
+    {
+     "id": "45e7205f0427",
+     "veredicto": "real",
+     "nota": "cita la LO 3/2018 «de 20 de junio»; la LOPDGDD es de 5 de diciembre"
+    },
+    {
+     "id": "1fb165f797b0",
+     "veredicto": "real",
+     "nota": "cita el RD 887/2006 «de 1 de julio»; es de 21 de julio"
+    },
+    {
+     "id": "8da04c03622f",
+     "veredicto": "real",
+     "nota": "«desde al 34 de septiembre de 1963»: día inexistente (y «desde al»)"
+    },
+    {
+     "id": "398edf02d01a",
+     "veredicto": "real",
+     "nota": "«en los los artículos 112 y 120.3»"
+    },
+    {
+     "id": "b977a9a7fc66",
+     "veredicto": "real",
+     "nota": "cita la LO 4/2000 «de 1 de enero»; es de 11 de enero"
+    }
+   ]
   }
  }
 }

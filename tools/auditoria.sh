@@ -10,7 +10,9 @@ T=$(mktemp -d)/Auditoria.lean
 {
   echo 'import EsLaw'
   echo '#print axioms EsLaw.fallos_eq_fallosSpec'
-  for f in EsLaw/Normas/*.lean EsLaw/Externas/*.lean EsLaw/Enlaces/*.lean; do
+  echo '#print axioms EsLaw.Texto.mem_fallosCitada'
+  echo '#print axioms EsLaw.Texto.mem_fallosFechas'
+  for f in EsLaw/Normas/*.lean EsLaw/Externas/*.lean EsLaw/Enlaces/*.lean EsLaw/Texto/*.lean; do
     ns=$(grep -m1 '^namespace' "$f" | cut -d' ' -f2)
     th=$(grep -m1 '^theorem' "$f" | cut -d' ' -f2)
     echo "#print axioms $ns.$th"

@@ -34,7 +34,8 @@ Paso a paso:
 | Reformas aún no vigentes | lo mismo con `FECHA=99999999 PREF=futuro_` (y `futuro_auton_`, `futuro_ext_` para `externas.py`); después `python3 -I tools/futuro.py .` | `results/futuro_*`, `futuro.md`, `futuro.csv` |
 | HTML consolidado | `python3 -I tools/descargar_html.py .` | `data/html/` |
 | Enlaces a otras normas | `python3 -I tools/externas.py .` | `results/ext_*` |
-| Lean | `a_lean.py`, `a_lean_ext.py`, `a_lean_enlaces.py` | `lean/EsLaw/{Normas,Externas,Enlaces}/` y los CSV de `lean/` |
+| Fallos de texto | `python3 -I tools/texto.py .` | `results/texto.*`, `lean/texto_citas.csv.gz`, `lean/texto_fechas.csv.gz` |
+| Lean | `a_lean.py`, `a_lean_ext.py`, `a_lean_enlaces.py`, `a_lean_texto.py` (en este orden) | `lean/EsLaw/{Normas,Externas,Enlaces,Texto}/` y los CSV de `lean/` |
 | Origen de los fallos | `python3 -I tools/reformas.py .` | `results/reformas.*` |
 | Numeración duplicada | `python3 -I tools/duplicados.py .` | `results/duplicados.csv` |
 | Mutaciones | `python3 -I tools/mutaciones.py .` (tras `lake build`) | `results/mutaciones.json` |

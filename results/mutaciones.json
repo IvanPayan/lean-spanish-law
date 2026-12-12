@@ -117,6 +117,60 @@
    "debe": "fallar",
    "compila": false,
    "correcto": true
+  },
+  {
+   "capa": "Texto",
+   "modulo": "lean/EsLaw/Texto/Citadas002.lean",
+   "mutacion": "control (sin cambios)",
+   "teorema": "",
+   "debe": "compilar",
+   "compila": true,
+   "correcto": true
+  },
+  {
+   "capa": "Texto",
+   "modulo": "lean/EsLaw/Texto/Citadas002.lean",
+   "mutacion": "quita",
+   "teorema": "«BOE-A-1999-23713».citas",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Texto",
+   "modulo": "lean/EsLaw/Texto/Citadas002.lean",
+   "mutacion": "cambia",
+   "teorema": "«BOE-A-1999-23713».citas",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Texto",
+   "modulo": "lean/EsLaw/Texto/Citadas002.lean",
+   "mutacion": "añade",
+   "teorema": "«BOE-A-1998-8424».citas",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Texto",
+   "modulo": "lean/EsLaw/Texto/Citadas002.lean",
+   "mutacion": "dato (cita)",
+   "teorema": "«BOE-A-1995-21346»",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
+  },
+  {
+   "capa": "Texto",
+   "modulo": "lean/EsLaw/Texto/Citadas002.lean",
+   "mutacion": "dato (fecha)",
+   "teorema": "Fechas001.lean",
+   "debe": "fallar",
+   "compila": false,
+   "correcto": true
   }
  ],
  "todas_correctas": true

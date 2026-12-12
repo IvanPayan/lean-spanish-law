@@ -62,6 +62,7 @@
       <div><b>externa_articulo</b>: remite a un artículo concreto de otra norma, con enlace del BOE.</div>
       <div><b>enlace</b>: enlace del BOE a otra norma (o a un bloque de ella).</div>
       <div><b>numeracion</b>: dos preceptos seguidos con el mismo número.</div>
+      <div><b>texto</b>: erratas en la redacción vigente: fechas de cita que no cuadran, fechas imposibles y palabras repetidas.</div>
       <div><b>futuro</b>: cambio que traerá una reforma ya publicada y aún no en vigor.</div>
       <h3>Tipo: qué falla</h3>
       <div><b>Artículo inexistente</b> (<code>articuloNoExiste</code>): la norma citada no tiene ese artículo.</div>
@@ -70,6 +71,9 @@
       <div><b>Caducado</b> (<code>caducado</code>): el precepto citado ha caducado.</div>
       <div><b>Norma ya derogada</b> (<code>derogadaAntesDeLaRedaccion</code>): enlace a una norma que ya estaba derogada cuando entró en vigor la redacción que la cita.</div>
       <div><b>Norma anulada</b> (<code>anulada</code>) y <b>vigencia agotada</b> (<code>vigenciaAgotada</code>): la norma enlazada ya no rige.</div>
+      <div><b>Fecha de cita errónea</b> (<code>fechaCitaErronea</code>): «Real Decreto 939/2005, de 29 de junio», cuando es de 29 de julio. A veces lo equivocado es el rango o el número; se indica cuando se puede saber.</div>
+      <div><b>Fecha imposible</b> (<code>fechaImposible</code>): «31 de septiembre», «30 de febrero».</div>
+      <div><b>Palabra repetida</b> (<code>palabraRepetida</code>): «del del», «en en». Detección mecánica, sin teorema en Lean.</div>
       <div><b>Número duplicado</b> (<code>numero_duplicado</code>): con el resultado de la revisión a mano.</div>
       <div><b>Nacerá rota</b> (<code>nace_rota</code>), <b>se romperá</b> (<code>se_rompera</code>), <b>se arreglará</b> (<code>se_arreglara</code>): lo que hará una reforma publicada, con la fecha en que entra en vigor.</div>
       <h3>Fiabilidad y marcas</h3>
@@ -77,6 +81,7 @@
       <div><b>implícita</b>: no lo dice («el artículo 12»); son candidatas y muchas son citas a otra norma.</div>
       <div><b>¿deliberada?</b>: el texto sugiere que cita a propósito algo derogado («en su redacción anterior»).</div>
       <div><b>transitoria</b>: está en una disposición transitoria, que a menudo cita derecho derogado a propósito.</div>
+      <div><b>Rota desde</b>: desde cuándo existe el fallo: la más tardía entre la entrada en vigor de la redacción que cita y el cambio que dejó roto el destino. Solo cuando se conocen las dos fechas.</div>
       <div><b>Origen</b>: si la remisión la rompió una reforma posterior (con la norma que lo hizo), si ya estaba mal al redactarse, o si se escribió antes de que existiera la norma citada.</div>
       <div><b>Norma</b>: acrónimo habitual o nombre corto (el BOE no publica acrónimos), con el identificador del BOE debajo. Las normas salen ordenadas por número de fallos; al pulsar una se ven sus preceptos con fallos.</div>
       <div><b>Citas a varios artículos</b> («los artículos 142 y 143») salen en una sola fila, con los artículos que fallan en «fallan: …».</div>
@@ -113,10 +118,11 @@ const tipoBase = t => t.split('|')[0].split(':')[0];
 const T = D.titulos || {};
 const NOMBRE = {articuloNoExiste:'Artículo inexistente', apartadoNoExiste:'Apartado inexistente', sinContenido:'Vacío', caducado:'Caducado',
   derogadaAntesDeLaRedaccion:'Norma ya derogada', anulada:'Norma anulada', vigenciaAgotada:'Vigencia agotada', numero_duplicado:'Número duplicado',
-  nace_rota:'Nacerá rota', se_rompera:'Se romperá', se_arreglara:'Se arreglará'};
+  nace_rota:'Nacerá rota', se_rompera:'Se romperá', se_arreglara:'Se arreglará',
+  fechaCitaErronea:'Fecha de cita errónea', fechaImposible:'Fecha imposible', palabraRepetida:'Palabra repetida'};
 const norma = (id, sig, ancla) => `<a href="${ACT}${esc(id)}${ancla ? '#' + esc(ancla) : ''}" title="${esc(T[id] || '')}"><span class="sig">${esc(sig || id)}</span><br><span class="id">${esc(id)}</span></a>`;
 opciones($('familia'), 'familia'); opciones($('tipo'), 'tipo', t => NOMBRE[tipoBase(t)] || tipoBase(t)); opciones($('origen'), 'origen_del_fallo');
-const FAM = {interna:'internas', externa_articulo:'externas', enlace:'enlaces', numeracion:'numeración', futuro:'futuro'};
+const FAM = {interna:'internas', externa_articulo:'externas', enlace:'enlaces', numeracion:'numeración', texto:'de texto', futuro:'futuro'};
 const orden = new Intl.Collator('es', {numeric:true, sensitivity:'base'});
 let grupos = [], mostrados = 0;
 function filtrar() {
@@ -134,9 +140,11 @@ function filtrar() {
   if (grupos.length === 1) $('lista').querySelector('details').open = true;
 }
 function fila(r, primero) {
-  const dest = r[C.destino] ? norma(r[C.destino], r[C.sigla_destino], r[C.familia] !== 'interna' ? r[C.ancla] : '') : '<span class="chip">misma norma</span>';
+  const dest = r[C.familia] === 'texto' ? (r[C.destino] ? norma(r[C.destino], r[C.sigla_destino], '') + '<br>' : '') + `<span class="chip">${esc(r[C.ancla])}</span>` : r[C.destino] ? norma(r[C.destino], r[C.sigla_destino], r[C.familia] !== 'interna' ? r[C.ancla] : '') : '<span class="chip">misma norma</span>';
   const tb = tipoBase(r[C.tipo]), resto = r[C.tipo].slice(tb.length).replace(/^[|:]/, '');
-  const ori = r[C.origen_del_fallo] ? esc(r[C.origen_del_fallo].replace(/_/g, ' ')) + (r[C.reforma] ? `<br><a href="https://www.boe.es/buscar/doc.php?id=${esc(r[C.reforma])}">${esc(r[C.reforma])}</a>` : '') : '';
+  const fd = f => `${f.slice(6, 8)}/${f.slice(4, 6)}/${f.slice(0, 4)}`;
+  const ori = (r[C.origen_del_fallo] ? esc(r[C.origen_del_fallo].replace(/_/g, ' ')) + (r[C.reforma] ? `<br><a href="https://www.boe.es/buscar/doc.php?id=${esc(r[C.reforma])}">${esc(r[C.reforma])}</a>` : '') : '')
+    + (r[C.roto_desde] ? `<br><span class="chip" title="desde el ${fd(r[C.roto_desde])}">rota desde ${r[C.roto_desde].slice(0, 4)} · hace ${String(r[C.anios_roto]).replace('.', ',')} años</span>` : '');
   const marcas = (r[C.formula_deliberada] ? `<br><span class="chip" title="${esc(r[C.formula_deliberada])}">¿deliberada?</span>` : '')
     + (r[C.en_transitoria] ? '<br><span class="chip">transitoria</span>' : '') + (r[C.fecha] && r[C.familia] === 'futuro' ? `<br><span class="chip">${esc(r[C.fecha])}</span>` : '');
   const cita = esc(r[C.cita]).slice(0, 90) + (r[C.citados] && r[C.citados].includes(',') ? `<br><span class="chip" title="artículos citados que fallan">fallan: ${esc(r[C.citados])}</span>` : '');

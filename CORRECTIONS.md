@@ -4,6 +4,14 @@ Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nu
 
 ## 12/12/2026
 
+- **Origen de las remisiones externas.** `tools/fallos_unificados.py` buscaba el origen de cada fallo en
+  `results/reformas.csv.gz` con el nombre de estado del texto (`ARTICULO_SIN_CONTENIDO`), pero
+  `tools/reformas.py` llama `DESTINO_SIN_CONTENIDO` al mismo estado cuando lo ve a través del enlace. Además,
+  si un precepto citaba varios artículos de la misma norma, tomaba el origen de uno cualquiera. En
+  `fallos_todos` y el explorador, las remisiones externas con origen pasan de 92 a 1.092 de 1.197. Ahora se
+  empareja también por el número del artículo citado y, si no se puede decidir, no se asigna origen.
+  Las cifras del README (`results/reformas.json`) no cambian: venían directamente de `reformas.py`.
+
 - **La equivalencia no la comprobaba `lake build`.** En la primera publicación (`f8588a4`), el módulo raíz
   `BOE.lean` no importaba `BOE.Espec`, así que `lake build` no compilaba `fallos_eq_fallosSpec`. El
   teorema se había comprobado compilando el fichero aparte, y era correcto, pero la compilación del

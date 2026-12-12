@@ -13,6 +13,7 @@ Es el mismo método que [lean-dutch-law](https://github.com/degrootruben/lean-du
 | `EsLaw/Normas/Estatal*.lean`, `Autonomico*.lean` | Una `def` y un `theorem «ID».remisiones` por norma, agrupadas en módulos de tamaño parecido |
 | `EsLaw/Externas/Entrantes*.lean` | Un teorema por norma de destino con las citas a sus artículos desde otras normas |
 | `EsLaw/Enlaces.lean`, `EsLaw/Enlaces/Enlaces*.lean` | La capa de los enlaces del BOE: un teorema por norma de destino con todos los enlaces que recibe |
+| `EsLaw/Texto.lean`, `EsLaw/Texto/{Citadas,Fechas}*.lean` | La capa de los fallos de texto: un teorema por norma citada con las citas cuya fecha no coincide, y uno por norma con las fechas imposibles que escribe |
 | `citas_lean.csv.gz` | Correspondencia entre el número de cita de cada teorema y su texto («apartado 5 del artículo 169»), el precepto de origen y su estado |
 
 Cada teorema afirma dos cosas:
@@ -111,6 +112,7 @@ Todas están en `results/resumen.json` y en `results/teoremas.csv.gz`.
 - Remisiones internas: 8.900 teoremas, uno por norma con artículos, y 123.244 remisiones, de las que 4.001 no resuelven.
 - Remisiones a artículos de otras normas: 2.280 teoremas y 58.212 remisiones, de las que 1.265 no resuelven.
 - Enlaces del BOE: 3.454 teoremas y 124.406 enlaces, de los que 2.692 no resuelven (más 13.607 a normas derogadas después de la redacción que las cita).
+- Fallos de texto: un teorema por cada una de las 2.115 normas citadas con fecha (32.688 citas, 191 con la fecha equivocada) y por cada una de las 8.557 normas que escriben fechas (155.164 fechas, 5 imposibles).
 - Cada lista coincide, una a una, con la del análisis en Python.
 - Axiomas: los teoremas de las normas y de las remisiones externas solo usan `propext`; los de los enlaces, ninguno; `fallos_eq_fallosSpec` usa `propext`, `Classical.choice` y `Quot.sound`. Ninguno usa `sorry` ni `native_decide`. `tools/auditoria.sh` lo comprueba.
 
@@ -121,5 +123,6 @@ python3 -I tools/a_lean.py .       # desde la raíz del proyecto: regenera EsLaw
 python3 -I tools/descargar_html.py . && python3 -I tools/externas.py .   # enlaces del BOE (≈ 70 min la descarga)
 python3 -I tools/a_lean_ext.py .   # regenera EsLaw/Externas y citas_externas_lean.csv.gz
 python3 -I tools/a_lean_enlaces.py .   # regenera EsLaw/Enlaces y enlaces_lean.csv.gz
+python3 -I tools/texto.py . && python3 -I tools/a_lean_texto.py .   # regenera EsLaw/Texto y texto_lean.csv.gz
 cd lean && lake build            # Lean 4.36, sin Mathlib
 ```

@@ -5,13 +5,14 @@
   "autonomico": 3180
  },
  "lean": {
-  "teoremas": 14634,
+  "teoremas": 25306,
   "por_capa": {
    "Enlaces": 3454,
    "Externas": 2280,
-   "Normas": 8900
+   "Normas": 8900,
+   "Texto": 10672
   },
-  "teoremas_con_fallos": 2614
+  "teoremas_con_fallos": 2714
  },
  "internas": {
   "total": 123244,
@@ -177,7 +178,7 @@
    "fichero": "results/ext_muestra.json"
   },
   "compilacion": {
-   "tiempo": "unos 100 s",
+   "tiempo": "unos 130 s",
    "nucleos": 10,
    "memoria": "1,5 GB de memoria por proceso"
   }

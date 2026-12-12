@@ -14,7 +14,7 @@ Todo lo que sigue está también comprobado en Lean 4. El detalle está en `lean
   - Cada norma es un dato de Lean, con sus artículos, apartados, artículos vacíos, caducados, renumerados y citas internas.
   - Cada norma tiene un teorema `«ID».remisiones` que fija la lista exacta de remisiones que no resuelven. Lo comprueba el kernel con `decide +kernel`. Solo usa el axioma `propext` y ningún `sorry`.
 - **Equivalencia demostrada:** `EsLaw.fallos_eq_fallosSpec` prueba que el comprobador eficiente, que recorre en paralelo dos listas ordenadas, da lo mismo que la definición sencilla por búsqueda lineal en cualquier norma bien formada.
-- **Coste:** la compilación completa con `lake build` tarda unos 100 s en 10 núcleos, con 1 GB de memoria.
+- **Coste:** la compilación completa con `lake build` tarda unos 130 s en 10 núcleos, con 1,5 GB de memoria por proceso (medido desde cero el 12/12/2026, con la capa de fallos de texto).
 - **Coincide con Python:** las 4.249 remisiones que no resuelven según el detector en Python (explícitas e implícitas) son exactamente las que calcula Lean. Ninguna norma discrepa.
 - **Un fallo que solo encontró Lean:** al traducir a Lean, la norma BOE-A-1979-25744 tenía artículos titulados «01», «02»… y también «1» y «10». La codificación numérica los confundía, y Lean lo detectó porque comprueba que las claves estén bien ordenadas. Ya está corregido.
 - **Límite:** Lean comprueba que las remisiones *resuelven* contra los datos extraídos. No comprueba la *extracción*: qué texto es una cita y si es interna o externa. Esa parte sigue siendo heurística y se ha revisado a mano.

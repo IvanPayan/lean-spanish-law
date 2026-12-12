@@ -1,7 +1,7 @@
 """Pruebas de mutación: comprueban que Lean rechaza una lista de fallos equivocada.
 
 Un teorema que se acepte diga lo que diga no demuestra nada. Este script toma, con una semilla fija, un
-módulo de cada capa (Normas, Externas, Enlaces), cambia un teorema de tres maneras y comprueba que la
+módulo de cada capa (Normas, Externas, Enlaces, Texto), cambia un teorema de tres maneras y comprueba que la
 compilación falla en las tres; la copia sin cambiar tiene que compilar:
 
 - quita:   borra un fallo de una lista que tiene alguno (el teorema calla un fallo real);
@@ -28,9 +28,10 @@ def compila(texto, nombre):
 LISTA = re.compile(r'(^theorem (\S+) : .*? = )\[(.*?)\](?= := by)', re.S | re.M)
 ESTADOS = {'Normas': ['articuloNoExiste', 'apartadoNoExiste', 'sinContenido', 'caducado'],
            'Externas': ['articuloNoExiste', 'apartadoNoExiste', 'sinContenido', 'caducado'],
-           'Enlaces': ['articuloNoExiste', 'sinContenido', 'caducado', 'derogadaAntesDeLaRedaccion', 'derogadaDespues']}
+           'Enlaces': ['articuloNoExiste', 'sinContenido', 'caducado', 'derogadaAntesDeLaRedaccion', 'derogadaDespues'],
+           'Texto': ['fechaCitaErronea', 'fechaImposible']}
 resultados = []
-for capa in ('Normas', 'Externas', 'Enlaces'):
+for capa in ('Normas', 'Externas', 'Enlaces', 'Texto'):
     mods = sorted(glob.glob(os.path.join(lean, 'EsLaw', capa, '*.lean')))
     rnd.shuffle(mods)
     for mod in mods:
@@ -55,7 +56,7 @@ for capa in ('Normas', 'Externas', 'Enlaces'):
     otro = rnd.choice([e for e in ESTADOS[capa] if e != est])
     muts.append(('cambia', m.group(2), sustituye(m.group(3).replace(items[k], items[k].replace('.' + est, '.' + otro), 1))))
     v = rnd.choice(vacios)
-    abre, cierra = ('(', ')') if capa == 'Enlaces' else ('⟨', '⟩')
+    abre, cierra = ('(', ')') if capa in ('Enlaces', 'Texto') else ('⟨', '⟩')
     falso = f'{abre}0, .{rnd.choice(ESTADOS[capa])}{cierra}'
     muts.append(('añade', v.group(2), txt[:v.start(3)] + falso + txt[v.end(3):]))
     if capa == 'Normas':
@@ -68,6 +69,20 @@ for capa in ('Normas', 'Externas', 'Enlaces'):
                 i, j = bloque.start(2) + d.start(), bloque.start(2) + d.end()
                 muts.append(('dato', bloque.group(1), txt[:i] + d.group(0).replace('false', 'true', 1) + txt[j:]))
                 break
+    if capa == 'Texto':
+        # dato: una cita cuya fecha coincidía pasa a otro día; el teorema intacto debería fallar
+        for bloque in re.finditer(r'^def (\S+)\.citada : Citada := ⟨⟨(\d+), (\d+)⟩, \[(.*?)\]⟩', txt, re.S | re.M):
+            d, mes = bloque.group(2), bloque.group(3)
+            c = next((x for x in re.finditer(rf'⟨(\d+), {d}, {mes}⟩', bloque.group(4))), None)
+            if c:
+                i, j = bloque.start(4) + c.start(), bloque.start(4) + c.end()
+                muts.append(('dato (cita)', bloque.group(1), txt[:i] + f'⟨{c.group(1)}, {int(d) % 28 + 1}, {mes}⟩' + txt[j:]))
+                break
+        # dato: en un módulo de fechas, una fecha válida pasa a día 32
+        fmod = sorted(glob.glob(os.path.join(lean, 'EsLaw', 'Texto', 'Fechas*.lean')))[0]
+        ftxt = open(fmod, encoding='utf-8').read()
+        c = re.search(r'⟨(\d+), (\d+), (\d+), (\d+)⟩', ftxt)
+        muts.append(('dato (fecha)', os.path.basename(fmod), ftxt[:c.start()] + f'⟨{c.group(1)}, 32, {c.group(3)}, {c.group(4)}⟩' + ftxt[c.end():]))
     for tipo, th, texto in muts:
         ok, err = compila(texto, f'{nombre}_{tipo}')
         resultados.append(dict(capa=capa, modulo=os.path.relpath(mod, raiz), mutacion=tipo, teorema=th, debe='fallar',

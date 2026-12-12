@@ -14,9 +14,11 @@ FECHA=99999999 PREF=futuro_ python3 -I tools/corpus.py .
 FECHA=99999999 LISTA=autonomico_vigente.json PREF=futuro_auton_ python3 -I tools/corpus.py .
 FECHA=99999999 PREF=futuro_ext_ python3 -I tools/externas.py .
 python3 -I tools/futuro.py .
+python3 -I tools/texto.py .
 python3 -I tools/a_lean.py .
 python3 -I tools/a_lean_ext.py .
 python3 -I tools/a_lean_enlaces.py .
+python3 -I tools/a_lean_texto.py .
 (cd lean && lake build)
 tools/auditoria.sh
 python3 -I tools/mutaciones.py .

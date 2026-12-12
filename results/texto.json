@@ -1,0 +1,13 @@
+{
+ "normas": 10045,
+ "catalogo_rangos_unicos": 3926,
+ "citas_comprobadas": 32688,
+ "citadas": 2115,
+ "fechas_comprobadas": 155164,
+ "por_tipo": {
+  "fechaCitaErronea": 191,
+  "palabraRepetida": 95,
+  "fechaImposible": 5
+ },
+ "normas_con_hallazgos": 232
+}

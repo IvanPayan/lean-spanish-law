@@ -31,13 +31,19 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
 ## En un minuto
 
 - **$normas normas** vigentes y consolidadas: $estatal estatales y $autonomico autonómicas, a $fecha.
-- **$teoremas teoremas** comprobados por el kernel de Lean, en tres capas:
+- **$teoremas teoremas** comprobados por el kernel de Lean, en cuatro capas:
   - **$enlaces_comprobados enlaces del BOE** a otra norma (la remisión etiquetada en el dato oficial):
     **$enl_fallos no resuelven**. De ellos, $enl_derog_antes están en redacciones que entraron en vigor
     *después* de que la norma enlazada quedara derogada, y $enl_vacios apuntan a un bloque vacío o caducado.
   - **$ext_total remisiones a un artículo concreto de otra norma**: $ext_fallos no resuelven.
   - **$int_total remisiones internas** («el artículo 12», «el apartado 3 del artículo 5 de esta Ley»):
     $int_fallos no resuelven, $int_exp_fallos de ellas en remisiones explícitas.
+  - **$tx_citas citas con fecha** a $tx_citadas normas estatales y **$tx_fechas fechas** escritas:
+    **$tx_fcita citas con la fecha equivocada** («Real Decreto 939/2005, de 29 de junio», que es de 29 de
+    julio) y **$tx_fimp fechas imposibles** («31 de septiembre», «31 de noviembre»). Fuera de Lean, $tx_rep
+    palabras repetidas («del del»).
+- **Desde cuándo:** de los $ant_con fallos con fecha conocida, la mitad lleva así más de **$ant_med años**,
+  $ant_10 más de diez y $ant_20 más de veinte.
 - **$ref_reforma remisiones rotas por una reforma posterior**, con la reforma identificada, y
   $ref_mal que ya estaban mal cuando se escribieron.
 - **Reformas ya publicadas que aún no están en vigor**, comprobadas en enlaces y remisiones
@@ -142,6 +148,36 @@ candidatos, no hallazgos. En las explícitas a un artículo o apartado inexisten
 $int_est_reales reales de $int_est_casos casos únicos en las estatales ($int_est_prec) y $int_aut_reales
 de $int_aut_cand en las autonómicas ($int_aut_prec).
 
+### 4. Fallos de texto
+
+`tools/texto.py` lee la misma redacción vigente que las demás capas y busca tres erratas que se pueden
+comprobar sin interpretar nada, como hacen los proyectos italiano y rumano:
+
+| Fallo | Comprobadas | Fallos | Cómo se sabe |
+|---|---:|---:|---|
+| Fecha de cita que no coincide con la norma citada | $tx_citas citas a $tx_citadas normas | **$tx_fcita** | Lean (`EsLaw.Texto`) |
+| Fecha imposible | $tx_fechas fechas | **$tx_fimp** | Lean (`EsLaw.Texto`) |
+| Palabra repetida | todo el texto | **$tx_rep** | mecánico |
+
+- **Fecha de cita.** En «Real Decreto 939/2005, de 29 de junio» la fecha identifica la norma tanto como el
+  número. Solo se comprueban los rangos que el Estado numera de forma única por año (ley orgánica, real
+  decreto, real decreto legislativo y real decreto-ley) y solo cuando la norma citada está en el catálogo
+  del BOE ($tx_cat normas con número y fecha). Lean demuestra, para cada una de las $tx_citadas normas
+  citadas, la lista exacta de citas cuya fecha no coincide. La más repetida es la del Reglamento General de
+  Recaudación (Real Decreto 939/2005, de 29 de julio), citado como «de 29 de junio» en $tx_rgr preceptos.
+  A veces lo equivocado es el rango y no la fecha («Real Decreto-ley 2/2011, de 5 de septiembre» por el
+  Real Decreto Legislativo 2/2011); el fichero lo indica cuando se puede saber.
+- **Fecha imposible.** Lean comprueba cada fecha contra el calendario, con años bisiestos; si el texto no
+  da el año, admite el 29 de febrero. Las $tx_fimp son reales: dos órdenes de caza «desde el 31 de
+  septiembre», una convención de «30 de febrero de 1938», un decreto de 1968 con el «34 de septiembre» y
+  una norma de 2026 que fija un plazo «antes del 31 de noviembre».
+- **Palabra repetida.** Se descartan nombres científicos («Gallus gallus», «Serinus canarius canarius»),
+  siglas («de la LA»), dominios («Red.es es») y el municipio de Torres Torres. Revisadas a mano todas las
+  que quedan.
+
+En una muestra aleatoria de 10, las 10 son erratas reales (tabla de precisión, más abajo). Lista completa
+en [`results/texto.csv.gz`](results/texto.csv.gz) y en el explorador.
+
 ### Qué reforma rompió cada remisión
 
 Para los $ref_total fallos con un precepto de destino localizable, `tools/reformas.py` compara la fecha
@@ -159,6 +195,22 @@ Las reformas que más remisiones rompieron:
 $tabla_reformas
 
 Esto es código, no demostración: la atribución es por fechas y a nivel de precepto.
+
+### Desde cuándo está roto cada fallo
+
+Un fallo existe desde que coinciden dos cosas: la redacción que cita está en vigor y el destino ya está
+roto. La columna `roto_desde` de [`results/fallos_todos.csv.gz`](results/fallos_todos.csv.gz) es la más
+tardía de las dos fechas, cuando se conocen ambas: la entrada en vigor de la redacción que cita y la
+reforma que vació o derogó el destino. En los fallos de texto es la primera versión desde la que el
+fragmento sigue en el texto sin interrupción. Años contados hasta la fecha de corte:
+
+| Familia | Con fecha | Mediana | Más de 10 años | Más de 20 años | Máximo |
+|---|---:|---:|---:|---:|---:|
+$tabla_antiguedad
+
+No hay fecha cuando el destino cambió sin dejar rastro, cuando el enlace apunta a un bloque que no existe
+o a una norma anulada o con la vigencia agotada, ni en las remisiones internas implícitas, para las que
+no se busca la reforma. $ant_viejo
 
 ### Lo que cambiará: reformas publicadas y aún no en vigor
 
@@ -208,6 +260,7 @@ sin ver ningún veredicto anterior ([`results/revision_muestra.json`](results/re
 | Remisiones a un artículo de otra norma | **$rv_externa_articulo** | $rvd_externa_articulo |
 | Remisiones internas explícitas | **$rv_interna_explicita** | $rvd_interna_explicita |
 | Remisiones internas implícitas | **$rv_interna_implicita** | $rvd_interna_implicita |
+| Fallos de texto (fechas, palabras repetidas) | **$rv_texto** | $rvd_texto |
 
 Las implícitas son candidatas y nada más: en la muestra, todas resultaron citas a otra norma, textos
 que modifican otra norma o correcciones de errores. Los falsos positivos de las demás vienen de
@@ -258,6 +311,7 @@ está en [`results/informe.md`](results/informe.md).
 | [`results/resumen.json`](results/resumen.json) | todas las cifras |
 | [`results/teoremas.csv.gz`](results/teoremas.csv.gz) | cada teorema, su capa y su número de fallos |
 | [`lean/enlaces_lean.csv.gz`](lean/enlaces_lean.csv.gz), [`lean/citas_externas_lean.csv.gz`](lean/citas_externas_lean.csv.gz), [`lean/citas_lean.csv.gz`](lean/citas_lean.csv.gz) | cada remisión comprobada en Lean, con su estado (el número de enlace o de cita es el de los teoremas) |
+| [`results/texto.csv.gz`](results/texto.csv.gz), [`lean/texto_lean.csv.gz`](lean/texto_lean.csv.gz) | fallos de texto, con la fecha desde la que están en el texto; cada cita con fecha y cada fecha comprobadas en Lean |
 | [`results/reformas.csv.gz`](results/reformas.csv.gz) | origen de cada fallo y reforma que lo causó |
 | [`results/duplicados.csv`](results/duplicados.csv) | numeración duplicada, revisada a mano |
 | `results/citas.csv.gz`, `results/ext_enlaces.csv.gz` | todas las citas detectadas y todos los enlaces, con su contexto |
@@ -268,17 +322,17 @@ está en [`results/informe.md`](results/informe.md).
    del BOE; `tools/descargar.py` baja el XML consolidado de cada una, con todas sus versiones, y
    `tools/descargar_html.py` el HTML, que es el único sitio donde están los enlaces entre normas.
 2. **Detección.** `tools/corpus.py` encuentra las remisiones internas y `tools/externas.py` resuelve
-   los enlaces a otras normas. Ambos dejan fuera notas, citas entre comillas, preámbulos y
+   los enlaces a otras normas, y `tools/texto.py` busca fechas y palabras repetidas. Todos dejan fuera notas, citas entre comillas, preámbulos y
    disposiciones que modifican otras normas.
-3. **Lean.** `tools/a_lean.py`, `tools/a_lean_ext.py` y `tools/a_lean_enlaces.py` escriben cada norma
+3. **Lean.** `tools/a_lean.py`, `tools/a_lean_ext.py`, `tools/a_lean_enlaces.py` y `tools/a_lean_texto.py` escriben cada norma
    y cada remisión como datos de Lean, con un teorema que fija la lista exacta de fallos. La lista
    esperada sale del análisis en Python; el kernel comprueba que coincide con lo que calcula el
-   comprobador de `lean/EsLaw/Nucleo.lean`.
+   comprobador de `lean/EsLaw/Nucleo.lean` (y, en los fallos de texto, de `lean/EsLaw/Texto.lean`).
 4. **Resultados.** `tools/reformas.py`, `tools/duplicados.py`, `tools/futuro.py`, `tools/resultados.py`,
    `tools/fallos_unificados.py`, `tools/contraste.py`, `tools/sumas.py` y `tools/readme.py`.
 5. **Controles.** `tools/auditoria.sh` comprueba que no hay `sorry`, `native_decide` ni axiomas propios.
    `tools/mutaciones.py` altera teoremas y datos de Lean (calla un fallo, inventa otro, cambia su
-   estado, vacía un artículo citado) y comprueba que Lean rechaza los $mut_n cambios
+   estado, vacía un artículo citado, cambia la fecha de una cita o escribe una fecha imposible) y comprueba que Lean rechaza los $mut_n cambios
    ($mut_resultado).
 
 Compilar todo lleva $compilacion en $nucleos núcleos, con un máximo de $memoria. Detalles en
@@ -286,8 +340,9 @@ Compilar todo lleva $compilacion en $nucleos núcleos, con un máximo de $memori
 
 ## Límites
 
-- **Solo remisiones.** El proyecto no comprueba contradicciones, lagunas, importes ni plazos, ni
-  compara el contenido de las normas. Una remisión que resuelve puede apuntar al precepto equivocado.
+- **Remisiones y erratas mecánicas.** Además de las remisiones, solo se comprueban fechas y palabras
+  repetidas. El proyecto no comprueba contradicciones, lagunas, importes ni plazos, ni compara el
+  contenido de las normas. Una remisión que resuelve puede apuntar al precepto equivocado.
 - **El detector decide qué es una cita.** Lean comprueba los datos que se le dan; si el detector no ve
   una cita, o ve una que no lo es, Lean no lo sabe. Por eso hay precisión medida a mano, contraste de
   exhaustividad y la lista de falsos positivos conocidos en [`results/informe.md`](results/informe.md).
@@ -328,18 +383,21 @@ precepto ([`CONTRIBUTING.md`](CONTRIBUTING.md)). Las correcciones de cifras publ
 
 ## Comparación con los otros países
 
-| | [Países Bajos](https://github.com/degrootruben/lean-dutch-law) | [Canadá](https://github.com/richardsondx/lean-canadian-law) | [EE. UU.](https://github.com/lexifina/lean-us-law) | [Suiza](https://github.com/swissspidy/lean-ch-law) | [Brasil](https://github.com/renoirvieir4/lean-brazilian-civil-code) | **España** |
-|---|---|---|---|---|---|---|
-| Corpus | normativa nacional | leyes y reglamentos federales | Código, CFR, sentencias y más | leyes federales, en tres lenguas | Código Civil | estatal **y autonómica** |
-| Referencias comprobadas en Lean | sí | sí | sí | sí | sí | sí |
-| Comprobador demostrado equivalente a una especificación | — | — | — | — | — | sí |
-| Qué reforma introdujo cada fallo | — | — | — | — | sí | sí, con fechas |
-| Cambios ya aprobados o en tramitación | — | proyectos de ley | — | consolidaciones programadas | proyecto de reforma | reformas publicadas aún no vigentes |
-| Pruebas de mutación | — | — | sí | sí | — | sí |
-| Exhaustividad medida contra una revisión ajena | — | — | — | — | — | sí |
-| Segunda revisión a ciegas | — | — | — | sí | — | — |
-| Numeración duplicada | — | sí | sí | — | sí | sí |
-| Fallos de redacción y lógicos, leídos a mano | — | — | sí | divergencias entre lenguas | sí | — |
+| | [Países Bajos](https://github.com/degrootruben/lean-dutch-law) | [Canadá](https://github.com/richardsondx/lean-canadian-law) | [EE. UU.](https://github.com/lexifina/lean-us-law) | [Suiza](https://github.com/swissspidy/lean-ch-law) | [Brasil](https://github.com/renoirvieir4/lean-brazilian-civil-code) | [Italia](https://github.com/dg996/dvns-law) | [Rumanía](https://github.com/lexifina/lean-romania-law) | **España** |
+|---|---|---|---|---|---|---|---|---|
+| Corpus | normativa nacional | leyes y reglamentos federales | Código, CFR, sentencias y más | leyes federales, en tres lenguas | Código Civil | leyes estatales y regionales | derecho vigente | estatal **y autonómica** |
+| Referencias comprobadas en Lean | sí | sí | sí | sí | sí | sí | sí | sí |
+| Comprobador demostrado equivalente a una especificación | — | — | — | — | — | — | — | sí |
+| Qué reforma introdujo cada fallo | — | — | — | — | sí | — | — | sí, con fechas |
+| Cambios ya aprobados o en tramitación | — | proyectos de ley | — | consolidaciones programadas | proyecto de reforma | derogaciones programadas | — | reformas publicadas aún no vigentes |
+| Pruebas de mutación | — | — | sí | sí | — | — | — | sí |
+| Exhaustividad medida contra una revisión ajena | — | — | — | — | — | — | — | sí |
+| Segunda revisión a ciegas | — | — | — | sí | — | dos modelos | segunda lectura | — |
+| Numeración duplicada | — | sí | sí | — | sí | sí | sí | sí |
+| Fecha de la norma citada equivocada | — | — | — | — | — | sí | — | sí, en Lean |
+| Fechas imposibles y palabras repetidas | — | — | — | — | — | sí | leídas | sí |
+| Desde cuándo está roto cada fallo | — | — | — | — | — | desde la derogación | — | sí |
+| Fallos de redacción y lógicos, leídos a mano | — | — | sí | divergencias entre lenguas | sí | — | sí | — |
 
 «—»: no consta en su README a 12/12/2026.
 
@@ -373,3 +431,4 @@ de cifras publicadas se registran en [`CORRECTIONS.md`](CORRECTIONS.md) y lo pen
   integridad de las remisiones de todo el corpus.
 - [boe2lean](https://github.com/alektebel/boe2lean): formalización con un LLM del Estatuto de los Trabajadores.
 - [awesome-formal-law](https://github.com/lexifina/awesome-formal-law): directorio de proyectos de derecho formalizado.
+- [lean-law-map](https://lszoszk.github.io/lean-law-map/): mapa de los proyectos que formalizan derecho en Lean, con su enfoque, sus técnicas y el estado de su CI.
