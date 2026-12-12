@@ -128,8 +128,17 @@ M = ['# Penas del Código Penal frente a su parte general', '',
      'art. 70.3.9.º limita a 30 meses incluso la pena superior en grado. Estas penas lo superan:', '',
      '| Artículo | Pena | Texto |', '|---|---|---|']
 M += [f"| {p['art']} | {p['clase']} de {dias(p['min'])} a {dias(p['max'])} | «…{p['texto']}» |" for p in lista_sin]
-M += ['', 'No es un error material evidente: el legislador escribió esas cifras y un tribunal puede entender que el precepto especial '
-      'prevalece. Pero es una contradicción literal dentro del mismo código, del mismo rango, que la parte general no resuelve.', '',
+M += ['', '**El tope es general.** El art. 50.3 vale para toda multa por días-multa de una persona física, sea cual sea el delito. '
+      'Las únicas salidas del propio Código son tres: la multa de las personas jurídicas (hasta cinco años, mismo art. 50.3), la '
+      'pena superior en grado (hasta 30 meses, art. 70.3.9.º) y la multa proporcional del art. 52, que no se mide en tiempo. '
+      'El «salvo que la Ley disponga otra cosa» del art. 50.2 se refiere al sistema (días-multa o proporcional), no a la duración. '
+      'Las cinco multas de la tabla son por días-multa y de personas físicas; en los arts. 284 y 285, la alternativa «del tanto al '
+      'triplo» sí es proporcional y no choca con el tope.', '',
+      '**No es una nulidad, es una incoherencia.** Los cinco preceptos son posteriores al art. 50.3 (redactado en 2010): '
+      'los arts. 271, 276 y 311 bis por la LO 1/2015, el 284 por la LO 1/2019 y el 285 en su redacción vigente por la LO 14/2022. '
+      'Tienen el mismo rango y son especiales, así que un tribunal puede aplicarlos por especialidad y posterioridad, o reducir la '
+      'multa a dos años por legalidad y favor rei. No se ha encontrado jurisprudencia que lo resuelva. El Código no decide cuál de '
+      'las dos lecturas vale, y eso es lo que Lean pone de manifiesto.', '',
       'Fuera de límites con excepción permitida:', '', '| Artículo | Pena |', '|---|---|']
 M += [f"| {p['art']} | {p['clase']} de {dias(p['min'])} a {dias(p['max'])}{' (persona jurídica)' if p['juridica'] else ''} |" for p in lista_fuera if p not in lista_sin]
 open(R('results', 'penas_cp.md'), 'w', encoding='utf-8').write('\n'.join(M) + '\n')

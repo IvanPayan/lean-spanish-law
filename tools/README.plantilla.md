@@ -301,7 +301,10 @@ límites generales. Ocho son prisiones de más de 20 años, que el art. 36.2 per
 otras cinco son multas que el art. 50.3 no permite, porque fija la multa entre diez días y dos años sin
 excepción: arts. 271 y 276 (de 18 a 36 meses, por encima incluso del tope de 30 meses del art. 70.3.9.º),
 284 y 285 (de dos a cinco años, abuso de mercado, LO 1/2019) y 311 bis (de 12 a 30 meses). Lean demuestra
-que, con esos datos, esas cinco son exactamente las que quedan fuera sin excepción posible.
+que, con esos datos, esas cinco son exactamente las que quedan fuera sin excepción posible. El tope del art. 50.3 vale para cualquier delito; solo
+lo superan la multa de las personas jurídicas, la pena superior en grado y la multa proporcional. Como los cinco
+preceptos son posteriores y especiales, y del mismo rango, no son nulos: es una incoherencia que el Código no
+resuelve y que cada tribunal puede leer de una forma (especialidad) u otra (legalidad y *favor rei*).
 
 **Modificaciones hechas por normas de rango inferior** ([`results/jerarquia.md`](results/jerarquia.md),
 `lean/EsLaw/Jerarquia.lean`). Cada versión de un precepto en el XML dice qué norma la introdujo. Hay 242
