@@ -73,7 +73,90 @@ Lo que hace más justa una sociedad está fuera del alcance de cualquier comprob
 
 Todo eso exige juicio, deliberación y responsabilidad, que son humanos y deben seguir siéndolo.
 
-## 5. Nuestra valoración
+## 5. Dos formas de leer una norma: la visión del autor
+
+*Escribo como ingeniero informático y jurista, después de trabajar con colegas de las dos profesiones.*
+
+He visto dos maneras de acercarse a una norma, y casi siempre las separa la formación.
+
+Los colegas de perfil técnico tienden, sin darse cuenta, a leer la norma como código: o se ejecuta o no
+se ejecuta. Buscan una solución determinista, en la que los mismos datos den siempre el mismo
+resultado. Por lo general son muy precisos. Detectan enseguida la remisión que no lleva a ninguna parte,
+la cifra que no cuadra o el caso que la regla no cubre. Gran parte de este proyecto nace de esa forma
+de mirar.
+
+Los colegas juristas son más adaptables. Por experiencia, sobre todo los de civil, se alejan mucho de
+un sentido matemático. Saben que la misma palabra no significa lo mismo en dos contextos, que la
+finalidad de una norma puede pesar más que su letra y que el caso concreto obliga a matizar. El
+Código civil manda interpretar las normas según el sentido de sus palabras, pero también según su
+contexto, sus antecedentes, la realidad social y, «fundamentalmente», su espíritu y finalidad
+(art. 3.1). Esa forma de razonar no se ejecuta como un programa.
+
+Cada perfil tiene su punto ciego:
+
+- **El técnico** corre el riesgo de confundir el derecho con lo que el derecho tiene de regla, y de
+  descartar como imprecisión lo que es una decisión deliberada del legislador.
+- **El jurista** corre el riesgo de dar por buena una norma mal construida, con remisiones rotas o
+  cifras incoherentes, porque en la práctica el sentido de la norma «se entiende». Los más de veinte mil
+  fallos de este proyecto muestran cuánto se acumula así con los años.
+
+**Lo que muestran los demás proyectos.** He contrastado esta visión con todos los proyectos del
+[Lean Law Map](https://lszoszk.github.io/lean-law-map/), el mapa de quienes formalizan derecho en Lean:
+256 entradas, de las que 246 tienen repositorio, a 12/12/2026. Leí el README de cada repositorio y el
+perfil público de GitHub de sus 227 autores. En conjunto confirman esta visión, con matices.
+
+- **Quién los hace.** De los 227 autores, 101 no dicen nada de sí mismos y 20 son organizaciones. De los
+  que sí lo dicen, unos 95 se presentan como ingenieros, programadores, informáticos o matemáticos. Solo
+  cinco declaran formación jurídica: dos abogados (uno de ellos dice programar «sin título de
+  informática», con ayuda de IA), un estudiante de Derecho con formación en informática, el director de
+  un centro de investigación en derecho de la competencia y un investigador en derechos humanos, que es
+  el autor del propio mapa.
+- **Nadie dice haber pasado sus resultados por un jurista.** Ningún README afirma que un abogado haya
+  revisado sus hallazgos. 22 dicen expresamente lo contrario: que no los ha revisado ningún abogado o que
+  la revisión está pendiente. Varios explican que el trabajo lo han hecho modelos de IA bajo la dirección
+  de una persona, y uno propone que la revisión la haga un modelo de IA actuando como «agente abogado».
+  En este proyecto, la revisión también la ha hecho un asistente de IA bajo supervisión humana.
+- **Qué eligen medir.** Lo que se puede ejecutar. 147 de los 246 repositorios construyen la capa
+  estructural (remisiones, numeración, fechas), casi siempre copiando la misma plantilla, la del proyecto
+  estadounidense de Lexifina. Según el mapa, al menos 15 la copiaron en 72 horas. 55 más modelan reglas
+  ejecutables (impuestos, prestaciones, sanciones). Ninguno llega al último peldaño de la escala del
+  mapa, el del juicio y el peso jurídico, que el propio mapa deja a los tribunales.
+- **Cómo explican su motivación.** Con vocabulario de programación: normas que «compilan», fallos que se
+  «detectan», casos que ninguna «rama» de la regla alcanza (el proyecto de EE. UU.). El brasileño viene a
+  decir que los abogados encuentran los fallos uno a uno y que el proyecto hace comprobable el Código
+  entero.
+- **El criterio se convierte en parámetro.** Los proyectos que intentan modelar el razonamiento
+  jurídico (37 en el mapa) tratan la textura abierta como un tipo de dato, los conceptos vagos como
+  parámetros explícitos o lo desconocido como un cuarto valor de verdad. Un proyecto chino marca «zonas reservadas» que la
+  máquina no debe decidir. Es la respuesta del técnico al criterio: no lo resuelve, lo aísla.
+- **Un ejemplo claro.** Ley Probada demuestra que, con una lectura literal, dos reformas por la vía del
+  art. 167 de la Constitución bastarían para quitar la protección del art. 168 y después reformar lo
+  protegido. Para el técnico es un agujero. Para el jurista es la vieja discusión doctrinal sobre la
+  llamada doble reforma, que no se resuelve leyendo la letra. El propio proyecto modela también la lectura
+  que lo cierra.
+- **La mirada del jurista aparece en la crítica.** Las críticas en X que recoge el mapa son de jurista: la misma palabra significa cosas distintas en artículos distintos, así que una
+  demostración impecable puede certificar una lectura equivocada; y ¿quién comprueba que lo formalizado
+  dice lo que dice el precepto?
+- **Y en los pocos proyectos de juristas.** Los autores con formación jurídica también usan la plantilla
+  estructural, pero con más cautela sobre el significado. El húngaro no presenta como errores las
+  remisiones que no resuelve. El italiano retiró su primer recuento de 3.316 errores cuando una revisión
+  independiente mostró que muchas remisiones seguían funcionando. El australiano avisa de los casos en que
+  una definición interna puede cambiar el sentido de una palabra. El del estudiante de Derecho no formaliza
+  ninguna ley: formaliza una teoría jurídica, las relaciones de Hohfeld.
+- **El matiz.** Los técnicos no son ingenuos: 108 de los 246 README hablan de interpretación,
+  ambigüedad, textura abierta o discrecionalidad, y muchos dejan la interpretación en manos de abogados,
+  tribunales y legislador. La tendencia no está en sus advertencias, sino en lo que eligen construir.
+
+Los recuentos salen de leer los README y los perfiles públicos de GitHub, con búsquedas de palabras y una
+revisión a mano de los casos dudosos. Muchos autores no dicen nada de sí mismos, así que es una muestra
+sesgada, no un estudio, pero todo apunta en la misma dirección.
+
+Lean es la herramienta del primer perfil, y por eso hereda sus límites. Detecta con exactitud lo que el
+técnico ve, pero no lo que ve el jurista. El trabajo útil está en la combinación: el técnico encuentra
+el fallo y el jurista decide si importa, si es deliberado y cómo debe leerse la norma mientras no se
+corrija.
+
+## 6. Nuestra valoración
 
 Lean no abarca todo el derecho ni puede abarcarlo. Formalizar las leyes no es el camino hacia una
 sociedad más justa.
