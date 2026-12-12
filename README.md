@@ -77,6 +77,9 @@ comprueba un núcleo pequeño y muy estudiado, no el programa que la produjo, y 
 datos públicos que cualquiera puede volver a comprobar. Lean **no interpreta** el derecho: ve números
 y nombres, no significado.
 
+Dos textos lo desarrollan: [para qué sirve Lean en el derecho](docs/para-que-sirve-lean.md) y [por qué no
+es el camino hacia un derecho más justo](docs/lean-y-la-justicia.md).
+
 ### Qué demuestra
 
 - Que una remisión que resuelve apunta a un precepto que **existe** en la versión vigente del destino.
