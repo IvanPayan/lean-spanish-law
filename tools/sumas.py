@@ -30,8 +30,11 @@ if lineas:
 # salidas publicadas
 pub = sorted(set(glob.glob(R('results', '*'))) | set(glob.glob(R('lean', '*.csv.gz'))) | set(glob.glob(R('data', '*.json')))
              | {R('data', 'SHA256_corpus.txt')})
-pub = [p for p in pub if os.path.isfile(p) and not p.endswith(('.log', 'build.json'))
-       and not os.path.basename(p).startswith('futuro_')]   # intermedios que no se publican (.gitignore)
+pub = [p for p in pub if os.path.isfile(p) and not p.endswith('build.json')]
+# solo lo que se publica: fuera lo que ignora .gitignore (catálogo bruto, intermedios, registros), que no está en el repositorio
+ign = set(subprocess.run(['git', '-C', raiz, 'check-ignore', '--stdin'], input='\n'.join(os.path.relpath(p, raiz) for p in pub),
+                         capture_output=True, text=True).stdout.split('\n'))
+pub = [p for p in pub if os.path.relpath(p, raiz) not in ign]
 open(R('SHA256SUMS'), 'w').write(''.join(f'{sha(p)}  {os.path.relpath(p, raiz)}\n' for p in pub))
 
 teo = sum(1 for p in glob.glob(R('lean', 'EsLaw', '*', '*.lean')) for l in open(p, encoding='utf-8') if l.startswith('theorem '))
