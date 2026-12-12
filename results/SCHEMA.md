@@ -26,11 +26,11 @@ sqlite3 results/fallos_todos.sqlite \
 | `familia` | `interna` (remisión dentro de la misma norma), `externa_articulo` (a un artículo de otra norma, comprobada en Lean), `enlace` (enlace del BOE a otra norma, comprobado en Lean), `numeracion` (dos preceptos con el mismo número), `futuro` (cambio que traerá una reforma publicada y aún no en vigor) |
 | `tipo` | estado del fallo. En Lean: `articuloNoExiste`, `apartadoNoExiste` (incluye los apartados «(Suprimido)»), `sinContenido`, `caducado`, `derogadaAntesDeLaRedaccion`, `derogadaDespues`, `anulada`, `vigenciaAgotada`. En las internas se añade `\|explicita` («…de esta Ley») o `\|implicita` (sin decir de qué norma; pueden ser citas a otra norma). En `numeracion`, `numero_duplicado:` y el resultado de la revisión a mano. En `futuro`, `nace_rota:`, `se_rompera:` o `se_arreglara:` y el estado futuro |
 | `como_se_sabe` | `demostrado_en_lean`: el kernel de Lean comprueba el estado a partir de los datos extraídos (lo que no comprueba es la extracción: véase el README); `mecanico`: comprobación ejecutable fuera de Lean; `+revisado_a_mano` si además se revisó cada caso |
-| `norma`, `titulo_norma` | identificador BOE de la norma que cita y su título |
+| `norma`, `sigla`, `titulo_norma` | identificador BOE de la norma que cita, su acrónimo o nombre corto y su título. El BOE no publica acrónimos: las normas más citadas llevan el de uso común (`tools/siglas.py`); las demás, el rango abreviado y el número («RD 439/2007», «Ley 7/2012 (La Rioja)») |
 | `ambito` | `estatal` o `autonomico` |
 | `desde` | precepto que contiene la remisión, con el título que le da el BOE |
 | `cita` | texto de la remisión o del enlace |
-| `destino`, `ancla`, `titulo_destino` | norma citada y ancla del BOE (vacío si es la misma norma). En `interna`, `ancla` es el artículo y apartado citados |
+| `destino`, `ancla`, `sigla_destino`, `titulo_destino` | norma citada y ancla del BOE (vacío si es la misma norma). En `interna`, `ancla` es el artículo y apartado citados |
 | `origen_del_fallo` | `reforma_posterior`, `ya_mal_al_redactar`, `cita_anterior_al_destino` o `sin_rastro` (`tools/reformas.py`, por fechas) |
 | `reforma`, `vigencia_reforma` | norma que rompió la remisión y fecha en que entró en vigor |
 | `formula_deliberada` | frase del contexto que sugiere que remitir a lo derogado es intencionado («en su redacción anterior», «régimen transitorio», «seguirá siendo de aplicación»…). Es una marca, no un descarte |

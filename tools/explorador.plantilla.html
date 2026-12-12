@@ -26,6 +26,12 @@
   a { color:var(--acc); text-decoration:none; } a:hover { text-decoration:underline; }
   .chip { display:inline-block; background:var(--chip); border-radius:10px; padding:0 7px; font-size:11.5px; margin-top:3px; }
   button { font:inherit; padding:6px 12px; border:1px solid var(--line); border-radius:6px; background:var(--chip); color:var(--fg); cursor:pointer; }
+  details.leyenda { border:1px solid var(--line); border-radius:8px; padding:10px 14px; margin:4px 0 16px; }
+  details.leyenda summary { cursor:pointer; font-weight:600; }
+  .ley { display:grid; grid-template-columns:repeat(auto-fit, minmax(330px, 1fr)); gap:4px 28px; margin-top:10px; font-size:13.5px; }
+  .ley h3 { grid-column:1 / -1; font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--mute); margin:10px 0 2px; }
+  .ley div { padding:3px 0; } .ley b { font-weight:600; }
+  .sig { font-weight:600; } .id { font-size:11.5px; color:var(--mute); }
   footer { color:var(--mute); font-size:12px; max-width:1200px; margin:0 auto; padding:10px 20px 30px; }
 </style>
 </head>
@@ -35,8 +41,35 @@
   <p class="sub">$total fallos de <a href="https://github.com/IvanPayan/lean-spanish-law">lean-spanish-law</a>: remisiones internas y externas, enlaces del BOE,
     numeración duplicada y cambios que traerán reformas ya publicadas. Los enlaces a normas derogadas <em>después</em> de redactarse la cita
     no están aquí (sí en <code>fallos_todos.csv.gz</code>).</p>
+  <details class="leyenda" open>
+    <summary>Qué significa cada tipo de fallo</summary>
+    <div class="ley">
+      <h3>Familia: dónde está la remisión</h3>
+      <div><b>interna</b>: remite a otro precepto de la misma norma («el artículo 12 de esta Ley»).</div>
+      <div><b>externa_articulo</b>: remite a un artículo concreto de otra norma, con enlace del BOE.</div>
+      <div><b>enlace</b>: enlace del BOE a otra norma (o a un bloque de ella).</div>
+      <div><b>numeracion</b>: dos preceptos seguidos con el mismo número.</div>
+      <div><b>futuro</b>: cambio que traerá una reforma ya publicada y aún no en vigor.</div>
+      <h3>Tipo: qué falla</h3>
+      <div><b>Artículo inexistente</b> (<code>articuloNoExiste</code>): la norma citada no tiene ese artículo.</div>
+      <div><b>Apartado inexistente</b> (<code>apartadoNoExiste</code>): el artículo existe pero no tiene ese apartado, o el apartado está «(Suprimido)».</div>
+      <div><b>Vacío</b> (<code>sinContenido</code>): el precepto citado está derogado, suprimido, anulado o «sin contenido».</div>
+      <div><b>Caducado</b> (<code>caducado</code>): el precepto citado ha caducado.</div>
+      <div><b>Norma ya derogada</b> (<code>derogadaAntesDeLaRedaccion</code>): enlace a una norma que ya estaba derogada cuando entró en vigor la redacción que la cita.</div>
+      <div><b>Norma anulada</b> (<code>anulada</code>) y <b>vigencia agotada</b> (<code>vigenciaAgotada</code>): la norma enlazada ya no rige.</div>
+      <div><b>Número duplicado</b> (<code>numero_duplicado</code>): con el resultado de la revisión a mano.</div>
+      <div><b>Nacerá rota</b> (<code>nace_rota</code>), <b>se romperá</b> (<code>se_rompera</code>), <b>se arreglará</b> (<code>se_arreglara</code>): lo que hará una reforma publicada, con la fecha en que entra en vigor.</div>
+      <h3>Fiabilidad y marcas</h3>
+      <div><b>explícita</b>: dice de qué norma es («…de esta Ley»); en una muestra, 8 de cada 10 son reales.</div>
+      <div><b>implícita</b>: no lo dice («el artículo 12»); son candidatas y muchas son citas a otra norma.</div>
+      <div><b>¿deliberada?</b>: el texto sugiere que cita a propósito algo derogado («en su redacción anterior»).</div>
+      <div><b>transitoria</b>: está en una disposición transitoria, que a menudo cita derecho derogado a propósito.</div>
+      <div><b>Origen</b>: si la remisión la rompió una reforma posterior (con la norma que lo hizo), si ya estaba mal al redactarse, o si se escribió antes de que existiera la norma citada.</div>
+      <div><b>Norma</b>: acrónimo habitual o nombre corto (el BOE no publica acrónimos), con el identificador del BOE debajo; pasa el ratón para ver el título.</div>
+    </div>
+  </details>
   <form id="f" onsubmit="return false">
-    <label>Buscar (norma, artículo, texto)<input type="search" id="q" placeholder="BOE-A-2000-323, artículo 49 bis…"></label>
+    <label>Buscar (norma, artículo, texto)<input type="search" id="q" placeholder="LEC, BOE-A-2000-323, artículo 49 bis…"></label>
     <label>Familia<select id="familia"><option value="">todas</option></select></label>
     <label>Tipo<select id="tipo"><option value="">todos</option></select></label>
     <label>Ámbito<select id="ambito"><option value="">todos</option><option>estatal</option><option>autonomico</option></select></label>
@@ -65,24 +98,30 @@ function opciones(sel, campo, f) {
   Object.keys(n).sort().forEach(v => { const o = document.createElement('option'); o.value = v; o.textContent = `${v} (${n[v]})`; sel.appendChild(o); });
 }
 const tipoBase = t => t.split('|')[0].split(':')[0];
-opciones($('familia'), 'familia'); opciones($('tipo'), 'tipo', tipoBase); opciones($('origen'), 'origen_del_fallo');
+const T = D.titulos || {};
+const NOMBRE = {articuloNoExiste:'Artículo inexistente', apartadoNoExiste:'Apartado inexistente', sinContenido:'Vacío', caducado:'Caducado',
+  derogadaAntesDeLaRedaccion:'Norma ya derogada', anulada:'Norma anulada', vigenciaAgotada:'Vigencia agotada', numero_duplicado:'Número duplicado',
+  nace_rota:'Nacerá rota', se_rompera:'Se romperá', se_arreglara:'Se arreglará'};
+const norma = (id, sig, ancla) => `<a href="${ACT}${esc(id)}${ancla ? '#' + esc(ancla) : ''}" title="${esc(T[id] || '')}"><span class="sig">${esc(sig || id)}</span><br><span class="id">${esc(id)}</span></a>`;
+opciones($('familia'), 'familia'); opciones($('tipo'), 'tipo', t => NOMBRE[tipoBase(t)] || tipoBase(t)); opciones($('origen'), 'origen_del_fallo');
 let vis = [], mostrados = 0;
 function filtrar() {
   const q = $('q').value.trim().toLowerCase(), fa = $('familia').value, ti = $('tipo').value, am = $('ambito').value, ori = $('origen').value, nd = $('nodelib').checked;
-  vis = D.filas.filter(r => (!fa || r[C.familia] === fa) && (!ti || tipoBase(r[C.tipo]) === ti) && (!am || r[C.ambito] === am)
+  vis = D.filas.filter(r => (!fa || r[C.familia] === fa) && (!ti || (NOMBRE[tipoBase(r[C.tipo])] || tipoBase(r[C.tipo])) === ti) && (!am || r[C.ambito] === am)
     && (!ori || r[C.origen_del_fallo] === ori) && (!nd || (!r[C.formula_deliberada] && !r[C.en_transitoria]))
-    && (!q || [C.norma, C.desde, C.cita, C.destino, C.contexto, C.reforma].some(i => (r[i] || '').toLowerCase().includes(q))));
+    && (!q || [C.norma, C.sigla, C.sigla_destino, C.desde, C.cita, C.destino, C.contexto, C.reforma].some(i => (r[i] || '').toLowerCase().includes(q))));
   $('t').innerHTML = ''; mostrados = 0; pintar();
 }
 function pintar() {
   const trozo = vis.slice(mostrados, mostrados + 200); mostrados += trozo.length;
   $('t').insertAdjacentHTML('beforeend', trozo.map(r => {
-    const dest = r[C.destino] ? `<a href="${ACT}${esc(r[C.destino])}${r[C.ancla] && r[C.familia] !== 'interna' ? '#' + esc(r[C.ancla]) : ''}">${esc(r[C.destino])}</a>` : '<span class="chip">misma norma</span>';
+    const dest = r[C.destino] ? norma(r[C.destino], r[C.sigla_destino], r[C.familia] !== 'interna' ? r[C.ancla] : '') : '<span class="chip">misma norma</span>';
+    const tb = tipoBase(r[C.tipo]), resto = r[C.tipo].slice(tb.length).replace(/^[|:]/, '');
     const ori = r[C.origen_del_fallo] ? esc(r[C.origen_del_fallo].replace(/_/g, ' ')) + (r[C.reforma] ? `<br><a href="https://www.boe.es/buscar/doc.php?id=${esc(r[C.reforma])}">${esc(r[C.reforma])}</a>` : '') : '';
     const marcas = (r[C.formula_deliberada] ? `<br><span class="chip" title="${esc(r[C.formula_deliberada])}">¿deliberada?</span>` : '')
       + (r[C.en_transitoria] ? '<br><span class="chip">transitoria</span>' : '') + (r[C.fecha] && r[C.familia] === 'futuro' ? `<br><span class="chip">${esc(r[C.fecha])}</span>` : '');
-    return `<tr><td><a href="${ACT}${esc(r[C.norma])}">${esc(r[C.norma])}</a><br><span class="chip">${esc(r[C.familia])}</span></td>
-      <td>${esc(r[C.desde]).slice(0, 60)}</td><td>${esc(r[C.cita]).slice(0, 90)}</td><td><code>${esc(r[C.tipo])}</code>${marcas}</td>
+    return `<tr><td>${norma(r[C.norma], r[C.sigla], '')}<br><span class="chip">${esc(r[C.familia])}</span></td>
+      <td>${esc(r[C.desde]).slice(0, 60)}</td><td>${esc(r[C.cita]).slice(0, 90)}</td><td><b>${esc(NOMBRE[tb] || tb)}</b>${resto ? `<br><span class="chip">${esc(resto.replace(/_/g, ' '))}</span>` : ''}${marcas}</td>
       <td>${dest}</td><td>${ori}</td><td class="ctx">${esc(r[C.contexto])}</td></tr>`;
   }).join(''));
   $('cuenta').textContent = `${vis.length.toLocaleString('es')} fallos con estos filtros; se muestran ${mostrados.toLocaleString('es')}.`;

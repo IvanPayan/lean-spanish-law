@@ -15,6 +15,8 @@ results/explorador.html. Solo usa la biblioteca estándar.
 Uso: python3 -I tools/fallos_unificados.py RAIZ   (después de resultados.py y futuro.py)
 """
 import os, sys, re, csv, gzip, json, sqlite3, collections, hashlib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import siglas
 
 raiz = sys.argv[1]
 R = lambda *p: os.path.join(raiz, *p)
@@ -51,11 +53,13 @@ for p in ('citas.csv.gz', 'auton_citas.csv.gz'):
 
 filas = []
 def fila(**k):
-    base = dict(id='', familia='', tipo='', como_se_sabe='', norma='', titulo_norma='', ambito='', desde='', cita='',
-                destino='', ancla='', titulo_destino='', origen_del_fallo='', reforma='', vigencia_reforma='',
+    base = dict(id='', familia='', tipo='', como_se_sabe='', norma='', sigla='', titulo_norma='', ambito='', desde='', cita='',
+                destino='', ancla='', sigla_destino='', titulo_destino='', origen_del_fallo='', reforma='', vigencia_reforma='',
                 formula_deliberada='', en_transitoria='', fecha='', url='', url_destino='', contexto='')
     base.update(k)
     base['titulo_norma'] = base['titulo_norma'] or cat.get(base['norma'], {}).get('titulo', '')
+    base['sigla'] = siglas.sigla(base['norma'], cat.get(base['norma']))
+    if base['destino']: base['sigla_destino'] = siglas.sigla(base['destino'], cat.get(base['destino']))
     if base['destino'] and not base['titulo_destino']: base['titulo_destino'] = cat.get(base['destino'], {}).get('titulo', '')
     base['ambito'] = base['ambito'] or ('autonomico' if base['norma'] in autonom else 'estatal')
     base['url'] = ACT + base['norma']
@@ -113,11 +117,13 @@ for c in ('familia', 'tipo', 'norma', 'destino', 'reforma'): con.execute(f'creat
 con.commit(); con.execute('vacuum'); con.close()
 
 # ---------- explorador ----------
-CORTOS = ('id', 'familia', 'tipo', 'norma', 'ambito', 'desde', 'cita', 'destino', 'ancla', 'origen_del_fallo', 'reforma',
+CORTOS = ('id', 'familia', 'tipo', 'norma', 'sigla', 'ambito', 'desde', 'cita', 'destino', 'sigla_destino', 'ancla', 'origen_del_fallo', 'reforma',
           'formula_deliberada', 'en_transitoria', 'fecha', 'contexto')
 datos = [[x[c][:220] if c == 'contexto' else x[c] for c in CORTOS] for x in unicos if x['tipo'] != 'derogadaDespues']
 plantilla = open(R('tools', 'explorador.plantilla.html'), encoding='utf-8').read()
-html = plantilla.replace('/*DATOS*/[]', json.dumps(dict(campos=CORTOS, filas=datos), ensure_ascii=False, separators=(',', ':')))
+ids = {x['norma'] for x in unicos if x['tipo'] != 'derogadaDespues'} | {x['destino'] for x in unicos if x['destino'] and x['tipo'] != 'derogadaDespues'}
+titulos = {i: cat[i]['titulo'] for i in sorted(ids) if i in cat}
+html = plantilla.replace('/*DATOS*/[]', json.dumps(dict(campos=CORTOS, filas=datos, titulos=titulos), ensure_ascii=False, separators=(',', ':')))
 html = html.replace('$total', str(len(datos)))
 open(R('results', 'explorador.html'), 'w', encoding='utf-8').write(html)
 
