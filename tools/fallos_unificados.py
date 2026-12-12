@@ -119,7 +119,18 @@ con.commit(); con.execute('vacuum'); con.close()
 # ---------- explorador ----------
 CORTOS = ('id', 'familia', 'tipo', 'norma', 'sigla', 'ambito', 'desde', 'cita', 'destino', 'sigla_destino', 'ancla', 'origen_del_fallo', 'reforma',
           'formula_deliberada', 'en_transitoria', 'fecha', 'contexto')
-datos = [[x[c][:220] if c == 'contexto' else x[c] for c in CORTOS] for x in unicos if x['tipo'] != 'derogadaDespues']
+# una cita que nombra varios artículos («los artículos 142 y 143») es una sola fila en el explorador, con los
+# artículos citados que fallan en `citados`; en el CSV y el SQLite sigue habiendo una fila por artículo citado
+CORTOS = CORTOS + ('citados',)
+juntas = collections.OrderedDict()
+for x in unicos:
+    if x['tipo'] == 'derogadaDespues': continue
+    k = (x['familia'], x['tipo'], x['norma'], x['desde'], x['cita'], x['destino'], '' if x['familia'] == 'interna' else x['ancla'])
+    if k in juntas:
+        if x['familia'] == 'interna' and x['ancla'] not in juntas[k]['citados']: juntas[k]['citados'].append(x['ancla'])
+    else:
+        juntas[k] = dict(x, citados=[x['ancla']] if x['familia'] == 'interna' else [])
+datos = [[', '.join(x['citados']) if c == 'citados' else x[c][:220] if c == 'contexto' else x[c] for c in CORTOS] for x in juntas.values()]
 plantilla = open(R('tools', 'explorador.plantilla.html'), encoding='utf-8').read()
 ids = {x['norma'] for x in unicos if x['tipo'] != 'derogadaDespues'} | {x['destino'] for x in unicos if x['destino'] and x['tipo'] != 'derogadaDespues'}
 titulos = {i: cat[i]['titulo'] for i in sorted(ids) if i in cat}
@@ -132,6 +143,6 @@ resumen = dict(total=len(unicos), por_familia=dict(collections.Counter(x['famili
                por_familia_y_tipo={f'{a}|{b}': v for (a, b), v in sorted(c.items())},
                con_formula_deliberada=sum(1 for x in unicos if x['formula_deliberada']),
                en_transitoria=sum(1 for x in unicos if x['en_transitoria']),
-               en_explorador=len(datos))
+               en_explorador=len(datos), repetidas_fusionadas_en_explorador=sum(1 for x in unicos if x['tipo'] != 'derogadaDespues') - len(datos))
 json.dump(resumen, open(R('results', 'fallos_todos.json'), 'w'), ensure_ascii=False, indent=1)
 print(json.dumps(resumen, ensure_ascii=False, indent=1))

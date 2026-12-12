@@ -32,6 +32,19 @@
   .ley h3 { grid-column:1 / -1; font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--mute); margin:10px 0 2px; }
   .ley div { padding:3px 0; } .ley b { font-weight:600; }
   .sig { font-weight:600; } .id { font-size:11.5px; color:var(--mute); }
+  details.nrm { border-bottom:1px solid var(--line); }
+  details.nrm > summary { cursor:pointer; display:grid; grid-template-columns:3.2em 13em 1fr auto; gap:10px; align-items:baseline; padding:8px 4px; list-style:none; }
+  details.nrm > summary::-webkit-details-marker { display:none; }
+  details.nrm > summary:hover { background:var(--chip); }
+  details.nrm[open] > summary { background:var(--chip); }
+  .rk { color:var(--mute); text-align:right; font-variant-numeric:tabular-nums; }
+  .tit { color:var(--mute); font-size:13.5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .num { font-weight:600; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .fams { display:block; font-weight:400; font-size:11.5px; color:var(--mute); text-align:right; }
+  details.nrm .cuerpo { padding:4px 0 14px 3.6em; }
+  td.prec { font-weight:600; white-space:normal; min-width:9em; }
+  tr.nuevo td { border-top:2px solid var(--line); }
+  @media (max-width:700px) { details.nrm > summary { grid-template-columns:2.4em 1fr auto; } .tit { display:none; } details.nrm .cuerpo { padding-left:0; overflow-x:auto; } }
   footer { color:var(--mute); font-size:12px; max-width:1200px; margin:0 auto; padding:10px 20px 30px; }
 </style>
 </head>
@@ -65,7 +78,8 @@
       <div><b>¿deliberada?</b>: el texto sugiere que cita a propósito algo derogado («en su redacción anterior»).</div>
       <div><b>transitoria</b>: está en una disposición transitoria, que a menudo cita derecho derogado a propósito.</div>
       <div><b>Origen</b>: si la remisión la rompió una reforma posterior (con la norma que lo hizo), si ya estaba mal al redactarse, o si se escribió antes de que existiera la norma citada.</div>
-      <div><b>Norma</b>: acrónimo habitual o nombre corto (el BOE no publica acrónimos), con el identificador del BOE debajo; pasa el ratón para ver el título.</div>
+      <div><b>Norma</b>: acrónimo habitual o nombre corto (el BOE no publica acrónimos), con el identificador del BOE debajo. Las normas salen ordenadas por número de fallos; al pulsar una se ven sus preceptos con fallos.</div>
+      <div><b>Citas a varios artículos</b> («los artículos 142 y 143») salen en una sola fila, con los artículos que fallan en «fallan: …».</div>
     </div>
   </details>
   <form id="f" onsubmit="return false">
@@ -75,15 +89,13 @@
     <label>Ámbito<select id="ambito"><option value="">todos</option><option>estatal</option><option>autonomico</option></select></label>
     <label>Origen<select id="origen"><option value="">todos</option></select></label>
     <label class="chk"><input type="checkbox" id="nodelib"> ocultar los que parecen deliberados</label>
+    <label class="chk"><input type="checkbox" id="noimpl" checked> ocultar las candidatas implícitas (en la muestra, 0 de 10 eran fallos reales)</label>
   </form>
   <div id="cuenta" role="status" aria-live="polite"></div>
 </header>
 <main>
-  <table>
-    <thead><tr><th>Norma</th><th>Desde</th><th>Cita</th><th>Tipo</th><th>Destino</th><th>Origen</th><th>Contexto</th></tr></thead>
-    <tbody id="t"></tbody>
-  </table>
-  <p><button id="mas" type="button">Mostrar más</button></p>
+  <div id="lista"></div>
+  <p><button id="mas" type="button">Mostrar más normas</button></p>
 </main>
 <footer>Basado en datos de la Agencia Estatal Boletín Oficial del Estado. Los textos consolidados tienen carácter meramente informativo; la
   Agencia no participa en este proyecto. Esquema de columnas: <code>results/SCHEMA.md</code>. Si ves un falso positivo, abre un <em>issue</em>.</footer>
@@ -104,30 +116,58 @@ const NOMBRE = {articuloNoExiste:'Artículo inexistente', apartadoNoExiste:'Apar
   nace_rota:'Nacerá rota', se_rompera:'Se romperá', se_arreglara:'Se arreglará'};
 const norma = (id, sig, ancla) => `<a href="${ACT}${esc(id)}${ancla ? '#' + esc(ancla) : ''}" title="${esc(T[id] || '')}"><span class="sig">${esc(sig || id)}</span><br><span class="id">${esc(id)}</span></a>`;
 opciones($('familia'), 'familia'); opciones($('tipo'), 'tipo', t => NOMBRE[tipoBase(t)] || tipoBase(t)); opciones($('origen'), 'origen_del_fallo');
-let vis = [], mostrados = 0;
+const FAM = {interna:'internas', externa_articulo:'externas', enlace:'enlaces', numeracion:'numeración', futuro:'futuro'};
+const orden = new Intl.Collator('es', {numeric:true, sensitivity:'base'});
+let grupos = [], mostrados = 0;
 function filtrar() {
-  const q = $('q').value.trim().toLowerCase(), fa = $('familia').value, ti = $('tipo').value, am = $('ambito').value, ori = $('origen').value, nd = $('nodelib').checked;
-  vis = D.filas.filter(r => (!fa || r[C.familia] === fa) && (!ti || (NOMBRE[tipoBase(r[C.tipo])] || tipoBase(r[C.tipo])) === ti) && (!am || r[C.ambito] === am)
+  const q = $('q').value.trim().toLowerCase(), fa = $('familia').value, ti = $('tipo').value, am = $('ambito').value, ori = $('origen').value, nd = $('nodelib').checked; const ni = $('noimpl').checked;
+  const vis = D.filas.filter(r => (!fa || r[C.familia] === fa) && (!ti || (NOMBRE[tipoBase(r[C.tipo])] || tipoBase(r[C.tipo])) === ti) && (!am || r[C.ambito] === am)
     && (!ori || r[C.origen_del_fallo] === ori) && (!nd || (!r[C.formula_deliberada] && !r[C.en_transitoria]))
-    && (!q || [C.norma, C.sigla, C.sigla_destino, C.desde, C.cita, C.destino, C.contexto, C.reforma].some(i => (r[i] || '').toLowerCase().includes(q))));
-  $('t').innerHTML = ''; mostrados = 0; pintar();
+    && (!ni || !r[C.tipo].endsWith('|implicita'))
+    && (!q || [C.norma, C.sigla, C.sigla_destino, C.desde, C.cita, C.destino, C.contexto, C.reforma, C.citados].some(i => (r[i] || '').toLowerCase().includes(q))
+        || (T[r[C.norma]] || '').toLowerCase().includes(q)));
+  const g = new Map();
+  vis.forEach(r => { if (!g.has(r[C.norma])) g.set(r[C.norma], []); g.get(r[C.norma]).push(r); });
+  grupos = [...g.entries()].sort((a, b) => b[1].length - a[1].length || orden.compare(a[0], b[0]));
+  $('lista').innerHTML = ''; mostrados = 0; pintar();
+  $('cuenta').textContent = `${vis.length.toLocaleString('es')} fallos en ${grupos.length.toLocaleString('es')} normas, ordenadas por número de fallos. Pulsa una norma para ver sus preceptos con fallos.`;
+  if (grupos.length === 1) $('lista').querySelector('details').open = true;
+}
+function fila(r, primero) {
+  const dest = r[C.destino] ? norma(r[C.destino], r[C.sigla_destino], r[C.familia] !== 'interna' ? r[C.ancla] : '') : '<span class="chip">misma norma</span>';
+  const tb = tipoBase(r[C.tipo]), resto = r[C.tipo].slice(tb.length).replace(/^[|:]/, '');
+  const ori = r[C.origen_del_fallo] ? esc(r[C.origen_del_fallo].replace(/_/g, ' ')) + (r[C.reforma] ? `<br><a href="https://www.boe.es/buscar/doc.php?id=${esc(r[C.reforma])}">${esc(r[C.reforma])}</a>` : '') : '';
+  const marcas = (r[C.formula_deliberada] ? `<br><span class="chip" title="${esc(r[C.formula_deliberada])}">¿deliberada?</span>` : '')
+    + (r[C.en_transitoria] ? '<br><span class="chip">transitoria</span>' : '') + (r[C.fecha] && r[C.familia] === 'futuro' ? `<br><span class="chip">${esc(r[C.fecha])}</span>` : '');
+  const cita = esc(r[C.cita]).slice(0, 90) + (r[C.citados] && r[C.citados].includes(',') ? `<br><span class="chip" title="artículos citados que fallan">fallan: ${esc(r[C.citados])}</span>` : '');
+  return `<tr${primero ? ' class="nuevo"' : ''}><td class="prec">${primero ? esc(r[C.desde]).slice(0, 70) : ''}</td><td>${cita}</td>
+    <td><b>${esc(NOMBRE[tb] || tb)}</b><br><span class="chip">${esc(r[C.familia])}</span>${resto ? ` <span class="chip">${esc(resto.replace(/_/g, ' '))}</span>` : ''}${marcas}</td>
+    <td>${dest}</td><td>${ori}</td><td class="ctx">${esc(r[C.contexto])}</td></tr>`;
+}
+function abrir(det) {
+  if (det.dataset.hecho) return; det.dataset.hecho = 1;
+  const filas = grupos[+det.dataset.i][1].slice().sort((a, b) => orden.compare(a[C.desde], b[C.desde]));
+  let prev = null;
+  det.querySelector('.cuerpo').innerHTML = `<p><a href="${ACT}${esc(det.dataset.id)}">Abrir el texto consolidado en el BOE</a></p>
+    <table><thead><tr><th>Precepto</th><th>Cita</th><th>Tipo</th><th>Destino</th><th>Origen</th><th>Contexto</th></tr></thead><tbody>`
+    + filas.map(r => { const p = r[C.desde] !== prev; prev = r[C.desde]; return fila(r, p); }).join('') + '</tbody></table>';
 }
 function pintar() {
-  const trozo = vis.slice(mostrados, mostrados + 200); mostrados += trozo.length;
-  $('t').insertAdjacentHTML('beforeend', trozo.map(r => {
-    const dest = r[C.destino] ? norma(r[C.destino], r[C.sigla_destino], r[C.familia] !== 'interna' ? r[C.ancla] : '') : '<span class="chip">misma norma</span>';
-    const tb = tipoBase(r[C.tipo]), resto = r[C.tipo].slice(tb.length).replace(/^[|:]/, '');
-    const ori = r[C.origen_del_fallo] ? esc(r[C.origen_del_fallo].replace(/_/g, ' ')) + (r[C.reforma] ? `<br><a href="https://www.boe.es/buscar/doc.php?id=${esc(r[C.reforma])}">${esc(r[C.reforma])}</a>` : '') : '';
-    const marcas = (r[C.formula_deliberada] ? `<br><span class="chip" title="${esc(r[C.formula_deliberada])}">¿deliberada?</span>` : '')
-      + (r[C.en_transitoria] ? '<br><span class="chip">transitoria</span>' : '') + (r[C.fecha] && r[C.familia] === 'futuro' ? `<br><span class="chip">${esc(r[C.fecha])}</span>` : '');
-    return `<tr><td>${norma(r[C.norma], r[C.sigla], '')}<br><span class="chip">${esc(r[C.familia])}</span></td>
-      <td>${esc(r[C.desde]).slice(0, 60)}</td><td>${esc(r[C.cita]).slice(0, 90)}</td><td><b>${esc(NOMBRE[tb] || tb)}</b>${resto ? `<br><span class="chip">${esc(resto.replace(/_/g, ' '))}</span>` : ''}${marcas}</td>
-      <td>${dest}</td><td>${ori}</td><td class="ctx">${esc(r[C.contexto])}</td></tr>`;
+  const trozo = grupos.slice(mostrados, mostrados + 100);
+  $('lista').insertAdjacentHTML('beforeend', trozo.map(([id, fs], k) => {
+    const f = {}; fs.forEach(r => f[r[C.familia]] = (f[r[C.familia]] || 0) + 1);
+    const prec = new Set(fs.map(r => r[C.desde])).size;
+    return `<details class="nrm" data-i="${mostrados + k}" data-id="${esc(id)}"><summary>
+      <span class="rk">${mostrados + k + 1}</span><span><span class="sig">${esc(fs[0][C.sigla] || id)}</span><br><span class="id">${esc(id)}</span></span>
+      <span class="tit" title="${esc(T[id] || '')}">${esc(T[id] || '')}</span>
+      <span class="num">${fs.length.toLocaleString('es')} ${fs.length === 1 ? 'fallo' : 'fallos'} · ${prec} ${prec === 1 ? 'precepto' : 'preceptos'}<span class="fams">${Object.entries(f).map(([a, n]) => `${n} ${FAM[a] || a}`).join(' · ')}</span></span>
+    </summary><div class="cuerpo"></div></details>`;
   }).join(''));
-  $('cuenta').textContent = `${vis.length.toLocaleString('es')} fallos con estos filtros; se muestran ${mostrados.toLocaleString('es')}.`;
-  $('mas').hidden = mostrados >= vis.length;
+  mostrados += trozo.length;
+  $('mas').hidden = mostrados >= grupos.length;
 }
-['q', 'familia', 'tipo', 'ambito', 'origen', 'nodelib'].forEach(id => $(id).addEventListener('input', filtrar));
+$('lista').addEventListener('toggle', e => { if (e.target.open) abrir(e.target); }, true);
+['q', 'familia', 'tipo', 'ambito', 'origen', 'nodelib', 'noimpl'].forEach(id => $(id).addEventListener('input', filtrar));
 $('mas').addEventListener('click', pintar);
 const h = new URLSearchParams(location.search).get('q'); if (h) $('q').value = h;
 filtrar();
