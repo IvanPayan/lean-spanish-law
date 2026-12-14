@@ -1,20 +1,20 @@
 {
  "recuento": {
   "no_es_fallo": 15916,
-  "fallo": 2053,
+  "fallo": 2054,
   "transitoria_derogatoria": 601,
   "presupuestos_agotado": 243,
   "excepcion_comprensible": 1207,
-  "candidata_dudosa": 16,
+  "candidata_dudosa": 15,
   "futuro": 34
  },
- "fallos": 2053,
+ "fallos": 2054,
  "naturaleza": {
-  "sustantivo": 1841,
+  "sustantivo": 1842,
   "adjetivo": 212
  },
  "criterio": {
-  "por_defecto": 1841,
+  "por_defecto": 1842,
   "norma": 111,
   "estructura": 44,
   "precepto": 57
@@ -39,9 +39,9 @@
   "de": 31
  },
  "revision_fallos": {
-  "filas": 2995,
+  "filas": 2996,
   "veredicto": {
-   "R": 1562,
+   "R": 1563,
    "F": 217,
    "X": 1216
   },
@@ -54,13 +54,13 @@
    "R:consolidacion": 17,
    "X:derogatoria": 32,
    "X:transitoria": 86,
-   "R:errata": 431,
+   "R:errata": 432,
    "X:ultraactividad": 41,
    "F:existe": 53,
    "X:redirigida": 233,
    "X:cita_historica": 126
   },
-  "fallos_confirmados": 1562,
+  "fallos_confirmados": 1563,
   "fallos_sin_revisar": 491,
   "sin_revisar_por_familia": {
    "implícita revisada": 476,

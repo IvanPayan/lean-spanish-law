@@ -17,3 +17,6 @@ __pycache__/
 
 # Pasada con las versiones aún no vigentes (intermedia; se regenera con FECHA=99999999, véase REPRODUCE.md)
 results/futuro_*
+
+# Datos de otros proyectos que no se redistribuyen (tools/contraste_otros.py los descarga)
+data/ajenos/lde/

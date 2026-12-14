@@ -40,5 +40,6 @@ python3 -I tools/clasificar.py .
 python3 -I tools/presupuestos.py .
 python3 -I tools/contraste.py .
 python3 -I tools/contraste_ajenos.py .
+python3 -I tools/contraste_otros.py .
 python3 -I tools/sumas.py .
 python3 -I tools/readme.py .

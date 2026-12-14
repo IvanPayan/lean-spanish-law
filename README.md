@@ -56,19 +56,22 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   De las 31 remisiones rotas que publica [Ley Probada](https://github.com/mejiasd3v/spanish-law-lean)
   (en 11 de sus 32 leyes), encontramos 27 como fallo y 2 como remisión a una ley derogada después; las otras
   dos citan una letra anulada, y no comprobamos letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
+  Contraste también con [lean-derecho-espanol](https://github.com/QuiqueAlfa/lean-derecho-espanol) y con el hilo de
+  Hugo G. Grañena en X, que cubren las normas estatales: cifras comparables, tipos de sus remisiones colgantes y sus
+  ejemplos comprobados con nuestros datos ([`results/contraste_otros.md`](results/contraste_otros.md)).
 - **Todo en un solo fichero** (20.070 filas, incluidos los enlaces a normas derogadas después de la cita, que no son
   fallo), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
-- **Recuento: 2.053 fallos en derecho aplicable hoy**, 1.841 en normas o preceptos sustantivos y 212 en
+- **Recuento: 2.054 fallos en derecho aplicable hoy**, 1.842 en normas o preceptos sustantivos y 212 en
   adjetivos (procesales o procedimentales; clasificación por palabras, acertada en 29 de 31 casos de una muestra de
   validación). Aparte quedan 601 remisiones desde disposiciones transitorias o derogatorias, que citan a
   propósito lo que sustituyen o derogan, y 243 fallos en preceptos de presupuestos ya agotados
   ([`results/recuento.md`](results/recuento.md), [`results/presupuestos.md`](results/presupuestos.md)).
-- **Revisión a mano, fila a fila:** 2.995 fallos leídos uno a uno, con su nota. **1.562 son fallos reales**
-  (1.114 por una reforma que no actualizó la remisión, 431 erratas y 17 errores de la
+- **Revisión a mano, fila a fila:** 2.996 fallos leídos uno a uno, con su nota. **1.563 son fallos reales**
+  (1.114 por una reforma que no actualizó la remisión, 432 erratas y 17 errores de la
   consolidación del BOE); 1.216 son excepciones comprensibles (precepto agotado 698, remisión redirigida por
   una cláusula de remisiones normativas 233, cita histórica, transitoria, ultraactividad) y 217 no eran
-  fallo. Los 2.053 fallos en derecho aplicable hoy son los 1.562 confirmados más 491 que no entraron en
+  fallo. Los 2.054 fallos en derecho aplicable hoy son los 1.563 confirmados más 491 que no entraron en
   esta revisión (implícitas ya revisadas antes y numeración duplicada). Criterios en
   [`docs/criterios-revision.md`](docs/criterios-revision.md).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),

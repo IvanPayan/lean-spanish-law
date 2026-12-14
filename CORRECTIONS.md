@@ -2,6 +2,14 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 14/12/2026 (contraste con lean-derecho-espanol)
+
+- **Una errata que no confirmábamos:** el art. 20 bis de la Ley de Sociedades de Capital remite a un «artículo 26 bis»
+  que no existe. Aquí era una candidata implícita sin decidir; la señaló lean-derecho-espanol, se comprobó en el XML y
+  pasa a fallo: los fallos en derecho aplicable pasan de 2.053 a 2.054.
+- **Un hueco del detector:** la Ley 9/2017 de Contratos del Sector Público tiene dos disposiciones adicionales
+  quincuagésima séptimas (`da-57` y `da-58`) y nuestra comprobación de numeración duplicada no las detecta.
+
 ## 14/12/2026 (revisión a mano de todos los fallos)
 
 - **Revisados uno a uno los 2.984 fallos** que quedaban en derecho aplicable hoy fuera de las implícitas (ya

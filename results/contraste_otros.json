@@ -1,0 +1,51 @@
+{
+ "lean_derecho_espanol": {
+  "version": "be521e6639086e9d9af95df9d7459498bf8b4afe",
+  "filas": 506,
+  "por_tipo": {
+   "resto": 209,
+   "lec1881": 49,
+   "transitoria": 45,
+   "rango": 26,
+   "esta_ley": 37,
+   "modificador": 140
+  },
+  "en_nuestros_datos": {
+   "no está": 443,
+   "fallo": 18,
+   "presupuestos_agotado": 2,
+   "excepcion_comprensible": 2,
+   "transitoria_derogatoria": 7,
+   "no_es_fallo": 29,
+   "candidata_dudosa": 3,
+   "candidata_dudosa/futuro": 2
+  }
+ },
+ "grañena": {
+  "da4_ley_42_2006": {
+   "citas": 50,
+   "normas": 27,
+   "recuento": {
+    "fallo": 4,
+    "presupuestos_agotado": 15,
+    "excepcion_comprensible": 29,
+    "transitoria_derogatoria": 2
+   }
+  },
+  "ley_30_1992": {
+   "citas": 3538,
+   "recuento": {
+    "no_es_fallo": 3532,
+    "excepcion_comprensible": 4,
+    "fallo": 2
+   }
+  }
+ },
+ "nuestros_fallos_estatales": {
+  "interna": 494,
+  "externa_articulo": 396,
+  "enlace": 410,
+  "texto": 227,
+  "numeracion": 8
+ }
+}
