@@ -2,6 +2,27 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 14/12/2026 (revisión a mano de todos los fallos)
+
+- **Revisados uno a uno los 2.984 fallos** que quedaban en derecho aplicable hoy fuera de las implícitas (ya
+  revisadas antes) y de la numeración duplicada, leyendo la cita y el destino en todas las versiones del BOE. Cada
+  fila lleva veredicto, motivo y una nota en [`data/revision_lotes/`](data/revision_lotes/), con los criterios de
+  [`docs/criterios-revision.md`](docs/criterios-revision.md). Resultado: 1.561 fallos reales, 1.207 excepciones
+  comprensibles y 216 que no eran fallo (más las 13 transitorias revisadas el día anterior).
+- **Los fallos en derecho aplicable hoy pasan de 3.476 a 2.053.** Las excepciones comprensibles tienen su propia
+  casilla en el recuento; los que no eran fallo pasan a «no es fallo».
+- **Nuevo motivo, remisión redirigida (233 filas).** Los textos refundidos (TRLGSS, TRLC, TREBEP…) dicen que las
+  referencias a las leyes que integran se entienden hechas al texto nuevo, y la Ley 20/2015 hace lo mismo con el
+  TRLOSSP. Esas remisiones funcionan en derecho aunque el texto no se haya actualizado. Se comprobó la cláusula en el
+  XML de cada norma.
+- **Errores del detector que destapó la revisión:** 136 citas a otra norma, la mayoría leyes que solo aparecen dentro
+  del título de otra norma («por el que se desarrolla la Ley 56/2003»), que es la citada; 53 destinos que sí existen
+  (por ejemplo, preceptos marcados «(Anulado)» cuya redacción anterior revive con la nulidad, como en el RD 640/2021),
+  y 27 lecturas erróneas del número o del apartado.
+- **Error de los datos del BOE:** en 17 filas el enlace consolidado apunta a otro precepto que el citado (varias
+  disposiciones adicionales del TRLGSS enlazadas a la DA 40.ª, ya suprimida, en vez de a la 44.ª o la 46.ª). Cuentan
+  como fallo real, con el motivo «error de la consolidación del BOE».
+
 ## 13/12/2026 (dos causas sistemáticas de falsos positivos)
 
 Las encontró la revisión a mano de las transitorias.

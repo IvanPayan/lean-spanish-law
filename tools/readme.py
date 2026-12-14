@@ -78,7 +78,13 @@ v.update(ft_aplicables=n(pr['aplicables_hoy']), ft_agotados=n(pr['agotados']), p
          rc_fallo=n(rcj['fallos']), rc_sus=n(rcj['naturaleza']['sustantivo']), rc_adj=n(rcj['naturaleza']['adjetivo']),
          rc_trans=n(rcj['transitorias']), rc_trans_err=n(rcj['transitorias_posibles_erratas']), rc_agot=n(rcj['recuento'].get('presupuestos_agotado', 0)),
          rc_no=n(rcj['recuento'].get('no_es_fallo', 0)), rc_dud=n(rcj['recuento'].get('candidata_dudosa', 0)), rc_fut=n(rcj['recuento'].get('futuro', 0)),
-         rc_val=f"{rcj['validacion']['correctos']} de {rcj['validacion']['de']}", pr_pct=coma(100 * pr['fallos_en_presupuestos'] / (pr['aplicables_hoy'] + pr['agotados'])))
+         rc_val=f"{rcj['validacion']['correctos']} de {rcj['validacion']['de']}",
+         rv_filas=n(rcj['revision_fallos']['filas']), rv_R=n(rcj['revision_fallos']['veredicto'].get('R', 0)),
+         rv_X=n(rcj['revision_fallos']['veredicto'].get('X', 0)), rv_F=n(rcj['revision_fallos']['veredicto'].get('F', 0)),
+         rv_reforma=n(rcj['revision_fallos']['motivo'].get('R:reforma_no_coordinada', 0)), rv_errata=n(rcj['revision_fallos']['motivo'].get('R:errata', 0)),
+         rv_cons=n(rcj['revision_fallos']['motivo'].get('R:consolidacion', 0)), rv_agot=n(rcj['revision_fallos']['motivo'].get('X:agotada', 0)),
+         rv_redir=n(rcj['revision_fallos']['motivo'].get('X:redirigida', 0)), rv_conf=n(rcj['revision_fallos']['fallos_confirmados']),
+         rv_sin=n(rcj['revision_fallos']['fallos_sin_revisar']), pr_pct=coma(100 * pr['fallos_en_presupuestos'] / (pr['aplicables_hoy'] + pr['agotados'])))
 ri, ca = J('revision_implicitas.json'), J('contraste_ajenos.json')
 rv_ = ri['por_veredicto']
 v.update(ri_total=n(ri['candidatas']), ri_auto=n(ri['candidatas'] - ri['revisadas_a_mano']), ri_rev=n(ri['revisadas_a_mano']), ri_grupos=n(ri['grupos']),

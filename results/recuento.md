@@ -9,12 +9,42 @@ De las 20.070 filas del fichero, cada una cae en una sola casilla, por este orde
 
 | casilla | filas |
 |---|---:|
-| No es fallo (norma derogada después; implícita descartada a mano) | 15.700 |
+| No es fallo (norma derogada después; implícita descartada a mano) | 15.916 |
 | Lo romperá una reforma aún no en vigor | 34 |
 | En un precepto de presupuestos agotado | 243 |
 | En una disposición transitoria o derogatoria | 601 |
 | Candidata implícita sin decidir | 16 |
-| **Fallo en derecho aplicable hoy** | 3.476 |
+| Excepción comprensible (revisión a mano) | 1.207 |
+| **Fallo en derecho aplicable hoy** | 2.053 |
+
+## Revisión a mano, fila a fila
+
+Se han revisado a mano **2.995** filas, leyendo la cita y el destino en todas las versiones del BOE, con
+los criterios de [`docs/criterios-revision.md`](../docs/criterios-revision.md). Los veredictos están en
+[`data/revision_fallos.tsv`](../data/revision_fallos.tsv) y [`data/revision_lotes/`](../data/revision_lotes/), con una nota por fila.
+
+| veredicto | motivo | filas |
+|---|---|---:|
+| Fallo real | reforma que no actualizó la remisión | 1.114 |
+| Fallo real | errata (ya mal al escribirse) | 431 |
+| Fallo real | error de la consolidación del BOE | 17 |
+| **Fallo real** | | **1.562** |
+| Excepción comprensible | precepto que cita ya agotado | 698 |
+| Excepción comprensible | redirigida por una cláusula de remisiones normativas | 233 |
+| Excepción comprensible | cita histórica o de identificación | 126 |
+| Excepción comprensible | régimen transitorio | 86 |
+| Excepción comprensible | ultraactividad expresa | 41 |
+| Excepción comprensible | disposición que deroga lo que cita | 32 |
+| **Excepción comprensible** | | **1.216** |
+| No es fallo | cita de otra norma (p. ej. dentro del título de otra) | 136 |
+| No es fallo | el destino existe | 53 |
+| No es fallo | error del detector | 27 |
+| No es fallo | transitoria ya derogada | 1 |
+| **No es fallo** | | **217** |
+
+De los **2.053** fallos que quedan en derecho aplicable hoy, 1.562 están confirmados a mano.
+Los otros 491 no entraron en la revisión fila a fila: implícita revisada 476, numeración duplicada 15.
+Las implícitas ya se habían revisado a mano antes, una a una ([`results/revision_implicitas.csv.gz`](revision_implicitas.csv.gz)).
 
 ## Disposiciones transitorias y derogatorias
 
@@ -42,26 +72,26 @@ judiciales, procedimiento administrativo, recursos, plazos, notificaciones, apli
 cuenta como adjetivo también la organización judicial (derecho procesal orgánico). Sustantivo es el que define
 derechos, deberes y situaciones jurídicas. Se clasifica la norma o el precepto que contiene la remisión.
 
-De los **3.476** fallos en derecho aplicable hoy:
+De los **2.053** fallos en derecho aplicable hoy:
 
 | familia | sustantivo | adjetivo |
 |---|---:|---:|
-| Enlaces del BOE | 1.306 | 123 |
-| Remisiones a un artículo de otra norma | 811 | 123 |
-| Remisiones internas | 757 | 67 |
-| Fallos de texto | 251 | 23 |
+| Enlaces del BOE | 479 | 55 |
+| Remisiones a un artículo de otra norma | 443 | 79 |
+| Remisiones internas | 655 | 54 |
+| Fallos de texto | 250 | 23 |
 | Numeración duplicada | 14 | 1 |
-| **Total** | **3.139** | **337** |
+| **Total** | **1.841** | **212** |
 
 Cómo se decide (en este orden):
 
-1. **Norma** (143): el título de la norma es procesal o procedimental (Enjuiciamiento, Jurisdicción,
+1. **Norma** (111): el título de la norma es procesal o procedimental (Enjuiciamiento, Jurisdicción,
    Poder Judicial, Procedimiento Administrativo, aplicación de los tributos, «por la que se regula el procedimiento…»).
-2. **Estructura** (66): el título, capítulo o sección donde está el precepto lo es
+2. **Estructura** (44): el título, capítulo o sección donde está el precepto lo es
    («CAPÍTULO II Procedimiento», «TÍTULO III De las reclamaciones económico-administrativas»).
-3. **Precepto** (128): el rótulo del precepto lo es («Solicitud», «Tramitación», «Procedimiento
+3. **Precepto** (57): el rótulo del precepto lo es («Solicitud», «Tramitación», «Procedimiento
    sancionador», «Medidas cautelares»).
-4. **Por defecto** (3.139): sustantivo.
+4. **Por defecto** (1.841): sustantivo.
 
 ### Revisión a mano
 

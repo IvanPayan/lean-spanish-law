@@ -64,6 +64,13 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   validación). Aparte quedan $rc_trans remisiones desde disposiciones transitorias o derogatorias, que citan a
   propósito lo que sustituyen o derogan, y $rc_agot fallos en preceptos de presupuestos ya agotados
   ([`results/recuento.md`](results/recuento.md), [`results/presupuestos.md`](results/presupuestos.md)).
+- **Revisión a mano, fila a fila:** $rv_filas fallos leídos uno a uno, con su nota. **$rv_R son fallos reales**
+  ($rv_reforma por una reforma que no actualizó la remisión, $rv_errata erratas y $rv_cons errores de la
+  consolidación del BOE); $rv_X son excepciones comprensibles (precepto agotado $rv_agot, remisión redirigida por
+  una cláusula de remisiones normativas $rv_redir, cita histórica, transitoria, ultraactividad) y $rv_F no eran
+  fallo. Los $rc_fallo fallos en derecho aplicable hoy son los $rv_conf confirmados más $rv_sin que no entraron en
+  esta revisión (implícitas ya revisadas antes y numeración duplicada). Criterios en
+  [`docs/criterios-revision.md`](docs/criterios-revision.md).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),
   [`results/fallos_externos.md`](results/fallos_externos.md), [`results/fallos_externos_vacios.md`](results/fallos_externos_vacios.md),
   [`results/enlaces_rotos.md`](results/enlaces_rotos.md) y [`results/enlaces_derogadas.md`](results/enlaces_derogadas.md).

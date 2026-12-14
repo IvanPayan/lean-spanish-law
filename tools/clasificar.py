@@ -12,6 +12,9 @@ Lo usa tools/fallos_unificados.py, que añade tres columnas a cada fila:
                            disposiciones es normal citar lo que se sustituye o deroga: no cuentan como error de
                            referencia. Los fallos de texto (fechas, palabras repetidas) sí cuentan aunque estén ahí.
     candidata_dudosa       candidata implícita que la revisión a mano no pudo decidir
+    excepcion_comprensible la revisión a mano (data/revision_fallos.tsv) la juzgó rota pero comprensible: régimen
+                           transitorio, ultraactividad expresa, precepto agotado, cita histórica, derogatoria,
+                           remisión redirigida por una cláusula de remisiones normativas
     fallo                  el resto: error de referencia (o de texto) en derecho aplicable hoy
 - naturaleza: sustantivo | adjetivo. Adjetivo es el derecho procesal y procedimental: cómo se ejercen y se hacen
   valer los derechos (procesos judiciales, procedimiento administrativo, recursos, plazos, notificaciones,
@@ -108,7 +111,7 @@ def veredictos_implicitas(raiz):
             for r in csv.DictReader(gzip.open(p, 'rt', encoding='utf-8'))}
 
 def recuento(x, ver, rev={}):
-    r = rev.get(x['id'])
+    r = (rev.get(x['id']) or {}).get('veredicto')
     if r == 'F': return 'no_es_fallo'
     if r == 'R' and x['familia'] != 'futuro': return 'fallo'
     if x['tipo'].startswith('derogadaDespues'): return 'no_es_fallo'
@@ -119,13 +122,20 @@ def recuento(x, ver, rev={}):
     if v == 'D' or (disposicion(x['desde']) and x['familia'] in ('interna', 'externa_articulo', 'enlace')):
         return 'transitoria_derogatoria'
     if v == '?' or (x['tipo'].endswith('|implicita') and v is None): return 'candidata_dudosa'
+    if r == 'X': return 'excepcion_comprensible'
     return 'fallo'
 
 def revision(raiz):
     """data/revision_fallos.tsv: veredicto a mano por fila. R fallo real, X excepción comprensible (se queda en su
-    casilla: transitoria, presupuestos…), F no es fallo (falso positivo del detector o de la consolidación)."""
-    p = os.path.join(raiz, 'data', 'revision_fallos.tsv')
-    return {r['id']: r['veredicto'] for r in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t')} if os.path.exists(p) else {}
+    casilla: transitoria, presupuestos…), F no es fallo (falso positivo del detector o de la consolidación).
+    Más los lotes de la revisión fila a fila de data/revision_lotes/ (criterios en docs/criterios-revision.md)."""
+    import glob
+    out = {}
+    for p in [os.path.join(raiz, 'data', 'revision_fallos.tsv')] + sorted(glob.glob(os.path.join(raiz, 'data', 'revision_lotes', 'lote_*.tsv'))):
+        for r in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'):
+            assert r['veredicto'] in ('R', 'X', 'F') and r['id'] not in out, (p, r['id'])
+            out[r['id']] = r
+    return out
 
 def clasificar(raiz, filas):
     ver = veredictos_implicitas(raiz)
@@ -136,6 +146,8 @@ def clasificar(raiz, filas):
         est = estructura(raiz, nid) if any(not x['tipo'].startswith('derogadaDespues') for x in xs) else {}
         for x in xs:
             x['recuento'] = recuento(x, ver, rev)
+            r = rev.get(x['id'])
+            x['revision'] = f"{r['veredicto']}:{r['motivo']}" if r else ('R:implicita_revisada' if ver.get((x['norma'], x['desde'], x['cita'], x['ancla'])) == 'R' and x['tipo'].endswith('|implicita') else '')
             x['naturaleza'], x['criterio_naturaleza'] = naturaleza(x['titulo_norma'], x['desde'], est)
     return filas
 
@@ -152,7 +164,7 @@ if __name__ == '__main__':
     T = [x for x in filas if x['recuento'] == 'transitoria_derogatoria']
     td = collections.Counter('derogatoria' if disposicion(x['desde']) == 'derogatoria' else 'transitoria' if disposicion(x['desde']) else 'implícita marcada D' for x in T)
     tf = collections.Counter(x['familia'] for x in T)
-    rvf = {r['id']: r for r in csv.DictReader(open(os.path.join(raiz, 'data', 'revision_fallos.tsv'), encoding='utf-8'), delimiter='\t')}
+    rvf = revision(raiz)
     posibles = [x for x in filas if x['familia'] == 'interna' and x['origen_del_fallo'] == 'ya_mal_al_redactar' and disposicion(x['desde'])
                 and (x['id'] in rvf or x['recuento'] == 'transitoria_derogatoria')]
     por_id = {x['id']: x for x in filas}
@@ -164,7 +176,7 @@ if __name__ == '__main__':
                    sum(1 for r in rv if por_id[r['id']]['naturaleza'] == k)) for k in ('adjetivo', 'sustantivo')}
     NOM = dict(fallo='**Fallo en derecho aplicable hoy**', transitoria_derogatoria='En una disposición transitoria o derogatoria',
                presupuestos_agotado='En un precepto de presupuestos agotado', candidata_dudosa='Candidata implícita sin decidir',
-               futuro='Lo romperá una reforma aún no en vigor', no_es_fallo='No es fallo (norma derogada después; implícita descartada a mano)')
+               futuro='Lo romperá una reforma aún no en vigor', excepcion_comprensible='Excepción comprensible (revisión a mano)', no_es_fallo='No es fallo (norma derogada después; implícita descartada a mano)')
     FAM = dict(enlace='Enlaces del BOE', externa_articulo='Remisiones a un artículo de otra norma', interna='Remisiones internas',
                texto='Fallos de texto', numeracion='Numeración duplicada')
     M = ['# Recuento de los fallos y naturaleza sustantiva o adjetiva', '',
@@ -172,8 +184,32 @@ if __name__ == '__main__':
          '`criterio_naturaleza`).', '', '## Recuento', '',
          f'De las {n(len(filas))} filas del fichero, cada una cae en una sola casilla, por este orden:', '',
          '| casilla | filas |', '|---|---:|']
-    for k in ('no_es_fallo', 'futuro', 'presupuestos_agotado', 'transitoria_derogatoria', 'candidata_dudosa', 'fallo'):
+    for k in ('no_es_fallo', 'futuro', 'presupuestos_agotado', 'transitoria_derogatoria', 'candidata_dudosa', 'excepcion_comprensible', 'fallo'):
         M.append(f'| {NOM[k]} | {n(rc.get(k, 0))} |')
+    rev_f = [(x, rvf[x['id']]) for x in filas if x['id'] in rvf]
+    rv_v = collections.Counter(r['veredicto'] for x, r in rev_f)
+    rv_m = collections.Counter((r['veredicto'], r['motivo']) for x, r in rev_f)
+    sin = [x for x in F if x['id'] not in rvf]
+    sin_f = collections.Counter('implícita revisada' if x['revision'] == 'R:implicita_revisada' else x['familia'] for x in sin)
+    MOT = dict(reforma_no_coordinada='reforma que no actualizó la remisión', errata='errata (ya mal al escribirse)',
+               consolidacion='error de la consolidación del BOE', agotada='precepto que cita ya agotado',
+               redirigida='redirigida por una cláusula de remisiones normativas', cita_historica='cita histórica o de identificación',
+               transitoria='régimen transitorio', ultraactividad='ultraactividad expresa', derogatoria='disposición que deroga lo que cita',
+               otra_norma='cita de otra norma (p. ej. dentro del título de otra)', existe='el destino existe', detector='error del detector',
+               transitoria_derogada='transitoria ya derogada')
+    VER = dict(R='Fallo real', X='Excepción comprensible', F='No es fallo')
+    M += ['', '## Revisión a mano, fila a fila', '',
+          f'Se han revisado a mano **{n(len(rev_f))}** filas, leyendo la cita y el destino en todas las versiones del BOE, con',
+          'los criterios de [`docs/criterios-revision.md`](../docs/criterios-revision.md). Los veredictos están en',
+          '[`data/revision_fallos.tsv`](../data/revision_fallos.tsv) y [`data/revision_lotes/`](../data/revision_lotes/), con una nota por fila.', '',
+          '| veredicto | motivo | filas |', '|---|---|---:|']
+    for v in ('R', 'X', 'F'):
+        for (vv, m), k in sorted(rv_m.items(), key=lambda t: -t[1]):
+            if vv == v: M.append(f'| {VER[v]} | {MOT.get(m, m)} | {n(k)} |')
+        M.append(f'| **{VER[v]}** | | **{n(rv_v[v])}** |')
+    M += ['', f'De los **{n(len(F))}** fallos que quedan en derecho aplicable hoy, {n(len(F) - len(sin))} están confirmados a mano.',
+          f'Los otros {n(len(sin))} no entraron en la revisión fila a fila: ' + ', '.join(f'{FAM.get(k, k)[0].lower() + FAM.get(k, k)[1:]} {n(v)}' for k, v in sin_f.most_common()) + '.',
+          'Las implícitas ya se habían revisado a mano antes, una a una ([`results/revision_implicitas.csv.gz`](revision_implicitas.csv.gz)).']
     M += ['', '## Disposiciones transitorias y derogatorias', '',
           'En una disposición transitoria es normal citar la norma o el precepto que se sustituye, y en una derogatoria, lo',
           'que se deroga. Por eso las remisiones que no resuelven desde estas disposiciones no se cuentan como error de',
@@ -224,6 +260,8 @@ if __name__ == '__main__':
     open(os.path.join(raiz, 'results', 'recuento.md'), 'w', encoding='utf-8').write('\n'.join(M) + '\n')
     json.dump(dict(recuento=dict(rc), fallos=len(F), naturaleza=dict(nat), criterio=dict(crit), transitorias=len(T),
                    transitorias_por_tipo=dict(td), transitorias_posibles_erratas=len(posibles),
-                   revision={k: dict(correctos=a, de=b) for k, (a, b) in acierto.items()}, validacion=dict(correctos=val[0], de=val[1])),
+                   revision={k: dict(correctos=a, de=b) for k, (a, b) in acierto.items()}, validacion=dict(correctos=val[0], de=val[1]),
+                   revision_fallos=dict(filas=len(rev_f), veredicto=dict(rv_v), motivo={f'{v}:{m}': k for (v, m), k in rv_m.items()},
+                                        fallos_confirmados=len(F) - len(sin), fallos_sin_revisar=len(sin), sin_revisar_por_familia=dict(sin_f))),
               open(os.path.join(raiz, 'results', 'recuento.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('recuento:', dict(rc), 'naturaleza:', dict(nat), 'revisión:', acierto)

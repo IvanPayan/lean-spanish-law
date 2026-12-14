@@ -97,7 +97,8 @@
     <label class="chk"><input type="checkbox" id="notrans" checked> ocultar los de disposiciones transitorias y derogatorias</label>
     <label class="chk"><input type="checkbox" id="nodelib"> ocultar los que parecen deliberados</label>
     <label class="chk"><input type="checkbox" id="noagot" checked> ocultar los de leyes de presupuestos ya agotadas</label>
-    <label class="chk"><input type="checkbox" id="noimpl" checked> ocultar las candidatas implícitas descartadas o sin decidir en la revisión a mano</label>
+    <label class="chk"><input type="checkbox" id="noexc" checked> ocultar las excepciones comprensibles (revisión a mano)</label>
+    <label class="chk"><input type="checkbox" id="noimpl" checked> ocultar lo que no es fallo y las candidatas sin decidir en la revisión a mano</label>
   </form>
   <div id="cuenta" role="status" aria-live="polite"></div>
 </header>
@@ -129,9 +130,9 @@ const FAM = {interna:'internas', externa_articulo:'externas', enlace:'enlaces', 
 const orden = new Intl.Collator('es', {numeric:true, sensitivity:'base'});
 let grupos = [], mostrados = 0;
 function filtrar() {
-  const q = $('q').value.trim().toLowerCase(), fa = $('familia').value, ti = $('tipo').value, am = $('ambito').value, ori = $('origen').value, nd = $('nodelib').checked; const ni = $('noimpl').checked; const na = $('noagot').checked; const nt = $('notrans').checked; const nz = $('naturaleza').value;
+  const q = $('q').value.trim().toLowerCase(), fa = $('familia').value, ti = $('tipo').value, am = $('ambito').value, ori = $('origen').value, nd = $('nodelib').checked; const ni = $('noimpl').checked; const na = $('noagot').checked; const nt = $('notrans').checked; const nx = $('noexc').checked; const nz = $('naturaleza').value;
   const vis = D.filas.filter(r => (!fa || r[C.familia] === fa) && (!ti || (NOMBRE[tipoBase(r[C.tipo])] || tipoBase(r[C.tipo])) === ti) && (!am || r[C.ambito] === am)
-    && (!ori || r[C.origen_del_fallo] === ori) && (!nd || !r[C.formula_deliberada]) && (!nt || r[C.recuento] !== 'transitoria_derogatoria') && (!nz || r[C.naturaleza] === nz)
+    && (!ori || r[C.origen_del_fallo] === ori) && (!nd || !r[C.formula_deliberada]) && (!nt || r[C.recuento] !== 'transitoria_derogatoria') && (!nx || r[C.recuento] !== 'excepcion_comprensible') && (!nz || r[C.naturaleza] === nz)
     && (!ni || (r[C.recuento] !== 'no_es_fallo' && r[C.recuento] !== 'candidata_dudosa'))
     && (!na || r[C.vigencia_temporal] !== 'presupuestos_agotado')
     && (!q || [C.norma, C.sigla, C.sigla_destino, C.desde, C.cita, C.destino, C.contexto, C.reforma, C.citados].some(i => (r[i] || '').toLowerCase().includes(q))
@@ -151,6 +152,7 @@ function fila(r, primero) {
     + (r[C.roto_desde] ? `<br><span class="chip" title="desde el ${fd(r[C.roto_desde])}">rota desde ${r[C.roto_desde].slice(0, 4)} · hace ${String(r[C.anios_roto]).replace('.', ',')} años</span>` : '');
   const marcas = (r[C.formula_deliberada] ? `<br><span class="chip" title="${esc(r[C.formula_deliberada])}">¿deliberada?</span>` : '')
     + (r[C.recuento] === 'transitoria_derogatoria' ? '<br><span class="chip" title="Disposición transitoria o derogatoria: no cuenta como error de referencia">transitoria/derogatoria</span>' : '')
+    + (r[C.revision] ? `<br><span class="chip" title="Veredicto de la revisión a mano (data/revision_lotes/)">${esc({R: 'fallo confirmado', X: 'excepción', F: 'no es fallo'}[r[C.revision][0]] || 'revisado')}: ${esc(r[C.revision].slice(2).replace(/_/g, ' '))}</span>` : '')
     + (r[C.naturaleza] === 'adjetivo' ? '<br><span class="chip" title="Norma o precepto procesal o procedimental">adjetivo</span>' : '')
     + (r[C.vigencia_temporal] && r[C.vigencia_temporal] !== 'permanente' ? `<br><span class="chip" title="Precepto de una ley de presupuestos">${esc(r[C.vigencia_temporal].replace('presupuestos_', 'presupuestos: ').replace(/_/g, ' '))}</span>` : '')
     + (r[C.destino_presupuestos] === 'agotado' ? '<br><span class="chip" title="Remite a una ley de presupuestos ya agotada">destino agotado</span>' : '') + (r[C.fecha] && r[C.familia] === 'futuro' ? `<br><span class="chip">${esc(r[C.fecha])}</span>` : '');
@@ -182,7 +184,7 @@ function pintar() {
   $('mas').hidden = mostrados >= grupos.length;
 }
 $('lista').addEventListener('toggle', e => { if (e.target.open) abrir(e.target); }, true);
-['q', 'familia', 'tipo', 'ambito', 'origen', 'nodelib', 'noimpl', 'noagot', 'notrans', 'naturaleza'].forEach(id => $(id).addEventListener('input', filtrar));
+['q', 'familia', 'tipo', 'ambito', 'origen', 'nodelib', 'noimpl', 'noagot', 'notrans', 'noexc', 'naturaleza'].forEach(id => $(id).addEventListener('input', filtrar));
 $('mas').addEventListener('click', pintar);
 const h = new URLSearchParams(location.search).get('q'); if (h) $('q').value = h;
 filtrar();

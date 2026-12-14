@@ -28,6 +28,10 @@ las disposiciones transitorias o en los presupuestos agotados. Motivos:
 - `cita_historica`: el destino existía cuando se escribió la cita y la remisión sirve para identificar algo
   (un régimen, un órgano, el origen de una competencia), no para aplicar el precepto citado.
 - `derogatoria`: el precepto deroga o declara vigente lo que cita.
+- `redirigida`: una norma posterior dice que las remisiones a la norma derogada se entienden hechas a la nueva
+  (la cláusula de «remisiones normativas» de los textos refundidos, p. ej. «las referencias a la Ley 7/2007 se
+  entenderán efectuadas a los preceptos correspondientes del texto refundido»). La remisión funciona en derecho
+  aunque el texto no se haya actualizado. Hay que comprobar que la cláusula existe en la norma nueva.
 
 **F: no es fallo.** El destino existe y tiene contenido, o la cita no es lo que el detector cree. Motivos:
 

@@ -84,7 +84,7 @@ filas = []
 def fila(**k):
     base = dict(id='', familia='', tipo='', como_se_sabe='', norma='', sigla='', titulo_norma='', ambito='', desde='', cita='',
                 destino='', ancla='', sigla_destino='', titulo_destino='', origen_del_fallo='', reforma='', vigencia_reforma='',
-                roto_desde='', anios_roto='', formula_deliberada='', en_transitoria='', vigencia_temporal='', destino_presupuestos='', recuento='', naturaleza='', criterio_naturaleza='', fecha='', url='', url_destino='', contexto='')
+                roto_desde='', anios_roto='', formula_deliberada='', en_transitoria='', vigencia_temporal='', destino_presupuestos='', recuento='', revision='', naturaleza='', criterio_naturaleza='', fecha='', url='', url_destino='', contexto='')
     base.update(k)
     base['titulo_norma'] = base['titulo_norma'] or cat.get(base['norma'], {}).get('titulo', '')
     base['sigla'] = siglas.sigla(base['norma'], cat.get(base['norma']))
@@ -171,7 +171,7 @@ con.commit(); con.execute('vacuum'); con.close()
 # ---------- explorador ----------
 CORTOS = ('id', 'familia', 'tipo', 'norma', 'sigla', 'ambito', 'desde', 'cita', 'destino', 'sigla_destino', 'ancla', 'origen_del_fallo', 'reforma',
           'roto_desde', 'anios_roto',
-          'formula_deliberada', 'en_transitoria', 'vigencia_temporal', 'destino_presupuestos', 'recuento', 'naturaleza', 'fecha', 'contexto')
+          'formula_deliberada', 'en_transitoria', 'vigencia_temporal', 'destino_presupuestos', 'recuento', 'revision', 'naturaleza', 'fecha', 'contexto')
 # una cita que nombra varios artículos («los artículos 142 y 143») es una sola fila en el explorador, con los
 # artículos citados que fallan en `citados`; en el CSV y el SQLite sigue habiendo una fila por artículo citado
 CORTOS = CORTOS + ('citados',)
