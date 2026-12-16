@@ -55,7 +55,7 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   proyecto encuentra $con_det ([`results/contraste.md`](results/contraste.md)).
   De las $ca_rem remisiones rotas que publica [Ley Probada](https://github.com/mejiasd3v/spanish-law-lean)
   (en 11 de sus 32 leyes), encontramos $ca_enc como fallo y $ca_parte como remisión a una ley derogada después; las otras
-  dos citan una letra anulada, y no comprobamos letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
+  dos citan una letra anulada, y no comprobamos remisiones a letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
   Contraste también con [lean-derecho-es](https://github.com/QuiqueAlfa/lean-derecho-es) y con el hilo de
   Hugo G. Grañena en X, que cubren las normas estatales: qué cuenta cada cifra, de dónde salen sus 506 remisiones
   colgantes y sus ejemplos comprobados con nuestros datos ([`results/contraste_otros.md`](results/contraste_otros.md)).
@@ -67,6 +67,12 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   validación). Aparte quedan $rc_trans remisiones desde disposiciones transitorias o derogatorias, que citan a
   propósito lo que sustituyen o derogan, y $rc_agot fallos en preceptos de presupuestos ya agotados
   ([`results/recuento.md`](results/recuento.md), [`results/presupuestos.md`](results/presupuestos.md)).
+- **Otras comprobaciones, fuera del recuento** (las que hacen Ley Probada y lean-derecho-es, pasadas a todo el
+  corpus; candidatas mecánicas sin revisar una a una): $ex_disp disposiciones seguidas con el mismo ordinal
+  ($ex_disp_sic con el «[sic]» del propio BOE), $ex_apt apartados y $ex_let letras repetidos dentro de un artículo,
+  $ex_par paréntesis sin cerrar, $ex_tc preceptos de $ex_tc_normas normas con una declaración de inconstitucionalidad y
+  nulidad en nota (en $ex_tc_texto el texto no lleva la marca de anulado) y $ex_pta preceptos de $ex_pta_normas normas
+  con importes en pesetas ([`results/extra.md`](results/extra.md)).
 - **Revisión a mano, fila a fila:** $rv_filas fallos leídos uno a uno, con su nota. **$rv_R son fallos reales**
   ($rv_reforma por una reforma que no actualizó la remisión, $rv_errata erratas y $rv_cons errores de la
   consolidación del BOE); $rv_X son excepciones comprensibles (precepto agotado $rv_agot, remisión redirigida por

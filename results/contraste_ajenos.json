@@ -4,7 +4,7 @@
  "remisiones_encontradas": 27,
  "remisiones_en_parte": 2,
  "otros": 5,
- "otros_encontrados": 0,
+ "otros_encontrados": 3,
  "casos": [
   {
    "id": "21e14cf3e56a",
@@ -171,8 +171,8 @@
    "destino": "",
    "art_destino": "",
    "nota": "LOPJ Artículo cuatrocientos sesenta y ocho bis contains 2 subdivisions with designation '1'",
-   "encontrado": "no",
-   "como": "no comprobamos la numeración de los apartados dentro de un artículo"
+   "encontrado": "sí",
+   "como": "`apartado_duplicado` (candidata de `extra.md`, fuera del recuento)"
   },
   {
    "id": "d5454906cc80",
@@ -195,8 +195,8 @@
    "destino": "",
    "art_destino": "",
    "nota": "Repeated word 'Artículo' in LOPJ heading: 'Artículo Artículo seiscientos veinte bis'",
-   "encontrado": "no",
-   "como": "la palabra repetida está en el título del artículo; la capa de texto lee solo los párrafos"
+   "encontrado": "sí",
+   "como": "`titulo_repetido` (candidata de `extra.md`, fuera del recuento)"
   },
   {
    "id": "5e9d59e7d3eb",
@@ -400,7 +400,7 @@
    "art_destino": "",
    "nota": "IRPF Artículo 32 contains 2 subdivisions with designation '2/1º/a'",
    "encontrado": "no",
-   "como": "no comprobamos la numeración de los apartados dentro de un artículo"
+   "como": "el BOE marca la segunda serie de letras como lista sangrada: se lee como enumeración anidada"
   },
   {
    "id": "be87f38d05dc",
@@ -412,7 +412,7 @@
    "art_destino": "",
    "nota": "IRPF Artículo 32 contains 2 subdivisions with designation '2/1º/b'",
    "encontrado": "no",
-   "como": "no comprobamos la numeración de los apartados dentro de un artículo"
+   "como": "el BOE marca la segunda serie de letras como lista sangrada: se lee como enumeración anidada"
   },
   {
    "id": "a3e2f2656db4",
@@ -435,8 +435,8 @@
    "destino": "",
    "art_destino": "",
    "nota": "Unbalanced parentheses in RGAT ANEXO (paragraph 18)",
-   "encontrado": "no",
-   "como": "no comprobamos paréntesis"
+   "encontrado": "sí",
+   "como": "`parentesis` (candidata de `extra.md`, fuera del recuento)"
   }
  ]
 }

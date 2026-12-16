@@ -38,14 +38,14 @@
 | LEC a488 | LEC Artículo 467 (status: suppressed) | sí | `sinContenido|explicita` (interna) |
 | RGAT a104 | RGAT Artículo 36 (status: suppressed) | sí | `sinContenido|explicita` (interna) |
 
-**Numeración y redacción: 5 hallazgos. Los encontramos: 0.**
+**Numeración y redacción: 5 hallazgos. Los encontramos: 3.**
 
 | Origen | Hallazgo | ¿Lo encontramos? | Por qué no |
 |---|---|---|---|
-| LOPJ a468bis | LOPJ Artículo cuatrocientos sesenta y ocho bis contains 2 subdivisions with designation '1 | no | no comprobamos la numeración de los apartados dentro de un artículo |
-| LOPJ a620bis | Repeated word 'Artículo' in LOPJ heading: 'Artículo Artículo seiscientos veinte bis' | no | la palabra repetida está en el título del artículo; la capa de texto lee solo los párrafos |
-| IRPF a32 | IRPF Artículo 32 contains 2 subdivisions with designation '2/1º/a' | no | no comprobamos la numeración de los apartados dentro de un artículo |
-| IRPF a32 | IRPF Artículo 32 contains 2 subdivisions with designation '2/1º/b' | no | no comprobamos la numeración de los apartados dentro de un artículo |
-| RGAT an | Unbalanced parentheses in RGAT ANEXO (paragraph 18) | no | no comprobamos paréntesis |
+| LOPJ a468bis | LOPJ Artículo cuatrocientos sesenta y ocho bis contains 2 subdivisions with designation '1 | sí | `apartado_duplicado` (candidata de `extra.md`, fuera del recuento) |
+| LOPJ a620bis | Repeated word 'Artículo' in LOPJ heading: 'Artículo Artículo seiscientos veinte bis' | sí | `titulo_repetido` (candidata de `extra.md`, fuera del recuento) |
+| IRPF a32 | IRPF Artículo 32 contains 2 subdivisions with designation '2/1º/a' | no | el BOE marca la segunda serie de letras como lista sangrada: se lee como enumeración anidada |
+| IRPF a32 | IRPF Artículo 32 contains 2 subdivisions with designation '2/1º/b' | no | el BOE marca la segunda serie de letras como lista sangrada: se lee como enumeración anidada |
+| RGAT an | Unbalanced parentheses in RGAT ANEXO (paragraph 18) | sí | `parentesis` (candidata de `extra.md`, fuera del recuento) |
 
-Lo que hemos comprobado a mano en el BOE de los que no encontramos: la cita de la LOPJ a la Ley 30/1992 apunta a una ley derogada en 2016, después de redactarse; es una remisión envejecida, que aquí se cuenta aparte (`derogadaDespues`). La palabra repetida «Artículo Artículo» de la LOPJ 620 bis está en el título del artículo del XML consolidado: es real.
+Lo que hemos comprobado a mano en el BOE de los que no encontramos: la cita de la LOPJ a la Ley 30/1992 apunta a una ley derogada en 2016, después de redactarse; es una remisión envejecida, que aquí se cuenta aparte (`derogadaDespues`). Los hallazgos de numeración y redacción se buscan también en las candidatas de [`extra.md`](extra.md).

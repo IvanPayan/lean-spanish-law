@@ -2,6 +2,17 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 16/12/2026 (comprobaciones que hacían otros y aquí faltaban)
+
+Nuevo `tools/extra.py` y `results/extra.md`: numeración duplicada de disposiciones, apartados y letras, palabra
+repetida en títulos, paréntesis sin cerrar, declaraciones de inconstitucionalidad en nota e importes en pesetas, en
+las 10.045 normas. Son candidatas mecánicas y no entran en el recuento de fallos. Encuentran cinco de los seis
+hallazgos ajenos con que se validan; el sexto (art. 32 de la Ley del IRPF) se lee aquí como lista anidada.
+
+También se corrige lo que decía la comparativa: este proyecto ya tenía definiciones en conflicto
+(`tools/definiciones.py`), cómputo de plazos, escala del IRPF y jerarquía normativa; no eran cosas que solo hicieran
+otros.
+
 ## 16/12/2026 (revisión del contraste con lean-derecho-es)
 
 La primera versión de `results/contraste_otros.md` afirmaba más de lo comprobado. Corregido:

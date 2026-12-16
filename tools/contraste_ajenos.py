@@ -43,6 +43,14 @@ enl = collections.defaultdict(list)
 for x in csv.DictReader(gzip.open(R('results', 'ext_enlaces.csv.gz'), 'rt', encoding='utf-8')):
     if x['norma'] in normas: enl[(x['norma'], clave(x['desde']))].append(x)
 
+# comprobaciones de numeración y redacción (tools/extra.py)
+EXTRA = {'duplicateDesignation': ('apartado_duplicado', 'letra_duplicada'), 'extraWord': ('titulo_repetido',), 'punctuation': ('parentesis',)}
+ext = collections.defaultdict(list)
+if os.path.exists(R('results', 'extra.csv.gz')):
+    for x in csv.DictReader(gzip.open(R('results', 'extra.csv.gz'), 'rt', encoding='utf-8')):
+        if x['norma'] in normas:
+            ext[(x['norma'], clave(re.sub(r'^(Artículo )+', 'Artículo ', x['desde'])))].append(x); ext[(x['norma'], x['bloque'])].append(x)
+
 POR_QUE = {'DESTINO_DEROGADO': 'el BOE enlaza la norma entera, derogada después de redactarse la cita: se cuenta como `derogadaDespues`, no como fallo'}
 filas = []
 for f in lp:
@@ -61,10 +69,11 @@ for f in lp:
             else: res, como = 'no', 'la cita no se detecta'
     else:
         hits = [x for x in fal[k] if x['familia'] in ('numeracion', 'texto')]
+        ex = [x for x in ext[k] if x['tipo'] in EXTRA[f['tipo']]]
         res, como = ('sí', f"`{hits[0]['tipo']}` ({hits[0]['familia']})") if hits else \
-                    ('no', {'duplicateDesignation': 'no comprobamos la numeración de los apartados dentro de un artículo',
-                            'extraWord': 'la palabra repetida está en el título del artículo; la capa de texto lee solo los párrafos',
-                            'punctuation': 'no comprobamos paréntesis'}[f['tipo']])
+                    ('sí', f"`{ex[0]['tipo']}` (candidata de `extra.md`, fuera del recuento)") if ex else \
+                    ('no', {'duplicateDesignation': 'el BOE marca la segunda serie de letras como lista sangrada: se lee como enumeración anidada',
+                            'extraWord': 'la palabra repetida no sale en los títulos', 'punctuation': 'el paréntesis no sale'}[f['tipo']])
     filas.append(dict(f, encontrado=res, como=como))
 
 ref = [x for x in filas if x['tipo'] in ('refToInactive', 'danglingRef')]
@@ -87,8 +96,8 @@ L += ['', f"**Numeración y redacción: {res['otros']} hallazgos. Los encontramo
 for x in otr:
     L.append(f"| {x['sigla']} {x['precepto']} | {x['nota'][:90]} | {x['encontrado']} | {x['como']} |")
 L += ['', 'Lo que hemos comprobado a mano en el BOE de los que no encontramos: la cita de la LOPJ a la Ley 30/1992 apunta a una ley derogada '
-      'en 2016, después de redactarse; es una remisión envejecida, que aquí se cuenta aparte (`derogadaDespues`). La palabra repetida '
-      '«Artículo Artículo» de la LOPJ 620 bis está en el título del artículo del XML consolidado: es real.', '']
+      'en 2016, después de redactarse; es una remisión envejecida, que aquí se cuenta aparte (`derogadaDespues`). Los hallazgos de '
+      'numeración y redacción se buscan también en las candidatas de [`extra.md`](extra.md).', '']
 open(R('results', 'contraste_ajenos.md'), 'w', encoding='utf-8').write('\n'.join(L))
 print(json.dumps({k: v for k, v in res.items() if k != 'casos'}, ensure_ascii=False))
 for x in filas: print(x['sigla'], x['precepto'], x['tipo'], x['encontrado'], x['como'])

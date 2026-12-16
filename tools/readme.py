@@ -90,6 +90,11 @@ rv_ = ri['por_veredicto']
 v.update(ri_total=n(ri['candidatas']), ri_auto=n(ri['candidatas'] - ri['revisadas_a_mano']), ri_rev=n(ri['revisadas_a_mano']), ri_grupos=n(ri['grupos']),
          ri_R=n(rv_['R']), ri_D=n(rv_['D']), ri_O=n(rv_['O']), ri_E=n(rv_['E']), ri_F=n(rv_['F']), ri_dud=n(rv_['?']),
          ca_rem=ca['remisiones'], ca_enc=ca['remisiones_encontradas'], ca_parte=ca['remisiones_en_parte'], ca_otros=ca['otros'], ca_otros_enc=ca['otros_encontrados'])
+ex = J('extra.json')['por_tipo']
+v.update(ex_disp=n(ex['disposicion_duplicada']['filas']), ex_disp_sic=n(ex['disposicion_duplicada']['con_sic']), ex_apt=n(ex['apartado_duplicado']['filas']),
+         ex_let=n(ex['letra_duplicada']['filas']), ex_par=n(ex['parentesis']['filas']), ex_tc=n(ex['inconstitucional']['preceptos']),
+         ex_tc_normas=n(ex['inconstitucional']['normas']), ex_tc_texto=n(J('extra.json')['inconstitucional_texto'].get('el texto sigue en la versión consolidada', 0)),
+         ex_pta=n(ex['pesetas']['filas']), ex_pta_normas=n(ex['pesetas']['normas']))
 txt = string.Template(open(os.path.join(raiz, 'tools', 'README.plantilla.md'), encoding='utf-8').read()).substitute(v)
 open(os.path.join(raiz, 'README.md'), 'w', encoding='utf-8').write(txt)
 print('README.md:', len(txt), 'caracteres')

@@ -55,7 +55,7 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   proyecto encuentra 7 ([`results/contraste.md`](results/contraste.md)).
   De las 31 remisiones rotas que publica [Ley Probada](https://github.com/mejiasd3v/spanish-law-lean)
   (en 11 de sus 32 leyes), encontramos 27 como fallo y 2 como remisión a una ley derogada después; las otras
-  dos citan una letra anulada, y no comprobamos letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
+  dos citan una letra anulada, y no comprobamos remisiones a letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
   Contraste también con [lean-derecho-es](https://github.com/QuiqueAlfa/lean-derecho-es) y con el hilo de
   Hugo G. Grañena en X, que cubren las normas estatales: qué cuenta cada cifra, de dónde salen sus 506 remisiones
   colgantes y sus ejemplos comprobados con nuestros datos ([`results/contraste_otros.md`](results/contraste_otros.md)).
@@ -67,6 +67,12 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   validación). Aparte quedan 601 remisiones desde disposiciones transitorias o derogatorias, que citan a
   propósito lo que sustituyen o derogan, y 243 fallos en preceptos de presupuestos ya agotados
   ([`results/recuento.md`](results/recuento.md), [`results/presupuestos.md`](results/presupuestos.md)).
+- **Otras comprobaciones, fuera del recuento** (las que hacen Ley Probada y lean-derecho-es, pasadas a todo el
+  corpus; candidatas mecánicas sin revisar una a una): 31 disposiciones seguidas con el mismo ordinal
+  (25 con el «[sic]» del propio BOE), 47 apartados y 33 letras repetidos dentro de un artículo,
+  61 paréntesis sin cerrar, 697 preceptos de 312 normas con una declaración de inconstitucionalidad y
+  nulidad en nota (en 460 el texto no lleva la marca de anulado) y 1.651 preceptos de 518 normas
+  con importes en pesetas ([`results/extra.md`](results/extra.md)).
 - **Revisión a mano, fila a fila:** 2.996 fallos leídos uno a uno, con su nota. **1.563 son fallos reales**
   (1.114 por una reforma que no actualizó la remisión, 432 erratas y 17 errores de la
   consolidación del BOE); 1.216 son excepciones comprensibles (precepto agotado 698, remisión redirigida por
