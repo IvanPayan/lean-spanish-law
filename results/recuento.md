@@ -9,13 +9,13 @@ De las 20.070 filas del fichero, cada una cae en una sola casilla, por este orde
 
 | casilla | filas |
 |---|---:|
-| No es fallo (norma derogada después; implícita descartada a mano) | 15.916 |
+| No es fallo (norma derogada después; implícita descartada a mano) | 15.918 |
 | Lo romperá una reforma aún no en vigor | 34 |
 | En un precepto de presupuestos agotado | 243 |
 | En una disposición transitoria o derogatoria | 601 |
 | Candidata implícita sin decidir | 15 |
 | Excepción comprensible (revisión a mano) | 1.207 |
-| **Fallo en derecho aplicable hoy** | 2.054 |
+| **Fallo en derecho aplicable hoy** | 2.052 |
 
 ## Revisión a mano, fila a fila
 
@@ -42,8 +42,8 @@ los criterios de [`docs/criterios-revision.md`](../docs/criterios-revision.md). 
 | No es fallo | transitoria ya derogada | 1 |
 | **No es fallo** | | **217** |
 
-De los **2.054** fallos que quedan en derecho aplicable hoy, 1.563 están confirmados a mano.
-Los otros 491 no entraron en la revisión fila a fila: implícita revisada 476, numeración duplicada 15.
+De los **2.052** fallos que quedan en derecho aplicable hoy, 1.563 están confirmados a mano.
+Los otros 489 no entraron en la revisión fila a fila: implícita revisada 476, numeración duplicada 13.
 Las implícitas ya se habían revisado a mano antes, una a una ([`results/revision_implicitas.csv.gz`](revision_implicitas.csv.gz)).
 
 ## Disposiciones transitorias y derogatorias
@@ -72,7 +72,7 @@ judiciales, procedimiento administrativo, recursos, plazos, notificaciones, apli
 cuenta como adjetivo también la organización judicial (derecho procesal orgánico). Sustantivo es el que define
 derechos, deberes y situaciones jurídicas. Se clasifica la norma o el precepto que contiene la remisión.
 
-De los **2.054** fallos en derecho aplicable hoy:
+De los **2.052** fallos en derecho aplicable hoy:
 
 | familia | sustantivo | adjetivo |
 |---|---:|---:|
@@ -80,8 +80,8 @@ De los **2.054** fallos en derecho aplicable hoy:
 | Remisiones a un artículo de otra norma | 443 | 79 |
 | Remisiones internas | 656 | 54 |
 | Fallos de texto | 250 | 23 |
-| Numeración duplicada | 14 | 1 |
-| **Total** | **1.842** | **212** |
+| Numeración duplicada | 12 | 1 |
+| **Total** | **1.840** | **212** |
 
 Cómo se decide (en este orden):
 
@@ -91,7 +91,7 @@ Cómo se decide (en este orden):
    («CAPÍTULO II Procedimiento», «TÍTULO III De las reclamaciones económico-administrativas»).
 3. **Precepto** (57): el rótulo del precepto lo es («Solicitud», «Tramitación», «Procedimiento
    sancionador», «Medidas cautelares»).
-4. **Por defecto** (1.842): sustantivo.
+4. **Por defecto** (1.840): sustantivo.
 
 ### Revisión a mano
 

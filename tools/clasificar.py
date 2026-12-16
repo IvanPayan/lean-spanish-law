@@ -113,6 +113,7 @@ def veredictos_implicitas(raiz):
 def recuento(x, ver, rev={}):
     r = (rev.get(x['id']) or {}).get('veredicto')
     if r == 'F': return 'no_es_fallo'
+    if x['familia'] == 'numeracion' and 'falso positivo' in x['tipo']: return 'no_es_fallo'   # descartado en results/duplicados.csv
     if r == 'R' and x['familia'] != 'futuro': return 'fallo'
     if x['tipo'].startswith('derogadaDespues'): return 'no_es_fallo'
     if x['familia'] == 'futuro': return 'futuro'

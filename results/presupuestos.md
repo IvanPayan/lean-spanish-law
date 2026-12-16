@@ -8,7 +8,7 @@ los fallos en preceptos ya agotados, sin borrar ninguno.
 
 - Leyes de presupuestos en el corpus: **46** (agotado 42, no_prescrito 2, prorrogado 1, en_vigor 1).
 - Fallos en ellas: **389**, en 231 preceptos.
-- Se cuentan solo las filas que serían fallo hoy (4.120): no los enlaces a normas derogadas después de
+- Se cuentan solo las filas que serían fallo hoy (4.118): no los enlaces a normas derogadas después de
   escribirse la cita, ni las candidatas descartadas a mano, ni lo que romperán reformas aún no en vigor. El recuento
   completo está en [recuento.md](recuento.md).
 

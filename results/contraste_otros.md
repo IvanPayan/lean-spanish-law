@@ -12,9 +12,9 @@ Cuentan cosas distintas, con corpus y definiciones distintos: orientan, pero no 
 |---|---|---|---:|
 | [lean-derecho-es](https://github.com/QuiqueAlfa/lean-derecho-es) | 8.878 estatales | citas de texto a una designación que no existe (salida del detector) | 506 |
 | Hugo G. Grañena (X) | 8.878 estatales | referencias a artículos que ya no existen (no publica datos) | 1.382 |
-| Este proyecto, solo normas estatales | 6.865 estatales vigentes | fallos en derecho aplicable hoy, tras la revisión a mano | 1.535 |
+| Este proyecto, solo normas estatales | 6.865 estatales vigentes | fallos en derecho aplicable hoy, tras la revisión a mano | 1.533 |
 
-Nuestros 1.535 fallos estatales: interna 494, enlace 410, externa_articulo 396, texto 227, numeracion 8.
+Nuestros 1.533 fallos estatales: interna 494, enlace 410, externa_articulo 396, texto 227, numeracion 6.
 Ya descuentan las excepciones comprensibles y lo que no es fallo ([`recuento.md`](recuento.md)).
 
 ## lean-derecho-es: sus 506 remisiones colgantes

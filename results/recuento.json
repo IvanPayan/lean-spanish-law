@@ -1,20 +1,20 @@
 {
  "recuento": {
-  "no_es_fallo": 15916,
-  "fallo": 2054,
+  "no_es_fallo": 15918,
+  "fallo": 2052,
   "transitoria_derogatoria": 601,
   "presupuestos_agotado": 243,
   "excepcion_comprensible": 1207,
   "candidata_dudosa": 15,
   "futuro": 34
  },
- "fallos": 2054,
+ "fallos": 2052,
  "naturaleza": {
-  "sustantivo": 1842,
+  "sustantivo": 1840,
   "adjetivo": 212
  },
  "criterio": {
-  "por_defecto": 1842,
+  "por_defecto": 1840,
   "norma": 111,
   "estructura": 44,
   "precepto": 57
@@ -61,10 +61,10 @@
    "X:cita_historica": 126
   },
   "fallos_confirmados": 1563,
-  "fallos_sin_revisar": 491,
+  "fallos_sin_revisar": 489,
   "sin_revisar_por_familia": {
    "implícita revisada": 476,
-   "numeracion": 15
+   "numeracion": 13
   }
  }
 }

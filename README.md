@@ -62,7 +62,7 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
 - **Todo en un solo fichero** (20.070 filas, incluidos los enlaces a normas derogadas después de la cita, que no son
   fallo), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
-- **Recuento: 2.054 fallos en derecho aplicable hoy**, 1.842 en normas o preceptos sustantivos y 212 en
+- **Recuento: 2.052 fallos en derecho aplicable hoy**, 1.840 en normas o preceptos sustantivos y 212 en
   adjetivos (procesales o procedimentales; clasificación por palabras, acertada en 29 de 31 casos de una muestra de
   validación). Aparte quedan 601 remisiones desde disposiciones transitorias o derogatorias, que citan a
   propósito lo que sustituyen o derogan, y 243 fallos en preceptos de presupuestos ya agotados
@@ -77,7 +77,7 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   (1.114 por una reforma que no actualizó la remisión, 432 erratas y 17 errores de la
   consolidación del BOE); 1.216 son excepciones comprensibles (precepto agotado 698, remisión redirigida por
   una cláusula de remisiones normativas 233, cita histórica, transitoria, ultraactividad) y 217 no eran
-  fallo. Los 2.054 fallos en derecho aplicable hoy son los 1.563 confirmados más 491 que no entraron en
+  fallo. Los 2.052 fallos en derecho aplicable hoy son los 1.563 confirmados más 489 que no entraron en
   esta revisión (implícitas ya revisadas antes y numeración duplicada). Criterios en
   [`docs/criterios-revision.md`](docs/criterios-revision.md).
 - Listas completas, con enlaces al BOE: [`results/fallos.md`](results/fallos.md),

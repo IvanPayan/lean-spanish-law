@@ -2,6 +2,14 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 17/12/2026 (dos falsos positivos de numeración contados como fallo)
+
+Al repasar las cifras antes de publicarlas: de los 15 casos de numeración duplicada, la revisión
+([`results/duplicados.csv`](results/duplicados.csv)) había marcado 2 como falso positivo (RD 919/2006, el artículo 1
+del real decreto y el del reglamento anexo; y Orden EHA/3565/2008, numeración propia de un anexo). El README lo decía,
+pero `tools/clasificar.py` los contaba igualmente como fallo. Ahora van a «no es fallo»: los fallos en derecho
+aplicable hoy pasan de **2.054 a 2.052** (estatales: de 1.535 a 1.533).
+
 ## 16/12/2026 (el explorador contaba filas, no fallos)
 
 El explorador decía «2.002 fallos en 952 normas» y el recuento, 2.054. Las dos cifras eran correctas, pero medían
