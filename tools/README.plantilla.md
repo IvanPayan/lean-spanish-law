@@ -56,9 +56,9 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   De las $ca_rem remisiones rotas que publica [Ley Probada](https://github.com/mejiasd3v/spanish-law-lean)
   (en 11 de sus 32 leyes), encontramos $ca_enc como fallo y $ca_parte como remisión a una ley derogada después; las otras
   dos citan una letra anulada, y no comprobamos letras ([`results/contraste_ajenos.md`](results/contraste_ajenos.md)).
-  Contraste también con [lean-derecho-espanol](https://github.com/QuiqueAlfa/lean-derecho-espanol) y con el hilo de
-  Hugo G. Grañena en X, que cubren las normas estatales: cifras comparables, tipos de sus remisiones colgantes y sus
-  ejemplos comprobados con nuestros datos ([`results/contraste_otros.md`](results/contraste_otros.md)).
+  Contraste también con [lean-derecho-es](https://github.com/QuiqueAlfa/lean-derecho-es) y con el hilo de
+  Hugo G. Grañena en X, que cubren las normas estatales: qué cuenta cada cifra, de dónde salen sus 506 remisiones
+  colgantes y sus ejemplos comprobados con nuestros datos ([`results/contraste_otros.md`](results/contraste_otros.md)).
 - **Todo en un solo fichero** ($ft_total filas, incluidos los enlaces a normas derogadas después de la cita, que no son
   fallo), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).

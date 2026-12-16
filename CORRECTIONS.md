@@ -2,6 +2,22 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 16/12/2026 (revisión del contraste con lean-derecho-es)
+
+La primera versión de `results/contraste_otros.md` afirmaba más de lo comprobado. Corregido:
+
+- Clasificaba sus 506 filas por tipo con una expresión regular sobre el fragmento de texto y llamaba «errores de
+  resolución» a 166. Lo comprobado es más concreto: 141 filas salen de un solo artículo modificador (Real Decreto
+  665/2023) y los artículos que cita existen en el reglamento que modifica. El resto no se ha leído fila a fila y ya no
+  se califica.
+- Decía que no detectamos 41 citas a la LEC de 1881. Son 38 filas de una sola remisión a un rango («artículos 1.570 a
+  1.608»), que sí detectamos pero no comprobamos.
+- El cruce exigía la misma norma de destino; ahora busca el precepto de origen y el artículo citado en fallos, citas
+  y enlaces. Coincidimos como fallo en 19, no 18.
+- Atribuía al hilo de Hugo G. Grañena la palabra «redirección»; su salvedad es que son referencias obsoletas, no
+  siempre lagunas.
+- El repositorio se llama ahora lean-derecho-es.
+
 ## 14/12/2026 (contraste con lean-derecho-espanol)
 
 - **Una errata que no confirmábamos:** el art. 20 bis de la Ley de Sociedades de Capital remite a un «artículo 26 bis»
