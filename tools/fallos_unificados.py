@@ -174,21 +174,24 @@ CORTOS = ('id', 'familia', 'tipo', 'norma', 'sigla', 'ambito', 'desde', 'cita', 
           'formula_deliberada', 'en_transitoria', 'vigencia_temporal', 'destino_presupuestos', 'recuento', 'revision', 'naturaleza', 'fecha', 'contexto')
 # una cita que nombra varios artículos («los artículos 142 y 143») es una sola fila en el explorador, con los
 # artículos citados que fallan en `citados`; en el CSV y el SQLite sigue habiendo una fila por artículo citado
-CORTOS = CORTOS + ('citados',)
+CORTOS = CORTOS + ('citados', 'n_fallo')
 juntas = collections.OrderedDict()
 for x in unicos:
     if x['tipo'] == 'derogadaDespues': continue
-    k = (x['familia'], x['tipo'], x['norma'], x['desde'], x['cita'], x['destino'], '' if x['familia'] == 'interna' else x['ancla'])
+    k = (x['familia'], x['tipo'], x['norma'], x['desde'], x['cita'], x['destino'], '' if x['familia'] == 'interna' else x['ancla'], x['recuento'])
     if k in juntas:
+        juntas[k]['n_fallo'] += x['recuento'] == 'fallo'
         if x['familia'] == 'interna' and x['ancla'] not in juntas[k]['citados']: juntas[k]['citados'].append(x['ancla'])
     else:
-        juntas[k] = dict(x, citados=[x['ancla']] if x['familia'] == 'interna' else [])
+        juntas[k] = dict(x, citados=[x['ancla']] if x['familia'] == 'interna' else [], n_fallo=int(x['recuento'] == 'fallo'))
 datos = [[', '.join(x['citados']) if c == 'citados' else x[c][:220] if c == 'contexto' else x[c] for c in CORTOS] for x in juntas.values()]
 plantilla = open(R('tools', 'explorador.plantilla.html'), encoding='utf-8').read()
 ids = {x['norma'] for x in unicos if x['tipo'] != 'derogadaDespues'} | {x['destino'] for x in unicos if x['destino'] and x['tipo'] != 'derogadaDespues'}
 titulos = {i: cat[i]['titulo'] for i in sorted(ids) if i in cat}
 html = plantilla.replace('/*DATOS*/[]', json.dumps(dict(campos=CORTOS, filas=datos, titulos=titulos), ensure_ascii=False, separators=(',', ':')))
-html = html.replace('$total', str(len(datos)))
+n_fallos = sum(x['n_fallo'] for x in juntas.values())
+assert n_fallos == sum(1 for x in unicos if x['recuento'] == 'fallo'), 'el explorador no cuadra con el recuento'
+html = html.replace('$total', f'{len(datos):,}'.replace(',', '.')).replace('$fallos', f'{n_fallos:,}'.replace(',', '.'))
 open(R('results', 'explorador.html'), 'w', encoding='utf-8').write(html)
 
 def antiguedad():

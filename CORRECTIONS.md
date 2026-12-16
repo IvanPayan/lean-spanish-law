@@ -2,6 +2,19 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 16/12/2026 (el explorador contaba filas, no fallos)
+
+El explorador decía «2.002 fallos en 952 normas» y el recuento, 2.054. Las dos cifras eran correctas, pero medían
+cosas distintas y la web no lo explicaba:
+
+- Una cita que nombra varios artículos («los artículos 142 y 143») es una sola fila en el explorador y un fallo por
+  artículo en el recuento: los 2.054 fallos ocupan 1.969 filas.
+- La vista por defecto sumaba además 34 cambios que traerán reformas ya publicadas, que no son fallos hoy.
+- Una fila mezclaba un fallo y una excepción (LISOS, art. 47: «artículo 48.4 y 5»); ahora son dos filas.
+
+El contador dice ahora cuántos fallos en derecho aplicable hoy hay en lo que se muestra, y cuenta aparte los cambios
+futuros y las filas de otras casillas. El generador comprueba que la suma coincide con el recuento.
+
 ## 16/12/2026 (multas del Código Penal: se rebaja la conclusión)
 
 El README y `results/penas_cp.md` decían que las cinco multas superiores a dos años eran «una incoherencia que el

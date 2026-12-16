@@ -51,7 +51,7 @@
 <body>
 <header>
   <h1>Explorador de fallos de remisión en la legislación consolidada</h1>
-  <p class="sub">$total fallos de <a href="https://github.com/IvanPayan/lean-spanish-law">lean-spanish-law</a>: remisiones internas y externas, enlaces del BOE,
+  <p class="sub"><b>$fallos fallos en derecho aplicable hoy</b> de <a href="https://github.com/IvanPayan/lean-spanish-law">lean-spanish-law</a>, y el resto de filas revisadas ($total en total; las casillas de abajo las muestran u ocultan): remisiones internas y externas, enlaces del BOE,
     numeración duplicada y cambios que traerán reformas ya publicadas. Los enlaces a normas derogadas <em>después</em> de redactarse la cita
     no están aquí (sí en <code>fallos_todos.csv.gz</code>).</p>
   <details class="leyenda" open>
@@ -141,7 +141,10 @@ function filtrar() {
   vis.forEach(r => { if (!g.has(r[C.norma])) g.set(r[C.norma], []); g.get(r[C.norma]).push(r); });
   grupos = [...g.entries()].sort((a, b) => b[1].length - a[1].length || orden.compare(a[0], b[0]));
   $('lista').innerHTML = ''; mostrados = 0; pintar();
-  $('cuenta').textContent = `${vis.length.toLocaleString('es')} fallos en ${grupos.length.toLocaleString('es')} normas, ordenadas por número de fallos. Pulsa una norma para ver sus preceptos con fallos.`;
+  const nf = vis.reduce((s, r) => s + (+r[C.n_fallo] || 0), 0), fut = vis.filter(r => r[C.recuento] === 'futuro').length;
+  const otras = vis.filter(r => !(+r[C.n_fallo]) && r[C.recuento] !== 'futuro').length, es = n => n.toLocaleString('de-DE');
+  $('cuenta').textContent = `${es(nf)} fallos en derecho aplicable hoy` + (fut ? `, ${es(fut)} cambios que traerán reformas ya publicadas` : '') + (otras ? ` y ${es(otras)} filas de otras casillas` : '')
+    + `, en ${es(grupos.length)} normas ordenadas por número de filas. Una cita a varios artículos es una sola fila y cuenta un fallo por artículo. Pulsa una norma para ver sus preceptos.`;
   if (grupos.length === 1) $('lista').querySelector('details').open = true;
 }
 function fila(r, primero) {
