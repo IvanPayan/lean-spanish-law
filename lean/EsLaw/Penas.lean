@@ -5,7 +5,8 @@ namespace EsLaw.Penas
 Cada pena con duración «de X a Y» de la redacción vigente del Código Penal se escribe como una `Pena` (en días:
 mes = 30, año = 360). `limite` recoge los arts. 36.2, 37.1, 40 y 50.3; `admiteExcepcion`, si el precepto general
 dice «salvo lo que excepcionalmente dispongan otros preceptos» (arts. 36.2 y 40.5) o no (arts. 37.1 y 50.3).
-Una pena fuera de límites sin excepción posible es una contradicción entre la parte especial y la general.
+Una pena fuera de un límite enunciado sin excepción es un desajuste entre la parte especial y la general.
+El modelo no incluye las reglas que lo resuelven (especialidad, ley posterior): solo lo señala.
 
 Lean no comprueba la extracción (`tools/penas_cp.py`), sino que, dados los datos, las listas son exactas. -/
 
@@ -1042,7 +1043,7 @@ theorem incoherentes_cp : incoherentes penas = [] := by decide +kernel
 
 theorem fuera_cp : fueraDeLimites penas = [12, 14, 68, 313, 321, 341, 343, 389, 748, 753, 762, 763, 902] := by decide +kernel
 
-/-- Contradicciones con la parte general: Artículo 271, Artículo 276, Artículo 284, Artículo 285, Artículo 311 bis. -/
+/-- Penas que superan un límite general enunciado sin excepción: Artículo 271, Artículo 276, Artículo 284, Artículo 285, Artículo 311 bis. -/
 theorem sinExcepcion_cp : sinExcepcion penas = [313, 321, 341, 343, 389] := by decide +kernel
 
 end EsLaw.Penas

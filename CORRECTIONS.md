@@ -2,6 +2,14 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 16/12/2026 (multas del Código Penal: se rebaja la conclusión)
+
+El README y `results/penas_cp.md` decían que las cinco multas superiores a dos años eran «una incoherencia que el
+Código no resuelve» y que un tribunal podía reducirlas por legalidad y *favor rei*. Estaba sobreafirmado y sin
+respaldo: los preceptos son especiales y posteriores, así que se aplica la multa del tipo. Ahora se presenta como
+lo que es, un defecto de técnica legislativa (el art. 50.3 enuncia un máximo sin excepción que la parte especial
+supera), y se dice que el modelo de Lean no incluye las reglas que resuelven choques entre preceptos.
+
 ## 16/12/2026 (comprobaciones que hacían otros y aquí faltaban)
 
 Nuevo `tools/extra.py` y `results/extra.md`: numeración duplicada de disposiciones, apartados y letras, palabra

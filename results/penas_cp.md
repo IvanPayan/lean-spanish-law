@@ -4,7 +4,7 @@ Generado por `tools/penas_cp.py` y demostrado en `lean/EsLaw/Penas.lean`. Penas 
 
 **Fuera de los límites generales: 13.** La mayoría las permite el propio Código: la prisión de más de 20 años y las inhabilitaciones largas caben en la excepción de los arts. 36.2 y 40.5.
 
-**Sin excepción posible: 5.** El art. 50.3 fija la multa en «diez días» a «dos años» sin cláusula de excepción, y el art. 70.3.9.º limita a 30 meses incluso la pena superior en grado. Estas penas lo superan:
+**Por encima de un límite general enunciado sin excepción: 5.** El art. 50.3 fija la multa en «diez días» a «dos años» sin cláusula de excepción, y el art. 70.3.9.º limita a 30 meses incluso la pena superior en grado. Estas penas lo superan:
 
 | Artículo | Pena | Texto |
 |---|---|---|
@@ -16,7 +16,9 @@ Generado por `tools/penas_cp.py` y demostrado en `lean/EsLaw/Penas.lean`. Penas 
 
 **El tope es general.** El art. 50.3 vale para toda multa por días-multa de una persona física, sea cual sea el delito. Las únicas salidas del propio Código son tres: la multa de las personas jurídicas (hasta cinco años, mismo art. 50.3), la pena superior en grado (hasta 30 meses, art. 70.3.9.º) y la multa proporcional del art. 52, que no se mide en tiempo. El «salvo que la Ley disponga otra cosa» del art. 50.2 se refiere al sistema (días-multa o proporcional), no a la duración. Las cinco multas de la tabla son por días-multa y de personas físicas; en los arts. 284 y 285, la alternativa «del tanto al triplo» sí es proporcional y no choca con el tope.
 
-**No es una nulidad, es una incoherencia.** Los cinco preceptos son posteriores al art. 50.3 (redactado en 2010): los arts. 271, 276 y 311 bis por la LO 1/2015, el 284 por la LO 1/2019 y el 285 en su redacción vigente por la LO 14/2022. Tienen el mismo rango y son especiales, así que un tribunal puede aplicarlos por especialidad y posterioridad, o reducir la multa a dos años por legalidad y favor rei. No se ha encontrado jurisprudencia que lo resuelva. El Código no decide cuál de las dos lecturas vale, y eso es lo que Lean pone de manifiesto.
+**Es un defecto de técnica legislativa, no una nulidad ni una duda sobre la pena aplicable.** Los cinco preceptos son posteriores al art. 50.3 (redactado en 2010): los arts. 271, 276 y 311 bis por la LO 1/2015, el 284 por la LO 1/2019 y el 285 en su redacción vigente por la LO 14/2022. Tienen el mismo rango y son especiales, así que se aplica la multa del tipo, por especialidad y por ser ley posterior; el art. 50.5 manda además fijar la multa «dentro de los límites establecidos para cada delito». El art. 8.1.ª recoge el principio de especialidad para el concurso de leyes entre tipos; aquí opera como principio general. Lo que queda es que el art. 50.3 enuncia un máximo sin excepción que no se cumple, mientras que el art. 36.2 sí anuncia la suya para la prisión («excepcionalmente»).
+
+**Qué hace Lean y qué no.** El modelo compara cada pena con los límites de la parte general y demuestra que estas cinco son exactamente las que superan un límite sin excepción anunciada. No contiene reglas para resolver choques entre preceptos (especialidad, ley posterior), así que no dice cuál se aplica. No se ha buscado jurisprudencia.
 
 Fuera de límites con excepción permitida:
 

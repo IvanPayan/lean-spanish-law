@@ -12,8 +12,8 @@ Lee la redacción vigente del Código Penal (BOE-A-1995-25444) y extrae cada pen
 - art. 50.3: multa de diez días a dos años (cinco años para personas jurídicas), sin cláusula de excepción.
 
 Genera lean/EsLaw/Penas.lean: los límites, los datos y teoremas que dan la lista exacta de penas fuera de
-límites y, de ellas, las que no tienen excepción posible (una contradicción entre la parte especial y la
-general del mismo código). Escribe también results/penas_cp.md y results/penas_cp.csv.
+límites y, de ellas, las que superan un límite que la parte general enuncia sin excepción (un defecto de técnica
+legislativa: se aplica el precepto especial, pero la regla general dice algo que no se cumple). Escribe también results/penas_cp.md y results/penas_cp.csv.
 Uso: python3 -I tools/penas_cp.py RAIZ
 """
 import os, sys, re, gzip, csv, json, collections
@@ -83,7 +83,8 @@ L = ['namespace EsLaw.Penas', '', '/-! # Penas del Código Penal frente a los l�
      'Cada pena con duración «de X a Y» de la redacción vigente del Código Penal se escribe como una `Pena` (en días:',
      'mes = 30, año = 360). `limite` recoge los arts. 36.2, 37.1, 40 y 50.3; `admiteExcepcion`, si el precepto general',
      'dice «salvo lo que excepcionalmente dispongan otros preceptos» (arts. 36.2 y 40.5) o no (arts. 37.1 y 50.3).',
-     'Una pena fuera de límites sin excepción posible es una contradicción entre la parte especial y la general.', '',
+     'Una pena fuera de un límite enunciado sin excepción es un desajuste entre la parte especial y la general.',
+     'El modelo no incluye las reglas que lo resuelven (especialidad, ley posterior): solo lo señala.', '',
      'Lean no comprueba la extracción (`tools/penas_cp.py`), sino que, dados los datos, las listas son exactas. -/', '',
      'inductive Clase', *[f'  | {c}' for c, _ in CLASES], '  deriving DecidableEq, Repr', '',
      'structure Pena where', '  n : Nat', '  clase : Clase', '  min : Nat', '  max : Nat', '  juridica : Bool', '  deriving DecidableEq, Repr', '',
@@ -108,7 +109,7 @@ L += ['', '/-- ¿Dice el precepto general «salvo lo que excepcionalmente dispon
 L += [f'    ⟨{p["n"]}, .{p["clase"]}, {p["min"]}, {p["max"]}, {"true" if p["juridica"] else "false"}⟩' + (',' if i < len(penas) - 1 else ']') for i, p in enumerate(penas)]
 L += ['', 'theorem incoherentes_cp : incoherentes penas = [] := by decide +kernel', '',
       f'theorem fuera_cp : fueraDeLimites penas = {[p["n"] for p in lista_fuera]} := by decide +kernel', '',
-      f'/-- Contradicciones con la parte general: {", ".join(sorted({p["art"] for p in lista_sin}))}. -/',
+      f'/-- Penas que superan un límite general enunciado sin excepción: {", ".join(sorted({p["art"] for p in lista_sin}))}. -/',
       f'theorem sinExcepcion_cp : sinExcepcion penas = {[p["n"] for p in lista_sin]} := by decide +kernel', '', 'end EsLaw.Penas', '']
 open(R('lean', 'EsLaw', 'Penas.lean'), 'w', encoding='utf-8').write('\n'.join(L))
 _raiz = R('lean', 'EsLaw.lean')   # a_lean*.py reescriben la raíz: se añade la importación si falta
@@ -124,7 +125,7 @@ M = ['# Penas del Código Penal frente a su parte general', '',
      f'({", ".join(f"{c} {n}" for c, n in collections.Counter(p["clase"] for p in penas).most_common())}). Ninguna tiene el mínimo mayor que el máximo.', '',
      f'**Fuera de los límites generales: {len(lista_fuera)}.** La mayoría las permite el propio Código: la prisión de más de 20 años y las '
      'inhabilitaciones largas caben en la excepción de los arts. 36.2 y 40.5.', '',
-     f'**Sin excepción posible: {len(lista_sin)}.** El art. 50.3 fija la multa en «diez días» a «dos años» sin cláusula de excepción, y el '
+     f'**Por encima de un límite general enunciado sin excepción: {len(lista_sin)}.** El art. 50.3 fija la multa en «diez días» a «dos años» sin cláusula de excepción, y el '
      'art. 70.3.9.º limita a 30 meses incluso la pena superior en grado. Estas penas lo superan:', '',
      '| Artículo | Pena | Texto |', '|---|---|---|']
 M += [f"| {p['art']} | {p['clase']} de {dias(p['min'])} a {dias(p['max'])} | «…{p['texto']}» |" for p in lista_sin]
@@ -134,11 +135,16 @@ M += ['', '**El tope es general.** El art. 50.3 vale para toda multa por días-m
       'El «salvo que la Ley disponga otra cosa» del art. 50.2 se refiere al sistema (días-multa o proporcional), no a la duración. '
       'Las cinco multas de la tabla son por días-multa y de personas físicas; en los arts. 284 y 285, la alternativa «del tanto al '
       'triplo» sí es proporcional y no choca con el tope.', '',
-      '**No es una nulidad, es una incoherencia.** Los cinco preceptos son posteriores al art. 50.3 (redactado en 2010): '
-      'los arts. 271, 276 y 311 bis por la LO 1/2015, el 284 por la LO 1/2019 y el 285 en su redacción vigente por la LO 14/2022. '
-      'Tienen el mismo rango y son especiales, así que un tribunal puede aplicarlos por especialidad y posterioridad, o reducir la '
-      'multa a dos años por legalidad y favor rei. No se ha encontrado jurisprudencia que lo resuelva. El Código no decide cuál de '
-      'las dos lecturas vale, y eso es lo que Lean pone de manifiesto.', '',
+      '**Es un defecto de técnica legislativa, no una nulidad ni una duda sobre la pena aplicable.** Los cinco preceptos son '
+      'posteriores al art. 50.3 (redactado en 2010): los arts. 271, 276 y 311 bis por la LO 1/2015, el 284 por la LO 1/2019 y '
+      'el 285 en su redacción vigente por la LO 14/2022. Tienen el mismo rango y son especiales, así que se aplica la multa '
+      'del tipo, por especialidad y por ser ley posterior; el art. 50.5 manda además fijar la multa «dentro de los límites '
+      'establecidos para cada delito». El art. 8.1.ª recoge el principio de especialidad para el concurso de leyes entre '
+      'tipos; aquí opera como principio general. Lo que queda es que el art. 50.3 enuncia un máximo sin excepción que no se '
+      'cumple, mientras que el art. 36.2 sí anuncia la suya para la prisión («excepcionalmente»).', '',
+      '**Qué hace Lean y qué no.** El modelo compara cada pena con los límites de la parte general y demuestra que estas '
+      'cinco son exactamente las que superan un límite sin excepción anunciada. No contiene reglas para resolver choques '
+      'entre preceptos (especialidad, ley posterior), así que no dice cuál se aplica. No se ha buscado jurisprudencia.', '',
       'Fuera de límites con excepción permitida:', '', '| Artículo | Pena |', '|---|---|']
 M += [f"| {p['art']} | {p['clase']} de {dias(p['min'])} a {dias(p['max'])}{' (persona jurídica)' if p['juridica'] else ''} |" for p in lista_fuera if p not in lista_sin]
 open(R('results', 'penas_cp.md'), 'w', encoding='utf-8').write('\n'.join(M) + '\n')
