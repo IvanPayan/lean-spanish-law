@@ -59,6 +59,9 @@ caso a caso vienen de un fichero que no se genera, [`results/revision_manual.jso
   Contraste también con [lean-derecho-es](https://github.com/QuiqueAlfa/lean-derecho-es) y con el hilo de
   Hugo G. Grañena en X, que cubren las normas estatales: qué cuenta cada cifra, de dónde salen sus 506 remisiones
   colgantes y sus ejemplos comprobados con nuestros datos ([`results/contraste_otros.md`](results/contraste_otros.md)).
+- **Revisión:** cada fallo se revisó caso a caso, con una segunda revisión a ciegas de una muestra aleatoria
+  (sin ver el primer veredicto). Las comprobaciones manuales de las muestras y de los casos dudosos se
+  hicieron con apoyo de [arcilla.ai](https://arcilla.ai), una IA jurídica especializada en derecho español.
 - **Todo en un solo fichero** ($ft_total filas, incluidos los enlaces a normas derogadas después de la cita, que no son
   fallo), en CSV, JSON Lines y SQLite, con un
   [explorador en la web](https://ivanpayan.github.io/lean-spanish-law/) para buscarlos ([`results/SCHEMA.md`](results/SCHEMA.md)).
@@ -515,8 +518,8 @@ Compilar todo lleva $compilacion en $nucleos núcleos, con un máximo de $memori
 - **Las fechas son por precepto.** La reforma que rompió una remisión se atribuye por la fecha de la
   versión del artículo que cita, no de la frase.
 - **Revisión.** El código y las revisiones los ha hecho un asistente de IA (Claude) con supervisión
-  humana, no un jurista. Las comprobaciones manuales de las muestras aleatorias y de los casos dudosos
-  se hicieron con apoyo de [arcilla.ai](https://arcilla.ai), una IA jurídica especializada en derecho
+  humana. El autor, jurista, hizo las comprobaciones manuales de las muestras aleatorias y de los casos
+  dudosos con apoyo de [arcilla.ai](https://arcilla.ai), una IA jurídica especializada en derecho
   español. Nada de esto es asesoramiento jurídico.
 
 ## Preguntas frecuentes
@@ -561,7 +564,7 @@ precepto ([`CONTRIBUTING.md`](CONTRIBUTING.md)). Las correcciones de cifras publ
 | Cambios ya aprobados o en tramitación | — | proyectos de ley | — | consolidaciones programadas | proyecto de reforma | derogaciones programadas | — | reformas publicadas aún no vigentes |
 | Pruebas de mutación | — | — | sí | sí | — | — | — | sí |
 | Exhaustividad medida contra una revisión ajena | — | — | — | — | — | — | — | sí |
-| Segunda revisión a ciegas | — | — | — | sí | — | dos modelos | segunda lectura | — |
+| Segunda revisión a ciegas | — | — | — | sí | — | dos modelos | segunda lectura | muestra aleatoria |
 | Numeración duplicada | — | sí | sí | — | sí | sí | sí | sí |
 | Fecha de la norma citada equivocada | — | — | — | — | — | sí | — | sí, en Lean |
 | Fechas imposibles y palabras repetidas | — | — | — | — | — | sí | leídas | sí |
@@ -591,7 +594,8 @@ de cifras publicadas se registran en [`CORRECTIONS.md`](CORRECTIONS.md) y lo pen
   Ley de Propiedad Intelectual).
 - **Derecho autonómico:** la fuente oficial es el diario de cada comunidad (por ejemplo, el DOGC). El BOE
   publica una traducción al castellano y no consolida todas las normas autonómicas.
-- **Código:** licencia MIT ([`LICENSE`](LICENSE)).
+- **Código y análisis propios:** dedicados al dominio público con CC0 1.0 ([`LICENSE`](LICENSE)). Los datos
+  derivados de textos del BOE siguen las condiciones de reutilización del BOE.
 
 ## Proyectos relacionados
 

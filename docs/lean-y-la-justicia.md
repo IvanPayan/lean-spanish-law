@@ -115,7 +115,8 @@ perfil público de GitHub de sus 227 autores. En conjunto confirman esta visión
   revisado sus hallazgos. 22 dicen expresamente lo contrario: que no los ha revisado ningún abogado o que
   la revisión está pendiente. Varios explican que el trabajo lo han hecho modelos de IA bajo la dirección
   de una persona, y uno propone que la revisión la haga un modelo de IA actuando como «agente abogado».
-  En este proyecto, la revisión también la ha hecho un asistente de IA bajo supervisión humana.
+  En este proyecto, la revisión la ha hecho un asistente de IA bajo la supervisión del autor, que es
+  jurista y comprobó a mano las muestras aleatorias y los casos dudosos.
 - **Qué eligen medir.** Lo que se puede ejecutar. 147 de los 246 repositorios construyen la capa
   estructural (remisiones, numeración, fechas), casi siempre copiando la misma plantilla, la del proyecto
   estadounidense de Lexifina. Según el mapa, al menos 15 la copiaron en 72 horas. 55 más modelan reglas
