@@ -50,4 +50,4 @@ la versión vigente de cada precepto. `data/SHA256_corpus.txt` tiene la huella d
 si rehaces la descarga, `shasum -a 256 -c` sobre `data/xml` y `data/html` descomprimidos dice qué
 textos ha cambiado el BOE desde entonces. Si ejecutas `tools/catalogo.py`, tomarás el de hoy y
 las cifras cambiarán, porque el BOE actualiza la consolidación a diario. `REVISION` en
-`tools/duplicados.py` y `results/revision_manual.json` son revisiones a mano y no se regeneran.
+`tools/duplicados.py` y `results/revision_manual.json` son revisiones caso a caso y no se regeneran.

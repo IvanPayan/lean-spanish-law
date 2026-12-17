@@ -74,13 +74,13 @@ fiarse de quien publica, basta con volver a ejecutarlo.
 - **Calidad legislativa antes de publicar.** Muchos fallos nacen en la misma norma que los crea (el caso
   de la LEC). Una comprobación así, hecha antes de llevar una reforma al BOE, los evitaría.
 - **Mantener la consolidación.** Señala remisiones rotas, fechas imposibles y numeraciones duplicadas en
-  más de diez mil normas, cosa que nadie puede revisar a mano.
+  más de diez mil normas, cosa que nadie puede revisar caso a caso.
 - **Ver venir los fallos.** Las reformas publicadas que aún no están en vigor se pueden comprobar antes
   de que se apliquen ([`results/futuro.md`](../results/futuro.md)).
 - **Calculadoras públicas auditables.** Una regla de cálculo publicada en Lean se puede leer, ejecutar y
   verificar. Es lo contrario de una aplicación cerrada que decide quién recibe una ayuda.
 - **Dar trabajo a los juristas.** Lean no decide nada: produce listas de candidatos. Las 3.340 remisiones
-  implícitas candidatas de este proyecto necesitaron una revisión a mano; 512 eran fallos reales.
+  implícitas candidatas de este proyecto necesitaron una revisión caso a caso; 512 eran fallos reales.
 - **Enseñar.** Formalizar una regla obliga a ver sus huecos: qué pasa en el límite, qué caso no prevé.
 
 ## Cómo usarlo bien

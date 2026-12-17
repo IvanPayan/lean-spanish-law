@@ -10,14 +10,14 @@ Candidatas: **3336** (filas de `lean/citas_lean.csv.gz` con ámbito `interna_imp
 |---|---:|---|
 | `numero_mayor_que_maximo` | 1314 | la norma no tiene ningún artículo con ese número |
 | `otra_norma_despues` | 926 | la frase nombra otra norma justo después |
-| `revisar` | 820 | **sin prueba en el texto: revisado a mano (paso 2)** |
+| `revisar` | 820 | **sin prueba en el texto: revisado caso a caso (paso 2)** |
 | `otra_norma_antes` | 124 | la frase nombra otra norma justo antes |
 | `sigla_despues` | 84 | una sigla de otra norma sigue a la cita |
 | `constitucion_competencias` | 44 | arts. 148-150: título competencial de la Constitución |
 | `texto_modificador` | 21 | texto que da nueva redacción a otra norma |
 | `sin_parrafo` | 3 | no se encontró el párrafo |
 
-Muestras leídas a mano de cada clase de descarte (tamaño · aciertos): `numero_mayor_que_maximo` 14 · 14; `otra_norma_despues` 25 · 24; `otra_norma_antes` 25 · 21; `sigla_despues` 10 · 10; `constitucion_competencias` 8 · 8; `texto_modificador` 10 · 8. Los fallos de muestra son citas internas descartadas por error («salvo el artículo 57», «a excepción de lo dispuesto en el artículo 21»): el descarte automático pierde algunos fallos reales, no inventa ninguno.
+Muestras leídas caso a caso de cada clase de descarte (tamaño · aciertos): `numero_mayor_que_maximo` 14 · 14; `otra_norma_despues` 25 · 24; `otra_norma_antes` 25 · 21; `sigla_despues` 10 · 10; `constitucion_competencias` 8 · 8; `texto_modificador` 10 · 8. Los fallos de muestra son citas internas descartadas por error («salvo el artículo 57», «a excepción de lo dispuesto en el artículo 21»): el descarte automático pierde algunos fallos reales, no inventa ninguno.
 
 ## Paso 2: lectura de las que quedan
 

@@ -1,4 +1,4 @@
-# Criterios de la revisión a mano de los fallos
+# Criterios de la revisión caso a caso de los fallos
 
 Cada fallo de la casilla `fallo` (véase [`results/recuento.md`](../results/recuento.md)) se revisa uno a uno
 leyendo el texto consolidado del BOE (el XML descargado en `data/xml`, con todas sus versiones). El veredicto

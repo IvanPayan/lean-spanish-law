@@ -50,7 +50,7 @@ recurrido, y pasa a quien escribe el modelo.
 
 - **El riesgo de la apariencia.** Un resultado «demostrado» parece objetivo, aunque dependa de cómo se
   extrajeron los datos. En este mismo proyecto, quien decide qué texto es una cita es un detector en
-  Python. Hubo que revisar a mano miles de candidatos, y aun así sabemos que hay errores.
+  Python. Hubo que revisar caso a caso miles de candidatos, y aun así sabemos que hay errores.
 - **El riesgo de la opacidad.** En los Países Bajos, el escándalo de las ayudas al cuidado infantil
   (*toeslagenaffaire*) señaló como defraudadoras a decenas de miles de familias, y el Gobierno dimitió en
   2021. En España, la fundación Civio detectó que BOSCO, la aplicación que decide el bono social

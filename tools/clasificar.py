@@ -4,15 +4,15 @@ Lo usa tools/fallos_unificados.py, que añade tres columnas a cada fila:
 
 - recuento: en qué casilla del recuento cae la fila; las casillas son excluyentes y se asignan en este orden:
     no_es_fallo            enlace a una norma derogada después de escribirse la cita, o candidata implícita que la
-                           revisión a mano descartó (cita de otra norma, error del detector, falso positivo)
+                           revisión caso a caso descartó (cita de otra norma, error del detector, falso positivo)
     futuro                 lo romperá una reforma publicada que aún no está en vigor
     presupuestos_agotado   precepto de una ley de presupuestos ya agotado (tools/presupuestos.py)
     transitoria_derogatoria  remisión desde una disposición transitoria o derogatoria, o candidata implícita que la
-                           revisión a mano marcó como transitoria agotada o remisión deliberada. En estas
+                           revisión caso a caso marcó como transitoria agotada o remisión deliberada. En estas
                            disposiciones es normal citar lo que se sustituye o deroga: no cuentan como error de
                            referencia. Los fallos de texto (fechas, palabras repetidas) sí cuentan aunque estén ahí.
-    candidata_dudosa       candidata implícita que la revisión a mano no pudo decidir
-    excepcion_comprensible la revisión a mano (data/revision_fallos.tsv) la juzgó rota pero comprensible: régimen
+    candidata_dudosa       candidata implícita que la revisión caso a caso no pudo decidir
+    excepcion_comprensible la revisión caso a caso (data/revision_fallos.tsv) la juzgó rota pero comprensible: régimen
                            transitorio, ultraactividad expresa, precepto agotado, cita histórica, derogatoria,
                            remisión redirigida por una cláusula de remisiones normativas
     fallo                  el resto: error de referencia (o de texto) en derecho aplicable hoy
@@ -24,7 +24,7 @@ Lo usa tools/fallos_unificados.py, que añade tres columnas a cada fila:
   tres: sustantivo).
 
 La clasificación es por palabras y es una aproximación: una norma «sustantiva» tiene preceptos procedimentales
-sin rótulo, y al revés. results/naturaleza.md mide su acierto en una muestra revisada a mano
+sin rótulo, y al revés. results/naturaleza.md mide su acierto en una muestra revisada caso a caso
 (data/revision_naturaleza.tsv).
 """
 import os, sys, re, gzip, csv, html, functools
@@ -127,7 +127,7 @@ def recuento(x, ver, rev={}):
     return 'fallo'
 
 def revision(raiz):
-    """data/revision_fallos.tsv: veredicto a mano por fila. R fallo real, X excepción comprensible (se queda en su
+    """data/revision_fallos.tsv: veredicto fila a fila. R fallo real, X excepción comprensible (se queda en su
     casilla: transitoria, presupuestos…), F no es fallo (falso positivo del detector o de la consolidación).
     Más los lotes de la revisión fila a fila de data/revision_lotes/ (criterios en docs/criterios-revision.md)."""
     import glob
@@ -177,7 +177,7 @@ if __name__ == '__main__':
                    sum(1 for r in rv if por_id[r['id']]['naturaleza'] == k)) for k in ('adjetivo', 'sustantivo')}
     NOM = dict(fallo='**Fallo en derecho aplicable hoy**', transitoria_derogatoria='En una disposición transitoria o derogatoria',
                presupuestos_agotado='En un precepto de presupuestos agotado', candidata_dudosa='Candidata implícita sin decidir',
-               futuro='Lo romperá una reforma aún no en vigor', excepcion_comprensible='Excepción comprensible (revisión a mano)', no_es_fallo='No es fallo (norma derogada después; implícita descartada a mano)')
+               futuro='Lo romperá una reforma aún no en vigor', excepcion_comprensible='Excepción comprensible (revisión caso a caso)', no_es_fallo='No es fallo (norma derogada después; implícita descartada caso a caso)')
     FAM = dict(enlace='Enlaces del BOE', externa_articulo='Remisiones a un artículo de otra norma', interna='Remisiones internas',
                texto='Fallos de texto', numeracion='Numeración duplicada')
     M = ['# Recuento de los fallos y naturaleza sustantiva o adjetiva', '',
@@ -199,8 +199,8 @@ if __name__ == '__main__':
                otra_norma='cita de otra norma (p. ej. dentro del título de otra)', existe='el destino existe', detector='error del detector',
                transitoria_derogada='transitoria ya derogada')
     VER = dict(R='Fallo real', X='Excepción comprensible', F='No es fallo')
-    M += ['', '## Revisión a mano, fila a fila', '',
-          f'Se han revisado a mano **{n(len(rev_f))}** filas, leyendo la cita y el destino en todas las versiones del BOE, con',
+    M += ['', '## Revisión caso a caso, fila a fila', '',
+          f'Se han revisado caso a caso **{n(len(rev_f))}** filas, leyendo la cita y el destino en todas las versiones del BOE, con',
           'los criterios de [`docs/criterios-revision.md`](../docs/criterios-revision.md). Los veredictos están en',
           '[`data/revision_fallos.tsv`](../data/revision_fallos.tsv) y [`data/revision_lotes/`](../data/revision_lotes/), con una nota por fila.', '',
           '| veredicto | motivo | filas |', '|---|---|---:|']
@@ -208,9 +208,9 @@ if __name__ == '__main__':
         for (vv, m), k in sorted(rv_m.items(), key=lambda t: -t[1]):
             if vv == v: M.append(f'| {VER[v]} | {MOT.get(m, m)} | {n(k)} |')
         M.append(f'| **{VER[v]}** | | **{n(rv_v[v])}** |')
-    M += ['', f'De los **{n(len(F))}** fallos que quedan en derecho aplicable hoy, {n(len(F) - len(sin))} están confirmados a mano.',
+    M += ['', f'De los **{n(len(F))}** fallos que quedan en derecho aplicable hoy, {n(len(F) - len(sin))} están confirmados caso a caso.',
           f'Los otros {n(len(sin))} no entraron en la revisión fila a fila: ' + ', '.join(f'{FAM.get(k, k)[0].lower() + FAM.get(k, k)[1:]} {n(v)}' for k, v in sin_f.most_common()) + '.',
-          'Las implícitas ya se habían revisado a mano antes, una a una ([`results/revision_implicitas.csv.gz`](revision_implicitas.csv.gz)).']
+          'Las implícitas ya se habían revisado caso a caso antes, una a una ([`results/revision_implicitas.csv.gz`](revision_implicitas.csv.gz)).']
     M += ['', '## Disposiciones transitorias y derogatorias', '',
           'En una disposición transitoria es normal citar la norma o el precepto que se sustituye, y en una derogatoria, lo',
           'que se deroga. Por eso las remisiones que no resuelven desde estas disposiciones no se cuentan como error de',
@@ -218,7 +218,7 @@ if __name__ == '__main__':
           f'- Filas en esta casilla: **{n(len(T))}** (' + ', '.join(f'{k} {n(v)}' for k, v in td.most_common()) + ').',
           '- Por familia: ' + ', '.join(f'{FAM.get(k, k)[0].lower() + FAM.get(k, k)[1:]} {n(v)}' for k, v in tf.most_common()) + '.',
           f'- **{n(len(posibles))}** remisiones internas desde transitorias figuraban como «ya mal al redactar», que es la',
-          '  señal de una posible errata. Revisadas a mano una a una ([`data/revision_fallos.tsv`](../data/revision_fallos.tsv)):', '']
+          '  señal de una posible errata. Revisadas caso a caso una a una ([`data/revision_fallos.tsv`](../data/revision_fallos.tsv)):', '']
     for x in posibles:
         r = rvf.get(x['id'], {})
         M.append(f"  - [{x['sigla'] or x['norma']}](https://www.boe.es/buscar/act.php?id={x['norma']}), {x['desde'].split('.')[0]}, cita "
@@ -245,7 +245,7 @@ if __name__ == '__main__':
           f'3. **Precepto** ({n(crit["precepto"])}): el rótulo del precepto lo es («Solicitud», «Tramitación», «Procedimiento',
           '   sancionador», «Medidas cautelares»).',
           f'4. **Por defecto** ({n(crit["por_defecto"])}): sustantivo.', '',
-          '### Revisión a mano', '',
+          '### Revisión caso a caso', '',
           f'Muestra aleatoria de {len(rv)} fallos (la mitad de cada clase), con la naturaleza decidida leyendo el precepto',
           '([`data/revision_naturaleza.tsv`](../data/revision_naturaleza.tsv)):', '',
           f'- Clasificados como adjetivos: correctos **{acierto["adjetivo"][0]} de {acierto["adjetivo"][1]}**.',

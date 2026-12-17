@@ -110,7 +110,7 @@ todos los de los preceptos vigentes, con un teorema por norma de destino (`tools
 ## Qué demuestra y qué no
 
 - **Demuestra**, con el kernel de Lean y sin `sorry`: con los datos extraídos (qué artículos tiene cada norma, sus apartados y a qué artículo apunta cada cita), estas son exactamente las remisiones internas que no resuelven. También demuestra que el algoritmo eficiente coincide con la definición sencilla.
-- **No demuestra** que la extracción sea correcta. La detección de citas en el texto, la separación entre internas y externas («de esta Ley» frente a «de la Ley 39/2015») y la lectura de los apartados la hace un detector en Python con expresiones regulares (`tools/corpus.py`). Es la parte en la que hay que confiar, la misma que en los proyectos neerlandés y canadiense. Por eso cada fallo publicado se ha revisado a mano contra el texto del BOE (ver `results/informe.md`).
+- **No demuestra** que la extracción sea correcta. La detección de citas en el texto, la separación entre internas y externas («de esta Ley» frente a «de la Ley 39/2015») y la lectura de los apartados la hace un detector en Python con expresiones regulares (`tools/corpus.py`). Es la parte en la que hay que confiar, la misma que en los proyectos neerlandés y canadiense. Por eso cada fallo publicado se ha revisado caso a caso contra el texto del BOE (ver `results/informe.md`).
 - Cubre las **remisiones internas** («de esta Ley» y citas sin norma), **todos los enlaces del BOE** a otras normas y los **artículos** que cita el texto de esos enlaces. Las citas a otras normas sin enlace no se comprueban todavía.
 
 ## Cifras (11/12/2026)

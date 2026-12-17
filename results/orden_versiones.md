@@ -8,7 +8,7 @@ ninguna de las dos). Lo encontró el contraste con Open World Audits, que señal
 BOE-A-2021-5771.
 
 Se cruzaron esos bloques con `results/fallos_todos.csv.gz`, como precepto que cita o como precepto citado, y se
-revisaron a mano las dos versiones de cada caso (revisión del 12/12/2026).
+revisaron caso a caso las dos versiones de cada caso (revisión del 12/12/2026).
 
 | Fallo (`id`) | Norma | Precepto | Cita | Lado | Con la versión más reciente |
 |---|---|---|---|---|---|

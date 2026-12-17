@@ -12,7 +12,7 @@ Cuentan cosas distintas, con corpus y definiciones distintos: orientan, pero no 
 |---|---|---|---:|
 | [lean-derecho-es](https://github.com/QuiqueAlfa/lean-derecho-es) | 8.878 estatales | citas de texto a una designación que no existe (salida del detector) | 506 |
 | Hugo G. Grañena (X) | 8.878 estatales | referencias a artículos que ya no existen (no publica datos) | 1.382 |
-| Este proyecto, solo normas estatales | 6.865 estatales vigentes | fallos en derecho aplicable hoy, tras la revisión a mano | 1.533 |
+| Este proyecto, solo normas estatales | 6.865 estatales vigentes | fallos en derecho aplicable hoy, tras la revisión caso a caso | 1.533 |
 
 Nuestros 1.533 fallos estatales: interna 494, enlace 410, externa_articulo 396, texto 227, numeracion 6.
 Ya descuentan las excepciones comprensibles y lo que no es fallo ([`recuento.md`](recuento.md)).
@@ -67,7 +67,7 @@ No publica datos ni código, así que solo se pueden comprobar sus ejemplos. Sus
 
 - **Tarifas de accidentes de trabajo.** Dice que 24 normas siguen remitiendo a la tabla derogada en febrero de 2026.
   Aquí hay 50 enlaces del BOE a la disposición adicional cuarta de la Ley 42/2006, sin contenido desde el 4/2/2026,
-  en 27 normas. La revisión a mano deja 4 como fallo: Ley 47/2015 (Disposición adicional sexta); Real Decreto 2064/1995 (Disposición adicional primera); Real Decreto 84/1996 (Artículo 14); Real Decreto-ley 3/2012 (Disposición final novena).
+  en 27 normas. La revisión caso a caso deja 4 como fallo: Ley 47/2015 (Disposición adicional sexta); Real Decreto 2064/1995 (Disposición adicional primera); Real Decreto 84/1996 (Artículo 14); Real Decreto-ley 3/2012 (Disposición final novena).
   Los demás: 29 en normas de vigencia anual ya agotada (órdenes de cotización y similares), 15 en leyes de
   presupuestos y 2 en disposiciones transitorias o derogatorias.
 - **Ley 30/1992, la derogada más citada** (1.753 citas según el hilo; 1.642 según lean-derecho-es). Aquí hay

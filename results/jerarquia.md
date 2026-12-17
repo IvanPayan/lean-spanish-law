@@ -19,7 +19,7 @@ Generado por `tools/jerarquia.py` y demostrado en `lean/EsLaw/Jerarquia.lean`. V
 | Precepto declarado ordinario por la propia ley orgánica | 124 |
 | Estatuto de autonomía: disposición de tributos cedidos | 20 |
 | Habilitación de la norma modificada para ese precepto | 7 |
-| Explicada en la revisión a mano | 17 |
+| Explicada en la revisión caso a caso | 17 |
 | Habilitación genérica en la norma (no nombra el precepto) | 51 |
 | **Sin cobertura encontrada** | **23** |
 

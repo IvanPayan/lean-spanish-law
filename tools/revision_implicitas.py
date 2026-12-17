@@ -3,8 +3,8 @@
 Paso 1 (automático): para cada una recupera el párrafo del XML y busca en el texto pruebas de que la
 cita no es interna (otra norma nombrada antes o después, una sigla, texto que modifica otra norma,
 competencias del art. 149 CE, número mayor que cualquier artículo de la norma).
-Paso 2 (manual): las que quedan en la clase «revisar» se agrupan por (norma, artículo, apartado,
-estado) y se cruzan con results/revision_implicitas_manual.tsv, donde cada grupo se leyó a mano.
+Paso 2 (lectura caso a caso): las que quedan en la clase «revisar» se agrupan por (norma, artículo, apartado,
+estado) y se cruzan con results/revision_implicitas_manual.tsv, donde cada grupo se leyó caso a caso.
 
 Veredictos: R fallo real · D transitoria agotada o remisión deliberada · O cita de otra norma ·
 E error del detector · F cita reformateada pero reconocible · ? dudosa.
@@ -110,9 +110,9 @@ DESC = {'numero_mayor_que_maximo': 'la norma no tiene ningún artículo con ese 
         'otra_norma_antes': 'la frase nombra otra norma justo antes', 'sigla_despues': 'una sigla de otra norma sigue a la cita',
         'constitucion_competencias': 'arts. 148-150: título competencial de la Constitución', 'texto_modificador': 'texto que da nueva redacción a otra norma',
         'partida_presupuestaria': 'partida de un presupuesto', 'anaforica': '«el citado artículo»', 'sin_parrafo': 'no se encontró el párrafo',
-        'revisar': '**sin prueba en el texto: revisado a mano (paso 2)**'}
+        'revisar': '**sin prueba en el texto: revisado caso a caso (paso 2)**'}
 for k, n in c.most_common(): L.append(f'| `{k}` | {n} | {DESC.get(k, "")} |')
-L += ['', 'Muestras leídas a mano de cada clase de descarte (tamaño · aciertos): `numero_mayor_que_maximo` 14 · 14; '
+L += ['', 'Muestras leídas caso a caso de cada clase de descarte (tamaño · aciertos): `numero_mayor_que_maximo` 14 · 14; '
       '`otra_norma_despues` 25 · 24; `otra_norma_antes` 25 · 21; `sigla_despues` 10 · 10; `constitucion_competencias` 8 · 8; '
       '`texto_modificador` 10 · 8. Los fallos de muestra son citas internas descartadas por error («salvo el artículo 57», '
       '«a excepción de lo dispuesto en el artículo 21»): el descarte automático pierde algunos fallos reales, no inventa ninguno.', '',
@@ -122,7 +122,7 @@ L += ['', 'Muestras leídas a mano de cada clase de descarte (tamaño · acierto
       '| Veredicto | Filas | sinContenido | apartadoNoExiste | articuloNoExiste | caducado |', '|---|---:|---:|---:|---:|---:|']
 for k in 'RDOEF?':
     L.append(f'| {k}: {NOM[k]} | {v[k]} | ' + ' | '.join(str(ve[(k, e)]) for e in ('sinContenido', 'apartadoNoExiste', 'articuloNoExiste', 'caducado')) + ' |')
-if sinrev: L += ['', f'**Atención:** {sinrev} filas de la clase `revisar` no tienen veredicto en el fichero manual (el corpus cambió desde la revisión).']
+if sinrev: L += ['', f'**Atención:** {sinrev} filas de la clase `revisar` no tienen veredicto en el fichero de revisión (el corpus cambió desde la revisión).']
 L += ['', 'Patrones de los errores del detector (E): convenios de doble imposición cuyos apartados numerados no se leen, '
       'sufijos tras punto («20.bis», «54.5 bis»), enumeraciones mal cortadas («166.1 y 159. 2»), normas que solo publican parte de su articulado. '
       'Patrones de «otra norma» (O): reglamentos que citan entre paréntesis la ley que desarrollan, disposiciones finales que modifican otra norma, '

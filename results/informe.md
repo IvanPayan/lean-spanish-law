@@ -17,7 +17,7 @@ Todo lo que sigue está también comprobado en Lean 4. El detalle está en `lean
 - **Coste:** la compilación completa con `lake build` tarda unos 130 s en 10 núcleos, con 1,5 GB de memoria por proceso (medido desde cero el 12/12/2026, con la capa de fallos de texto).
 - **Coincide con Python:** las 4.249 remisiones que no resuelven según el detector en Python (explícitas e implícitas) son exactamente las que calcula Lean. Ninguna norma discrepa.
 - **Un fallo que solo encontró Lean:** al traducir a Lean, la norma BOE-A-1979-25744 tenía artículos titulados «01», «02»… y también «1» y «10». La codificación numérica los confundía, y Lean lo detectó porque comprueba que las claves estén bien ordenadas. Ya está corregido.
-- **Límite:** Lean comprueba que las remisiones *resuelven* contra los datos extraídos. No comprueba la *extracción*: qué texto es una cita y si es interna o externa. Esa parte sigue siendo heurística y se ha revisado a mano.
+- **Límite:** Lean comprueba que las remisiones *resuelven* contra los datos extraídos. No comprueba la *extracción*: qué texto es una cita y si es interna o externa. Esa parte sigue siendo heurística y se ha revisado caso a caso.
 
 # Parte I. Legislación estatal
 
@@ -35,10 +35,10 @@ Herramienta: `tools/corpus.py` (detector de citas en texto plano + resolución c
 | — a artículo vaciado («Sin contenido», «Derogado») | 227 |
 | — candidatas a rotas (artículo/apartado inexistente, caducado o renumerado) | 42 |
 | Internas implícitas («el artículo 12», sin decir de qué norma) | ~62.700 |
-| — candidatas a rotas | ~1.700 (precisión baja, ~10-20 %; requieren revisión manual) |
+| — candidatas a rotas | ~1.700 (precisión baja, ~10-20 %; requieren revisión caso a caso) |
 
 Precisión de la resolución (muestra piloto, 40 citas internas): 40/40 al artículo correcto.
-Precisión de los candidatos explícitos tras revisión manual: ~21 reales de 32 casos únicos (~65 %).
+Precisión de los candidatos explícitos tras revisión caso a caso: ~21 reales de 32 casos únicos (~65 %).
 
 ## Remisiones rotas confirmadas o muy probables
 
@@ -106,7 +106,7 @@ Mismo detector, con un añadido necesario para los códigos catalanes: numeraci�
 | Internas implícitas | ~25.700 |
 | — candidatas a rotas | 533 (+99 en normas modificadoras; precisión baja) |
 
-Precisión de los 38 candidatos explícitos tras revisión manual: ~26 reales (~68 %), similar a la estatal.
+Precisión de los 38 candidatos explícitos tras revisión caso a caso: ~26 reales (~68 %), similar a la estatal.
 
 ## Por comunidad autónoma
 
@@ -220,7 +220,7 @@ Nota: el BOE separa «Illes Balears» e «Islas Baleares» como departamentos em
 
 ## Precisión
 
-He revisado a mano una muestra aleatoria de 40 candidatos (semilla 7, `results/ext_muestra.json`):
+He revisado caso a caso una muestra aleatoria de 40 candidatos (semilla 7, `results/ext_muestra.json`):
 
 - **38 de 40 identifican bien el artículo y la norma de destino, y el estado es correcto.**
 - Los 2 fallos son:
@@ -258,11 +258,11 @@ He revisado a mano una muestra aleatoria de 40 candidatos (semilla 7, `results/e
 - **Qué reforma rompió cada remisión** (`tools/reformas.py`, `results/reformas.csv.gz`). Comparando la fecha
   de la redacción que cita con las versiones del precepto citado, cada fallo se clasifica en roto por una
   reforma posterior (con la reforma), ya mal al redactarse, anterior a la norma de destino o sin rastro.
-  Caso verificado a mano: la disposición adicional cuarta de la Ley 42/2006 (tarifa de primas de
+  Caso verificado uno a uno: la disposición adicional cuarta de la Ley 42/2006 (tarifa de primas de
   accidentes de trabajo) quedó derogada por el RDL 3/2026 con efectos del 1/1/2026, y la siguen citando al
   menos 27 normas, entre órdenes de cotización y leyes de presupuestos.
 - **Numeración duplicada** (`tools/duplicados.py`, `results/duplicados.csv`). 15 casos de dos preceptos
-  seguidos con el mismo número, revisados a mano: 9 son dos artículos distintos con el mismo número (por
+  seguidos con el mismo número, revisados caso a caso: 9 son dos artículos distintos con el mismo número (por
   ejemplo, los dos artículos 4 de la Ley de Competencia Desleal), 4 son el mismo bloque repetido en la
   consolidación y 2 son falsos positivos.
 - **Corrección.** La compilación del repositorio no incluía la demostración de equivalencia; véase

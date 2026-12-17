@@ -6,7 +6,7 @@ La columna *origen* dice si la remisión estaba bien cuando se escribió y la ro
 
 ## Remisiones internas explícitas, normas estatales (286)
 
-«…de esta Ley», «…del presente Reglamento». Detectadas por patrón y comprobadas en Lean (`EsLaw.Normas`). Precisión medida a mano en las de artículo y apartado: véase el README.
+«…de esta Ley», «…del presente Reglamento». Detectadas por patrón y comprobadas en Lean (`EsLaw.Normas`). Precisión medida caso a caso en las de artículo y apartado: véase el README.
 
 | Norma | Desde | Cita | Estado | Origen | Contexto |
 |---|---|---|---|---|---|
@@ -299,7 +299,7 @@ La columna *origen* dice si la remisión estaba bien cuando se escribió y la ro
 
 ## Remisiones internas explícitas, normas autonómicas (151)
 
-«…de esta Ley», «…del presente Reglamento». Detectadas por patrón y comprobadas en Lean (`EsLaw.Normas`). Precisión medida a mano en las de artículo y apartado: véase el README.
+«…de esta Ley», «…del presente Reglamento». Detectadas por patrón y comprobadas en Lean (`EsLaw.Normas`). Precisión medida caso a caso en las de artículo y apartado: véase el README.
 
 | Norma | Desde | Cita | Estado | Origen | Contexto |
 |---|---|---|---|---|---|
@@ -458,7 +458,7 @@ La columna *origen* dice si la remisión estaba bien cuando se escribió y la ro
 
 ## Numeración duplicada (15)
 
-Dos preceptos seguidos con el mismo número en la versión vigente (`tools/duplicados.py`, comprobación ejecutable, revisada a mano).
+Dos preceptos seguidos con el mismo número en la versión vigente (`tools/duplicados.py`, comprobación ejecutable, revisada caso a caso).
 
 | Norma | Artículo | Revisión |
 |---|---|---|

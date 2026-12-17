@@ -1,4 +1,4 @@
-"""Muestra aleatoria estratificada de fallos para revisarlos a mano.
+"""Muestra aleatoria estratificada de fallos para revisarlos caso a caso.
 
 Toma, con semilla fija, N fallos de cada familia de results/fallos_todos.csv.gz y escribe, para cada uno,
 lo que hace falta para juzgarlo sin ver ningún veredicto anterior: el contexto de la cita y el estado del

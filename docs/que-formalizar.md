@@ -13,7 +13,7 @@ derecho español, cuáles hace ya este proyecto, cuáles se han añadido ahora y
 | Numeración | duplicados, saltos, números imposibles | sí |
 | Versiones | el texto en vigor en cada fecha | sí (versiones del BOE, futuro, orden de versiones) |
 | Fidelidad a la fuente | el modelo atado al texto oficial | sí (sumas SHA-256 del corpus) y, ahora, citas literales comprobadas en cada ejecución |
-| Lo demostrado separado de lo leído | candidatos frente a fallos demostrados | sí (revisión de implícitas, revisión manual) |
+| Lo demostrado separado de lo leído | candidatos frente a fallos demostrados | sí (revisión de implícitas, revisión caso a caso) |
 | Propiedades de calculadoras para todas las entradas | monotonía, sin saltos, totales que cuadran | **nuevo**: penas y prescripción, plazos, IRPF, legítimas, escalas |
 | Contraste con otra implementación | tablas oficiales, ejemplos publicados | **nuevo**: cada escala de gravamen contra sus propias columnas |
 | Procedimientos y plazos | órganos, mayorías, cómputo de plazos | **nuevo**: plazos del Código civil, la LEC, la LOPJ y la Ley 39/2015 |

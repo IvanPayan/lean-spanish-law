@@ -5,7 +5,7 @@ no se aprueba a tiempo, se prorroga el anterior (art. 134.4 CE). Pero el BOE las
 así que un fallo en un precepto ya agotado cuenta igual que uno en el Código civil. Este módulo clasifica cada
 precepto de una ley de presupuestos:
 
-- presupuestos_indefinido: el precepto se declara «con vigencia indefinida» (revisado a mano en
+- presupuestos_indefinido: el precepto se declara «con vigencia indefinida» (revisado caso a caso en
   data/revision_presupuestos.tsv);
 - presupuestos_reforma: el precepto modifica otra norma («se modifica el artículo 63 de la Ley 35/2006…»): la
   reforma pasa a la norma modificada y no se agota;
@@ -128,7 +128,7 @@ if __name__ == '__main__':
     est = collections.Counter(estado_ley(raiz, n) for n in L)
     NOM = dict(presupuestos_agotado='agotado (se refiere a un ejercicio de hace más de cuatro años)',
                presupuestos_no_prescrito='de un ejercicio de los últimos cuatro años', presupuestos_prorrogado='de la última ley estatal, prorrogada',
-               presupuestos_en_vigor='del ejercicio en curso', presupuestos_reforma='modifica otra norma (la reforma no se agota)', presupuestos_indefinido='de vigencia indefinida (revisado a mano)',
+               presupuestos_en_vigor='del ejercicio en curso', presupuestos_reforma='modifica otra norma (la reforma no se agota)', presupuestos_indefinido='de vigencia indefinida (revisado caso a caso)',
                presupuestos_indefinido_sin_revisar='dice «vigencia indefinida», sin revisar', presupuestos_sin_plazo='no dice a qué ejercicio se refiere',
                permanente='norma que no es de presupuestos')
     total = len(filas); agot = por.get('presupuestos_agotado', 0)
@@ -140,7 +140,7 @@ if __name__ == '__main__':
          f'- Leyes de presupuestos en el corpus: **{len(L)}** (' + ', '.join(f'{k} {v}' for k, v in est.most_common()) + ').',
          f'- Fallos en ellas: **{sum(v for k, v in por.items() if k != "permanente"):,}**'.replace(',', '.') + f', en {len(vistos)} preceptos.',
          f'- Se cuentan solo las filas que serían fallo hoy ({total:,}'.replace(',', '.') + '): no los enlaces a normas derogadas después de',
-         '  escribirse la cita, ni las candidatas descartadas a mano, ni lo que romperán reformas aún no en vigor. El recuento',
+         '  escribirse la cita, ni las candidatas descartadas caso a caso, ni lo que romperán reformas aún no en vigor. El recuento',
          '  completo está en [recuento.md](recuento.md).', '',
          '| vigencia temporal del precepto | preceptos | fallos |', '|---|---:|---:|']
     for k in ('presupuestos_agotado', 'presupuestos_no_prescrito', 'presupuestos_prorrogado', 'presupuestos_en_vigor',
@@ -153,7 +153,7 @@ if __name__ == '__main__':
           '  ese año y se cuentan.',
           '- La última ley estatal aprobada se considera **prorrogada** (art. 134.4 CE) y se cuenta. Hasta dónde alcanza la',
           '  prórroga a cada precepto normativo se discute; aquí se cuenta entero.',
-          '- Los preceptos que se declaran **de vigencia indefinida** se revisan a mano',
+          '- Los preceptos que se declaran **de vigencia indefinida** se revisan caso a caso',
           '  ([`data/revision_presupuestos.tsv`](../data/revision_presupuestos.tsv)) y se cuentan.',
           '- Los que **no dicen a qué ejercicio se refieren** se cuentan: muchos son permanentes. En las leyes anteriores a',
           '  la STC 76/1992, los presupuestos creaban organismos (AENA, el Centro Español de Metrología) o definían conceptos',

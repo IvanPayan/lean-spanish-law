@@ -2,7 +2,7 @@
 
 Comprobación ejecutable (no demostrada en Lean), como la de designaciones duplicadas del proyecto
 canadiense. Se descartan los «Artículo único» seguidos del artículo 1 del reglamento que aprueban.
-La columna `revision` es la revisión a mano de cada caso (REVISION, abajo); un caso nuevo sale sin
+La columna `revision` es la revisión caso a caso de cada caso (REVISION, abajo); un caso nuevo sale sin
 revisar.
 
 Salida: results/duplicados.csv.  Uso: python3 -I tools/duplicados.py RAIZ
@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import corpus
 
 RAIZ = sys.argv[1] if len(sys.argv) > 1 else '.'
-REVISION = {   # revisado a mano en el XML consolidado el 12/12/2026
+REVISION = {   # revisado caso a caso en el XML consolidado el 12/12/2026
     ('BOE-A-1974-436', '35'): 'dos artículos distintos (falta el 36)',
     ('BOE-A-1980-18703', '119'): 'dos artículos distintos',
     ('BOE-A-1982-17235', '8'): 'dos artículos distintos («octavo» de la redacción original y «8» de la reforma)',

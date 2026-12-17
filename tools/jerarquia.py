@@ -11,7 +11,7 @@ Cobertura que se comprueba:
 - estatutos de autonomía: la disposición sobre tributos cedidos, que el propio estatuto permite cambiar por ley;
 - leyes y reglamentos: si la norma modificada habilita al Gobierno o al ministro para modificarla
   («habilitación» encontrada para ese precepto, «genérica» si la hay pero sin nombrar el precepto).
-`data/revision_jerarquia.tsv` corrige a mano lo que la lectura automática de las declaraciones no resuelve.
+`data/revision_jerarquia.tsv` corrige caso a caso lo que la lectura automática de las declaraciones no resuelve.
 
 Genera lean/EsLaw/Jerarquia.lean (rangos, cobertura y la lista exacta de modificaciones sin cobertura),
 results/jerarquia.md y results/jerarquia.csv.
@@ -178,7 +178,7 @@ for p in sorted(glob.glob(R('data', 'xml', '*.xml.gz'))):
             filas.append(dict(norma=nid, titulo=titulo_norma, rango=rn, cr=cn, precepto=tit, modificadora=mod, rango_mod=rm, cm=cm,
                               vigente=iv == len(vs) - 1, nota=real[0][:300], cobertura=cob, motivo=motivo, revision=''))
 
-# ---------- revisión a mano ----------
+# ---------- revisión caso a caso ----------
 rev = list(csv.DictReader(open(R('data', 'revision_jerarquia.tsv'), encoding='utf-8'), delimiter='\t'))
 usadas = set()
 for f in filas:
@@ -203,7 +203,7 @@ L = ['namespace EsLaw.Jerarquia', '', '/-! # Modificaciones hechas por normas de
      'Cada `Modif` es una versión de un precepto que introdujo una norma de rango inferior al de la norma modificada,',
      'según el XML consolidado del BOE (`id_norma` de la versión y su nota «Se modifica…»). `Cobertura` dice por qué',
      'puede ser válida: precepto declarado ordinario por la propia ley orgánica, cláusula del estatuto, habilitación de',
-     'la norma modificada, revisión a mano (`data/revision_jerarquia.tsv`), habilitación solo genérica o ninguna.', '',
+     'la norma modificada, revisión caso a caso (`data/revision_jerarquia.tsv`), habilitación solo genérica o ninguna.', '',
      'Lean no comprueba la lectura del XML (`tools/jerarquia.py`), sino que, dados los datos, todas son de rango',
      'inferior y la lista de modificaciones sin cobertura es exacta. -/', '',
      'inductive Rango', *[f'  | {r}' for r in RANGOS], '  deriving DecidableEq, Repr', '',
@@ -250,7 +250,7 @@ M += ['', '| Cobertura | Versiones |', '|---|---:|',
       f'| Precepto declarado ordinario por la propia ley orgánica | {cob["ordinario"]} |',
       f'| Estatuto de autonomía: disposición de tributos cedidos | {cob["estatuto"]} |',
       f'| Habilitación de la norma modificada para ese precepto | {cob["habilitacion"]} |',
-      f'| Explicada en la revisión a mano | {cob["manual"]} |',
+      f'| Explicada en la revisión caso a caso | {cob["manual"]} |',
       f'| Habilitación genérica en la norma (no nombra el precepto) | {cob["generica"]} |',
       f'| **Sin cobertura encontrada** | **{cob["ninguna"]}** |', '',
       f'## Sin cobertura encontrada ({len(pend)}; {sum(f["vigente"] for f in pend)} siguen siendo la redacción vigente)', '',

@@ -5,7 +5,7 @@ namespace EsLaw.Jerarquia
 Cada `Modif` es una versión de un precepto que introdujo una norma de rango inferior al de la norma modificada,
 según el XML consolidado del BOE (`id_norma` de la versión y su nota «Se modifica…»). `Cobertura` dice por qué
 puede ser válida: precepto declarado ordinario por la propia ley orgánica, cláusula del estatuto, habilitación de
-la norma modificada, revisión a mano (`data/revision_jerarquia.tsv`), habilitación solo genérica o ninguna.
+la norma modificada, revisión caso a caso (`data/revision_jerarquia.tsv`), habilitación solo genérica o ninguna.
 
 Lean no comprueba la lectura del XML (`tools/jerarquia.py`), sino que, dados los datos, todas son de rango
 inferior y la lista de modificaciones sin cobertura es exacta. -/

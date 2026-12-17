@@ -9,17 +9,17 @@ De las 20.070 filas del fichero, cada una cae en una sola casilla, por este orde
 
 | casilla | filas |
 |---|---:|
-| No es fallo (norma derogada después; implícita descartada a mano) | 15.918 |
+| No es fallo (norma derogada después; implícita descartada caso a caso) | 15.918 |
 | Lo romperá una reforma aún no en vigor | 34 |
 | En un precepto de presupuestos agotado | 243 |
 | En una disposición transitoria o derogatoria | 601 |
 | Candidata implícita sin decidir | 15 |
-| Excepción comprensible (revisión a mano) | 1.207 |
+| Excepción comprensible (revisión caso a caso) | 1.207 |
 | **Fallo en derecho aplicable hoy** | 2.052 |
 
-## Revisión a mano, fila a fila
+## Revisión caso a caso, fila a fila
 
-Se han revisado a mano **2.996** filas, leyendo la cita y el destino en todas las versiones del BOE, con
+Se han revisado caso a caso **2.996** filas, leyendo la cita y el destino en todas las versiones del BOE, con
 los criterios de [`docs/criterios-revision.md`](../docs/criterios-revision.md). Los veredictos están en
 [`data/revision_fallos.tsv`](../data/revision_fallos.tsv) y [`data/revision_lotes/`](../data/revision_lotes/), con una nota por fila.
 
@@ -42,9 +42,9 @@ los criterios de [`docs/criterios-revision.md`](../docs/criterios-revision.md). 
 | No es fallo | transitoria ya derogada | 1 |
 | **No es fallo** | | **217** |
 
-De los **2.052** fallos que quedan en derecho aplicable hoy, 1.563 están confirmados a mano.
+De los **2.052** fallos que quedan en derecho aplicable hoy, 1.563 están confirmados caso a caso.
 Los otros 489 no entraron en la revisión fila a fila: implícita revisada 476, numeración duplicada 13.
-Las implícitas ya se habían revisado a mano antes, una a una ([`results/revision_implicitas.csv.gz`](revision_implicitas.csv.gz)).
+Las implícitas ya se habían revisado caso a caso antes, una a una ([`results/revision_implicitas.csv.gz`](revision_implicitas.csv.gz)).
 
 ## Disposiciones transitorias y derogatorias
 
@@ -55,7 +55,7 @@ referencia: van a su propia casilla. Los fallos de texto (una fecha imposible, u
 - Filas en esta casilla: **601** (transitoria 601).
 - Por familia: remisiones internas 246, enlaces del BOE 219, remisiones a un artículo de otra norma 136.
 - **3** remisiones internas desde transitorias figuraban como «ya mal al redactar», que es la
-  señal de una posible errata. Revisadas a mano una a una ([`data/revision_fallos.tsv`](../data/revision_fallos.tsv)):
+  señal de una posible errata. Revisadas caso a caso una a una ([`data/revision_fallos.tsv`](../data/revision_fallos.tsv)):
 
   - [Ley 1/1999 (Extremadura)](https://www.boe.es/buscar/act.php?id=BOE-A-1999-11832), Disposición transitoria segunda, cita «artículo 13.5»: **errata real**. El art. 13 nunca tuvo apartado 5; los carteles de prohibición de venta a menores están en el art. 12.5.
   - [Ley 5/2023 (C. Valenciana)](https://www.boe.es/buscar/act.php?id=BOE-A-2023-10641), Disposición transitoria primera, cita «apartado 3 del artículo 6»: **excepción comprensible**. El apartado 3 del art. 6 lo suprimió una reforma de 2024 sin ajustar la transitoria, que se refería al presupuesto de 2024 y está agotada.
@@ -93,7 +93,7 @@ Cómo se decide (en este orden):
    sancionador», «Medidas cautelares»).
 4. **Por defecto** (1.840): sustantivo.
 
-### Revisión a mano
+### Revisión caso a caso
 
 Muestra aleatoria de 81 fallos (la mitad de cada clase), con la naturaleza decidida leyendo el precepto
 ([`data/revision_naturaleza.tsv`](../data/revision_naturaleza.tsv)):

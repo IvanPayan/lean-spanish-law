@@ -48,5 +48,5 @@ de la letra a): aquí se lee como una enumeración anidada, no como una repetici
 
 - Remisiones a una letra o a un inciso anulados (Ley Probada: LJCA, arts. 87 y 87 ter, que citan el art. 11.1.i).
 - Rangos de artículos de otra norma («artículos 1.570 a 1.608 de la Ley de Enjuiciamiento Civil»).
-- Nombres de organismos suprimidos y plazos ya vencidos (Ley Probada), que exigen listas hechas a mano.
+- Nombres de organismos suprimidos y plazos ya vencidos (Ley Probada), que exigen listas hechas caso a caso.
 - Revisión de proyectos de ley antes de su aprobación (los «linters» de Ley Probada y lean-derecho-es).

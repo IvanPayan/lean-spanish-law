@@ -1,7 +1,7 @@
 """Contraste con una revisión independiente hecha a mano: la de lean-ley-espanola.
 
 El proyecto lean-ley-espanola (https://github.com/PabloPC05/lean-ley-espanola, redaccion/INFORME.md) comprobó
-con un script las 3.437 remisiones internas de 18 normas, trió a mano los 97 candidatos y confirmó 8 remisiones rotas y 13 remisiones a preceptos vacíos que son intencionadas (11 de ellas
+con un script las 3.437 remisiones internas de 18 normas, trió caso a caso los 97 candidatos y confirmó 8 remisiones rotas y 13 remisiones a preceptos vacíos que son intencionadas (11 de ellas
 a artículos, que son las que se contrastan aquí)
 («en su redacción vigente a 31 de diciembre de 2014»...). Es una medida de exhaustividad que no depende de
 nuestro detector: ¿cuántos de sus 8 errores encontramos?, ¿y marcamos como deliberadas las 13 intencionadas?

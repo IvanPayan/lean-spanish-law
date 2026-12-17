@@ -2,7 +2,7 @@
 
 Uso: python3 -I tools/ver_precepto.py NORMA "Artículo 5"   (o el id del bloque: a5, dt-2…)
      python3 -I tools/ver_precepto.py NORMA --lista          (los preceptos de la norma)
-Para la revisión a mano de los fallos (data/revision_fallos.tsv).
+Para la revisión caso a caso de los fallos (data/revision_fallos.tsv).
 """
 import os, sys, re, gzip, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

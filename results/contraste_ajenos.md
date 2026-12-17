@@ -48,4 +48,4 @@
 | IRPF a32 | IRPF Artículo 32 contains 2 subdivisions with designation '2/1º/b' | no | el BOE marca la segunda serie de letras como lista sangrada: se lee como enumeración anidada |
 | RGAT an | Unbalanced parentheses in RGAT ANEXO (paragraph 18) | sí | `parentesis` (candidata de `extra.md`, fuera del recuento) |
 
-Lo que hemos comprobado a mano en el BOE de los que no encontramos: la cita de la LOPJ a la Ley 30/1992 apunta a una ley derogada en 2016, después de redactarse; es una remisión envejecida, que aquí se cuenta aparte (`derogadaDespues`). Los hallazgos de numeración y redacción se buscan también en las candidatas de [`extra.md`](extra.md).
+Lo que hemos comprobado caso a caso en el BOE de los que no encontramos: la cita de la LOPJ a la Ley 30/1992 apunta a una ley derogada en 2016, después de redactarse; es una remisión envejecida, que aquí se cuenta aparte (`derogadaDespues`). Los hallazgos de numeración y redacción se buscan también en las candidatas de [`extra.md`](extra.md).

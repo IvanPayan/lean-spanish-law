@@ -1,4 +1,4 @@
-"""Prepara la revisión a mano de los fallos: lotes con el contexto de cada uno.
+"""Prepara la revisión caso a caso de los fallos: lotes con el contexto de cada uno.
 
 Toma de results/fallos_todos.csv.gz las filas de la casilla `fallo` que aún no tienen veredicto
 (data/revision_fallos.tsv) ni revisión anterior (candidatas implícitas, numeración duplicada), las agrupa por norma

@@ -17,7 +17,7 @@ reforma rompió cada remisión.
 
 Las cifras de esta página las escribe `tools/readme.py` a partir de
 [`results/resumen.json`](results/resumen.json), que generan los scripts. Solo las de la revisión
-manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](results/revision_manual.json).
+caso a caso vienen de un fichero que no se genera, [`results/revision_manual.json`](results/revision_manual.json).
 
 > **English summary.** Every in-force consolidated Spanish norm published by the BOE (6.865 state
 > and 3.180 regional, snapshot of 11/12/2026) as Lean 4 data. The Lean kernel checks
@@ -73,7 +73,7 @@ manual vienen de un fichero escrito a mano, [`results/revision_manual.json`](res
   61 paréntesis sin cerrar, 697 preceptos de 312 normas con una declaración de inconstitucionalidad y
   nulidad en nota (en 460 el texto no lleva la marca de anulado) y 1.651 preceptos de 518 normas
   con importes en pesetas ([`results/extra.md`](results/extra.md)).
-- **Revisión a mano, fila a fila:** 2.996 fallos leídos uno a uno, con su nota. **1.563 son fallos reales**
+- **Revisión caso a caso, fila a fila:** 2.996 fallos leídos uno a uno, con su nota. **1.563 son fallos reales**
   (1.114 por una reforma que no actualizó la remisión, 432 erratas y 17 errores de la
   consolidación del BOE); 1.216 son excepciones comprensibles (precepto agotado 698, remisión redirigida por
   una cláusula de remisiones normativas 233, cita histórica, transitoria, ultraactividad) y 217 no eran
@@ -115,7 +115,7 @@ más justo](docs/lean-y-la-justicia.md).
 
 - Que una remisión que resuelve apunte al precepto que el legislador **quería**.
 - Que la extracción sea correcta. Qué texto es una cita lo decide un detector en Python; por eso los
-  hallazgos están revisados a mano y la precisión está medida (abajo).
+  hallazgos están revisados caso a caso y la precisión está medida (abajo).
 - Nada sobre el contenido, la interpretación o la justicia de una norma.
 - Que el dato del BOE sea correcto. La comprobación es tan buena como la consolidación del BOE.
 
@@ -159,7 +159,7 @@ artículo y ese apartado en la norma de destino (`EsLaw.Externas`, mismo comprob
 | A un artículo caducado | 23 |
 | **No resuelven** | **1.252** |
 
-Precisión en una muestra aleatoria de 40 candidatos revisados a mano: **38/40**.
+Precisión en una muestra aleatoria de 40 candidatos revisados caso a caso: **38/40**.
 
 ### 3. Remisiones internas
 
@@ -176,12 +176,12 @@ Las implícitas pueden ser citas a otra norma mencionada antes en la frase, así
 candidatos, no hallazgos. **Se han revisado todos** ([`results/revision_implicitas.md`](results/revision_implicitas.md)):
 de los 3.336 candidatos, 2.516 se descartan por el propio texto (otra norma nombrada en la frase, una
 sigla, texto que modifica otra norma, un número mayor que cualquier artículo de la norma), con muestras
-leídas a mano en cada clase. Los 820 restantes, en 701 grupos, se leyeron uno a uno: **508 son
+leídas caso a caso en cada clase. Los 820 restantes, en 701 grupos, se leyeron uno a uno: **508 son
 fallos reales**, 136 remisiones de disposiciones transitorias ya agotadas o deliberadas, 122 citas a otra
 norma, 32 errores del detector, 4 citas reformateadas pero reconocibles y 18 dudosas. El
 veredicto de cada fila está en [`results/revision_implicitas.csv.gz`](results/revision_implicitas.csv.gz).
 
-En las explícitas a un artículo o apartado inexistente, la revisión a mano dio
+En las explícitas a un artículo o apartado inexistente, la revisión caso a caso dio
 21 reales de 32 casos únicos en las estatales (~65 %) y 26
 de 38 en las autonómicas (~68 %).
 
@@ -209,7 +209,7 @@ comprobar sin interpretar nada, como hacen los proyectos italiano y rumano:
   septiembre», una convención de «30 de febrero de 1938», un decreto de 1968 con el «34 de septiembre» y
   una norma de 2026 que fija un plazo «antes del 31 de noviembre».
 - **Palabra repetida.** Se descartan nombres científicos («Gallus gallus», «Serinus canarius canarius»),
-  siglas («de la LA»), dominios («Red.es es») y el municipio de Torres Torres. Revisadas a mano todas las
+  siglas («de la LA»), dominios («Red.es es») y el municipio de Torres Torres. Revisadas caso a caso todas las
   que quedan.
 
 En una muestra aleatoria de 10, las 10 son erratas reales (tabla de precisión, más abajo). Lista completa
@@ -326,7 +326,7 @@ que sustituyó a la citada. Es una muestra pequeña: da el orden de magnitud, no
 ### Numeración duplicada
 
 15 casos de dos preceptos seguidos con el mismo número en la versión vigente
-(`tools/duplicados.py`, revisados a mano en [`results/duplicados.csv`](results/duplicados.csv)):
+(`tools/duplicados.py`, revisados caso a caso en [`results/duplicados.csv`](results/duplicados.csv)):
 9 son dos artículos distintos con el mismo número, 4 el mismo bloque repetido
 en la consolidación y 2 falsos positivos.
 
@@ -356,7 +356,7 @@ las anotaciones «Véase» o «Téngase en cuenta» no cuentan. Casi todas tiene
 - 124 son preceptos que la propia ley orgánica declara ordinarios;
 - 20 son la cesión de tributos de los estatutos de autonomía, que el propio estatuto permite cambiar por ley;
 - 7 tienen una habilitación expresa;
-- 17 se explican en la revisión a mano ([`data/revision_jerarquia.tsv`](data/revision_jerarquia.tsv));
+- 17 se explican en la revisión caso a caso ([`data/revision_jerarquia.tsv`](data/revision_jerarquia.tsv));
 - 51 tienen una habilitación solo genérica.
 
 Quedan **23 sin cobertura encontrada**, 15 de ellas en la redacción vigente. Son candidatas, no
@@ -406,7 +406,7 @@ en que se apoyan siguen ahí literalmente; si una reforma las cambia, se detiene
   2.111 términos se definen en dos o más normas y 1.545 tienen más de una definición distinta; «autoridad
   competente», 53 en 65 normas. Es la crítica de que la misma palabra significa cosas distintas, medida.
 
-### Comprobados a mano
+### Comprobados caso a caso
 
 Todos verificados con el historial de versiones del BOE.
 
@@ -445,8 +445,8 @@ está en [`results/informe.md`](results/informe.md).
 | [`results/clasificacion_cp.md`](results/clasificacion_cp.md), [`.csv`](results/clasificacion_cp.csv) | categoría y prescripción de cada pena de la parte especial del Código Penal |
 | [`results/plazos.md`](results/plazos.md), [`results/irpf.md`](results/irpf.md), [`results/legitimas.md`](results/legitimas.md) | plazos, reducción del art. 20 del IRPF y legítimas |
 | [`results/definiciones.md`](results/definiciones.md), [`.csv`](results/definiciones.csv) | términos definidos en varias normas y sus definiciones |
-| [`results/recuento.md`](results/recuento.md), [`data/revision_naturaleza.tsv`](data/revision_naturaleza.tsv) | recuento de los fallos por casillas excluyentes, naturaleza sustantiva o adjetiva y su revisión a mano |
-| [`results/presupuestos.md`](results/presupuestos.md), [`data/revision_presupuestos.tsv`](data/revision_presupuestos.tsv) | fallos en leyes de presupuestos según la vigencia temporal del precepto, y revisión a mano de los de vigencia indefinida |
+| [`results/recuento.md`](results/recuento.md), [`data/revision_naturaleza.tsv`](data/revision_naturaleza.tsv) | recuento de los fallos por casillas excluyentes, naturaleza sustantiva o adjetiva y su revisión caso a caso |
+| [`results/presupuestos.md`](results/presupuestos.md), [`data/revision_presupuestos.tsv`](data/revision_presupuestos.tsv) | fallos en leyes de presupuestos según la vigencia temporal del precepto, y revisión caso a caso de los de vigencia indefinida |
 | [`results/mutaciones.json`](results/mutaciones.json) | pruebas de mutación: teoremas y datos alterados que Lean debe rechazar |
 | [`SHA256SUMS`](SHA256SUMS), [`data/SHA256_corpus.txt`](data/SHA256_corpus.txt), [`results/build.json`](results/build.json) | huellas de cada fichero publicado y de cada texto descargado del BOE, y datos de la compilación |
 | [`results/fallos.md`](results/fallos.md) | remisiones internas explícitas que no resuelven, con la reforma que las rompió, y numeración duplicada |
@@ -457,7 +457,7 @@ está en [`results/informe.md`](results/informe.md).
 | [`lean/enlaces_lean.csv.gz`](lean/enlaces_lean.csv.gz), [`lean/citas_externas_lean.csv.gz`](lean/citas_externas_lean.csv.gz), [`lean/citas_lean.csv.gz`](lean/citas_lean.csv.gz) | cada remisión comprobada en Lean, con su estado (el número de enlace o de cita es el de los teoremas) |
 | [`results/texto.csv.gz`](results/texto.csv.gz), [`lean/texto_lean.csv.gz`](lean/texto_lean.csv.gz) | fallos de texto, con la fecha desde la que están en el texto; cada cita con fecha y cada fecha comprobadas en Lean |
 | [`results/reformas.csv.gz`](results/reformas.csv.gz) | origen de cada fallo y reforma que lo causó |
-| [`results/duplicados.csv`](results/duplicados.csv) | numeración duplicada, revisada a mano |
+| [`results/duplicados.csv`](results/duplicados.csv) | numeración duplicada, revisada caso a caso |
 | `results/citas.csv.gz`, `results/ext_enlaces.csv.gz` | todas las citas detectadas y todos los enlaces, con su contexto |
 
 ## Cómo funciona
@@ -512,10 +512,10 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
   son remisiones internas a un artículo que nunca existió en la propia norma ([`results/recuento.md`](results/recuento.md)).
 - **Sustantivo o adjetivo.** Se decide por palabras en el título de la norma, en los títulos y capítulos que
   contienen el precepto y en su rótulo; lo que no encaja se toma por sustantivo. Acierta en 29 de 31 casos de una
-  muestra de validación revisada a mano. La organización judicial se cuenta como adjetiva.
+  muestra de validación revisada caso a caso. La organización judicial se cuenta como adjetiva.
 - **Letras.** Se comprueban artículos y apartados, no letras («art. 11.1.i»).
 - **El detector decide qué es una cita.** Lean comprueba los datos que se le dan; si el detector no ve
-  una cita, o ve una que no lo es, Lean no lo sabe. Por eso hay precisión medida a mano, contraste de
+  una cita, o ve una que no lo es, Lean no lo sabe. Por eso hay precisión medida caso a caso, contraste de
   exhaustividad y la lista de falsos positivos conocidos en [`results/informe.md`](results/informe.md).
 - **Remisiones internas a artículos y apartados.** No se comprueban todavía las que van a una
   disposición, un anexo o un capítulo, ni las citas a otra norma sin enlace del BOE.
@@ -525,7 +525,7 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
 - **El orden de las versiones en el XML.** En 613 bloques de 244 normas, la última versión del XML
   consolidado no es la de fecha más reciente, y la web del BOE tampoco sigue una regla única al elegir
   cuál muestra. Se toma la última del XML con fecha de vigencia no posterior al corte. Afecta a 25
-  fallos publicados, revisados a mano: 7 desaparecerían con la versión más reciente
+  fallos publicados, revisados caso a caso: 7 desaparecerían con la versión más reciente
   ([`results/orden_versiones.md`](results/orden_versiones.md)). Lo encontró el contraste con Open World Audits.
 - **Las fechas son por precepto.** La reforma que rompió una remisión se atribuye por la fecha de la
   versión del artículo que cita, no de la frase.
@@ -579,7 +579,7 @@ precepto ([`CONTRIBUTING.md`](CONTRIBUTING.md)). Las correcciones de cifras publ
 | Fecha de la norma citada equivocada | — | — | — | — | — | sí | — | sí, en Lean |
 | Fechas imposibles y palabras repetidas | — | — | — | — | — | sí | leídas | sí |
 | Desde cuándo está roto cada fallo | — | — | — | — | — | desde la derogación | — | sí |
-| Fallos de redacción y lógicos, leídos a mano | — | — | sí | divergencias entre lenguas | sí | — | sí | — |
+| Fallos de redacción y lógicos, leídos caso a caso | — | — | sí | divergencias entre lenguas | sí | — | sí | — |
 
 «—»: no consta en su README a 12/12/2026.
 

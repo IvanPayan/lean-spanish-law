@@ -90,7 +90,7 @@ for f, nombre in (('citas.csv.gz', 'estatales'), ('auton_citas.csv.gz', 'autonó
     filas = [r for r in leer(R('results', f)) if r['ambito'] == 'interna_explicita' and r['estado'] in CIT]
     L += [f'## Remisiones internas explícitas, normas {nombre} ({len(filas)})', '',
           '«…de esta Ley», «…del presente Reglamento». Detectadas por patrón y comprobadas en Lean (`EsLaw.Normas`). '
-          f"Precisión medida a mano en las de artículo y apartado: véase el README.", '',
+          f"Precisión medida caso a caso en las de artículo y apartado: véase el README.", '',
           '| Norma | Desde | Cita | Estado | Origen | Contexto |', '|---|---|---|---|---|---|']
     for r in sorted(filas, key=lambda r: (r['estado'], r['norma'])):
         L.append(f"| [{r['norma']}]({enlace(r['norma'])}) | {md(r['desde'])} | {md(r['cita'])} | `{r['estado']}` | "
@@ -116,7 +116,7 @@ for fichero, titulo, filas, otro in (
     open(R('results', fichero), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 L = open(R('results', 'fallos.md'), encoding='utf-8').read().splitlines()
 L += ['', f'## Numeración duplicada ({len(duplicados)})', '',
-      'Dos preceptos seguidos con el mismo número en la versión vigente (`tools/duplicados.py`, comprobación ejecutable, revisada a mano).', '',
+      'Dos preceptos seguidos con el mismo número en la versión vigente (`tools/duplicados.py`, comprobación ejecutable, revisada caso a caso).', '',
       '| Norma | Artículo | Revisión |', '|---|---|---|']
 for d in duplicados:
     L.append(f"| [{d['norma']}]({d['enlace']}) | {d['articulo']} | {md(d['revision'])} |")
