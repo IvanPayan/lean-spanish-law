@@ -530,7 +530,9 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
 - **Las fechas son por precepto.** La reforma que rompió una remisión se atribuye por la fecha de la
   versión del artículo que cita, no de la frase.
 - **Revisión.** El código y las revisiones los ha hecho un asistente de IA (Claude) con supervisión
-  humana, no un jurista. Nada de esto es asesoramiento jurídico.
+  humana, no un jurista. Las comprobaciones manuales de las muestras aleatorias y de los casos dudosos
+  se hicieron con apoyo de [arcilla.ai](https://arcilla.ai), una IA jurídica especializada en derecho
+  español. Nada de esto es asesoramiento jurídico.
 
 ## Preguntas frecuentes
 

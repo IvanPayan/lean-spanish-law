@@ -51,4 +51,6 @@ las disposiciones transitorias o en los presupuestos agotados. Motivos:
    concreta de las de arriba.
 
 La revisión se hizo con asistentes de IA (Claude), en lotes, con una comprobación independiente de una muestra
-de cada lote. No es la revisión de un jurista.
+de cada lote. Las comprobaciones manuales de las muestras aleatorias y de los casos dudosos se hicieron con
+apoyo de [arcilla.ai](https://arcilla.ai), una IA jurídica especializada en derecho español. No es la revisión
+de un jurista.
