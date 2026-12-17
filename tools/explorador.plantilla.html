@@ -16,7 +16,6 @@
   label { display:flex; flex-direction:column; font-size:12px; color:var(--mute); gap:3px; }
   input[type=search], select { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); }
   input[type=search] { min-width:260px; }
-  label.chk { flex-direction:row; align-items:center; gap:6px; font-size:14px; color:var(--fg); }
   #cuenta { margin:14px 0 6px; color:var(--mute); }
   table { width:100%; border-collapse:collapse; font-size:13.5px; }
   th, td { text-align:left; vertical-align:top; padding:7px 8px; border-bottom:1px solid var(--line); }
@@ -28,9 +27,12 @@
   button { font:inherit; padding:6px 12px; border:1px solid var(--line); border-radius:6px; background:var(--chip); color:var(--fg); cursor:pointer; }
   details.leyenda { border:1px solid var(--line); border-radius:8px; padding:10px 14px; margin:4px 0 16px; }
   details.leyenda summary { cursor:pointer; font-weight:600; }
-  .ley { display:grid; grid-template-columns:repeat(auto-fit, minmax(330px, 1fr)); gap:4px 28px; margin-top:10px; font-size:13.5px; }
-  .ley h3 { grid-column:1 / -1; font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--mute); margin:10px 0 2px; }
-  .ley div { padding:3px 0; } .ley b { font-weight:600; }
+  details.leyenda[open] summary { margin-bottom:4px; }
+  details.leyenda section { background:var(--chip); border-radius:8px; padding:12px 16px 14px; margin-top:12px; }
+  details.leyenda h3 { font-size:12.5px; text-transform:uppercase; letter-spacing:.05em; color:var(--acc); margin:0 0 10px; }
+  details.leyenda dl { display:grid; grid-template-columns:minmax(9em, 13em) 1fr; gap:8px 18px; margin:0; font-size:13.5px; }
+  details.leyenda dt { font-weight:600; } details.leyenda dd { margin:0; color:var(--mute); }
+  @media (max-width:700px) { details.leyenda dl { grid-template-columns:1fr; gap:2px 0; } details.leyenda dd { margin-bottom:8px; } }
   .sig { font-weight:600; } .id { font-size:11.5px; color:var(--mute); }
   details.nrm { border-bottom:1px solid var(--line); }
   details.nrm > summary { cursor:pointer; display:grid; grid-template-columns:3.2em 13em 1fr auto; gap:10px; align-items:baseline; padding:8px 4px; list-style:none; }
@@ -51,41 +53,49 @@
 <body>
 <header>
   <h1>Explorador de fallos de remisión en la legislación consolidada</h1>
-  <p class="sub"><b>$fallos fallos en derecho aplicable hoy</b> de <a href="https://github.com/IvanPayan/lean-spanish-law">lean-spanish-law</a>, y el resto de filas revisadas ($total en total; las casillas de abajo las muestran u ocultan): remisiones internas y externas, enlaces del BOE,
-    numeración duplicada y cambios que traerán reformas ya publicadas. Los enlaces a normas derogadas <em>después</em> de redactarse la cita
-    no están aquí (sí en <code>fallos_todos.csv.gz</code>).</p>
-  <details class="leyenda" open>
+  <p class="sub"><b>$fallos fallos en derecho aplicable hoy</b>, de <a href="https://github.com/IvanPayan/lean-spanish-law">lean-spanish-law</a>:
+    remisiones a preceptos que no existen o están vacíos, enlaces a normas que ya no rigen, erratas de texto y numeración duplicada.
+    Aquí solo está lo que la revisión confirmó como fallo. Lo descartado (excepciones comprensibles, disposiciones transitorias,
+    presupuestos agotados y lo que no era fallo) está en <code>fallos_todos.csv.gz</code>.</p>
+  <details class="leyenda">
     <summary>Qué significa cada tipo de fallo</summary>
-    <div class="ley">
-      <h3>Familia: dónde está la remisión</h3>
-      <div><b>interna</b>: remite a otro precepto de la misma norma («el artículo 12 de esta Ley»).</div>
-      <div><b>externa_articulo</b>: remite a un artículo concreto de otra norma, con enlace del BOE.</div>
-      <div><b>enlace</b>: enlace del BOE a otra norma (o a un bloque de ella).</div>
-      <div><b>numeracion</b>: dos preceptos seguidos con el mismo número.</div>
-      <div><b>texto</b>: erratas en la redacción vigente: fechas de cita que no cuadran, fechas imposibles y palabras repetidas.</div>
-      <div><b>futuro</b>: cambio que traerá una reforma ya publicada y aún no en vigor.</div>
-      <h3>Tipo: qué falla</h3>
-      <div><b>Artículo inexistente</b> (<code>articuloNoExiste</code>): la norma citada no tiene ese artículo.</div>
-      <div><b>Apartado inexistente</b> (<code>apartadoNoExiste</code>): el artículo existe pero no tiene ese apartado, o el apartado está «(Suprimido)».</div>
-      <div><b>Vacío</b> (<code>sinContenido</code>): el precepto citado está derogado, suprimido, anulado o «sin contenido».</div>
-      <div><b>Caducado</b> (<code>caducado</code>): el precepto citado ha caducado.</div>
-      <div><b>Norma ya derogada</b> (<code>derogadaAntesDeLaRedaccion</code>): enlace a una norma que ya estaba derogada cuando entró en vigor la redacción que la cita.</div>
-      <div><b>Norma anulada</b> (<code>anulada</code>) y <b>vigencia agotada</b> (<code>vigenciaAgotada</code>): la norma enlazada ya no rige.</div>
-      <div><b>Fecha de cita errónea</b> (<code>fechaCitaErronea</code>): «Real Decreto 939/2005, de 29 de junio», cuando es de 29 de julio. A veces lo equivocado es el rango o el número; se indica cuando se puede saber.</div>
-      <div><b>Fecha imposible</b> (<code>fechaImposible</code>): «31 de septiembre», «30 de febrero».</div>
-      <div><b>Palabra repetida</b> (<code>palabraRepetida</code>): «del del», «en en». Detección mecánica, sin teorema en Lean.</div>
-      <div><b>Número duplicado</b> (<code>numero_duplicado</code>): con el resultado de la revisión a mano.</div>
-      <div><b>Nacerá rota</b> (<code>nace_rota</code>), <b>se romperá</b> (<code>se_rompera</code>), <b>se arreglará</b> (<code>se_arreglara</code>): lo que hará una reforma publicada, con la fecha en que entra en vigor.</div>
-      <h3>Fiabilidad y marcas</h3>
-      <div><b>explícita</b>: dice de qué norma es («…de esta Ley»); en una muestra, 8 de cada 10 son reales.</div>
-      <div><b>implícita</b>: no lo dice («el artículo 12»); son candidatas y muchas son citas a otra norma.</div>
-      <div><b>¿deliberada?</b>: el texto sugiere que cita a propósito algo derogado («en su redacción anterior»).</div>
-      <div><b>transitoria</b>: está en una disposición transitoria, que a menudo cita derecho derogado a propósito.</div>
-      <div><b>Rota desde</b>: desde cuándo existe el fallo: la más tardía entre la entrada en vigor de la redacción que cita y el cambio que dejó roto el destino. Solo cuando se conocen las dos fechas.</div>
-      <div><b>Origen</b>: si la remisión la rompió una reforma posterior (con la norma que lo hizo), si ya estaba mal al redactarse, o si se escribió antes de que existiera la norma citada.</div>
-      <div><b>Norma</b>: acrónimo habitual o nombre corto (el BOE no publica acrónimos), con el identificador del BOE debajo. Las normas salen ordenadas por número de fallos; al pulsar una se ven sus preceptos con fallos.</div>
-      <div><b>Citas a varios artículos</b> («los artículos 142 y 143») salen en una sola fila, con los artículos que fallan en «fallan: …».</div>
-    </div>
+    <section>
+      <h3>Familia · dónde está el fallo</h3>
+      <dl>
+        <dt>interna</dt><dd>Remite a otro precepto de la misma norma («el artículo 12 de esta Ley»).</dd>
+        <dt>externa_articulo</dt><dd>Remite a un artículo concreto de otra norma.</dd>
+        <dt>enlace</dt><dd>Enlace del BOE a otra norma, o a un bloque de ella.</dd>
+        <dt>texto</dt><dd>Errata en la redacción vigente: una fecha de cita que no cuadra, una fecha imposible o una palabra repetida.</dd>
+        <dt>numeracion</dt><dd>Dos preceptos seguidos con el mismo número.</dd>
+      </dl>
+    </section>
+    <section>
+      <h3>Tipo · qué falla</h3>
+      <dl>
+        <dt>Artículo inexistente</dt><dd>La norma citada no tiene ese artículo.</dd>
+        <dt>Apartado inexistente</dt><dd>El artículo existe, pero no tiene ese apartado o está suprimido.</dd>
+        <dt>Vacío</dt><dd>El precepto citado está derogado, suprimido, anulado o sin contenido.</dd>
+        <dt>Caducado</dt><dd>El precepto citado ha caducado.</dd>
+        <dt>Norma ya derogada</dt><dd>La norma enlazada ya estaba derogada cuando entró en vigor la redacción que la cita.</dd>
+        <dt>Norma anulada · Vigencia agotada</dt><dd>La norma enlazada ya no rige.</dd>
+        <dt>Fecha de cita errónea</dt><dd>«Real Decreto 939/2005, de 29 de junio», cuando es de 29 de julio. A veces lo equivocado es el rango o el número.</dd>
+        <dt>Fecha imposible</dt><dd>«31 de septiembre», «30 de febrero».</dd>
+        <dt>Palabra repetida</dt><dd>«del del», «en en». Detección mecánica, sin teorema en Lean.</dd>
+        <dt>Número duplicado</dt><dd>Dos artículos distintos con el mismo número, o el mismo artículo repetido en la consolidación.</dd>
+      </dl>
+    </section>
+    <section>
+      <h3>Columnas y marcas</h3>
+      <dl>
+        <dt>Norma</dt><dd>Acrónimo habitual o nombre corto, con el identificador del BOE debajo. Salen ordenadas por número de fallos.</dd>
+        <dt>Cita</dt><dd>Lo que dice el texto. Una cita a varios artículos («los artículos 142 y 143») es una sola fila, con los que fallan en «fallan: …», y cuenta un fallo por artículo.</dd>
+        <dt>Origen</dt><dd>Si la remisión la rompió una reforma posterior (con la norma que lo hizo), si ya estaba mal al redactarse, o si se escribió antes de que existiera la norma citada.</dd>
+        <dt>Rota desde</dt><dd>Desde cuándo existe el fallo. Solo cuando se conocen la fecha de la redacción que cita y la del cambio que rompió el destino.</dd>
+        <dt>explícita · implícita</dt><dd>Explícita: la cita dice de qué norma es («…de esta Ley»). Implícita: no lo dice («el artículo 12») y se confirmó leyéndola.</dd>
+        <dt>fallo confirmado</dt><dd>Veredicto y motivo de la revisión: reforma no coordinada, errata o error de la consolidación.</dd>
+        <dt>adjetivo</dt><dd>La norma o el precepto es procesal o procedimental.</dd>
+      </dl>
+    </section>
   </details>
   <form id="f" onsubmit="return false">
     <label>Buscar (norma, artículo, texto)<input type="search" id="q" placeholder="LEC, BOE-A-2000-323, artículo 49 bis…"></label>
@@ -94,11 +104,6 @@
     <label>Ámbito<select id="ambito"><option value="">todos</option><option>estatal</option><option>autonomico</option></select></label>
     <label>Origen<select id="origen"><option value="">todos</option></select></label>
     <label>Naturaleza<select id="naturaleza"><option value="">todas</option><option>sustantivo</option><option>adjetivo</option></select></label>
-    <label class="chk"><input type="checkbox" id="notrans" checked> ocultar los de disposiciones transitorias y derogatorias</label>
-    <label class="chk"><input type="checkbox" id="nodelib"> ocultar los que parecen deliberados</label>
-    <label class="chk"><input type="checkbox" id="noagot" checked> ocultar los de leyes de presupuestos ya agotadas</label>
-    <label class="chk"><input type="checkbox" id="noexc" checked> ocultar las excepciones comprensibles (revisión a mano)</label>
-    <label class="chk"><input type="checkbox" id="noimpl" checked> ocultar lo que no es fallo y las candidatas sin decidir en la revisión a mano</label>
   </form>
   <div id="cuenta" role="status" aria-live="polite"></div>
 </header>
@@ -115,7 +120,7 @@ const ACT = 'https://www.boe.es/buscar/act.php?id=';
 const $ = id => document.getElementById(id);
 const esc = s => (s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function opciones(sel, campo, f) {
-  const n = {}; D.filas.forEach(r => { const v = f ? f(r[C[campo]]) : r[C[campo]]; if (v) n[v] = (n[v] || 0) + 1; });
+  const n = {}; D.filas.forEach(r => { const v = f ? f(r[C[campo]]) : r[C[campo]]; if (v) n[v] = (n[v] || 0) + (+r[C.n_fallo] || 1); });
   Object.keys(n).sort().forEach(v => { const o = document.createElement('option'); o.value = v; o.textContent = `${v} (${n[v]})`; sel.appendChild(o); });
 }
 const tipoBase = t => t.split('|')[0].split(':')[0];
@@ -126,25 +131,21 @@ const NOMBRE = {articuloNoExiste:'Artículo inexistente', apartadoNoExiste:'Apar
   fechaCitaErronea:'Fecha de cita errónea', fechaImposible:'Fecha imposible', palabraRepetida:'Palabra repetida'};
 const norma = (id, sig, ancla) => `<a href="${ACT}${esc(id)}${ancla ? '#' + esc(ancla) : ''}" title="${esc(T[id] || '')}"><span class="sig">${esc(sig || id)}</span><br><span class="id">${esc(id)}</span></a>`;
 opciones($('familia'), 'familia'); opciones($('tipo'), 'tipo', t => NOMBRE[tipoBase(t)] || tipoBase(t)); opciones($('origen'), 'origen_del_fallo');
-const FAM = {interna:'internas', externa_articulo:'externas', enlace:'enlaces', numeracion:'numeración', texto:'de texto', futuro:'futuro'};
+const FAM = {interna:'internas', externa_articulo:'externas', enlace:'enlaces', numeracion:'numeración', texto:'de texto'};
 const orden = new Intl.Collator('es', {numeric:true, sensitivity:'base'});
 let grupos = [], mostrados = 0;
+const nfs = fs => fs.reduce((s, r) => s + (+r[C.n_fallo] || 1), 0), es = n => n.toLocaleString('de-DE');
 function filtrar() {
-  const q = $('q').value.trim().toLowerCase(), fa = $('familia').value, ti = $('tipo').value, am = $('ambito').value, ori = $('origen').value, nd = $('nodelib').checked; const ni = $('noimpl').checked; const na = $('noagot').checked; const nt = $('notrans').checked; const nx = $('noexc').checked; const nz = $('naturaleza').value;
+  const q = $('q').value.trim().toLowerCase(), fa = $('familia').value, ti = $('tipo').value, am = $('ambito').value, ori = $('origen').value, nz = $('naturaleza').value;
   const vis = D.filas.filter(r => (!fa || r[C.familia] === fa) && (!ti || (NOMBRE[tipoBase(r[C.tipo])] || tipoBase(r[C.tipo])) === ti) && (!am || r[C.ambito] === am)
-    && (!ori || r[C.origen_del_fallo] === ori) && (!nd || !r[C.formula_deliberada]) && (!nt || r[C.recuento] !== 'transitoria_derogatoria') && (!nx || r[C.recuento] !== 'excepcion_comprensible') && (!nz || r[C.naturaleza] === nz)
-    && (!ni || (r[C.recuento] !== 'no_es_fallo' && r[C.recuento] !== 'candidata_dudosa'))
-    && (!na || r[C.vigencia_temporal] !== 'presupuestos_agotado')
+    && (!ori || r[C.origen_del_fallo] === ori) && (!nz || r[C.naturaleza] === nz)
     && (!q || [C.norma, C.sigla, C.sigla_destino, C.desde, C.cita, C.destino, C.contexto, C.reforma, C.citados].some(i => (r[i] || '').toLowerCase().includes(q))
         || (T[r[C.norma]] || '').toLowerCase().includes(q)));
   const g = new Map();
   vis.forEach(r => { if (!g.has(r[C.norma])) g.set(r[C.norma], []); g.get(r[C.norma]).push(r); });
-  grupos = [...g.entries()].sort((a, b) => b[1].length - a[1].length || orden.compare(a[0], b[0]));
+  grupos = [...g.entries()].sort((a, b) => nfs(b[1]) - nfs(a[1]) || orden.compare(a[0], b[0]));
   $('lista').innerHTML = ''; mostrados = 0; pintar();
-  const nf = vis.reduce((s, r) => s + (+r[C.n_fallo] || 0), 0), fut = vis.filter(r => r[C.recuento] === 'futuro').length;
-  const otras = vis.filter(r => !(+r[C.n_fallo]) && r[C.recuento] !== 'futuro').length, es = n => n.toLocaleString('de-DE');
-  $('cuenta').textContent = `${es(nf)} fallos en derecho aplicable hoy` + (fut ? `, ${es(fut)} cambios que traerán reformas ya publicadas` : '') + (otras ? ` y ${es(otras)} filas de otras casillas` : '')
-    + `, en ${es(grupos.length)} normas ordenadas por número de filas. Una cita a varios artículos es una sola fila y cuenta un fallo por artículo. Pulsa una norma para ver sus preceptos.`;
+  $('cuenta').textContent = `${es(nfs(vis))} ${nfs(vis) === 1 ? 'fallo' : 'fallos'} en ${es(grupos.length)} ${grupos.length === 1 ? 'norma' : 'normas'}, ordenadas por número de fallos. Pulsa una norma para ver sus preceptos.`;
   if (grupos.length === 1) $('lista').querySelector('details').open = true;
 }
 function fila(r, primero) {
@@ -153,12 +154,10 @@ function fila(r, primero) {
   const fd = f => `${f.slice(6, 8)}/${f.slice(4, 6)}/${f.slice(0, 4)}`;
   const ori = (r[C.origen_del_fallo] ? esc(r[C.origen_del_fallo].replace(/_/g, ' ')) + (r[C.reforma] ? `<br><a href="https://www.boe.es/buscar/doc.php?id=${esc(r[C.reforma])}">${esc(r[C.reforma])}</a>` : '') : '')
     + (r[C.roto_desde] ? `<br><span class="chip" title="desde el ${fd(r[C.roto_desde])}">rota desde ${r[C.roto_desde].slice(0, 4)} · hace ${String(r[C.anios_roto]).replace('.', ',')} años</span>` : '');
-  const marcas = (r[C.formula_deliberada] ? `<br><span class="chip" title="${esc(r[C.formula_deliberada])}">¿deliberada?</span>` : '')
-    + (r[C.recuento] === 'transitoria_derogatoria' ? '<br><span class="chip" title="Disposición transitoria o derogatoria: no cuenta como error de referencia">transitoria/derogatoria</span>' : '')
-    + (r[C.revision] ? `<br><span class="chip" title="Veredicto de la revisión a mano (data/revision_lotes/)">${esc({R: 'fallo confirmado', X: 'excepción', F: 'no es fallo'}[r[C.revision][0]] || 'revisado')}: ${esc(r[C.revision].slice(2).replace(/_/g, ' '))}</span>` : '')
+  const marcas = (r[C.revision] ? `<br><span class="chip" title="Veredicto de la revisión (data/revision_lotes/)">${esc({R: 'fallo confirmado', X: 'excepción', F: 'no es fallo'}[r[C.revision][0]] || 'revisado')}: ${esc(r[C.revision].slice(2).replace(/_/g, ' '))}</span>` : '')
     + (r[C.naturaleza] === 'adjetivo' ? '<br><span class="chip" title="Norma o precepto procesal o procedimental">adjetivo</span>' : '')
     + (r[C.vigencia_temporal] && r[C.vigencia_temporal] !== 'permanente' ? `<br><span class="chip" title="Precepto de una ley de presupuestos">${esc(r[C.vigencia_temporal].replace('presupuestos_', 'presupuestos: ').replace(/_/g, ' '))}</span>` : '')
-    + (r[C.destino_presupuestos] === 'agotado' ? '<br><span class="chip" title="Remite a una ley de presupuestos ya agotada">destino agotado</span>' : '') + (r[C.fecha] && r[C.familia] === 'futuro' ? `<br><span class="chip">${esc(r[C.fecha])}</span>` : '');
+    + (r[C.destino_presupuestos] === 'agotado' ? '<br><span class="chip" title="Remite a una ley de presupuestos ya agotada">destino agotado</span>' : '');
   const cita = esc(r[C.cita]).slice(0, 90) + (r[C.citados] && r[C.citados].includes(',') ? `<br><span class="chip" title="artículos citados que fallan">fallan: ${esc(r[C.citados])}</span>` : '');
   return `<tr${primero ? ' class="nuevo"' : ''}><td class="prec">${primero ? esc(r[C.desde]).slice(0, 70) : ''}</td><td>${cita}</td>
     <td><b>${esc(NOMBRE[tb] || tb)}</b><br><span class="chip">${esc(r[C.familia])}</span>${resto ? ` <span class="chip">${esc(resto.replace(/_/g, ' '))}</span>` : ''}${marcas}</td>
@@ -175,19 +174,19 @@ function abrir(det) {
 function pintar() {
   const trozo = grupos.slice(mostrados, mostrados + 100);
   $('lista').insertAdjacentHTML('beforeend', trozo.map(([id, fs], k) => {
-    const f = {}; fs.forEach(r => f[r[C.familia]] = (f[r[C.familia]] || 0) + 1);
+    const f = {}; fs.forEach(r => f[r[C.familia]] = (f[r[C.familia]] || 0) + (+r[C.n_fallo] || 1)); const nn = nfs(fs);
     const prec = new Set(fs.map(r => r[C.desde])).size;
     return `<details class="nrm" data-i="${mostrados + k}" data-id="${esc(id)}"><summary>
       <span class="rk">${mostrados + k + 1}</span><span><span class="sig">${esc(fs[0][C.sigla] || id)}</span><br><span class="id">${esc(id)}</span></span>
       <span class="tit" title="${esc(T[id] || '')}">${esc(T[id] || '')}</span>
-      <span class="num">${fs.length.toLocaleString('es')} ${fs.length === 1 ? 'fallo' : 'fallos'} · ${prec} ${prec === 1 ? 'precepto' : 'preceptos'}<span class="fams">${Object.entries(f).map(([a, n]) => `${n} ${FAM[a] || a}`).join(' · ')}</span></span>
+      <span class="num">${es(nn)} ${nn === 1 ? 'fallo' : 'fallos'} · ${prec} ${prec === 1 ? 'precepto' : 'preceptos'}<span class="fams">${Object.entries(f).map(([a, n]) => `${n} ${FAM[a] || a}`).join(' · ')}</span></span>
     </summary><div class="cuerpo"></div></details>`;
   }).join(''));
   mostrados += trozo.length;
   $('mas').hidden = mostrados >= grupos.length;
 }
 $('lista').addEventListener('toggle', e => { if (e.target.open) abrir(e.target); }, true);
-['q', 'familia', 'tipo', 'ambito', 'origen', 'nodelib', 'noimpl', 'noagot', 'notrans', 'noexc', 'naturaleza'].forEach(id => $(id).addEventListener('input', filtrar));
+['q', 'familia', 'tipo', 'ambito', 'origen', 'naturaleza'].forEach(id => $(id).addEventListener('input', filtrar));
 $('mas').addEventListener('click', pintar);
 const h = new URLSearchParams(location.search).get('q'); if (h) $('q').value = h;
 filtrar();

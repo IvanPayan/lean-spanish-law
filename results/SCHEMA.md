@@ -8,8 +8,8 @@ mismas columnas en los tres formatos:
 - [`fallos_todos.jsonl.gz`](fallos_todos.jsonl.gz): las mismas filas, un objeto JSON por línea;
 - [`fallos_todos.sqlite`](fallos_todos.sqlite): tabla `fallos`, sin repeticiones (clave `id`), con
   índices por `familia`, `tipo`, `norma`, `destino` y `reforma`;
-- [`explorador.html`](explorador.html): página sin dependencias para buscar y filtrar (todo salvo
-  `derogadaDespues`), publicada en <https://ivanpayan.github.io/lean-spanish-law/>.
+- [`explorador.html`](explorador.html): página sin dependencias para buscar y filtrar los fallos en derecho
+  aplicable hoy (solo `recuento = fallo`), publicada en <https://ivanpayan.github.io/lean-spanish-law/>.
 
 Ejemplo:
 

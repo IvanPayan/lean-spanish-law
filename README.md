@@ -552,7 +552,7 @@ derogada cuando entró en vigor la redacción que la cita.
 
 **¿Un fallo en una disposición transitoria es un error?** Normalmente no: las transitorias citan a propósito
 preceptos ya sustituidos, y las derogatorias, lo que derogan. Por eso no cuentan en la cifra de fallos: van a su
-propia casilla (`recuento = transitoria_derogatoria`) y el explorador las oculta por defecto. No se borran, porque
+propia casilla (`recuento = transitoria_derogatoria`) y el explorador no las muestra. No se borran, porque
 algunas sí son erratas.
 
 **¿Por qué se separan los fallos de las leyes de presupuestos?** Porque esas leyes no se derogan, se agotan.

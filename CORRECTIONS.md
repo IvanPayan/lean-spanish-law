@@ -10,6 +10,13 @@ del real decreto y el del reglamento anexo; y Orden EHA/3565/2008, numeración p
 pero `tools/clasificar.py` los contaba igualmente como fallo. Ahora van a «no es fallo»: los fallos en derecho
 aplicable hoy pasan de **2.054 a 2.052** (estatales: de 1.535 a 1.533).
 
+## 17/12/2026 (el explorador enseña solo los fallos)
+
+El explorador traía todas las filas revisadas y cinco casillas para ocultar las que no eran fallo. Ahora contiene solo
+las de `recuento = fallo` (2.052 fallos en 939 normas), sin casillas; lo descartado sigue en `fallos_todos.csv.gz`.
+Los cambios que traerán reformas ya publicadas dejan de salir en la página (siguen en `results/futuro.md`). La leyenda
+sale plegada y dividida en tres bloques, y los desplegables cuentan fallos, no filas.
+
 ## 16/12/2026 (el explorador contaba filas, no fallos)
 
 El explorador decía «2.002 fallos en 952 normas» y el recuento, 2.054. Las dos cifras eran correctas, pero medían

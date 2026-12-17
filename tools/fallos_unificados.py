@@ -177,7 +177,7 @@ CORTOS = ('id', 'familia', 'tipo', 'norma', 'sigla', 'ambito', 'desde', 'cita', 
 CORTOS = CORTOS + ('citados', 'n_fallo')
 juntas = collections.OrderedDict()
 for x in unicos:
-    if x['tipo'] == 'derogadaDespues': continue
+    if x['recuento'] != 'fallo': continue   # el explorador solo enseña los fallos en derecho aplicable hoy
     k = (x['familia'], x['tipo'], x['norma'], x['desde'], x['cita'], x['destino'], '' if x['familia'] == 'interna' else x['ancla'], x['recuento'])
     if k in juntas:
         juntas[k]['n_fallo'] += x['recuento'] == 'fallo'
@@ -186,7 +186,7 @@ for x in unicos:
         juntas[k] = dict(x, citados=[x['ancla']] if x['familia'] == 'interna' else [], n_fallo=int(x['recuento'] == 'fallo'))
 datos = [[', '.join(x['citados']) if c == 'citados' else x[c][:220] if c == 'contexto' else x[c] for c in CORTOS] for x in juntas.values()]
 plantilla = open(R('tools', 'explorador.plantilla.html'), encoding='utf-8').read()
-ids = {x['norma'] for x in unicos if x['tipo'] != 'derogadaDespues'} | {x['destino'] for x in unicos if x['destino'] and x['tipo'] != 'derogadaDespues'}
+ids = {x['norma'] for x in juntas.values()} | {x['destino'] for x in juntas.values() if x['destino']}
 titulos = {i: cat[i]['titulo'] for i in sorted(ids) if i in cat}
 html = plantilla.replace('/*DATOS*/[]', json.dumps(dict(campos=CORTOS, filas=datos, titulos=titulos), ensure_ascii=False, separators=(',', ':')))
 n_fallos = sum(x['n_fallo'] for x in juntas.values())
