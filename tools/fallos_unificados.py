@@ -130,7 +130,9 @@ def roto_enlace(r):
         m = re.search(r'derogada (\d{8})', e['detalle'])
         return max(v, m.group(1)) if m and v else ''
     if r['estado_lean'] == 'sinContenido' and e['fecha_cambio_destino'] and v:
-        return max(v, e['fecha_cambio_destino'])
+        # desde cuándo están las palabras de la cita: la última versión del precepto puede deberse a otro apartado
+        fc = corpus.fecha_frase(raiz, e['norma'], e['texto_enlace'], bid=e['bloque'])
+        return max(min(v, fc) if fc else v, e['fecha_cambio_destino'])
     return ''      # ancla inexistente, caducado, anulada, vigencia agotada: la fecha del cambio no se conoce
 for r in leer(R('lean', 'enlaces_lean.csv.gz')):
     if r['estado_lean'] == 'ok': continue

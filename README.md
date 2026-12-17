@@ -43,9 +43,9 @@ caso a caso vienen de un fichero que no se genera, [`results/revision_manual.jso
     julio) y **5 fechas imposibles** («31 de septiembre», «31 de noviembre»). Fuera de Lean, 95
     palabras repetidas («del del»).
 - **Desde cuándo:** de los 2.818 fallos con fecha conocida, la mitad lleva así más de **8,9 años**,
-  1.325 más de diez y 459 más de veinte.
-- **1.275 remisiones rotas por una reforma posterior**, con la reforma identificada, y
-  242 que ya estaban mal cuando se escribieron.
+  1.336 más de diez y 469 más de veinte.
+- **1.267 remisiones rotas por una reforma posterior**, con la reforma identificada, y
+  250 que ya estaban mal cuando se escribieron.
 - **Reformas ya publicadas que aún no están en vigor**, comprobadas en enlaces y remisiones
   explícitas: nacerán rotas 1 y se romperán 3; hay además 10 y 12
   candidatas implícitas, entre ellas el art. 222-13.3 del Código civil de Cataluña. Se pueden corregir
@@ -225,8 +225,8 @@ de la redacción que cita con las versiones del precepto citado:
 
 | Origen | Remisiones |
 |---|---:|
-| La rompió una reforma posterior (identificada) | **1.275** |
-| Ya estaba mal al redactarse | 242 |
+| La rompió una reforma posterior (identificada) | **1.267** |
+| Ya estaba mal al redactarse | 250 |
 | Se escribió antes de que existiera la norma de destino | 71 |
 | El precepto citado no deja rastro en el XML | 310 |
 
@@ -243,7 +243,7 @@ Las reformas que más remisiones rompieron:
 | [Real Decreto-ley 29/2021, de 21 de diciembre, por el que se adoptan medidas urgentes en el ámbito energético para el fomento de la movilidad eléctrica, el autoconsumo y el despliegue de energías renovables.](https://www.boe.es/buscar/doc.php?id=BOE-A-2021-21096) | 25 | 2 |
 | [Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-76) | 23 | 16 |
 | [BOE-A-2016-3407](https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3407) | 21 | 8 |
-| [Ley 62/2003, de 30 de diciembre, de medidas fiscales, administrativas y del orden social.](https://www.boe.es/buscar/doc.php?id=BOE-A-2003-23936) | 18 | 9 |
+| [Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-11613) | 18 | 14 |
 
 Esto es código, no demostración: la atribución es por fechas y a nivel de precepto.
 
@@ -257,11 +257,11 @@ fragmento sigue en el texto sin interrupción. Años contados hasta la fecha de 
 
 | Familia | Con fecha | Mediana | Más de 10 años | Más de 20 años | Máximo |
 |---|---:|---:|---:|---:|---:|
-| Remisiones internas | 359 de 3.473 | 12,8 | 217 | 89 | 42,3 |
-| Remisiones a un artículo de otra norma | 804 de 1.185 | 10,1 | 402 | 166 | 45,3 |
-| Enlaces del BOE | 1.375 de 1.764 | 6,1 | 555 | 155 | 45,3 |
+| Remisiones internas | 359 de 3.473 | 11,7 | 211 | 88 | 47,1 |
+| Remisiones a un artículo de otra norma | 804 de 1.185 | 10,2 | 403 | 167 | 45,3 |
+| Enlaces del BOE | 1.375 de 1.764 | 6,3 | 571 | 165 | 45,3 |
 | Fallos de texto | 280 de 281 | 11,1 | 151 | 49 | 78,2 |
-| **Todas** | 2.818 de 6.718 | 8,9 | 1.325 | 459 | 78,2 |
+| **Todas** | 2.818 de 6.718 | 8,9 | 1.336 | 469 | 78,2 |
 
 No hay fecha cuando el destino cambió sin dejar rastro, cuando el enlace apunta a un bloque que no existe
 o a una norma anulada o con la vigencia agotada, ni en las remisiones internas implícitas, para las que
@@ -511,7 +511,7 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
   es nuestro, no del BOE, y es conservador: lo agotado puede aplicarse aún a pleitos abiertos. Hay además 44
   remisiones desde leyes permanentes a una de presupuestos agotada; esas sí cuentan.
 - **Transitorias y derogatorias.** Las remisiones que no resuelven desde estas disposiciones no se cuentan como
-  error de referencia, porque en ellas es normal citar lo sustituido o derogado. Algunas sí serán erratas: 3
+  error de referencia, porque en ellas es normal citar lo sustituido o derogado. Algunas sí serán erratas: 4
   son remisiones internas a un artículo que nunca existió en la propia norma ([`results/recuento.md`](results/recuento.md)).
 - **Sustantivo o adjetivo.** Se decide por palabras en el título de la norma, en los títulos y capítulos que
   contienen el precepto y en su rótulo; lo que no encaja se toma por sustantivo. Acierta en 29 de 31 casos de una

@@ -77,13 +77,13 @@
   "total": 1898,
   "por_origen": {
    "externa/cita_anterior_al_destino": 68,
-   "externa/reforma_posterior": 984,
+   "externa/reforma_posterior": 982,
    "externa/sin_rastro": 198,
-   "externa/ya_mal_al_redactar": 211,
+   "externa/ya_mal_al_redactar": 213,
    "interna/cita_anterior_al_destino": 3,
-   "interna/reforma_posterior": 291,
+   "interna/reforma_posterior": 285,
    "interna/sin_rastro": 112,
-   "interna/ya_mal_al_redactar": 31
+   "interna/ya_mal_al_redactar": 37
   },
   "principales": [
    {
@@ -141,10 +141,10 @@
     "normas_afectadas": 8
    },
    {
-    "reforma": "BOE-A-2003-23936",
-    "titulo": "Ley 62/2003, de 30 de diciembre, de medidas fiscales, administrativas y del orden social.",
+    "reforma": "BOE-A-2024-11613",
+    "titulo": "Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.",
     "remisiones_rotas": 18,
-    "normas_afectadas": 9
+    "normas_afectadas": 14
    }
   ]
  },

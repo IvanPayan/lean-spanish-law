@@ -10,6 +10,26 @@ del real decreto y el del reglamento anexo; y Orden EHA/3565/2008, numeración p
 pero `tools/clasificar.py` los contaba igualmente como fallo. Ahora van a «no es fallo»: los fallos en derecho
 aplicable hoy pasan de **2.054 a 2.052** (estatales: de 1.535 a 1.533).
 
+## 17/12/2026 (fechas y origen de 77 filas, a raíz de una segunda lectura externa)
+
+[Issue 1](https://github.com/IvanPayan/lean-spanish-law/issues/1), de mischasigtermans: releyó con un programa propio
+las fechas de 60 filas; 56 coincidían y 4 no. Comprobadas contra el XML, tenía razón en 3 y en la cuarta valía la
+nuestra. De ahí salen dos correcciones:
+
+- **Enlaces a un precepto vacío.** `roto_desde` tomaba la última versión del precepto que cita, aunque esa versión
+  cambiara otro apartado. Ahora toma la fecha desde la que están las palabras de la cita (`corpus.fecha_frase`), como
+  ya se hacía en las remisiones internas. Cambia la fecha de 53 filas, todas a una más antigua.
+- **Apartados que no existen.** `tools/reformas.py` atribuía la rotura a la primera reforma del precepto posterior a
+  la cita, cambiara lo que cambiara. Ahora mira si el apartado existía cuando se escribió la cita: si no existía, la
+  remisión ya estaba mal al redactarse (9 filas pasan de «reforma posterior» a «ya mal al redactar»); si existía, la
+  reforma es la primera versión sin ese apartado (cambia la fecha de 24 filas, 14 de ellas a una más reciente).
+- **Lo que no cambia.** En un precepto vacío con varias versiones «(Derogado)» se sigue tomando la última: es la que
+  acierta cuando una derogación se aplaza (art. 34 de la Ley 14/2013).
+
+Efecto: el recuento sigue en 2.052 fallos y la mediana en 8,9 años. Con más de diez años pasan de 1.325 a 1.336 y con
+más de veinte, de 459 a 469. Las remisiones rotas por una reforma posterior pasan de 1.275 a 1.267 y las que ya estaban
+mal al redactarse, de 242 a 250.
+
 ## 17/12/2026 (el explorador enseña solo los fallos)
 
 El explorador traía todas las filas revisadas y cinco casillas para ocultar las que no eran fallo. Ahora contiene solo

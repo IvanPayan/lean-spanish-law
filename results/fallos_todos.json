@@ -79,25 +79,25 @@
   "interna": {
    "con_fecha": 359,
    "de": 3473,
-   "mediana": 12.8,
-   "mas_de_10": 217,
-   "mas_de_20": 89,
-   "maximo": 42.3
+   "mediana": 11.7,
+   "mas_de_10": 211,
+   "mas_de_20": 88,
+   "maximo": 47.1
   },
   "externa_articulo": {
    "con_fecha": 804,
    "de": 1185,
-   "mediana": 10.1,
-   "mas_de_10": 402,
-   "mas_de_20": 166,
+   "mediana": 10.2,
+   "mas_de_10": 403,
+   "mas_de_20": 167,
    "maximo": 45.3
   },
   "enlace": {
    "con_fecha": 1375,
    "de": 1764,
-   "mediana": 6.1,
-   "mas_de_10": 555,
-   "mas_de_20": 155,
+   "mediana": 6.3,
+   "mas_de_10": 571,
+   "mas_de_20": 165,
    "maximo": 45.3
   },
   "texto": {
@@ -112,8 +112,8 @@
    "con_fecha": 2818,
    "de": 6718,
    "mediana": 8.9,
-   "mas_de_10": 1325,
-   "mas_de_20": 459,
+   "mas_de_10": 1336,
+   "mas_de_20": 469,
    "maximo": 78.2
   }
  },

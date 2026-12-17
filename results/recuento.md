@@ -54,10 +54,11 @@ referencia: van a su propia casilla. Los fallos de texto (una fecha imposible, u
 
 - Filas en esta casilla: **601** (transitoria 601).
 - Por familia: remisiones internas 246, enlaces del BOE 219, remisiones a un artículo de otra norma 136.
-- **3** remisiones internas desde transitorias figuraban como «ya mal al redactar», que es la
+- **4** remisiones internas desde transitorias figuraban como «ya mal al redactar», que es la
   señal de una posible errata. Revisadas caso a caso una a una ([`data/revision_fallos.tsv`](../data/revision_fallos.tsv)):
 
   - [Ley 1/1999 (Extremadura)](https://www.boe.es/buscar/act.php?id=BOE-A-1999-11832), Disposición transitoria segunda, cita «artículo 13.5»: **errata real**. El art. 13 nunca tuvo apartado 5; los carteles de prohibición de venta a menores están en el art. 12.5.
+  - [Ley 15/2010 (Baleares)](https://www.boe.es/buscar/act.php?id=BOE-A-2011-2107), Disposición transitoria primera, cita «artículo 17.6»: **sin revisar**. .
   - [Ley 5/2023 (C. Valenciana)](https://www.boe.es/buscar/act.php?id=BOE-A-2023-10641), Disposición transitoria primera, cita «apartado 3 del artículo 6»: **excepción comprensible**. El apartado 3 del art. 6 lo suprimió una reforma de 2024 sin ajustar la transitoria, que se refería al presupuesto de 2024 y está agotada.
   - [RD 371/2023](https://www.boe.es/buscar/act.php?id=BOE-A-2023-11645), Disposición transitoria única, cita «artículo 6»: **excepción comprensible**. Ultraactividad expresa: aplica el art. 6 «vigente a 31 de marzo de 2025», suprimido por la misma norma que añade la transitoria.
 

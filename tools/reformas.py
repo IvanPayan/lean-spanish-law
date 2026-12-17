@@ -10,9 +10,10 @@ texto (corpus.fecha_frase): la última versión puede deberse a un cambio en otr
 
 - precepto vacío o caducado: la reforma es la versión que lo vació (la última). Si entró en vigor
   después de la redacción que cita, `reforma_posterior`; si antes, `ya_mal_al_redactar`.
-- apartado que no existe: la reforma es la primera versión del precepto posterior a la cita, si la
-  hay (`reforma_posterior`); si no hay ninguna, el precepto no ha cambiado desde que se escribió la
-  cita (`ya_mal_al_redactar`).
+- apartado que no existe: se mira si el apartado existía en la versión vigente cuando se escribió la
+  cita. Si no existía, `ya_mal_al_redactar`. Si existía, la reforma es la primera versión de la racha
+  final de versiones sin ese apartado (`reforma_posterior`). Si no se puede leer el apartado, la
+  primera versión del precepto posterior a la cita.
 - artículo que no existe: el bloque no está en el XML y no deja rastro (`sin_rastro`).
 - la cita es anterior a la propia norma de destino (se escribió para la ley que esta sustituyó y
   el enlace apunta a la nueva): `cita_anterior_al_destino`.
@@ -38,8 +39,9 @@ def bloques(nid):
         xml = gzip.open(p, 'rt', encoding='utf-8', errors='replace').read()
         for m in re.finditer(r'<bloque ([^>]*)>(.*?)</bloque>', xml, re.S):
             a = dict(re.findall(r'(\w+)="([^"]*)"', m.group(1)))
-            vers = [corpus.ver_attrs(v) for v in m.group(2).split('<version')[1:]]
-            r[a.get('id', '')] = dict(tit=html.unescape(a.get('titulo', '')), vers=vers)
+            crudas = m.group(2).split('<version')[1:]
+            vers = [corpus.ver_attrs(v) for v in crudas]
+            r[a.get('id', '')] = dict(tit=html.unescape(a.get('titulo', '')), vers=vers, crudas=crudas)
     porclave = collections.defaultdict(list)
     for bid, b in r.items():
         for k in corpus.claves_titulo(b['tit']): porclave[k].append(bid)
@@ -59,7 +61,13 @@ VACIO = {'ARTICULO_SIN_CONTENIDO', 'ARTICULO_CADUCADO', 'DESTINO_SIN_CONTENIDO',
 APART = {'APARTADO_NO_EXISTE'}
 NOEX = {'ARTICULO_NO_EXISTE', 'ANCLA_NO_EXISTE'}
 
-def atribuir(dest, bid, estado, fecha):
+def tiene_apartado(cruda, clave, apt):
+    """¿Tiene esta versión del precepto el apartado `apt` con contenido? Misma lectura que corpus.cargar."""
+    limpio = re.sub(r'<blockquote.*?</blockquote>', '', cruda, flags=re.S)
+    paras = [corpus.texto(p) for c, p in re.findall(r'<p class="([^"]*)"[^>]*>(.*?)</p>', limpio, re.S) if c.startswith('parrafo')]
+    return apt in corpus.apartados_de(paras, clave) - corpus.vacios(paras)
+
+def atribuir(dest, bid, estado, fecha, clave='', apt=''):
     if estado in NOEX or not bid: return 'sin_rastro', '', ''
     b = bloques(dest)[0].get(bid)
     if not b or not b['vers']: return 'sin_rastro', '', ''
@@ -68,6 +76,15 @@ def atribuir(dest, bid, estado, fecha):
     if estado in VACIO:
         idn, fv = b['vers'][-1]
         return ('reforma_posterior' if fecha and fv > fecha else 'ya_mal_al_redactar'), idn, fv
+    if apt and fecha:
+        # ¿existía el apartado cuando se escribió la cita? Si no, ninguna reforma posterior la rompió.
+        hay = [tiene_apartado(c, clave, apt) for c in b['crudas']]
+        antes = [k for k, (i, f) in enumerate(b['vers']) if f <= fecha]
+        if not hay[-1] and antes:
+            if not hay[antes[-1]]: return 'ya_mal_al_redactar', '', ''
+            k = len(hay) - 1                      # primera versión de la racha final sin el apartado
+            while k > 0 and not hay[k - 1]: k -= 1
+            if b['vers'][k][1] > fecha: return 'reforma_posterior', b['vers'][k][0], b['vers'][k][1]
     despues = [(i, f) for i, f in b['vers'] if fecha and f > fecha]
     if despues: return 'reforma_posterior', despues[0][0], despues[0][1]
     return 'ya_mal_al_redactar', '', ''
@@ -79,7 +96,7 @@ def main():
             if r['ambito'] != 'interna_explicita' or r['estado'] not in VACIO | APART | NOEX: continue
             ids = bloques(r['norma'])[1].get(r['art'], [])
             fc = corpus.fecha_frase(raiz, r['norma'], r['cita'], titulo=r['desde']) or r['desde_vigencia']   # desde cuándo está la cita
-            origen, idn, fv = atribuir(r['norma'], ids[0] if len(ids) == 1 else '', r['estado'], fc)
+            origen, idn, fv = atribuir(r['norma'], ids[0] if len(ids) == 1 else '', r['estado'], fc, r['art'], r['apt'])
             out.append(dict(tipo='interna', origen=r['norma'], desde=r['desde'], fecha_cita=fc,
                             destino=r['norma'], precepto=r['art'] + (f".{r['apt']}" if r['apt'] else ''), estado=r['estado'],
                             origen_del_fallo=origen, reforma=idn, vigencia_reforma=fv, titulo_reforma=titulo(idn) if idn else ''))
@@ -93,7 +110,7 @@ def main():
             ids = porclave.get(k[0], []) if k else []
             bid, prec = (ids[0] if len(ids) == 1 else ''), (k[0] + (f'.{k[1]}' if k[1] else '') if k else r['art'])
         fc = corpus.fecha_frase(raiz, r['norma'], r['texto_enlace'], bid=r['bloque']) or r['desde_version']
-        origen, idn, fv = atribuir(r['destino'], bid, r['estado'], fc)
+        origen, idn, fv = atribuir(r['destino'], bid, r['estado'], fc, k[0] if (not r['ancla'] and k) else '', k[1] if (not r['ancla'] and k) else '')
         out.append(dict(tipo='externa', origen=r['norma'], desde=r['desde'], fecha_cita=fc,
                         destino=r['destino'], precepto=prec, estado=r['estado'],
                         origen_del_fallo=origen, reforma=idn, vigencia_reforma=fv, titulo_reforma=titulo(idn) if idn else ''))
