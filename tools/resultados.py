@@ -73,6 +73,7 @@ json.dump(resumen, open(R('results', 'resumen.json'), 'w'), ensure_ascii=False, 
 # ---------- listas legibles ----------
 ref = {}
 for x in leer(R('results', 'reformas.csv.gz')):
+    if not x['principal']: continue      # una fila por remisión: la explícita, o el primer precepto del enlace
     ref[(x['tipo'], x['origen'], x['desde'], x['destino'], x['estado'])] = x
 def reforma(tipo, origen, desde, destino, estado):
     x = ref.get((tipo, origen, desde, destino, estado))

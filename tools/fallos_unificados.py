@@ -67,12 +67,12 @@ ALTERNATIVOS = {'ARTICULO_SIN_CONTENIDO': ('ARTICULO_SIN_CONTENIDO', 'DESTINO_SI
 ref = collections.defaultdict(list)
 for x in leer(R('results', 'reformas.csv.gz')):
     ref[(x['tipo'], x['origen'], x['desde'], x['destino'], x['estado'])].append(x)
-def buscar_ref(tipo, norma, desde, destino, estado, art):
+def buscar_ref(tipo, norma, desde, destino, estado, art, apt, cita):
+    """La fila de reformas.csv de este mismo precepto citado (artículo y apartado). Si no la hay, None: no se toma
+    la de otro artículo del mismo párrafo."""
     cands = [x for e in ALTERNATIVOS.get(estado, (estado,)) for x in ref.get((tipo, norma, desde, destino, e), [])]
-    if art is not None:
-        exactos = [x for x in cands if num_precepto(x['precepto']) == art]
-        if exactos: return exactos[0]
-    return cands[0] if len({x['precepto'] for x in cands}) == 1 else None   # varios artículos distintos: no se decide
+    cands = [x for x in cands if x['art'] == art and x['apt'] == apt]
+    return next((x for x in cands if x['cita'] == cita), cands[0] if cands else None)   # cita None: externas, sin las palabras
 
 # contexto de las internas: citas_lean no lo trae, sí results/*citas.csv.gz
 ctx = {}
@@ -98,7 +98,7 @@ def fila(**k):
     base['vigencia_temporal'] = presupuestos.clasificar(raiz, base['norma'], base['desde'])
     if base['destino']: base['destino_presupuestos'] = presupuestos.destino(raiz, base['destino'])
     x = buscar_ref(k.get('_tipo_ref', ''), base['norma'], base['desde'], base['destino'] or base['norma'], k.get('_estado_ref', ''),
-                   k.get('_art'))
+                   k.get('_art'), k.get('_apt', ''), k.get('_cita', base['cita']))
     if x:
         base.update(origen_del_fallo=x['origen_del_fallo'], reforma=x['reforma'], vigencia_reforma=x['vigencia_reforma'])
         if x['origen_del_fallo'] in ('reforma_posterior', 'ya_mal_al_redactar') and x['fecha_cita']:
@@ -114,7 +114,7 @@ for r in leer(R('lean', 'citas_lean.csv.gz')):
     est = LEAN2PY.get(r['estado_lean'], r['estado_lean'])
     fila(familia='interna', tipo=r['estado_lean'], como_se_sabe='demostrado_en_lean', norma=r['norma'], desde=r['desde'],
          cita=r['texto'], destino='', contexto=ctx.get((r['norma'], r['desde'], r['texto'], r['art'], r['apt']), ''),
-         _tipo_ref='interna', _estado_ref=est, _art=num_precepto(r['art']), ancla=f"{r['art']}" + (f".{r['apt']}" if r['apt'] else ''))
+         _tipo_ref='interna', _estado_ref=est, _art=r['art'], _apt=r['apt'], ancla=f"{r['art']}" + (f".{r['apt']}" if r['apt'] else ''))
     filas[-1]['tipo'] += '|' + ('explicita' if r['ambito'] == 'interna_explicita' else 'implicita')
     filas[-1]['id'] = hashlib.sha1('|'.join(filas[-1][c] for c in ('familia', 'tipo', 'norma', 'desde', 'cita', 'destino', 'ancla')).encode()).hexdigest()[:12]
 for r in leer(R('lean', 'citas_externas_lean.csv.gz')):
@@ -122,17 +122,27 @@ for r in leer(R('lean', 'citas_externas_lean.csv.gz')):
     est = LEAN2PY.get(r['estado_lean'], r['estado_lean'])
     fila(familia='externa_articulo', tipo=r['estado_lean'], como_se_sabe='demostrado_en_lean', norma=r['origen'], desde=r['desde'],
          cita=f"artículo {r['art']}" + (f".{r['apt']}" if r['apt'] else ''), destino=r['destino'], contexto=r['contexto'],
-         _tipo_ref='externa', _estado_ref=est, _art=num_precepto(r['art']))
+         _tipo_ref='externa', _estado_ref=est, _art=r['art'], _apt=r['apt'], _cita=None)
 ext = leer(R('results', 'ext_enlaces.csv.gz'))
+import reformas
+def vacio_desde(e):
+    """Desde cuándo está vacío el precepto al que apunta el enlace (reformas.vacio_desde); '' si no se localiza el
+    bloque o su última versión no se lee como vacía."""
+    bl, porclave = reformas.bloques(e['destino'])
+    ks = json.loads(e['claves']) if e['claves'] else []
+    ids = porclave.get(ks[0][0], []) if ks else []
+    b = bl.get(e['ancla']) if e['ancla'] in bl else (bl.get(ids[0]) if len(ids) == 1 else None)
+    v = reformas.vacio_desde(b) if b and b['vers'] else None
+    return v[1] if v else ''
 def roto_enlace(r):
     e = ext[int(r['enlace'])]; v = r['version']
     if r['estado_lean'] in ('derogadaAntesDeLaRedaccion', 'derogadaDespues'):
         m = re.search(r'derogada (\d{8})', e['detalle'])
         return max(v, m.group(1)) if m and v else ''
-    if r['estado_lean'] == 'sinContenido' and e['fecha_cambio_destino'] and v:
+    if r['estado_lean'] == 'sinContenido' and vacio_desde(e) and v:
         # desde cuándo están las palabras de la cita: la última versión del precepto puede deberse a otro apartado
         fc = corpus.fecha_frase(raiz, e['norma'], e['texto_enlace'], bid=e['bloque'])
-        return max(min(v, fc) if fc else v, e['fecha_cambio_destino'])
+        return max(min(v, fc) if fc else v, vacio_desde(e))
     return ''      # ancla inexistente, caducado, anulada, vigencia agotada: la fecha del cambio no se conoce
 for r in leer(R('lean', 'enlaces_lean.csv.gz')):
     if r['estado_lean'] == 'ok': continue
@@ -157,6 +167,13 @@ for x in filas:
     if x['id'] in vistos: continue      # la misma remisión repetida en el mismo precepto
     vistos.add(x['id']); unicos.append(x)
 filas = unicos                          # CSV, JSON Lines y SQLite con las mismas filas
+# fechas leídas: el número del apartado sigue en el texto, pero tras una renumeración es otro apartado; ninguna regla
+# lo ve. data/fechas_leidas.tsv lleva la fecha comprobada en el XML y quién la leyó.
+leidas = {r['id']: r for r in csv.DictReader(open(R('data', 'fechas_leidas.tsv'), encoding='utf-8'), delimiter='\t')}
+for x in unicos:
+    l = leidas.get(x['id'])
+    if l: x.update(roto_desde=l['roto_desde'], anios_roto=anios(l['roto_desde']), origen_del_fallo='reforma_posterior',
+                   reforma=l['reforma'], vigencia_reforma=l['vigencia_reforma'])
 clasificar.clasificar(raiz, unicos)     # recuento y naturaleza sustantiva o adjetiva
 with gzip.open(R('results', 'fallos_todos.csv.gz'), 'wt', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, campos); w.writeheader(); w.writerows(filas)

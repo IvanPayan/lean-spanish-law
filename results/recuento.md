@@ -54,13 +54,31 @@ referencia: van a su propia casilla. Los fallos de texto (una fecha imposible, u
 
 - Filas en esta casilla: **601** (transitoria 601).
 - Por familia: remisiones internas 246, enlaces del BOE 219, remisiones a un artículo de otra norma 136.
-- **4** remisiones internas desde transitorias figuraban como «ya mal al redactar», que es la
+- **22** remisiones internas desde transitorias figuraban como «ya mal al redactar», que es la
   señal de una posible errata. Revisadas caso a caso una a una ([`data/revision_fallos.tsv`](../data/revision_fallos.tsv)):
 
+  - [RD 1521/1984](https://www.boe.es/buscar/act.php?id=BOE-A-1984-18430), Disposición transitoria primera, cita «artículo 6.º, 6»: **sin revisar**. .
   - [Ley 1/1999 (Extremadura)](https://www.boe.es/buscar/act.php?id=BOE-A-1999-11832), Disposición transitoria segunda, cita «artículo 13.5»: **errata real**. El art. 13 nunca tuvo apartado 5; los carteles de prohibición de venta a menores están en el art. 12.5.
+  - [Ley 1/1999 (Canarias)](https://www.boe.es/buscar/act.php?id=BOE-A-1999-4414), Disposición transitoria quinta, cita «artículo 35»: **sin revisar**. .
+  - [RLGS](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371), Disposición transitoria cuarta, cita «artículo 36»: **sin revisar**. .
+  - [RLGS](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371), Disposición transitoria cuarta, cita «artículo 36.4.a)»: **sin revisar**. .
+  - [RLGS](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371), Disposición transitoria cuarta, cita «apartados 1 y 2 del artículo 36»: **sin revisar**. .
+  - [RLGS](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371), Disposición transitoria cuarta, cita «apartados 1 y 2 del artículo 36»: **sin revisar**. .
+  - [RLGS](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371), Disposición transitoria quinta, cita «artículo 36»: **sin revisar**. .
+  - [RLGS](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371), Disposición transitoria quinta, cita «artículo 36.4 b)»: **sin revisar**. .
+  - [RLGS](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371), Disposición transitoria quinta, cita «apartados 1 y 2 del artículo 36»: **sin revisar**. .
+  - [RLGS](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371), Disposición transitoria quinta, cita «apartados 1 y 2 del artículo 36»: **sin revisar**. .
+  - [Ley 8/2009 (Galicia)](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1708), Disposición transitoria sexta, cita «apartado 4 del artículo 31»: **sin revisar**. .
   - [Ley 15/2010 (Baleares)](https://www.boe.es/buscar/act.php?id=BOE-A-2011-2107), Disposición transitoria primera, cita «artículo 17.6»: **sin revisar**. .
+  - [Ley 3/2011 (C. Valenciana)](https://www.boe.es/buscar/act.php?id=BOE-A-2011-6875), Disposición transitoria cuarta, cita «artículo 21.5»: **sin revisar**. .
+  - [Res. 10/2/2012](https://www.boe.es/buscar/act.php?id=BOE-A-2012-2655), Disposición transitoria segunda, cita «artículo 3.4»: **sin revisar**. .
+  - [Ley 6/2014 (C. Valenciana)](https://www.boe.es/buscar/act.php?id=BOE-A-2014-9626), Disposición transitoria quinta, cita «artículos 11, 22.1, 23.1 y 23.4, 54.3, 57 bis y»: **sin revisar**. .
+  - [Ley 5/2017 (Galicia)](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12949), Disposición transitoria sexta, cita «artículo 42»: **sin revisar**. .
+  - [Ley 5/2017 (Galicia)](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12949), Disposición transitoria sexta, cita «artículo 43»: **sin revisar**. .
+  - [Ley 5/2017 (Galicia)](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12949), Disposición transitoria sexta, cita «artículo 44»: **sin revisar**. .
   - [Ley 5/2023 (C. Valenciana)](https://www.boe.es/buscar/act.php?id=BOE-A-2023-10641), Disposición transitoria primera, cita «apartado 3 del artículo 6»: **excepción comprensible**. El apartado 3 del art. 6 lo suprimió una reforma de 2024 sin ajustar la transitoria, que se refería al presupuesto de 2024 y está agotada.
   - [RD 371/2023](https://www.boe.es/buscar/act.php?id=BOE-A-2023-11645), Disposición transitoria única, cita «artículo 6»: **excepción comprensible**. Ultraactividad expresa: aplica el art. 6 «vigente a 31 de marzo de 2025», suprimido por la misma norma que añade la transitoria.
+  - [DFLeg 4/2008 (Navarra)](https://www.boe.es/buscar/act.php?id=BON-n-2008-90013), Disposición transitoria vigesimocuarta, cita «artículo 62.1»: **sin revisar**. .
 
   La etiqueta «ya mal al redactar» fallaba en casi todos: cuando la transitoria recibe una versión nueva por un
   cambio en otro apartado, se toma esa fecha como la de la cita, y el artículo citado ya estaba derogado. La remisión

@@ -42,10 +42,10 @@ caso a caso vienen de un fichero que no se genera, [`results/revision_manual.jso
     **191 citas con la fecha equivocada** («Real Decreto 939/2005, de 29 de junio», que es de 29 de
     julio) y **5 fechas imposibles** («31 de septiembre», «31 de noviembre»). Fuera de Lean, 95
     palabras repetidas («del del»).
-- **Desde cuándo:** de los 2.818 fallos con fecha conocida, la mitad lleva así más de **8,9 años**,
-  1.336 más de diez y 469 más de veinte.
-- **1.267 remisiones rotas por una reforma posterior**, con la reforma identificada, y
-  250 que ya estaban mal cuando se escribieron.
+- **Desde cuándo:** de los 3.528 fallos con fecha conocida, la mitad lleva así más de **9,4 años**,
+  1.693 más de diez y 666 más de veinte.
+- **1.264 remisiones rotas por una reforma posterior**, con la reforma identificada, y
+  234 que ya estaban mal cuando se escribieron.
 - **Reformas ya publicadas que aún no están en vigor**, comprobadas en enlaces y remisiones
   explícitas: nacerán rotas 1 y se romperán 3; hay además 10 y 12
   candidatas implícitas, entre ellas el art. 222-13.3 del Código civil de Cataluña. Se pueden corregir
@@ -225,10 +225,10 @@ de la redacción que cita con las versiones del precepto citado:
 
 | Origen | Remisiones |
 |---|---:|
-| La rompió una reforma posterior (identificada) | **1.267** |
-| Ya estaba mal al redactarse | 250 |
-| Se escribió antes de que existiera la norma de destino | 71 |
-| El precepto citado no deja rastro en el XML | 310 |
+| La rompió una reforma posterior (identificada) | **1.264** |
+| Ya estaba mal al redactarse | 234 |
+| Se escribió antes de que existiera la norma de destino | 74 |
+| El precepto citado no deja rastro en el XML | 326 |
 
 Las reformas que más remisiones rompieron:
 
@@ -236,14 +236,14 @@ Las reformas que más remisiones rompieron:
 |---|---:|---:|
 | [Real Decreto-ley 3/2026, de 3 de febrero, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2548) | 99 | 27 |
 | [Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera.](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-7052) | 57 | 27 |
-| [Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social.](https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11724) | 39 | 27 |
+| [Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social.](https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11724) | 38 | 26 |
 | [Real Decreto 88/2026, de 11 de febrero, por el que se aprueba el Reglamento general de suministro, comercialización y agregación de energía eléctrica.](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-3212) | 30 | 18 |
 | [Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-22128) | 26 | 17 |
 | [BOE-A-2002-25037](https://www.boe.es/buscar/doc.php?id=BOE-A-2002-25037) | 25 | 20 |
 | [Real Decreto-ley 29/2021, de 21 de diciembre, por el que se adoptan medidas urgentes en el ámbito energético para el fomento de la movilidad eléctrica, el autoconsumo y el despliegue de energías renovables.](https://www.boe.es/buscar/doc.php?id=BOE-A-2021-21096) | 25 | 2 |
-| [Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-76) | 23 | 16 |
+| [Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-76) | 22 | 15 |
 | [BOE-A-2016-3407](https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3407) | 21 | 8 |
-| [Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-11613) | 18 | 14 |
+| [Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-11613) | 19 | 15 |
 
 Esto es código, no demostración: la atribución es por fechas y a nivel de precepto.
 
@@ -257,11 +257,11 @@ fragmento sigue en el texto sin interrupción. Años contados hasta la fecha de 
 
 | Familia | Con fecha | Mediana | Más de 10 años | Más de 20 años | Máximo |
 |---|---:|---:|---:|---:|---:|
-| Remisiones internas | 359 de 3.473 | 11,7 | 211 | 88 | 47,1 |
-| Remisiones a un artículo de otra norma | 804 de 1.185 | 10,2 | 403 | 167 | 45,3 |
-| Enlaces del BOE | 1.375 de 1.764 | 6,3 | 571 | 165 | 45,3 |
+| Remisiones internas | 1.052 de 3.473 | 11,1 | 563 | 277 | 64,7 |
+| Remisiones a un artículo de otra norma | 821 de 1.185 | 9,7 | 407 | 175 | 46,7 |
+| Enlaces del BOE | 1.375 de 1.764 | 6,3 | 572 | 165 | 45,3 |
 | Fallos de texto | 280 de 281 | 11,1 | 151 | 49 | 78,2 |
-| **Todas** | 2.818 de 6.718 | 8,9 | 1.336 | 469 | 78,2 |
+| **Todas** | 3.528 de 6.718 | 9,4 | 1.693 | 666 | 78,2 |
 
 No hay fecha cuando el destino cambió sin dejar rastro, cuando el enlace apunta a un bloque que no existe
 o a una norma anulada o con la vigencia agotada, ni en las remisiones internas implícitas, para las que
@@ -511,7 +511,7 @@ Compilar todo lleva unos 130 s en 10 núcleos, con un máximo de 1,5 GB de memor
   es nuestro, no del BOE, y es conservador: lo agotado puede aplicarse aún a pleitos abiertos. Hay además 44
   remisiones desde leyes permanentes a una de presupuestos agotada; esas sí cuentan.
 - **Transitorias y derogatorias.** Las remisiones que no resuelven desde estas disposiciones no se cuentan como
-  error de referencia, porque en ellas es normal citar lo sustituido o derogado. Algunas sí serán erratas: 4
+  error de referencia, porque en ellas es normal citar lo sustituido o derogado. Algunas sí serán erratas: 22
   son remisiones internas a un artículo que nunca existió en la propia norma ([`results/recuento.md`](results/recuento.md)).
 - **Sustantivo o adjetivo.** Se decide por palabras en el título de la norma, en los títulos y capítulos que
   contienen el precepto y en su rótulo; lo que no encaja se toma por sustantivo. Acierta en 29 de 31 casos de una

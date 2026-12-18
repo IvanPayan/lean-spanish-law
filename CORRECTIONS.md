@@ -2,6 +2,47 @@
 
 Cifras o afirmaciones publicadas que estaban mal, con la versión antigua, la nueva y el motivo.
 
+## 18/12/2026 (fechas de 71 filas y 727 filas que no tenían fecha, tras el fichero de la segunda lectura)
+
+[Issue 1](https://github.com/IvanPayan/lean-spanish-law/issues/1): mischasigtermans entregó el fichero completo de su
+segunda lectura, 2.479 filas con `roto_desde`. En 2.144 su fecha coincidía con la nuestra, en 64 no y en 271 su
+programa no pudo decidir. De las 64, en 3 la diferencia es solo de puntuación al comparar las palabras de la cita y
+vale la nuestra, como dice el propio informe. En las otras 61 tenían razón: en 58 el programa corregido llega
+a su fecha y en 3 la hemos leído en el XML. Salen de
+cinco defectos del programa, ya corregidos:
+
+- **Cruce con el precepto equivocado.** Cuando un párrafo citaba varios artículos, `tools/fallos_unificados.py` podía
+  tomar la fecha de otro artículo del mismo párrafo (la del 33 para el 36, la del 121 para el 121 bis).
+  `tools/reformas.py` escribe ahora una fila por cada precepto citado, con artículo y apartado, y el cruce es exacto;
+  si no hay fila de ese precepto, la fila se queda sin fecha.
+- **Precepto vacío con varias versiones vacías.** Se tomaba la última. Casi siempre la última es una nota («ya fue
+  derogado», otra sentencia en el mismo sentido) y el precepto estaba vacío desde la primera. Ahora se toma la primera
+  de la racha final de versiones vacías, salvo que una posterior anote que la derogación se aplazó (art. 34 de la Ley
+  14/2013), y entonces vale esa. Esto corrige lo que el 17/12 dejamos como estaba.
+- **Versiones desordenadas.** El XML del BOE no siempre trae las versiones de un precepto por orden de vigencia. Ahora
+  se ordenan antes de leerlas.
+- **Apartado que no existe, en enlaces con ancla.** La regla del 17/12 (mirar si el apartado existía al escribirse la
+  cita) no se aplicaba cuando el enlace llevaba ancla. Ahora sí.
+- **Artículo en dos bloques.** Si un artículo está en su bloque y además en uno de rango («Artículos 13 a 20»,
+  derogados en bloque), se lee el suyo.
+
+Además:
+
+- **Tres fechas leídas.** En tres filas el número del apartado sigue en el texto, pero tras una renumeración o una
+  reforma es otro apartado; ninguna regla lo ve. La fecha comprobada va en
+  [`data/fechas_leidas.tsv`](data/fechas_leidas.tsv), con quién la leyó.
+- **Sin fecha antes que una fecha dudosa.** Si la última versión del bloque citado no se lee como vacía (el estado
+  viene de otro bloque), no se da fecha: 17 filas la pierden.
+- **Filas que no tenían fecha.** El cruce exacto alcanza también a las remisiones internas implícitas y a los demás
+  artículos de un enlace a varios, que antes no se fechaban: 727 filas tienen ahora `roto_desde`. Estas fechas salen
+  de las mismas reglas, pero no las ha comprobado una segunda lectura.
+
+Efecto: el recuento sigue en **2.052 fallos**. Cambia la fecha de 71 filas que ya la tenían (44 a una más antigua y
+27 a una más reciente). Las filas con fecha pasan de 2.818 a 3.528 y la mediana de **8,9 a 9,4 años**; con más de
+diez años, de 1.336 a 1.693, y con más de veinte, de 469 a 666. Entre los 2.052 fallos, los que tienen fecha pasan de
+1.333 a 1.720, con la misma mediana, 9,4 años. Las remisiones rotas por una reforma posterior pasan de 1.267 a 1.264;
+las que ya estaban mal al redactarse, de 250 a 234; las que no dejan rastro en el XML, de 310 a 326.
+
 ## 17/12/2026 (dos falsos positivos de numeración contados como fallo)
 
 Al repasar las cifras antes de publicarlas: de los 15 casos de numeración duplicada, la revisión

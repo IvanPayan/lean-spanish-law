@@ -77,26 +77,26 @@
  "destino_presupuestos_agotado": 44,
  "antiguedad": {
   "interna": {
-   "con_fecha": 359,
+   "con_fecha": 1052,
    "de": 3473,
-   "mediana": 11.7,
-   "mas_de_10": 211,
-   "mas_de_20": 88,
-   "maximo": 47.1
+   "mediana": 11.1,
+   "mas_de_10": 563,
+   "mas_de_20": 277,
+   "maximo": 64.7
   },
   "externa_articulo": {
-   "con_fecha": 804,
+   "con_fecha": 821,
    "de": 1185,
-   "mediana": 10.2,
-   "mas_de_10": 403,
-   "mas_de_20": 167,
-   "maximo": 45.3
+   "mediana": 9.7,
+   "mas_de_10": 407,
+   "mas_de_20": 175,
+   "maximo": 46.7
   },
   "enlace": {
    "con_fecha": 1375,
    "de": 1764,
    "mediana": 6.3,
-   "mas_de_10": 571,
+   "mas_de_10": 572,
    "mas_de_20": 165,
    "maximo": 45.3
   },
@@ -109,11 +109,11 @@
    "maximo": 78.2
   },
   "todas": {
-   "con_fecha": 2818,
+   "con_fecha": 3528,
    "de": 6718,
-   "mediana": 8.9,
-   "mas_de_10": 1336,
-   "mas_de_20": 469,
+   "mediana": 9.4,
+   "mas_de_10": 1693,
+   "mas_de_20": 666,
    "maximo": 78.2
   }
  },
